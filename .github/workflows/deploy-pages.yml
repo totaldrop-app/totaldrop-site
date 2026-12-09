@@ -67,14 +67,14 @@ jobs:
       - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: "24"
-      - name: Install pinned Wrangler without lifecycle scripts
-        run: npm install --prefix "$RUNNER_TEMP/wrangler" --no-save --ignore-scripts wrangler@4.160.0
+      - name: Install locked Wrangler without lifecycle scripts
+        run: npm ci --ignore-scripts
       - name: Deploy Cloudflare Pages
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
         run: >-
-          "$RUNNER_TEMP/wrangler/node_modules/.bin/wrangler" pages deploy public
+          ./node_modules/.bin/wrangler pages deploy public
           --project-name totaldrop --branch main
           --commit-hash "$GITHUB_SHA" --commit-dirty=false
       - name: Post-deploy health probe
