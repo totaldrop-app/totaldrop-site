@@ -1,0 +1,9 @@
+{
+  "name": "totaldrop-site",
+  "private": true,
+  "type": "module",
+  "description": "Locked Cloudflare Pages deploy toolchain for totaldrop.app",
+  "devDependencies": {
+    "wrangler": "4.171.0"
+  }
+}
