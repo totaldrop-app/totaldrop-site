@@ -399,14 +399,6 @@ select.lang {
   background: var(--surface); border: 1px solid var(--rule); border-radius: 28px; overflow: hidden;
   display: flex; flex-direction: column; min-width: 0;
 }
-.app-shot {
-  background: var(--bg-raised); border-bottom: 1px solid var(--rule); padding: var(--s24);
-  aspect-ratio: 16 / 10; display: flex; align-items: center; justify-content: center;
-}
-.app-shot img {
-  display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 12px;
-  border: 1px solid var(--rule); background: var(--surface);
-}
 .app-body { padding: var(--s24); display: flex; flex-direction: column; gap: var(--s16); flex: 1; }
 .app-body header { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s8); flex-wrap: wrap; }
 .app-body p { color: var(--text-2); font-size: 0.975rem; }
