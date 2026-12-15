@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Stáhnout TotalDrop</title>
-  <meta name="description" content="Stáhněte si TotalDrop pro Linux, Android a příkazový řádek. Windows, macOS, iOS a prohlížeč připravujeme.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Stáhněte si TotalDrop pro Linux, Android a příkazový řádek. Windows, macOS a iOS připravujeme.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/cs/download/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/download/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/download/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/download/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/download/">
   <meta property="og:title" content="Stáhnout TotalDrop">
-  <meta property="og:description" content="Stáhněte si TotalDrop pro Linux, Android a příkazový řádek. Windows, macOS, iOS a prohlížeč připravujeme.">
+  <meta property="og:description" content="Stáhněte si TotalDrop pro Linux, Android a příkazový řádek. Windows, macOS a iOS připravujeme.">
   <meta property="og:url" content="https://totaldrop.app/cs/download/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="download">
   <a class="skip" href="#main" data-i18n="skip">Přeskočit na obsah</a>
 
   <header class="top">
     <a class="brand" href="/cs/" aria-label="Domovská stránka TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Hlavní nabídka" data-i18n-label="nav.label">
       <a href="/cs/#why" data-i18n="nav.why">Proč TotalDrop</a>
       <a href="/cs/#how" data-i18n="nav.how">Jak to funguje</a>
       <a href="/cs/#security" data-i18n="nav.security">Zabezpečení</a>
-      <a href="/cs/download/" data-i18n="nav.download" aria-current="page">Stáhnout</a>
+      <a class="nav-dl" href="/cs/download/" aria-current="page"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Stáhnout</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Přepnout na tmavý motiv</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Přepnout na světlý motiv</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Jazyk</a>
       <select class="lang" id="lang-select" aria-label="Jazyk" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,18 +85,18 @@
   <main id="main">
     <p class="lang-note" role="note">Tento překlad je koncept a prochází kontrolou.</p>
     <section class="dl-hero" aria-labelledby="dl-title">
-      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.6</span> · <time datetime="2026-11-07" data-i18n="dl.date">7. listopadu 2026</time></p>
+      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.7</span> · <time datetime="2026-11-28" data-i18n="dl.date">28. listopadu 2026</time></p>
       <h1 id="dl-title" data-i18n="dl.title">Stáhnout TotalDrop</h1>
       <p class="lede" data-i18n="dl.lede">Zdarma, otevřený zdrojový kód, bez účtu. Vyberte své zařízení; to, které právě používáte, je označené.</p>
     </section>
 
     <section class="block" aria-labelledby="dl-platforms">
       <h2 id="dl-platforms" class="visually-hidden" data-i18n="dl.platforms">Platformy</h2>
-      <ul class="platforms">
+      <ul class="platforms" role="list">
         <li class="platform" data-platform="android">
           <span class="yours" data-i18n="dl.yours">Pro toto zařízení</span>
           <header><h3 data-i18n="dl.android">Android</h3><span class="pill is-beta" data-i18n="dl.beta">Beta</span></header>
-          <p data-i18n="dl.android.d">Plná aplikace, ve vašem jazyce, v barvách vašeho telefonu.</p>
+          <p data-i18n="dl.android.d">Plná aplikace, ve vašem jazyce, v barvách vašeho telefonu, s odesíláním z nabídky sdílení i ze schránky.</p>
           <ul>
             <li data-i18n="dl.android.r1">Android 15 nebo novější, 64bitový</li>
             <li data-i18n="dl.android.r2">Testování na Google Play, na pozvání, dokud je beta uzavřená</li>
@@ -95,13 +106,24 @@
         <li class="platform" data-platform="cli">
           <span class="yours" data-i18n="dl.yours">Pro toto zařízení</span>
           <header><h3 data-i18n="dl.cli">Příkazový řádek</h3><span class="pill is-ready" data-i18n="dl.ready">K dispozici</span></header>
-          <p data-i18n="dl.cli.d">Pro terminály v Linuxu, macOS a Windows. Odesílá soubory i celé složky.</p>
-          <pre class="cmd" tabindex="0" role="group" aria-label="Instalační příkaz" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
+          <p data-i18n="dl.cli.d">Dnes předsestaveno v balíčcích pro Linux, nebo sestaveno ze zdrojového kódu pomocí Cargo. Odesílá soubory, celé složky i text z argumentů nebo ze standardního vstupu.</p>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">cargo</span>
+              <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">Kopírovat příkaz</button>
+            </div>
+            <pre tabindex="0" role="group" aria-label="Instalační příkaz" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
   --git https://github.com/totaldrop-app/totaldrop \
   totaldrop-cli</code></pre>
-          <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">Kopírovat příkaz</button>
-          <pre class="cmd" tabindex="0" role="group" aria-label="Příklad použití" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+          </div>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">shell</span>
+            </div>
+            <pre tabindex="0" role="group" aria-label="Příklad použití" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+totaldrop send --text "hello"
 totaldrop receive 7-harbor-rocket</code></pre>
+          </div>
         </li>
         <li class="platform" data-platform="linux">
           <span class="yours" data-i18n="dl.yours">Pro toto zařízení</span>
@@ -109,15 +131,15 @@ totaldrop receive 7-harbor-rocket</code></pre>
           <p data-i18n="dl.linux.d">Postaveno na Qt 6 pro Wayland. Barvy, písma a ikony přebírá z vašeho prostředí: Plasma, Hyprland, Omarchy, GNOME.</p>
           <ul>
             <li data-i18n="dl.linux.r1">Samostatný balíček pro každou rodinu distribucí: všechny pro x86-64; Debian, Ubuntu a Fedora také pro ARM64</li>
-            <li data-i18n="dl.linux.r2">Balíčky .pkg, .deb a .rpm instalují i příkaz totaldrop</li>
+            <li data-i18n="dl.linux.r2">Balíčky .pkg, .deb a .rpm instalují i příkaz totaldrop a kontextové nabídky pro Dolphin, Soubory a Nemo</li>
             <li data-i18n="dl.linux.r3">Používejte vždy jen jeden linuxový balíček. Flatpak a balíček .pkg, .deb nebo .rpm sdílejí jeden název, takže když je jeden otevřený, spuštění druhého jen přenese otevřené okno do popředí, místo aby otevřelo druhé.</li>
           </ul>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0_beta.6-1-x86_64.pkg.tar.zst" aria-label="Arch, Omarchy, Manjaro, x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch, Omarchy, Manjaro</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_amd64.deb" aria-label="Debian, Ubuntu (.deb), x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian, Ubuntu (.deb)</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.x86_64.rpm" aria-label="Fedora (.rpm), x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora (.rpm)</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-x86_64.flatpak" aria-label="Flatpak, x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
-            <p class="arch-alt"><span data-i18n="dl.linux.arm">Tlačítka výše jsou pro x86-64. Pro ARM64:</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian, Ubuntu (.deb, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora (.rpm, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak (ARM64)</a></p>
+            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0_beta.7-1-x86_64.pkg.tar.zst" aria-label="Arch, Omarchy, Manjaro, x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch, Omarchy, Manjaro</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_amd64.deb" aria-label="Debian, Ubuntu (.deb), x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian, Ubuntu (.deb)</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.x86_64.rpm" aria-label="Fedora (.rpm), x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora (.rpm)</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-x86_64.flatpak" aria-label="Flatpak, x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
+            <p class="arch-alt"><span data-i18n="dl.linux.arm">Tlačítka výše jsou pro x86-64. Pro ARM64:</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian, Ubuntu (.deb, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora (.rpm, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak (ARM64)</a></p>
           </div>
         </li>
       </ul>
@@ -125,16 +147,11 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-soon">
       <h2 id="dl-soon" data-i18n="dl.soon">Připravujeme</h2>
-      <ul class="platforms soon">
-        <li class="platform" data-platform="web">
-          <span class="yours" data-i18n="dl.yours">Pro toto zařízení</span>
-          <header><h3 data-i18n="dl.web">V prohlížeči</h3><span class="pill" data-i18n="rm.now.when">Listopad 2026</span></header>
-          <p data-i18n="dl.web.d">Přijímejte bez instalace: otevřete odkaz, zadejte kód, uložte soubory.</p>
-        </li>
+      <ul class="platforms soon" role="list">
         <li class="platform" data-platform="windows">
           <span class="yours" data-i18n="dl.yours">Pro toto zařízení</span>
-          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.next.when">Zima 2026–27</span></header>
-          <p data-i18n="dl.windows.d">Pro Windows 11. První sestavení nejsou podepsaná, takže Windows bude před prvním spuštěním varovat, dokud nebude podepisování kódu zafinancováno.</p>
+          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.later.when">2027</span></header>
+          <p data-i18n="dl.windows.d">Pro Windows 11, z Microsoft Storu.</p>
         </li>
         <li class="platform" data-platform="macos">
           <span class="yours" data-i18n="dl.yours">Pro toto zařízení</span>
@@ -161,13 +178,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
         </ul>
       </div>
       <div class="notes-group">
-        <h3>Linux 0.3.0-beta.6</h3>
+        <h3>Linux 0.3.0-beta.7</h3>
         <ul class="notes">
-          <li data-i18n="dl.new.ltext">Odeslání textu: „Odeslat text“ na obrazovce odesílání nebo „Odeslat schránku“ v nabídce spouštěče aplikace, která otevře obrazovku odesílání s textem ze schránky. Přijatý text se zobrazí, neuloží; skryté znaky jsou uvedeny jménem a „Kopírovat text“ jej zkopíruje přesně tak, jak přišel. V příkazové řádce: totaldrop send --text "…", nebo totaldrop send - pro text ze standardního vstupu.</li>
-          <li data-i18n="dl.new.lfiles">Odesílání ze správce souborů: „Odeslat pomocí TotalDrop“ v kontextové nabídce Dolphinu, Nemo a Souborů (s nautilus-python). Pravé kliknutí na TotalDrop v panelu úloh nebo ve spouštěči nabízí „Odeslat soubory“, „Přijmout soubory“ a „Odeslat schránku“. Tyto nabídky ve Flatpaku nejsou.</li>
-          <li data-i18n="dl.new.flatpak">Flatpak: pro x86-64 a ARM64; instaluje se bez zásahu do systému, i tam, kde je systém jen pro čtení, a má přístup jen k síti, ~/Downloads/TotalDrop, vybraným souborům a několika službám pracovního prostředí.</li>
-          <li data-i18n="dl.new.lang">Váš jazyk všude: centra softwaru popisují TotalDrop ve všech 35 jazycích aplikace. S Qt 6.11 a novějším je kontextová nabídka textových polí v jazyce aplikace. Nastavení uvádí, že kódy a ověřovací slova zůstávají anglicky.</li>
-          <li data-i18n="dl.new.security">Zabezpečení: odesílající zařízení se už nepřipojuje ke svému relay, když přijímající používá jiné nebo žádné; to relay už nevidí IP adresu odesílatele. Příkazová řádka uvádí řídicí znaky v podrobnostech chyby jménem, místo aby je předala terminálu (GHSA-c6jh-7p7q-8gg4).</li>
+          <li data-i18n="dl.new.lipv6">Přímá spojení. Pokud mají obě zařízení IPv6, přenos zkouší i přímou cestu přes IPv6 bez odhalení adres odvozených z hardwarové adresy síťové karty. Během přenosu TotalDrop požádá routery s PCP, NAT-PMP nebo UPnP o dočasný port na dvě minuty, průběžně ho obnovuje a při skončení či ukončení ho zavře (v režimu soukromí nikdy).</li>
+          <li data-i18n="dl.new.lawake">Neuspávat během přenosu. Během odesílání nebo příjmu TotalDrop žádá systém, aby se při nečinnosti neuspával; obrazovka se dál může ztlumit a zamknout. Systémové balíčky používají systemd-logind, Flatpak desktopový portál.</li>
+          <li data-i18n="dl.new.lstop">Rychlejší zastavení a obnova. Zastavení přenosu nebo zavření okna okamžitě upozorní druhé zařízení a uvolní otevřené porty na routeru; když se po pádu na relay vrátí přímé spojení, přenos hned pokračuje bez prodlevy.</li>
+          <li data-i18n="dl.new.lfixes">Linux, Flatpak a Fedora 44. Balíčky pro Fedoru nyní cílí na Fedoru 44. Příkazový řádek ve Flatpaku ukládá přijaté soubory do ~/Downloads/TotalDrop místo dočasné složky sandboxu. Čtečky obrazovky jako Orca oznamují každý krok, Enter otevírá zaměřené karty v KDE Plasma, Otevřít složku zvládá #, ? a % v cestách a před příjmem se kontroluje volné místo na disku.</li>
+          <li data-i18n="dl.new.lsec">Zabezpečení. Zařízení už nevytáčejí broadcastové ani multicastové adresy protistrany, relay a rendezvous servery odmítají WebSockety z prohlížečů a omezují nadměrné pokusy o spojení a tranzitivní knihovna url je aktualizována na 2.5.9 (RUSTSEC-2026-0592).</li>
         </ul>
       </div>
       <p class="note"><a href="https://github.com/totaldrop-app/totaldrop/releases" data-i18n="dl.all">Všechny verze a poznámky k vydání</a></p>
@@ -175,13 +192,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-req">
       <h2 id="dl-req" data-i18n="dl.req.title">Požadavky</h2>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="dl-req">
         <table class="req">
           <thead><tr><th scope="col" data-i18n="dl.req.platform">Platforma</th><th scope="col" data-i18n="dl.req.min">Minimum</th><th scope="col" data-i18n="dl.req.notes">Poznámky</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15, 64bitový ARM</td><td data-i18n="dl.req.android.n">Jen oprávnění k internetu</td></tr>
-            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8: Debian 13, Ubuntu 25.04, Fedora 43, Arch</td><td data-i18n="dl.req.linux.n">Wayland nebo X11; x86-64 a ARM64 (.deb, .rpm, Flatpak; Arch jen x86-64)</td></tr>
-            <tr><th scope="row" data-i18n="dl.cli">Příkazový řádek</th><td data-i18n="dl.req.cli">Rust 1.99 pro sestavení</td><td data-i18n="dl.req.cli.n">Linux, macOS, Windows</td></tr>
+            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15, 64bitový ARM</td><td data-i18n="dl.req.android.n">Oprávnění k síti, přenosu na pozadí a oznámením; nativní knihovny zarovnané na 16KB stránky</td></tr>
+            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8: Debian 13, Ubuntu 25.04, Fedora 44, Arch</td><td data-i18n="dl.req.linux.n">Wayland nebo X11; x86-64 a ARM64 (.deb, .rpm, Flatpak; Arch jen x86-64)</td></tr>
+            <tr><th scope="row" data-i18n="dl.cli">Příkazový řádek</th><td data-i18n="dl.req.cli">Rust 1.99 pro sestavení</td><td data-i18n="dl.req.cli.n">Předpřipraveno pro Linux; jinde sestaveno ze zdrojového kódu pomocí Cargo (předpřipravené binární soubory pro macOS a Windows v plánu)</td></tr>
             <tr><th scope="row" data-i18n="dl.req.net">Síť</th><td data-i18n="dl.req.net.m">Internet nebo stejná síť</td><td data-i18n="dl.req.net.n">Přímo, kde to jde, jinak přes zprostředkující server</td></tr>
           </tbody>
         </table>
@@ -218,7 +235,6 @@ totaldrop receive 7-harbor-rocket</code></pre>
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TotalDrop'u indirin</title>
-  <meta name="description" content="TotalDrop'u Linux, Android ve komut satırı için indirin. Windows, macOS, iOS ve tarayıcı yolda.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="TotalDrop'u Linux, Android ve komut satırı için indirin. Windows, macOS ve iOS yolda.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/tr/download/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/download/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/download/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/download/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/download/">
   <meta property="og:title" content="TotalDrop'u indirin">
-  <meta property="og:description" content="TotalDrop'u Linux, Android ve komut satırı için indirin. Windows, macOS, iOS ve tarayıcı yolda.">
+  <meta property="og:description" content="TotalDrop'u Linux, Android ve komut satırı için indirin. Windows, macOS ve iOS yolda.">
   <meta property="og:url" content="https://totaldrop.app/tr/download/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="download">
   <a class="skip" href="#main" data-i18n="skip">İçeriğe geç</a>
 
   <header class="top">
     <a class="brand" href="/tr/" aria-label="TotalDrop ana sayfası" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Ana menü" data-i18n-label="nav.label">
       <a href="/tr/#why" data-i18n="nav.why">Neden TotalDrop</a>
       <a href="/tr/#how" data-i18n="nav.how">Nasıl çalışır</a>
       <a href="/tr/#security" data-i18n="nav.security">Güvenlik</a>
-      <a href="/tr/download/" data-i18n="nav.download" aria-current="page">İndir</a>
+      <a class="nav-dl" href="/tr/download/" aria-current="page"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">İndir</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Koyu temaya geç</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Açık temaya geç</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Dil</a>
       <select class="lang" id="lang-select" aria-label="Dil" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,18 +85,18 @@
   <main id="main">
     <p class="lang-note" role="note" hidden></p>
     <section class="dl-hero" aria-labelledby="dl-title">
-      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.6</span> · <time datetime="2026-11-07" data-i18n="dl.date">7 Kasım 2026</time></p>
+      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.7</span> · <time datetime="2026-11-28" data-i18n="dl.date">28 Kasım 2026</time></p>
       <h1 id="dl-title" data-i18n="dl.title">TotalDrop'u indirin</h1>
       <p class="lede" data-i18n="dl.lede">Ücretsiz, açık kaynak, hesap yok. Cihazınızı seçin; şu an kullandığınız işaretli.</p>
     </section>
 
     <section class="block" aria-labelledby="dl-platforms">
       <h2 id="dl-platforms" class="visually-hidden" data-i18n="dl.platforms">Platformlar</h2>
-      <ul class="platforms">
+      <ul class="platforms" role="list">
         <li class="platform" data-platform="android">
           <span class="yours" data-i18n="dl.yours">Bu cihaz için</span>
           <header><h3 data-i18n="dl.android">Android</h3><span class="pill is-beta" data-i18n="dl.beta">Beta</span></header>
-          <p data-i18n="dl.android.d">Uygulamanın tamamı; kendi dilinizde, telefonunuzun renklerini izler.</p>
+          <p data-i18n="dl.android.d">Kendi dilinizde, telefonunuzun renklerini izleyen, paylaşım menüsü ve panodan gönderme destekli tam uygulama.</p>
           <ul>
             <li data-i18n="dl.android.r1">Android 15 ve üstü, 64 bit</li>
             <li data-i18n="dl.android.r2">Beta kapalıyken Google Play'de davetle test</li>
@@ -95,13 +106,24 @@
         <li class="platform" data-platform="cli">
           <span class="yours" data-i18n="dl.yours">Bu cihaz için</span>
           <header><h3 data-i18n="dl.cli">Komut satırı</h3><span class="pill is-ready" data-i18n="dl.ready">Hazır</span></header>
-          <p data-i18n="dl.cli.d">Linux, macOS ve Windows terminalleri için. Dosya da gönderir, bütün klasör de.</p>
-          <pre class="cmd" tabindex="0" role="group" aria-label="Kurulum komutu" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
+          <p data-i18n="dl.cli.d">Bugün Linux paketlerinde hazır derlenmiş olarak gelir ya da Cargo ile kaynaktan derlenir. Komut satırı argümanlarından ya da standart girdiden dosya, tüm klasör ve metin gönderir.</p>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">cargo</span>
+              <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">Komutu kopyala</button>
+            </div>
+            <pre tabindex="0" role="group" aria-label="Kurulum komutu" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
   --git https://github.com/totaldrop-app/totaldrop \
   totaldrop-cli</code></pre>
-          <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">Komutu kopyala</button>
-          <pre class="cmd" tabindex="0" role="group" aria-label="Kullanım örneği" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+          </div>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">shell</span>
+            </div>
+            <pre tabindex="0" role="group" aria-label="Kullanım örneği" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+totaldrop send --text "hello"
 totaldrop receive 7-harbor-rocket</code></pre>
+          </div>
         </li>
         <li class="platform" data-platform="linux">
           <span class="yours" data-i18n="dl.yours">Bu cihaz için</span>
@@ -109,15 +131,15 @@ totaldrop receive 7-harbor-rocket</code></pre>
           <p data-i18n="dl.linux.d">Wayland için Qt 6 ile yapıldı. Renklerini, yazı tipini ve simgelerini masaüstünüzden alır: Plasma, Hyprland, Omarchy, GNOME.</p>
           <ul>
             <li data-i18n="dl.linux.r1">Her dağıtım ailesi için ayrı paket: hepsi x86-64 için; Debian, Ubuntu ve Fedora ARM64 için de</li>
-            <li data-i18n="dl.linux.r2">.pkg, .deb ve .rpm paketleri totaldrop komutunu da kurar</li>
+            <li data-i18n="dl.linux.r2">.pkg, .deb ve .rpm paketleri ayrıca totaldrop komutunu ve Dolphin, Dosyalar ve Nemo için sağ tık menülerini kurar</li>
             <li data-i18n="dl.linux.r3">Linux'ta aynı anda tek paket kullanın. Flatpak ile .pkg, .deb ya da .rpm paketi aynı adı paylaşır; biri açıkken ötekini başlatmak ikinci bir pencere açmaz, açık pencereyi öne getirir.</li>
           </ul>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0_beta.6-1-x86_64.pkg.tar.zst" aria-label="Arch, Omarchy, Manjaro, x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch, Omarchy, Manjaro</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_amd64.deb" aria-label="Debian, Ubuntu (.deb), x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian, Ubuntu (.deb)</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.x86_64.rpm" aria-label="Fedora (.rpm), x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora (.rpm)</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-x86_64.flatpak" aria-label="Flatpak, x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
-            <p class="arch-alt"><span data-i18n="dl.linux.arm">Yukarıdaki düğmeler x86-64 içindir. ARM64 için:</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian, Ubuntu (.deb, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora (.rpm, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak (ARM64)</a></p>
+            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0_beta.7-1-x86_64.pkg.tar.zst" aria-label="Arch, Omarchy, Manjaro, x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch, Omarchy, Manjaro</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_amd64.deb" aria-label="Debian, Ubuntu (.deb), x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian, Ubuntu (.deb)</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.x86_64.rpm" aria-label="Fedora (.rpm), x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora (.rpm)</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-x86_64.flatpak" aria-label="Flatpak, x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
+            <p class="arch-alt"><span data-i18n="dl.linux.arm">Yukarıdaki düğmeler x86-64 içindir. ARM64 için:</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian, Ubuntu (.deb, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora (.rpm, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak (ARM64)</a></p>
           </div>
         </li>
       </ul>
@@ -125,16 +147,11 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-soon">
       <h2 id="dl-soon" data-i18n="dl.soon">Yolda</h2>
-      <ul class="platforms soon">
-        <li class="platform" data-platform="web">
-          <span class="yours" data-i18n="dl.yours">Bu cihaz için</span>
-          <header><h3 data-i18n="dl.web">Tarayıcıda</h3><span class="pill" data-i18n="rm.now.when">Kasım 2026</span></header>
-          <p data-i18n="dl.web.d">Hiçbir şey kurmadan alın: linki açın, kodu yazın, dosyaları kaydedin.</p>
-        </li>
+      <ul class="platforms soon" role="list">
         <li class="platform" data-platform="windows">
           <span class="yours" data-i18n="dl.yours">Bu cihaz için</span>
-          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.next.when">Kış 2026–27</span></header>
-          <p data-i18n="dl.windows.d">Windows 11 için. İlk sürümler imzasız olacak; kod imzalama bağışlarla karşılanana kadar Windows ilk çalıştırmada uyarı gösterecek.</p>
+          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.later.when">2027</span></header>
+          <p data-i18n="dl.windows.d">Windows 11 için, Microsoft Store'dan.</p>
         </li>
         <li class="platform" data-platform="macos">
           <span class="yours" data-i18n="dl.yours">Bu cihaz için</span>
@@ -161,13 +178,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
         </ul>
       </div>
       <div class="notes-group">
-        <h3>Linux 0.3.0-beta.6</h3>
+        <h3>Linux 0.3.0-beta.7</h3>
         <ul class="notes">
-          <li data-i18n="dl.new.ltext">Metin gönderme. Gönder ekranında "Metin gönder" ya da uygulamanın başlatıcı menüsünde "Panodakini gönder"; ikincisi Gönder ekranını panodaki metinle doldurulmuş olarak açar. Gelen metin kaydedilmez, gösterilir; gizli karakterler adlarıyla görünür ve "Metni kopyala" metni geldiği gibi kopyalar. Komut satırında: totaldrop send --text "…", standart girişteki metin için totaldrop send -.</li>
-          <li data-i18n="dl.new.lfiles">Dosya yöneticisinden gönderme. Dolphin, Nemo ve Dosyalar'ın (nautilus-python kuruluysa) sağ tık menüsünde "TotalDrop ile gönder", her yerel dosya ve klasör için. Görev çubuğunda ya da uygulama başlatıcısında TotalDrop'a sağ tıklayınca "Dosya gönder", "Dosya al" ve "Panodakini gönder". Dosya yöneticisi menüleri Flatpak'te yok: korumalı alandaki bir uygulama başka programların menüsüne ekleme yapamaz.</li>
-          <li data-i18n="dl.new.flatpak">Flatpak. x86-64 ve ARM64 için Flatpak paketi; sisteme dokunmadan, sistemin salt okunur olduğu yerde de kurulur. Ağa, ~/Downloads/TotalDrop klasörüne, seçtiğiniz dosyalara, masaüstü bildirimlerine, Hyprland soketine ve masaüstünüzün tema dosyalarına (yalnızca okuma) erişir; ev klasörünüzün geri kalanına erişmez.</li>
-          <li data-i18n="dl.new.lang">Her yerde kendi dilinizde. Discover ve GNOME Yazılımlar gibi yazılım merkezleri TotalDrop'u uygulamanın 35 dilinin hepsinde tanıtıyor. Qt 6.11 ve sonrasında metin alanlarının sağ tık menüsü uygulamanın dilinde; Qt'nin kendi pencereleri sağdan sola dilleri izliyor. Ayarlar, kodların ve doğrulama kelimelerinin İngilizce kaldığını söylüyor; böylece farklı dillere ayarlı iki cihaz aynı kelimeleri gösterir.</li>
-          <li data-i18n="dl.new.security">Güvenlik. Alıcı cihaz başka bir aktarma sunucusu kullanıyorsa ya da hiç kullanmıyorsa gönderen cihaz artık kendi aktarma sunucusuna bağlanmıyor; o sunucu gönderenin IP adresini görmüyor. Başka bir sunucuya ayarlı 0.1 sürümlü bir alıcı artık doğrudan yol ister. Komut satırı, karşı cihazdan ya da bir sunucudan gelebilen hata ayrıntısındaki denetim karakterlerini uçbirime geçirmek yerine adlarıyla gösteriyor (GHSA-c6jh-7p7q-8gg4).</li>
+          <li data-i18n="dl.new.lipv6">Doğrudan bağlantılar. İki cihazda da IPv6 varsa aktarım doğrudan IPv6 yolunu da dener ve ağ kartının donanım adresinden türetilen adresleri karşıya göstermez. Aktarım sırasında PCP, NAT-PMP ya da UPnP destekleyen ev yönlendiricilerinden iki dakikalık geçici bir kapı ister, aktarım sürerken yeniler ve bitince ya da çıkarken kapatır (gizlilik kipinde istemez).</li>
+          <li data-i18n="dl.new.lawake">Aktarım sırasında uyanık kalma. Gönderme ya da alma sürerken TotalDrop sistemden boşta uykuya geçmemesini ister; ekran yine de kararabilir ve kilitlenebilir. Sistem paketlerinde systemd-logind, Flatpak'te masaüstü portalı kullanılır.</li>
+          <li data-i18n="dl.new.lstop">Daha hızlı durdurma ve toparlanma. Bir aktarımı durdurmak ya da pencereyi kapatmak karşı cihaza hemen haber verir ve açılan yönlendirici kapılarını saniyeler içinde kapatır; aktarma sunucusuna düşen doğrudan bağlantı geri döndüğünde aktarım beklemeden kaldığı yerden hızlanır.</li>
+          <li data-i18n="dl.new.lfixes">Linux, Flatpak ve Fedora 44. Fedora paketleri artık Fedora 44 için derleniyor. Flatpak komut satırı gelen dosyaları geçici korumalı klasör yerine ~/Downloads/TotalDrop klasörüne kaydediyor. Orca gibi ekran okuyucular her aktarım adımını okuyor, KDE Plasma'da Enter tuşu odaklanan kartları açıyor, Klasörü aç adında #, ? ve % bulunan yollarda düzgün çalışıyor ve alım öncesi boş disk alanı denetleniyor.</li>
+          <li data-i18n="dl.new.lsec">Güvenlik. Cihazlar artık karşı taraftan gelen yayın ya da çoklu yayın adreslerine bağlanmıyor, aktarma ve buluşma sunucuları tarayıcı WebSocket bağlantılarını reddedip kötüye kullanıma hız sınırı uyguluyor ve dolaylı url bağımlılığı 2.5.9 sürümüne güncellendi (RUSTSEC-2026-0592).</li>
         </ul>
       </div>
       <p class="note"><a href="https://github.com/totaldrop-app/totaldrop/releases" data-i18n="dl.all">Tüm sürümler ve sürüm notları</a></p>
@@ -175,13 +192,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-req">
       <h2 id="dl-req" data-i18n="dl.req.title">Gereksinimler</h2>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="dl-req">
         <table class="req">
           <thead><tr><th scope="col" data-i18n="dl.req.platform">Platform</th><th scope="col" data-i18n="dl.req.min">En az</th><th scope="col" data-i18n="dl.req.notes">Notlar</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15, 64 bit ARM</td><td data-i18n="dl.req.android.n">Yalnızca internet izni</td></tr>
-            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8: Debian 13, Ubuntu 25.04, Fedora 43, Arch</td><td data-i18n="dl.req.linux.n">Wayland ya da X11; x86-64 ve ARM64 (.deb, .rpm, Flatpak; Arch yalnızca x86-64)</td></tr>
-            <tr><th scope="row" data-i18n="dl.cli">Komut satırı</th><td data-i18n="dl.req.cli">Derlemek için Rust 1.99</td><td data-i18n="dl.req.cli.n">Linux, macOS, Windows</td></tr>
+            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15, 64 bit ARM</td><td data-i18n="dl.req.android.n">Ağ, arka planda aktarım ve bildirim izinleri; 16 KB sayfa hizalı yerleşik kütüphaneler</td></tr>
+            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8: Debian 13, Ubuntu 25.04, Fedora 44, Arch</td><td data-i18n="dl.req.linux.n">Wayland ya da X11; x86-64 ve ARM64 (.deb, .rpm, Flatpak; Arch yalnızca x86-64)</td></tr>
+            <tr><th scope="row" data-i18n="dl.cli">Komut satırı</th><td data-i18n="dl.req.cli">Derlemek için Rust 1.99</td><td data-i18n="dl.req.cli.n">Linux'ta hazır derlenmiş; diğer sistemlerde Cargo ile kaynaktan derlenir (macOS ve Windows hazır ikilileri planlanıyor)</td></tr>
             <tr><th scope="row" data-i18n="dl.req.net">Ağ</th><td data-i18n="dl.req.net.m">İnternet ya da aynı ağ</td><td data-i18n="dl.req.net.n">Mümkünse doğrudan, değilse aktarma sunucusuyla</td></tr>
           </tbody>
         </table>
@@ -218,7 +235,6 @@ totaldrop receive 7-harbor-rocket</code></pre>
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

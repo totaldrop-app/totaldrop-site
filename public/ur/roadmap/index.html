@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TotalDrop روڈ میپ</title>
   <meta name="description" content="TotalDrop میں کیا مکمل ہو چکا، آگے کیا ہے اور بعد میں کیا آئے گا، ہر پلیٹ فارم کے لحاظ سے، ورژن 1.0 کے راستے پر۔">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/ur/roadmap/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/roadmap/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/roadmap/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="TotalDrop میں کیا مکمل ہو چکا، آگے کیا ہے اور بعد میں کیا آئے گا، ہر پلیٹ فارم کے لحاظ سے، ورژن 1.0 کے راستے پر۔">
   <meta property="og:url" content="https://totaldrop.app/ur/roadmap/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="roadmap">
   <a class="skip" href="#main" data-i18n="skip">مواد پر جائیں</a>
 
   <header class="top">
     <a class="brand" href="/ur/" aria-label="TotalDrop ہوم" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="مرکزی" data-i18n-label="nav.label">
       <a href="/ur/#why" data-i18n="nav.why">TotalDrop کیوں</a>
       <a href="/ur/#how" data-i18n="nav.how">یہ کیسے کام کرتا ہے</a>
       <a href="/ur/#security" data-i18n="nav.security">سیکیورٹی</a>
-      <a href="/ur/download/" data-i18n="nav.download">ڈاؤن لوڈ</a>
+      <a class="nav-dl" href="/ur/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">ڈاؤن لوڈ</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">گہری تھیم پر جائیں</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">ہلکی تھیم پر جائیں</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">زبان</a>
       <select class="lang" id="lang-select" aria-label="زبان" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,174 +85,349 @@
   <main id="main">
     <p class="lang-note" role="note">یہ ترجمہ مسودہ ہے اور اس پر نظرثانی ہو رہی ہے۔</p>
     <section class="dl-hero" aria-labelledby="rm-title">
-      <p class="eyebrow" data-i18n="rm.eyebrow">روڈ میپ · تازہ کاری 30 اکتوبر 2026</p>
+      <p class="eyebrow" data-i18n="rm.eyebrow">روڈ میپ · تازہ کاری دسمبر 2026</p>
       <h1 id="rm-title" data-i18n="rm.title">TotalDrop میں کیا آ رہا ہے</h1>
       <p class="lede" data-i18n="rm.lede">تاریخیں اہداف ہیں، وعدے نہیں: کوئی فیچر صرف تب جاری ہوتا ہے جب وہ محفوظ ہو۔ ہر قدم کو کھلی ریپوزٹری میں دیکھا جا سکتا ہے۔</p>
+    </section>
+
+    <section class="block" aria-labelledby="rm-order">
+      <h2 id="rm-order" data-i18n="rm.o.title">ہم کس ترتیب سے کام کرتے ہیں</h2>
+      <ol class="rm-order" role="list">
+        <li>
+          <h3 data-i18n="rm.o1.t">استحکام</h3>
+          <p data-i18n="rm.o1.d">ہر منتقلی پہنچتی ہے، کسی بھی نیٹ ورک پر اور کنکشن ٹوٹنے کے بعد بھی۔</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o2.t">اختیاری اکاؤنٹ</h3>
+          <p data-i18n="rm.o2.d">آپ کے اپنے آلات اور محفوظ رابطے، بغیر کوڈ اور ہمارے سرورز پر اکاؤنٹ کے بغیر۔</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o3.t">مزید پلیٹ فارم</h3>
+          <p data-i18n="rm.o3.d">Windows، iPhone، iPad اور Mac۔</p>
+        </li>
+      </ol>
+      <p class="note" data-i18n="rm.o.note">نیا خیال اس ترتیب میں شامل ہوتا ہے، اسے پھلانگتا نہیں۔</p>
     </section>
 
     <section class="block rm-phase is-done" aria-labelledby="rm-done">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.done.state">مکمل</span>
-        <h2 id="rm-done" data-i18n="rm.done.when">اکتوبر 2026</h2>
+        <h2 id="rm-done" data-i18n="rm.done.when">اکتوبر اور نومبر 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.d1.t">ایک کھلا پروٹوکول</h3>
-            <p data-i18n="rm.d1.d">TotalDrop پروٹوکول v0: CPace کے ساتھ منتقلی کوڈ، پوسٹ کوانٹم ML-KEM-768 کے ساتھ Noise XXpsk3، اور ایک بار استعمال ہونے والی کلیدوں کے ساتھ QUIC۔ لکھ کر دستاویزی شکل دی گئی ہے تاکہ کوئی بھی ہم آہنگ ایپ بنا سکے۔</p>
-            <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d2.t">کمانڈ لائن کلائنٹ</h3>
-            <p data-i18n="rm.d2.d">Linux، macOS اور Windows پر ٹرمینل سے بھیجیں اور وصول کریں۔</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d3.t">Android بیٹا</h3>
-            <p data-i18n="rm.d3.d">کوڈ کے ذریعے بھیجیں اور وصول کریں، آپ کی زبان میں، فون کے رنگوں کے مطابق۔ Google Play پر دعوت کے ذریعے۔</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.d1.t">ایک کھلا پروٹوکول</h3>
+          <p data-i18n="rm.d1.d">TotalDrop پروٹوکول v0: CPace کے ساتھ منتقلی کوڈ، پوسٹ کوانٹم ML-KEM-768 کے ساتھ Noise XXpsk3، اور ایک بار استعمال ہونے والی کلیدوں کے ساتھ QUIC۔ لکھ کر دستاویزی شکل دی گئی ہے تاکہ کوئی بھی ہم آہنگ ایپ بنا سکے۔</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d2.t">کمانڈ لائن کلائنٹ</h3>
+          <p data-i18n="rm.d2.d">Linux ٹرمینل سے بھیجیں اور وصول کریں، یا Cargo کے ذریعے سورس سے بنائیں (macOS اور Windows کی تیار شدہ بائنریز کا منصوبہ ہے)۔</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d3.t">Android بیٹا</h3>
+          <p data-i18n="rm.d3.d">کوڈ کے ذریعے بھیجیں اور وصول کریں، آپ کی زبان میں، فون کے رنگوں کے مطابق۔ Google Play پر دعوت کے ذریعے۔</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d4.t">Linux ایپ</h3>
-            <p data-i18n="rm.d4.d">Qt 6 اور مقامی Wayland۔ KDE Plasma، Hyprland اور Omarchy کی تھیم کو براہ راست اپناتی ہے۔ Arch، Debian، Ubuntu اور Fedora کے لیے پیکیجز۔</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d4.t">Linux ایپ</h3>
+          <p data-i18n="rm.d4.d">Qt 6 اور مقامی Wayland۔ KDE Plasma، Hyprland اور Omarchy کی تھیم کو براہ راست اپناتی ہے۔ Arch، Debian، Ubuntu اور Fedora کے لیے پیکیجز۔</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d5.t">فائر والز کے پار</h3>
-            <p data-i18n="rm.d5.d">دونوں آلات سنتے بھی ہیں اور رابطہ بھی کرتے ہیں، اس لیے ایک طرف کی فائر وال اب منتقلی نہیں روکتی۔</p>
-            <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n1.t">انٹرنیٹ پر</h3>
-            <p data-i18n="rm.n1.d">آلات STUN کے ذریعے اپنا عوامی پتہ معلوم کرتے ہیں اور زیادہ تر گھریلو راؤٹرز کے پار براہ راست جڑتے ہیں۔ جب یہ ممکن نہ ہو تو انکرپٹڈ ٹریفک Cloudflare پر ہمارے ریلے سے گزرتی ہے، جو اسے پڑھ نہیں سکتا۔</p>
-            <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n2.t">کمانڈ لائن میں رازداری موڈ</h3>
-            <p data-i18n="rm.n2.d">صرف ریلے: دوسری طرف کو کبھی آپ کا IP پتہ معلوم نہیں ہوتا۔</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x7.t">ایپس میں رازداری موڈ</h3>
-            <p data-i18n="rm.x7.d">ترتیبات میں ایک سوئچ: سب کچھ ریلے سے گزرتا ہے، اس لیے دوسرے آلے کو کبھی آپ کا IP پتہ معلوم نہیں ہوتا۔</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d5.t">فائر والز کے پار</h3>
+          <p data-i18n="rm.d5.d">دونوں آلات سنتے بھی ہیں اور رابطہ بھی کرتے ہیں، اس لیے ایک طرف کی فائر وال اب منتقلی نہیں روکتی۔</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n1.t">انٹرنیٹ پر</h3>
+          <p data-i18n="rm.n1.d">آلات STUN کے ذریعے اپنا عوامی پتہ معلوم کرتے ہیں اور زیادہ تر گھریلو راؤٹرز کے پار براہ راست جڑتے ہیں۔ جب یہ ممکن نہ ہو تو انکرپٹڈ ٹریفک Cloudflare پر ہمارے ریلے سے گزرتی ہے، جو اسے پڑھ نہیں سکتا۔</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n2.t">کمانڈ لائن میں رازداری موڈ</h3>
+          <p data-i18n="rm.n2.d">صرف ریلے: دوسری طرف کو کبھی آپ کا IP پتہ معلوم نہیں ہوتا۔</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/68"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #68</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x7.t">ایپس میں رازداری موڈ</h3>
+          <p data-i18n="rm.x7.d">ترتیبات میں ایک سوئچ: سب کچھ ریلے سے گزرتا ہے، اس لیے دوسرے آلے کو کبھی آپ کا IP پتہ معلوم نہیں ہوتا۔</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android · Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x8.t">ARM پر Linux</h3>
-            <p data-i18n="rm.x8.d">Snapdragon X اور NVIDIA RTX Spark جیسے ARM64 کمپیوٹرز کے لیے .deb اور .rpm پیکیجز۔</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/124"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #124</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x8.t">ARM پر Linux</h3>
+          <p data-i18n="rm.x8.d">Snapdragon X اور NVIDIA RTX Spark جیسے ARM64 کمپیوٹرز کے لیے .deb اور .rpm پیکیجز۔</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x9.t">آپ کی زبان میں</h3>
-            <p data-i18n="rm.x9.d">ایپس اور یہ سائٹ 35 زبانوں میں، آپ کے علاقے کے نمبر فارمیٹس کے ساتھ۔ مقامی بولنے والے مسودوں کی جانچ کر رہے ہیں۔</p>
-            <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/86"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #86</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x9.t">آپ کی زبان میں</h3>
+          <p data-i18n="rm.x9.d">ایپس اور یہ سائٹ 35 زبانوں میں، آپ کے علاقے کے نمبر فارمیٹس کے ساتھ۔ مقامی بولنے والے مسودوں کی جانچ کر رہے ہیں۔</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/52"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #52</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/127"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #127</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d6.t">متن اور کلپ بورڈ بھیجیں</h3>
+          <p data-i18n="rm.d6.d">کوئی نوٹ، لنک یا جو آپ نے کاپی کیا ہو بھیجیں۔ یہ فائل نہیں بلکہ کاپی ہونے والے متن کی صورت میں پہنچتا ہے۔</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/313"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #313</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/326"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #326</a>
+          </p>
+        </li>
       </ul>
     </section>
     <section class="block rm-phase is-now" aria-labelledby="rm-now">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.now.state">ابھی</span>
-        <h2 id="rm-now" data-i18n="rm.now.when">نومبر 2026</h2>
+        <h2 id="rm-now" data-i18n="rm.now.when">دسمبر 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x1.t">کیمرے سے QR کوڈ اسکین کریں</h3>
-            <p data-i18n="rm.x1.d">کوڈ ٹائپ کرنے کے بجائے فون کو بھیجنے والے کی اسکرین کی طرف کریں۔</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.s1.t">زیادہ مستحکم منتقلیاں</h3>
+          <p data-i18n="rm.s1.d">منتقلی جاری رہنی چاہیے جب فون اسکرین سے ہٹ جائے، لیپ ٹاپ سونا چاہے یا صرف ریلے گزر سکے۔</p>
+          <p class="rm-status" data-i18n="rm.s1.s">مکمل: مختصر نیٹ ورک تعطل اب منتقلی ختم نہیں کرتا اور Linux منتقلی کے دوران کمپیوٹر کو بیدار رکھتا ہے (0.3.0-beta.7)۔ اگلے Android ورژن میں: بیٹری کی پابندی کے بغیر چلنے کی ایک بار اجازت مانگی جائے گی۔ اگلا: دیگر پلیٹ فارمز پر پس منظر و نیند اور ریلے کے ذریعے زیادہ مستحکم و تیز منتقلی۔</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/340"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #340</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/185"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #185</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d8.t">زیادہ بار براہ راست کنکشن</h3>
+          <p data-i18n="rm.d8.d">IPv6 راستے، اور Linux پر گھر کے راؤٹر میں ایک پورٹ جو صرف منتقلی کے لیے کھلتا اور بعد میں بند ہو جاتا ہے، تاکہ کم منتقلیوں کو ریلے کی ضرورت پڑے۔</p>
+          <p class="rm-status" data-i18n="rm.d8.s">Linux پر مکمل (0.3.0-beta.7): براہِ راست IPv6 راستے اور راؤٹر پر عارضی پورٹ میپنگ۔ اگلے Android ورژن میں: IPv6 راستے۔</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/403"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #403</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/406"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #406</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f1.t">جہاں ہیں وہیں سے بھیجیں</h3>
+          <p data-i18n="rm.f1.d">پہلے TotalDrop کھولے بغیر بھیجیں: شیئر مینو، منتخب متن یا فائل مینیجر سے۔</p>
+          <p class="rm-status" data-i18n="rm.f1.s">مکمل: Android پر شیئر مینو، متن کا انتخاب، کلپ بورڈ اور آئیکن شارٹ کٹس؛ Linux پر وصولی لنکس، لانچر میں کلپ بورڈ کا عمل، اور Dolphin، Nautilus اور Nemo میں دایاں کلک۔ اگلے ورژنز میں: Android پر ایپ کھولنے والے وصولی لنکس۔ اگلا: Android پر فوری ترتیبات میں ٹائل اور Linux پر KDE کا شیئر مینو۔</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/53"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #53</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/54"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #54</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x1.t">کیمرے سے QR کوڈ اسکین کریں</h3>
+          <p data-i18n="rm.x1.d">کوڈ ٹائپ کرنے کے بجائے فون کو بھیجنے والے کی اسکرین کی طرف کریں۔</p>
+          <p class="rm-status" data-i18n="rm.x1.s">اگلے Android ورژن میں: کیمرے سے QR کوڈ دکھانا اور اسکین کرنا۔</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x2.t">براؤزر میں وصول کریں</h3>
-            <p data-i18n="rm.x2.d">لنک کھولیں، کوڈ ٹائپ کریں، فائلیں محفوظ کریں۔ کچھ انسٹال کرنے کی ضرورت نہیں، پھر بھی اینڈ ٹو اینڈ انکرپٹڈ۔</p>
-            <span class="rm-plat">Web</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/29"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #29</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-next">
+    <section class="block rm-phase" aria-labelledby="rm-next">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.next.state">اگلا</span>
         <h2 id="rm-next" data-i18n="rm.next.when">موسم سرما 2026–27</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x3.t">رکی ہوئی منتقلیاں دوبارہ شروع کریں</h3>
-            <p data-i18n="rm.x3.d">ٹوٹا ہوا کنکشن وہیں سے جاری ہوتا ہے جہاں رکا تھا، جو پہنچ چکا ہے اسے دوبارہ بھیجے بغیر۔</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.x3.t">رکی ہوئی منتقلیاں دوبارہ شروع کریں</h3>
+          <p data-i18n="rm.x3.d">ٹوٹا ہوا کنکشن وہیں سے جاری ہوتا ہے جہاں رکا تھا، جو پہنچ چکا ہے اسے دوبارہ بھیجے بغیر۔</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x4.t">ریلے سے براہ راست پر منتقلی</h3>
-            <p data-i18n="rm.x4.d">ریلے کے ذریعے شروع ہونے والی منتقلی، براہ راست راستہ کھلتے ہی اس پر منتقل ہو جاتی ہے۔</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/31"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #31</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x4.t">ریلے سے براہ راست پر منتقلی</h3>
+          <p data-i18n="rm.x4.d">ریلے کے ذریعے شروع ہونے والی منتقلی، براہ راست راستہ کھلتے ہی اس پر منتقل ہو جاتی ہے، اور نیٹ ورک بدلنے پر خاموشی کا انتظار کیے بغیر فوراً ردعمل دیتی ہے۔</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x5.t">Windows ایپ</h3>
-            <p data-i18n="rm.x5.d">Windows 11 کے لیے ایک مقامی ایپ۔ عطیات سے سرٹیفکیٹ کا خرچ پورا ہوتے ہی دستخط شدہ۔</p>
-            <span class="rm-plat">Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x6.t">Arch User Repository</h3>
-            <p data-i18n="rm.x6.d">اپنے AUR ہیلپر سے انسٹال اور اپ ڈیٹ کریں۔</p>
-            <span class="rm-plat">Linux</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/32"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #32</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c1.t">بہت بڑے فولڈر، کم میموری</h3>
+          <p data-i18n="rm.c1.d">فائلوں کی فہرست حصہ حصہ پڑھی جاتی ہے، اس لیے بہت لمبی فہرست والا فولڈر بھی وصول کنندہ کی طرف کم میموری لیتا ہے۔</p>
+          <p class="rm-status" data-i18n="rm.c1.s">اگلے ورژنز میں: کور میں اسٹریمنگ مینی فیسٹ اور وائر ڈیکوڈنگ۔</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/47"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #47</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f2.t">Flathub اور Steam Deck</h3>
+          <p data-i18n="rm.f2.d">TotalDrop، Flathub پر، اور Steam Deck پر ڈیسک ٹاپ موڈ اور گیم موڈ میں آزمایا ہوا۔ وہی Linux ایپ، الگ نہیں۔</p>
+          <p class="rm-status" data-i18n="rm.f2.s">مکمل: Flatpak ہمارے CI میں بنتا ہے۔ اگلا: Flathub کو درخواست۔</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · Steam Deck</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/295"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #295</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x6.t">پیکیج مینیجرز</h3>
+          <p data-i18n="rm.x6.d">ہمارے CI میں بنے تیار کمانڈ لائن پروگرام، پھر Homebrew، Scoop، AUR اور winget۔</p>
+          <p class="rm-status" data-i18n="rm.x6.s">ڈیزائن مکمل (فیصلہ 0015)؛ Arch PKGBUILD اور AUR کی تیاری شامل کی گئی۔ اگلا: تیار CLI بائنریز، Homebrew، Scoop اور winget۔</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · macOS · Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/34"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #34</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/344"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #344</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-later">
+    <section class="block rm-phase" aria-labelledby="rm-later">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.later.state">بعد میں</span>
         <h2 id="rm-later" data-i18n="rm.later.when">2027</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.l1.t">iPhone، iPad اور Mac</h3>
-            <p data-i18n="rm.l1.d">مقامی ایپس، جب عطیات Apple کے ڈویلپر اکاؤنٹ کا خرچ پورا کر دیں۔</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.l3.t">ایسا اکاؤنٹ جسے سرور کبھی نہیں رکھتا</h3>
+          <p data-i18n="rm.l3.d">اختیاری: نہ ای میل، نہ فون، نہ پاس ورڈ، نہ ٹائپ کرنے کو کوئی نمبر۔ اکاؤنٹ آپ کے آلات رکھتے ہیں؛ آپ کے اپنے آلات ایک دوسرے کو، اور محفوظ رابطے آپ کو، بغیر کوڈ کے بھیجتے ہیں۔</p>
+          <p class="rm-status" data-i18n="rm.l3.s">ڈیزائن ہو چکا (فیصلہ 0013)؛ اس کے چھ رسمی ماڈل Tamarin ثابت کار سے جانچے جاتے ہیں۔ اگلا: باقی ماڈل اور کسی ماہرِ خفیہ نگاری کا آزادانہ جائزہ، پھر سرور اور ایپس۔</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/37"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #37</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/251"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #251</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l4.t">محفوظ رابطے</h3>
+          <p data-i18n="rm.l4.d">ایک بار جوڑیں، چار الفاظ چیک کریں، اور پھر اس شخص کو بغیر کوڈ کے دوبارہ بھیجیں۔</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/38"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #38</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x5.t">Windows ایپ</h3>
+          <p data-i18n="rm.x5.d">Microsoft Store سے Windows 11 کی مقامی ایپ۔</p>
+          <p class="rm-status" data-i18n="rm.x5.s">ڈیزائن ہو چکا (فیصلہ 0016)۔</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/33"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #33</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l1.t">iPhone، iPad اور Mac</h3>
+          <p data-i18n="rm.l1.d">مقامی ایپس، جب عطیات Apple کے ڈویلپر اکاؤنٹ کا خرچ پورا کر دیں۔</p>
+          <p class="rm-meta">
             <span class="rm-plat">iOS · macOS</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l2.t">لنکس اور آف لائن ترسیل</h3>
-            <p data-i18n="rm.l2.d">اسے بھیجیں جو آن لائن نہیں: ایک انکرپٹڈ کاپی 7 دن تک انتظار کرتی ہے، اور صرف لنک اسے کھولتا ہے۔</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/35"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #35</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l2.t">لنکس اور آف لائن ترسیل</h3>
+          <p data-i18n="rm.l2.d">اسے بھیجیں جو آن لائن نہیں: ایک انکرپٹڈ کاپی 7 دن تک انتظار کرتی ہے، اور صرف لنک اسے کھولتا ہے۔</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l3.t">ایسا اکاؤنٹ جسے سرور کبھی نہیں رکھتا</h3>
-            <p data-i18n="rm.l3.d">اختیاری: نہ ای میل، نہ فون، نہ پاس ورڈ، نہ ٹائپ کرنے کو کوئی نمبر۔ اکاؤنٹ آپ کے آلات رکھتے ہیں؛ آپ کے اپنے آلات ایک دوسرے کو، اور محفوظ رابطے آپ کو، بغیر کوڈ کے بھیجتے ہیں۔</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/36"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #36</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c2.t">مزید براہ راست راستے</h3>
+          <p data-i18n="rm.c2.d">انٹرنیٹ کے بغیر بھی اسی نیٹ ورک پر آلہ ڈھونڈنا، سخت راؤٹرز سے زیادہ بار گزرنا اور ایک دوسرے ریلے سرور کی پیمائش جو شاید زیادہ تیز ہو۔</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l4.t">محفوظ رابطے</h3>
-            <p data-i18n="rm.l4.d">ایک بار جوڑیں، چار الفاظ چیک کریں، اور پھر اس شخص کو بغیر کوڈ کے دوبارہ بھیجیں۔</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/401"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #401</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l5.t">Tor پر رازداری موڈ</h3>
+          <p data-i18n="rm.l5.d">ریلے تک Tor کے ذریعے رسائی، پیڈ کیے گئے سائز کے ساتھ، تاکہ ہمارے سرور بھی آپ کا IP پتہ نہ دیکھ سکیں۔</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l5.t">Tor پر رازداری موڈ</h3>
-            <p data-i18n="rm.l5.d">ریلے تک Tor کے ذریعے رسائی، پیڈ کیے گئے سائز کے ساتھ، تاکہ ہمارے سرور بھی آپ کا IP پتہ نہ دیکھ سکیں۔</p>
-            <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/39"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #39</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-v1">
+    <section class="block rm-phase" aria-labelledby="rm-v1">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.v1.state">ورژن 1.0</span>
         <h2 id="rm-v1" data-i18n="rm.v1.when">آڈٹ کے بعد</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.v1.t">آزاد سیکیورٹی آڈٹ</h3>
-            <p data-i18n="rm.v1.d">ایک بیرونی فرم پروٹوکول، کرپٹوگرافی اور غیر معتبر ان پٹ سنبھالنے والے کوڈ کا جائزہ لیتی ہے۔ مکمل رپورٹ شائع کی جاتی ہے۔</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.v1.t">آزاد سیکیورٹی آڈٹ</h3>
+          <p data-i18n="rm.v1.d">ایک بیرونی فرم پروٹوکول، کرپٹوگرافی اور غیر معتبر ان پٹ سنبھالنے والے کوڈ کا جائزہ لیتی ہے۔ مکمل رپورٹ شائع کی جاتی ہے۔</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v2.t">ہینڈ شیک کا رسمی ماڈل</h3>
-            <p data-i18n="rm.v2.d">ProVerif یا Tamarin کے ذریعے یہ ثبوت کہ ہائبرڈ ہینڈ شیک اپنے وعدے پورے کرتا ہے۔</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/40"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #40</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v2.t">ہینڈ شیک کا رسمی ماڈل</h3>
+          <p data-i18n="rm.v2.d">Tamarin کے ذریعے یہ ثبوت کہ ہائبرڈ ہینڈ شیک اپنے وعدے پورے کرتا ہے۔</p>
+          <p class="rm-status" data-i18n="rm.v2.s">ریپازٹری میں مکمل: v0 ہائبرڈ ہینڈ شیک کا Tamarin ماڈل۔</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v3.t">پوسٹ کوانٹم دستخط</h3>
-            <p data-i18n="rm.v3.d">آلے کی کلیدیں Ed25519 کے ساتھ ML-DSA-65 شامل کرتی ہیں، تاکہ مستقبل کا کوانٹم کمپیوٹر بھی آپ کا روپ نہ دھار سکے۔</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/41"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #41</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v3.t">پوسٹ کوانٹم دستخط</h3>
+          <p data-i18n="rm.v3.d">آلے کی کلیدیں Ed25519 کے ساتھ ML-DSA-65 شامل کرتی ہیں، تاکہ مستقبل کا کوانٹم کمپیوٹر بھی آپ کا روپ نہ دھار سکے۔</p>
+          <p class="rm-status" data-i18n="rm.v3.s">جاری: کور میں ہائبرڈ Ed25519 + ML-DSA-65 ڈیوائس سرٹیفکیٹس شامل کیے گئے۔</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v4.t">کمیونٹی ریلے</h3>
-            <p data-i18n="rm.v4.d">جو لوگ چاہیں وہ ایک دستخط شدہ فہرست سے دوسروں کے چلائے ہوئے ریلے استعمال کر سکتے ہیں۔</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/42"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #42</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v4.t">کمیونٹی ریلے</h3>
+          <p data-i18n="rm.v4.d">جو لوگ چاہیں وہ ایک دستخط شدہ فہرست سے دوسروں کے چلائے ہوئے ریلے استعمال کر سکتے ہیں۔</p>
+          <p class="rm-status" data-i18n="rm.v4.s">جاری: دستخط شدہ کمیونٹی ریلے ڈائریکٹری اور واضح CLI انتخاب ضم کر دیا گیا۔</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">تمام پلیٹ فارمز</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/43"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #43</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="block rm-phase is-no" aria-labelledby="rm-no">
+      <header class="rm-head">
+        <span class="road-state" data-i18n="rm.no.state">منصوبے میں نہیں</span>
+        <h2 id="rm-no" data-i18n="rm.no.when">جو ہم نے نہ کرنے کا فیصلہ کیا</h2>
+      </header>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.no1.t">براؤزر میں بھیجنا یا وصول کرنا</h3>
+          <p data-i18n="rm.no1.d">دونوں ہمیشہ TotalDrop ایپ میں ہوتے ہیں۔ ویب صفحے کا کوڈ ہر بار کھلنے پر ہمارے سرور سے آتا ہے، اس لیے جو بھی سائٹ کو کنٹرول کرے وہ فائلیں پڑھ سکتا ہے۔ ایپ پر دستخط ہوتے ہیں اور اسے ایک بار جانچا جاتا ہے۔</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/221"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #221</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/30"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #30</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no2.t">فون چھوانا (NFC)</h3>
+          <p data-i18n="rm.no2.d">یہ صرف دو فونز کے درمیان کام آتا۔ QR کوڈ اسکین کرنا ہر آلے پر یہی کام کرے گا۔</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/505"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #505</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no3.t">BitTorrent جیسے جھنڈ</h3>
+          <p data-i18n="rm.no3.d">یہ بہت سے لوگوں کو ایک فائل بانٹنے میں مدد دیتے ہیں، دو آلات کے درمیان نجی منتقلی میں نہیں، اور اجنبیوں کو دکھاتے ہیں کہ کیا اور کس IP پتے سے بانٹا جا رہا ہے۔</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/506"><span class="visually-hidden" data-i18n="rm.issue">مسئلہ</span> #506</a>
+          </p>
+        </li>
       </ul>
     </section>
 
@@ -272,7 +458,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

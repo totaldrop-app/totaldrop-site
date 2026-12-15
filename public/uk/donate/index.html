@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Чому TotalDrop потрібні пожертви</title>
-  <meta name="description" content="TotalDrop безкоштовний, без реклами та інвесторів. Тут усі витрати на його роботу, сьогодні й на шляху до версії 1.0, і те, що оплачують пожертви.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="TotalDrop безкоштовний, без реклами й інвесторів. Мети збору немає: ми публікуємо кожну пожертву і витрачаємо на перелічені тут витрати лише те, що надійшло.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/uk/donate/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/donate/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/donate/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/donate/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/donate/">
   <meta property="og:title" content="Чому TotalDrop потрібні пожертви">
-  <meta property="og:description" content="TotalDrop безкоштовний, без реклами та інвесторів. Тут усі витрати на його роботу, сьогодні й на шляху до версії 1.0, і те, що оплачують пожертви.">
+  <meta property="og:description" content="TotalDrop безкоштовний, без реклами й інвесторів. Мети збору немає: ми публікуємо кожну пожертву і витрачаємо на перелічені тут витрати лише те, що надійшло.">
   <meta property="og:url" content="https://totaldrop.app/uk/donate/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="donate">
   <a class="skip" href="#main" data-i18n="skip">Перейти до вмісту</a>
 
   <header class="top">
     <a class="brand" href="/uk/" aria-label="Головна сторінка TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Основне меню" data-i18n-label="nav.label">
       <a href="/uk/#why" data-i18n="nav.why">Чому TotalDrop</a>
       <a href="/uk/#how" data-i18n="nav.how">Як це працює</a>
       <a href="/uk/#security" data-i18n="nav.security">Безпека</a>
-      <a href="/uk/download/" data-i18n="nav.download">Завантажити</a>
+      <a class="nav-dl" href="/uk/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Завантажити</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Перемкнути на темну тему</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Перемкнути на світлу тему</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Мова</a>
       <select class="lang" id="lang-select" aria-label="Мова" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,9 +85,9 @@
   <main id="main">
     <p class="lang-note" role="note">Цей переклад — чернетка, він перевіряється.</p>
     <section class="dl-hero" aria-labelledby="don-title">
-      <p class="eyebrow" data-i18n="don.eyebrow">Пожертви · ціни на 28 жовтня 2026</p>
+      <p class="eyebrow" data-i18n="don.eyebrow">Пожертви · оновлено: грудень 2026</p>
       <h1 id="don-title" data-i18n="don.title">Чому TotalDrop потрібні пожертви</h1>
-      <p class="lede" data-i18n="don.lede">TotalDrop безкоштовний для всіх і таким залишиться: без реклами, без платної версії, без інвесторів, без продажу даних. Але дещо все ж коштує грошей. На цій сторінці перелічено все, щоб ви точно бачили, за що платить пожертва.</p>
+      <p class="lede" data-i18n="don.lede">TotalDrop безкоштовний для кожного і залишиться таким: без реклами, без платної версії, без інвесторів і без продажу даних. Ми не ставимо мети збору й витрачаємо лише те, що надходить, у наведеному нижче порядку.</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://github.com/sponsors/ozdil" data-i18n="don.cta">Підтримати на GitHub</a>
       </div>
@@ -84,39 +95,38 @@
 
     <section class="block" aria-labelledby="don-raised">
       <h2 id="don-raised" data-i18n="don.raised.title">Зібрано на сьогодні</h2>
-      <dl class="costs">
+      <dl class="costs costs-2">
         <div><dt data-i18n="don.raised.t1">Зібрано 0 USD</dt><dd data-i18n="don.raised.d1">Пожертви, отримані від початку проєкту</dd></div>
-        <div><dt data-i18n="don.raised.t2">Витрачено 39,20 USD</dt><dd data-i18n="don.raised.d2">Домен і обліковий запис Google Play, поки що оплачені супровідником проєкту. Місця Claude буде враховано тут, коли за них почнуть платити пожертви</dd></div>
-        <div><dt data-i18n="don.raised.t3">Мета 2 575 USD</dt><dd data-i18n="don.raised.d3">Скільки за рік становлять усі витрати на цій сторінці</dd></div>
+        <div><dt data-i18n="don.raised.t2">Витрачено 39,20 USD</dt><dd data-i18n="don.raised.d2">Домен і обліковий запис Google Play, поки що оплачені керівником проєкту. Інші витрати враховуються тут лише тоді, коли їх покривають пожертви.</dd></div>
       </dl>
-      <progress class="goal" value="0" max="2575" aria-labelledby="don-goal-label">0%</progress>
-      <p class="note" id="don-goal-label" data-i18n="don.raised.goal">0 з 2 575 USD на перший рік: 0%. Оновлено 11 листопада 2026.</p>
-      <div class="compare-wrap">
+      <p class="note" data-i18n="don.raised.note">Без мети збору: витрачаємо лише те, що надходить. Звіт оновлено у грудні 2026.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-ledger-caption">
         <table class="req narrow">
-          <caption data-i18n="don.ledger.caption">Щомісяця, рядок за рядком</caption>
+          <caption id="don-ledger-caption" data-i18n="don.ledger.caption">Щомісяця, рядок за рядком</caption>
           <thead><tr><th scope="col" data-i18n="don.ledger.month">Місяць</th><th scope="col" data-i18n="don.ledger.in">Надходження</th><th scope="col" data-i18n="don.ledger.out">Витрати</th><th scope="col" data-i18n="don.ledger.what">На що</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.ledger.m1">Жовтень 2026</th><td>0 USD</td><td data-i18n="don.m.3920">39,20 USD</td><td data-i18n="don.ledger.m1.w">Домен totaldrop.app, 14,20 USD; обліковий запис розробника Google Play, 25 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m2">Листопад 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.free">0 USD</td><td data-i18n="don.ledger.m2.w">Пожертви не надходили, спільних витрат на інфраструктуру не було; мейнтейнери особисто оплатили найвищі підписки Google AI Ultra (Gemini) та Claude</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m1">Жовтень 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.m.3920">39,20 USD</td><td data-i18n="don.ledger.m1.w">Домен totaldrop.app, 14,20 USD; обліковий запис розробника Google Play, 25 USD</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
     <section class="block" aria-labelledby="don-budget">
-      <h2 id="don-budget" data-i18n="don.budget.title">Усі витрати, рядок за рядком</h2>
-      <div class="compare-wrap">
+      <h2 id="don-budget" data-i18n="don.budget.title">На що йдуть пожертви, по черзі</h2>
+      <p data-i18n="don.budget.d">Прийнятні витрати проєкту та їхні орієнтовні ціни в порядку, у якому їх покривають пожертви. Річної суми чи мети збору немає: витрачаємо лише те, що надходить, починаючи згори. Те, що вже безкоштовне, залишається безкоштовним.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-budget">
         <table class="req stack">
-          <thead><tr><th scope="col" data-i18n="don.col.item">Стаття</th><th scope="col" data-i18n="don.col.for">Для чого</th><th scope="col" data-i18n="don.col.when">Коли</th><th scope="col" data-i18n="don.col.year">На рік</th></tr></thead>
+          <thead><tr><th scope="col" data-i18n="don.col.item">Стаття</th><th scope="col" data-i18n="don.col.for">Для чого</th><th scope="col" data-i18n="don.col.when">Коли</th><th scope="col" data-i18n="don.col.cost">Орієнтовна ціна</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.b1">Домен totaldrop.app</th><td data-i18n="don.b1.f">Адреса сайту й усіх серверів, зареєстрована в Cloudflare за собівартістю</td><td class="when" data-i18n="don.b1.w">Зараз</td><td class="cost" data-i18n="don.m.1420">14,20 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Сайт, сервер зустрічі й ретранслятор. Безкоштовно, доки трафік ретранслятора не перевищить безкоштовні денні ліміти; потім 5 USD на місяць, з них 1 мільйон запитів і 400 000 ГБ-секунд</td><td class="when" data-i18n="don.b2.w">Коли ретранслятор стане завантаженим</td><td class="cost">60 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple дозволяє запускатися без попереджень на iPhone, iPad і Mac лише підписаним і нотаризованим застосункам</td><td class="when" data-i18n="don.b3.w">Перед iOS і macOS</td><td class="cost">99 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.b1">Домен totaldrop.app</th><td data-i18n="don.b1.f">Адреса сайту й усіх серверів, зареєстрована в Cloudflare за собівартістю</td><td class="when" data-i18n="don.b1.w">Зараз</td><td class="cost" data-i18n="don.m.1420y">14,20 USD / рік</td></tr>
+            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Сайт, сервер зустрічі й ретранслятор. Безкоштовно, доки трафік ретранслятора не перевищить безкоштовні денні ліміти; потім 5 USD на місяць, з них 1 мільйон запитів і 400 000 ГБ-секунд</td><td class="when" data-i18n="don.b2.w">Коли ретранслятор стане завантаженим</td><td class="cost" data-i18n="don.m.5m">5 USD / місяць</td></tr>
+            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple дозволяє запускатися без попереджень на iPhone, iPad і Mac лише підписаним і нотаризованим застосункам</td><td class="when" data-i18n="don.b3.w">Перед iOS і macOS</td><td class="cost" data-i18n="don.m.99y">99 USD / рік</td></tr>
+            <tr><th scope="row" data-i18n="don.b9">ШІ-інструменти для розробки</th><td data-i18n="don.b9.f">ШІ-помічники (Claude, Antigravity / Gemini та подібні інструменти), якими супровідники пишуть, перевіряють і перекладають код та сайт. Оплачуються лише в межах пожертв; інакше супровідники оплачують їх самі.</td><td class="when" data-i18n="don.b9.w">У межах пожертв</td><td class="cost" data-i18n="don.flex">Без фіксованої суми</td></tr>
             <tr><th scope="row" data-i18n="don.b5">Cloudflare STUN</th><td data-i18n="don.b5.f">Повідомляє кожному пристрою його публічну адресу, щоб два пристрої могли з'єднатися напряму</td><td class="when" data-i18n="don.b5.w">Зараз</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b6">GitHub</th><td data-i18n="don.b6.f">Код, автоматичні збірки й завантаження випусків, безкоштовно для відкритих проєктів</td><td class="when" data-i18n="don.b5.w">Зараз</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b7">Обліковий запис розробника Google Play</th><td data-i18n="don.b7.f">Публікація застосунку для Android; одноразовий платіж, уже сплачений</td><td class="when" data-i18n="don.b7.w">Сплачено один раз</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b9">Claude Team, два преміум-місця</th><td data-i18n="don.b9.f">ШІ-асистент, з яким обидва супровідники пишуть, перевіряють і перекладають код і сайт. Преміум-місце в тарифі Team від Anthropic коштує 100 USD на місяць за річної оплати або 125 USD за щомісячної. Поки що супровідники оплачують його самі. Джерело: claude.com/pricing (11 листопада 2026)</td><td class="when" data-i18n="don.b5.w">Зараз</td><td class="cost" data-i18n="don.m.2400">2 400 USD</td></tr>
           </tbody>
-          <tfoot><tr><th scope="row" colspan="3" data-i18n="don.total">Разом</th><td class="cost" data-i18n="don.total.c">Близько 2 575 USD</td></tr></tfoot>
         </table>
       </div>
     </section>
@@ -124,7 +134,7 @@
     <section class="block" aria-labelledby="don-relay">
       <h2 id="don-relay" data-i18n="don.relay.title">Якщо ретранслятор зросте</h2>
       <p data-i18n="don.relay.d">Більшість передач з'єднуються напряму й нічого не коштують. Ті, що не можуть, ідуть через ретранслятор. Якщо знадобиться більше швидкості, Cloudflare Realtime TURN передає їх через UDP поруч із кожним користувачем: перші 1 000 ГБ на місяць безкоштовно, далі 0,05 USD за ГБ. Зі зростанням трафіку це оплатять пожертви.</p>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-relay">
         <table class="req narrow">
           <thead><tr><th scope="col" data-i18n="don.relay.c1">Трафік через ретранслятор на місяць</th><th scope="col" data-i18n="don.relay.c2">На місяць</th><th scope="col" data-i18n="don.relay.c3">На рік</th></tr></thead>
           <tbody>
@@ -148,6 +158,7 @@
       <ul class="notes">
         <li data-i18n="don.how.h1">Пожертви надходять через особисту сторінку GitHub Sponsors керівника проєкту (разово або щомісяця) або через сторінку Buy Me a Coffee. Коли проєкт виросте, вони перейдуть на обліковий запис на ім'я TotalDrop.</li>
         <li data-i18n="don.how.h2">Вони йдуть лише на витрати з цієї сторінки. Коли витрату додають або змінюють, спершу змінюється ця сторінка.</li>
+        <li data-i18n="don.how.h5">Мети збору немає. Ми витрачаємо лише те, що надходить, у вказаному вище порядку; залишок відкладається на майбутні витрати та незалежний аудит безпеки.</li>
         <li data-i18n="don.how.h3">Щомісяця ми публікуємо, скільки надійшло і куди пішло, тут і в репозиторії проєкту.</li>
         <li data-i18n="don.how.h4">Пожертва не купує ні функцій, ні пріоритету, ні впливу на застосунок. Усі отримують однаковий TotalDrop.</li>
       </ul>
@@ -176,7 +187,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

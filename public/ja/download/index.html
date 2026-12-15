@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TotalDrop をダウンロード</title>
-  <meta name="description" content="Linux、Android、コマンドライン向けの TotalDrop をダウンロード。Windows、macOS、iOS、ブラウザ版も準備中です。">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Linux、Android、コマンドライン向けの TotalDrop をダウンロード。Windows、macOS、iOS 版も準備中です。">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/ja/download/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/download/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/download/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/download/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/download/">
   <meta property="og:title" content="TotalDrop をダウンロード">
-  <meta property="og:description" content="Linux、Android、コマンドライン向けの TotalDrop をダウンロード。Windows、macOS、iOS、ブラウザ版も準備中です。">
+  <meta property="og:description" content="Linux、Android、コマンドライン向けの TotalDrop をダウンロード。Windows、macOS、iOS 版も準備中です。">
   <meta property="og:url" content="https://totaldrop.app/ja/download/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="download">
   <a class="skip" href="#main" data-i18n="skip">本文へスキップ</a>
 
   <header class="top">
     <a class="brand" href="/ja/" aria-label="TotalDrop ホーム" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="メイン" data-i18n-label="nav.label">
       <a href="/ja/#why" data-i18n="nav.why">TotalDrop を選ぶ理由</a>
       <a href="/ja/#how" data-i18n="nav.how">仕組み</a>
       <a href="/ja/#security" data-i18n="nav.security">セキュリティ</a>
-      <a href="/ja/download/" data-i18n="nav.download" aria-current="page">ダウンロード</a>
+      <a class="nav-dl" href="/ja/download/" aria-current="page"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">ダウンロード</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">ダークテーマに切り替え</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">ライトテーマに切り替え</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">言語</a>
       <select class="lang" id="lang-select" aria-label="言語" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,18 +85,18 @@
   <main id="main">
     <p class="lang-note" role="note">この翻訳は下書きで、現在確認中です。</p>
     <section class="dl-hero" aria-labelledby="dl-title">
-      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.6</span> · <time datetime="2026-11-07" data-i18n="dl.date">2026年11月7日</time></p>
+      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.7</span> · <time datetime="2026-11-28" data-i18n="dl.date">2026年11月28日</time></p>
       <h1 id="dl-title" data-i18n="dl.title">TotalDrop をダウンロード</h1>
       <p class="lede" data-i18n="dl.lede">無料、オープンソース、アカウント不要。お使いのデバイスを選んでください。今使っているデバイスには印が付いています。</p>
     </section>
 
     <section class="block" aria-labelledby="dl-platforms">
       <h2 id="dl-platforms" class="visually-hidden" data-i18n="dl.platforms">プラットフォーム</h2>
-      <ul class="platforms">
+      <ul class="platforms" role="list">
         <li class="platform" data-platform="android">
           <span class="yours" data-i18n="dl.yours">このデバイス向け</span>
           <header><h3 data-i18n="dl.android">Android</h3><span class="pill is-beta" data-i18n="dl.beta">ベータ</span></header>
-          <p data-i18n="dl.android.d">すべての機能を備えたアプリ。あなたの言語で表示され、スマートフォンの配色に合わせて表示されます。</p>
+          <p data-i18n="dl.android.d">すべての機能を備えたアプリ。あなたの言語で表示され、スマートフォンの配色に追従し、共有シートとクリップボードからの送信に対応しています。</p>
           <ul>
             <li data-i18n="dl.android.r1">Android 15 以降、64 ビット</li>
             <li data-i18n="dl.android.r2">ベータ期間中は Google Play で招待制のテスト</li>
@@ -95,13 +106,24 @@
         <li class="platform" data-platform="cli">
           <span class="yours" data-i18n="dl.yours">このデバイス向け</span>
           <header><h3 data-i18n="dl.cli">コマンドライン</h3><span class="pill is-ready" data-i18n="dl.ready">提供中</span></header>
-          <p data-i18n="dl.cli.d">Linux、macOS、Windows のターミナル向け。ファイルもフォルダ全体も送れます。</p>
-          <pre class="cmd" tabindex="0" role="group" aria-label="インストールコマンド" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
+          <p data-i18n="dl.cli.d">現在は Linux パッケージにビルド済みで同梱、または Cargo でソースからビルドできます。引数や標準入力からファイル、フォルダー全体、テキストを送信します。</p>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">cargo</span>
+              <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">コマンドをコピー</button>
+            </div>
+            <pre tabindex="0" role="group" aria-label="インストールコマンド" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
   --git https://github.com/totaldrop-app/totaldrop \
   totaldrop-cli</code></pre>
-          <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">コマンドをコピー</button>
-          <pre class="cmd" tabindex="0" role="group" aria-label="使用例" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+          </div>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">shell</span>
+            </div>
+            <pre tabindex="0" role="group" aria-label="使用例" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+totaldrop send --text "hello"
 totaldrop receive 7-harbor-rocket</code></pre>
+          </div>
         </li>
         <li class="platform" data-platform="linux">
           <span class="yours" data-i18n="dl.yours">このデバイス向け</span>
@@ -109,15 +131,15 @@ totaldrop receive 7-harbor-rocket</code></pre>
           <p data-i18n="dl.linux.d">Wayland 向けに Qt 6 で作られています。配色、フォント、アイコンはデスクトップ（Plasma、Hyprland、Omarchy、GNOME）から取り込みます。</p>
           <ul>
             <li data-i18n="dl.linux.r1">ディストリビューションの系統ごとに別のパッケージ：すべて x86-64 用があり、Debian、Ubuntu、Fedora は ARM64 用もあります</li>
-            <li data-i18n="dl.linux.r2">.pkg、.deb、.rpm パッケージは totaldrop コマンドもインストールします</li>
+            <li data-i18n="dl.linux.r2">Linux の .pkg 、 .deb 、 .rpm パッケージは totaldrop コマンドと Dolphin、Files、Nemo 用の右クリックメニューもインストールします</li>
             <li data-i18n="dl.linux.r3">Linux のパッケージは一度に 1 つだけ使ってください。Flatpak と .pkg・.deb・.rpm パッケージは同じ名前を使うため、一方を開いている間にもう一方を起動すると、2 つ目のウィンドウは開かず、開いているウィンドウが前面に出ます。</li>
           </ul>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0_beta.6-1-x86_64.pkg.tar.zst" aria-label="Arch、Omarchy、Manjaro、x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch、Omarchy、Manjaro</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_amd64.deb" aria-label="Debian、Ubuntu（.deb）、x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian、Ubuntu（.deb）</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.x86_64.rpm" aria-label="Fedora（.rpm）、x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora（.rpm）</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-x86_64.flatpak" aria-label="Flatpak、x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
-            <p class="arch-alt"><span data-i18n="dl.linux.arm">上のボタンは x86-64 用です。ARM64 の場合：</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian、Ubuntu（.deb、ARM64）</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora（.rpm、ARM64）</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak（ARM64）</a></p>
+            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0_beta.7-1-x86_64.pkg.tar.zst" aria-label="Arch、Omarchy、Manjaro、x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch、Omarchy、Manjaro</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_amd64.deb" aria-label="Debian、Ubuntu（.deb）、x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian、Ubuntu（.deb）</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.x86_64.rpm" aria-label="Fedora（.rpm）、x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora（.rpm）</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-x86_64.flatpak" aria-label="Flatpak、x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
+            <p class="arch-alt"><span data-i18n="dl.linux.arm">上のボタンは x86-64 用です。ARM64 の場合：</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian、Ubuntu（.deb、ARM64）</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora（.rpm、ARM64）</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak（ARM64）</a></p>
           </div>
         </li>
       </ul>
@@ -125,16 +147,11 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-soon">
       <h2 id="dl-soon" data-i18n="dl.soon">準備中</h2>
-      <ul class="platforms soon">
-        <li class="platform" data-platform="web">
-          <span class="yours" data-i18n="dl.yours">このデバイス向け</span>
-          <header><h3 data-i18n="dl.web">ブラウザ</h3><span class="pill" data-i18n="rm.now.when">2026年11月</span></header>
-          <p data-i18n="dl.web.d">何もインストールせずに受信：リンクを開き、コードを入力し、ファイルを保存します。</p>
-        </li>
+      <ul class="platforms soon" role="list">
         <li class="platform" data-platform="windows">
           <span class="yours" data-i18n="dl.yours">このデバイス向け</span>
-          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.next.when">2026〜27年冬</span></header>
-          <p data-i18n="dl.windows.d">Windows 11 向け。最初のビルドは署名されていないため、コード署名の費用がまかなえるまでは、初回実行時に Windows が警告を表示します。</p>
+          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.later.when">2027年</span></header>
+          <p data-i18n="dl.windows.d">Windows 11 向け、Microsoft Store から。</p>
         </li>
         <li class="platform" data-platform="macos">
           <span class="yours" data-i18n="dl.yours">このデバイス向け</span>
@@ -161,13 +178,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
         </ul>
       </div>
       <div class="notes-group">
-        <h3>Linux 0.3.0-beta.6</h3>
+        <h3>Linux 0.3.0-beta.7</h3>
         <ul class="notes">
-          <li data-i18n="dl.new.ltext">テキストの送信：送信画面の「テキストを送信」、またはアプリのランチャーメニューの「クリップボードを送信」。後者はクリップボードのテキストを入れた状態で送信画面を開きます。届いたテキストは保存されず表示され、隠れた文字は名前で示されます。「テキストをコピー」は届いたとおりにコピーします。コマンドラインでは totaldrop send --text "…"、標準入力のテキストには totaldrop send -。</li>
-          <li data-i18n="dl.new.lfiles">ファイルマネージャーから送信：Dolphin、Nemo、ファイル（nautilus-python がある場合）の右クリックメニューに「TotalDrop で送信」。タスクバーやランチャーで TotalDrop を右クリックすると「ファイルを送信」「ファイルを受信」「クリップボードを送信」。これらのメニューは Flatpak にはありません。</li>
-          <li data-i18n="dl.new.flatpak">Flatpak：x86-64 と ARM64 向け。システムを変更せずに、読み取り専用のシステムでもインストールでき、ネットワーク、~/Downloads/TotalDrop、選んだファイル、いくつかのデスクトップサービスにだけアクセスします。</li>
-          <li data-i18n="dl.new.lang">どこでもあなたの言語：ソフトウェアセンターがアプリの全 35 言語で TotalDrop を紹介します。Qt 6.11 以降では、テキスト欄の右クリックメニューがアプリの言語になります。設定には、コードと確認用の単語は英語のままだと書かれています。</li>
-          <li data-i18n="dl.new.security">セキュリティ：受信側が別の中継サーバーを使うか使わない場合、送信側は自分の中継サーバーに接続しなくなりました。その中継サーバーは送信者の IP アドレスを見なくなります。コマンドラインは、エラー詳細の制御文字を端末に渡さず名前で示します（GHSA-c6jh-7p7q-8gg4）。</li>
+          <li data-i18n="dl.new.lipv6">直接接続の強化。双方の端末が IPv6 を使える場合、ネットワークカードのハードウェアアドレス由来のアドレスを公開せずに直接 IPv6 経路も試します。転送中は PCP、NAT-PMP、UPnP 対応ルーターに 2 分間の一時ポートを要求し、転送中は更新して終了時やアプリ終了時に閉じます（プライバシーモードでは使いません）。</li>
+          <li data-i18n="dl.new.lawake">転送中のスリープ防止。送受信中は、アイドル状態でもシステムがスリープしないよう要求します（画面の消灯やロックはそのまま機能します）。システムパッケージでは systemd-logind、Flatpak ではデスクトップポータルを使用します。</li>
+          <li data-i18n="dl.new.lstop">中断と復帰の高速化。転送を停止したりウィンドウを閉じたりすると、相手端末への通知とルーターポートの解放が素早く完了します。リレー経由に切り替わったあと直接接続が戻ると、待たずにすぐ転送が再開します。</li>
+          <li data-i18n="dl.new.lfixes">Linux・Flatpak・Fedora 44 の改善。Fedora パッケージの対象が Fedora 44 になりました。Flatpak のコマンドラインは受信ファイルを一時サンドボックスではなく ~/Downloads/TotalDrop に保存します。Orca などのスクリーンリーダーが各手順を読み上げ、KDE Plasma では Enter キーでカードを開け、フォルダを開くでパス内の #・?・% に対応し、受信前に空き容量を確認します。</li>
+          <li data-i18n="dl.new.lsec">セキュリティ。相手が提示するブロードキャスト／マルチキャストアドレスには接続しなくなり、リレーおよびランデブーサーバーはブラウザからの WebSocket を拒否して過剰な接続を制限します。また、間接依存の url クレートを 2.5.9 に更新しました（RUSTSEC-2026-0592）。</li>
         </ul>
       </div>
       <p class="note"><a href="https://github.com/totaldrop-app/totaldrop/releases" data-i18n="dl.all">すべてのバージョンとリリースノート</a></p>
@@ -175,13 +192,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-req">
       <h2 id="dl-req" data-i18n="dl.req.title">動作環境</h2>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="dl-req">
         <table class="req">
           <thead><tr><th scope="col" data-i18n="dl.req.platform">プラットフォーム</th><th scope="col" data-i18n="dl.req.min">最小要件</th><th scope="col" data-i18n="dl.req.notes">備考</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15、64 ビット ARM</td><td data-i18n="dl.req.android.n">必要な権限はインターネットのみ</td></tr>
-            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8：Debian 13、Ubuntu 25.04、Fedora 43、Arch</td><td data-i18n="dl.req.linux.n">Wayland または X11、x86-64 と ARM64（.deb、.rpm、Flatpak。Arch は x86-64 のみ）</td></tr>
-            <tr><th scope="row" data-i18n="dl.cli">コマンドライン</th><td data-i18n="dl.req.cli">ビルドには Rust 1.99</td><td data-i18n="dl.req.cli.n">Linux、macOS、Windows</td></tr>
+            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15、64 ビット ARM</td><td data-i18n="dl.req.android.n">ネットワーク・バックグラウンド転送・通知の権限のみ。16 KB ページ境界対応ネイティブライブラリ</td></tr>
+            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8：Debian 13、Ubuntu 25.04、Fedora 44、Arch</td><td data-i18n="dl.req.linux.n">Wayland または X11、x86-64 と ARM64（.deb、.rpm、Flatpak。Arch は x86-64 のみ）</td></tr>
+            <tr><th scope="row" data-i18n="dl.cli">コマンドライン</th><td data-i18n="dl.req.cli">ビルドには Rust 1.99</td><td data-i18n="dl.req.cli.n">Linux はビルド済み。その他は Cargo でソースからビルド（macOS と Windows のビルド済みバイナリも予定）</td></tr>
             <tr><th scope="row" data-i18n="dl.req.net">ネットワーク</th><td data-i18n="dl.req.net.m">インターネット、または同じネットワーク</td><td data-i18n="dl.req.net.n">可能なら直接、できなければリレー経由</td></tr>
           </tbody>
         </table>
@@ -218,7 +235,6 @@ totaldrop receive 7-harbor-rocket</code></pre>
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

@@ -245,7 +245,7 @@ export function runStaticLocales({ pubDir = PUB, write = false } = {}) {
   }
 
   // Detect any leftover locale directory that is no longer in LANGUAGES
-  const reservedDirs = new Set(["brand", "donate", "download", "fonts", "i18n", "privacy", "r", "roadmap", "team", ".well-known"]);
+  const reservedDirs = new Set(["assets", "brand", "donate", "download", "fonts", "i18n", "privacy", "r", "roadmap", "team", ".well-known"]);
   for (const entry of readdirSync(pubDir)) {
     const full = join(pubDir, entry);
     if (!statSync(full).isDirectory() || reservedDirs.has(entry)) continue;

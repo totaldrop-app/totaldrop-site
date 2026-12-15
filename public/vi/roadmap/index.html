@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lộ trình TotalDrop</title>
   <meta name="description" content="Những gì đã xong, sắp tới và để sau trong TotalDrop, theo từng nền tảng, trên đường đến phiên bản 1.0.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/vi/roadmap/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/roadmap/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/roadmap/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="Những gì đã xong, sắp tới và để sau trong TotalDrop, theo từng nền tảng, trên đường đến phiên bản 1.0.">
   <meta property="og:url" content="https://totaldrop.app/vi/roadmap/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="roadmap">
   <a class="skip" href="#main" data-i18n="skip">Chuyển đến nội dung</a>
 
   <header class="top">
     <a class="brand" href="/vi/" aria-label="Trang chủ TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Chính" data-i18n-label="nav.label">
       <a href="/vi/#why" data-i18n="nav.why">Vì sao chọn TotalDrop</a>
       <a href="/vi/#how" data-i18n="nav.how">Cách hoạt động</a>
       <a href="/vi/#security" data-i18n="nav.security">Bảo mật</a>
-      <a href="/vi/download/" data-i18n="nav.download">Tải xuống</a>
+      <a class="nav-dl" href="/vi/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Tải xuống</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Chuyển sang giao diện tối</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Chuyển sang giao diện sáng</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Ngôn ngữ</a>
       <select class="lang" id="lang-select" aria-label="Ngôn ngữ" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,174 +85,349 @@
   <main id="main">
     <p class="lang-note" role="note">Bản dịch này là bản nháp và đang được xem lại.</p>
     <section class="dl-hero" aria-labelledby="rm-title">
-      <p class="eyebrow" data-i18n="rm.eyebrow">Lộ trình · cập nhật ngày 30 tháng 10 năm 2026</p>
+      <p class="eyebrow" data-i18n="rm.eyebrow">Lộ trình · cập nhật tháng 12 năm 2026</p>
       <h1 id="rm-title" data-i18n="rm.title">Những gì sắp đến với TotalDrop</h1>
       <p class="lede" data-i18n="rm.lede">Ngày tháng là mục tiêu, không phải lời hứa: một tính năng chỉ ra mắt khi đã an toàn. Mọi bước đều có thể theo dõi trong kho mã mở.</p>
+    </section>
+
+    <section class="block" aria-labelledby="rm-order">
+      <h2 id="rm-order" data-i18n="rm.o.title">Thứ tự chúng tôi làm việc</h2>
+      <ol class="rm-order" role="list">
+        <li>
+          <h3 data-i18n="rm.o1.t">Ổn định</h3>
+          <p data-i18n="rm.o1.d">Mọi lần truyền đều đến nơi, trên mọi mạng và cả khi kết nối bị ngắt.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o2.t">Tài khoản tùy chọn</h3>
+          <p data-i18n="rm.o2.d">Thiết bị của chính bạn và danh bạ đã lưu, không cần mã và không có tài khoản trên máy chủ của chúng tôi.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o3.t">Thêm nền tảng</h3>
+          <p data-i18n="rm.o3.d">Windows, iPhone, iPad và Mac.</p>
+        </li>
+      </ol>
+      <p class="note" data-i18n="rm.o.note">Ý tưởng mới xếp vào thứ tự này, không chen ngang.</p>
     </section>
 
     <section class="block rm-phase is-done" aria-labelledby="rm-done">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.done.state">Đã xong</span>
-        <h2 id="rm-done" data-i18n="rm.done.when">Tháng 10 năm 2026</h2>
+        <h2 id="rm-done" data-i18n="rm.done.when">Tháng 10 và tháng 11 năm 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.d1.t">Một giao thức mở</h3>
-            <p data-i18n="rm.d1.d">TotalDrop Protocol v0: mã truyền với CPace, Noise XXpsk3 với ML-KEM-768 hậu lượng tử, QUIC với khóa dùng một lần. Được viết thành tài liệu để bất kỳ ai cũng có thể xây dựng ứng dụng tương thích.</p>
-            <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d2.t">Ứng dụng dòng lệnh</h3>
-            <p data-i18n="rm.d2.d">Gửi và nhận từ terminal trên Linux, macOS và Windows.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d3.t">Android beta</h3>
-            <p data-i18n="rm.d3.d">Gửi và nhận bằng mã, bằng ngôn ngữ của bạn, theo màu sắc của điện thoại. Trên Google Play theo lời mời.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.d1.t">Một giao thức mở</h3>
+          <p data-i18n="rm.d1.d">TotalDrop Protocol v0: mã truyền với CPace, Noise XXpsk3 với ML-KEM-768 hậu lượng tử, QUIC với khóa dùng một lần. Được viết thành tài liệu để bất kỳ ai cũng có thể xây dựng ứng dụng tương thích.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d2.t">Ứng dụng dòng lệnh</h3>
+          <p data-i18n="rm.d2.d">Gửi và nhận từ terminal Linux, hoặc biên dịch từ mã nguồn bằng Cargo (bản dựng sẵn cho macOS và Windows đang được lên kế hoạch).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d3.t">Android beta</h3>
+          <p data-i18n="rm.d3.d">Gửi và nhận bằng mã, bằng ngôn ngữ của bạn, theo màu sắc của điện thoại. Trên Google Play theo lời mời.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d4.t">Ứng dụng Linux</h3>
-            <p data-i18n="rm.d4.d">Qt 6 và Wayland gốc. Theo giao diện của KDE Plasma, Hyprland và Omarchy theo thời gian thực. Có gói cho Arch, Debian, Ubuntu và Fedora.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d4.t">Ứng dụng Linux</h3>
+          <p data-i18n="rm.d4.d">Qt 6 và Wayland gốc. Theo giao diện của KDE Plasma, Hyprland và Omarchy theo thời gian thực. Có gói cho Arch, Debian, Ubuntu và Fedora.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d5.t">Vượt qua tường lửa</h3>
-            <p data-i18n="rm.d5.d">Cả hai thiết bị đều lắng nghe và chủ động kết nối, nên tường lửa ở một bên không còn chặn được việc truyền.</p>
-            <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n1.t">Qua internet</h3>
-            <p data-i18n="rm.n1.d">Thiết bị tìm địa chỉ công khai của mình bằng STUN và kết nối trực tiếp qua hầu hết bộ định tuyến gia đình. Khi không thể, lưu lượng mã hóa đi qua máy chủ chuyển tiếp của chúng tôi trên Cloudflare, nơi không thể đọc được nội dung.</p>
-            <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n2.t">Chế độ riêng tư trong dòng lệnh</h3>
-            <p data-i18n="rm.n2.d">Chỉ qua máy chủ chuyển tiếp: bên kia không bao giờ biết địa chỉ IP của bạn.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x7.t">Chế độ riêng tư trong ứng dụng</h3>
-            <p data-i18n="rm.x7.d">Một công tắc trong Cài đặt: mọi thứ đi qua máy chủ chuyển tiếp, nên thiết bị kia không bao giờ biết địa chỉ IP của bạn.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d5.t">Vượt qua tường lửa</h3>
+          <p data-i18n="rm.d5.d">Cả hai thiết bị đều lắng nghe và chủ động kết nối, nên tường lửa ở một bên không còn chặn được việc truyền.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n1.t">Qua internet</h3>
+          <p data-i18n="rm.n1.d">Thiết bị tìm địa chỉ công khai của mình bằng STUN và kết nối trực tiếp qua hầu hết bộ định tuyến gia đình. Khi không thể, lưu lượng mã hóa đi qua máy chủ chuyển tiếp của chúng tôi trên Cloudflare, nơi không thể đọc được nội dung.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n2.t">Chế độ riêng tư trong dòng lệnh</h3>
+          <p data-i18n="rm.n2.d">Chỉ qua máy chủ chuyển tiếp: bên kia không bao giờ biết địa chỉ IP của bạn.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/68"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #68</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x7.t">Chế độ riêng tư trong ứng dụng</h3>
+          <p data-i18n="rm.x7.d">Một công tắc trong Cài đặt: mọi thứ đi qua máy chủ chuyển tiếp, nên thiết bị kia không bao giờ biết địa chỉ IP của bạn.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android · Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x8.t">Linux trên ARM</h3>
-            <p data-i18n="rm.x8.d">Gói .deb và .rpm cho máy tính ARM64 như Snapdragon X và NVIDIA RTX Spark.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/124"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #124</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x8.t">Linux trên ARM</h3>
+          <p data-i18n="rm.x8.d">Gói .deb và .rpm cho máy tính ARM64 như Snapdragon X và NVIDIA RTX Spark.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x9.t">Bằng ngôn ngữ của bạn</h3>
-            <p data-i18n="rm.x9.d">Các ứng dụng và trang web này bằng 35 ngôn ngữ, với định dạng số của khu vực bạn. Người bản ngữ đang kiểm tra các bản nháp.</p>
-            <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/86"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #86</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x9.t">Bằng ngôn ngữ của bạn</h3>
+          <p data-i18n="rm.x9.d">Các ứng dụng và trang web này bằng 35 ngôn ngữ, với định dạng số của khu vực bạn. Người bản ngữ đang kiểm tra các bản nháp.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/52"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #52</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/127"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #127</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d6.t">Gửi văn bản và bộ nhớ tạm</h3>
+          <p data-i18n="rm.d6.d">Gửi ghi chú, đường liên kết hoặc nội dung bạn đã sao chép. Nó đến dưới dạng văn bản sao chép được, không phải tệp.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/313"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #313</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/326"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #326</a>
+          </p>
+        </li>
       </ul>
     </section>
     <section class="block rm-phase is-now" aria-labelledby="rm-now">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.now.state">Hiện tại</span>
-        <h2 id="rm-now" data-i18n="rm.now.when">Tháng 11 năm 2026</h2>
+        <h2 id="rm-now" data-i18n="rm.now.when">Tháng 12 năm 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x1.t">Quét mã QR bằng camera</h3>
-            <p data-i18n="rm.x1.d">Hướng điện thoại vào màn hình người gửi thay vì nhập mã.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.s1.t">Truyền ổn định hơn</h3>
+          <p data-i18n="rm.s1.d">Lần truyền phải tiếp tục khi điện thoại rời màn hình, máy tính xách tay muốn ngủ hoặc chỉ máy chủ chuyển tiếp đi qua được.</p>
+          <p class="rm-status" data-i18n="rm.s1.s">Đã xong: mất mạng ngắn không còn làm dừng lần truyền, và Linux giữ máy tính luôn thức trong khi truyền (0.3.0-beta.7). Ở bản Android tiếp theo: chỉ hỏi một lần để chạy không bị giới hạn pin. Tiếp theo: chạy nền và ngăn ngủ trên các nền tảng khác, cùng truyền qua máy chủ chuyển tiếp ổn định và nhanh hơn.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/340"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #340</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/185"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #185</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d8.t">Kết nối trực tiếp thường xuyên hơn</h3>
+          <p data-i18n="rm.d8.d">Đường IPv6, và trên Linux một cổng mở trên bộ định tuyến ở nhà chỉ cho lần truyền rồi đóng lại, để ít lần truyền cần máy chủ chuyển tiếp hơn.</p>
+          <p class="rm-status" data-i18n="rm.d8.s">Đã xong trên Linux (0.3.0-beta.7): đường truyền IPv6 trực tiếp và mở cổng bộ định tuyến tạm thời. Ở bản Android tiếp theo: đường truyền IPv6.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/403"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #403</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/406"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #406</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f1.t">Gửi ngay từ nơi bạn đang ở</h3>
+          <p data-i18n="rm.f1.d">Gửi mà không cần mở TotalDrop trước: từ menu chia sẻ, đoạn văn bản đã chọn hoặc trình quản lý tệp.</p>
+          <p class="rm-status" data-i18n="rm.f1.s">Đã xong: menu chia sẻ, chọn văn bản, bộ nhớ tạm và lối tắt biểu tượng trên Android; đường liên kết nhận, thao tác bộ nhớ tạm trong trình khởi chạy và nhấp chuột phải trong Dolphin, Nautilus và Nemo trên Linux. Trong các bản phát hành tới: đường liên kết nhận mở ứng dụng trên Android. Tiếp theo: ô Cài đặt nhanh trên Android và menu Chia sẻ của KDE trên Linux.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/53"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #53</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/54"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #54</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x1.t">Quét mã QR bằng camera</h3>
+          <p data-i18n="rm.x1.d">Hướng điện thoại vào màn hình người gửi thay vì nhập mã.</p>
+          <p class="rm-status" data-i18n="rm.x1.s">Ở bản Android tiếp theo: hiển thị và quét mã QR bằng máy ảnh.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x2.t">Nhận trong trình duyệt</h3>
-            <p data-i18n="rm.x2.d">Mở liên kết, nhập mã, lưu tệp. Không cần cài đặt, vẫn mã hóa đầu cuối.</p>
-            <span class="rm-plat">Web</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/29"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #29</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-next">
+    <section class="block rm-phase" aria-labelledby="rm-next">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.next.state">Tiếp theo</span>
         <h2 id="rm-next" data-i18n="rm.next.when">Mùa đông 2026–27</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x3.t">Tiếp tục lần truyền bị gián đoạn</h3>
-            <p data-i18n="rm.x3.d">Kết nối bị ngắt sẽ tiếp tục từ chỗ đã dừng, không gửi lại những gì đã đến.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.x3.t">Tiếp tục lần truyền bị gián đoạn</h3>
+          <p data-i18n="rm.x3.d">Kết nối bị ngắt sẽ tiếp tục từ chỗ đã dừng, không gửi lại những gì đã đến.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x4.t">Chuyển từ chuyển tiếp sang trực tiếp</h3>
-            <p data-i18n="rm.x4.d">Lần truyền bắt đầu qua máy chủ chuyển tiếp sẽ chuyển sang đường trực tiếp ngay khi có.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/31"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #31</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x4.t">Chuyển từ chuyển tiếp sang trực tiếp</h3>
+          <p data-i18n="rm.x4.d">Lần truyền bắt đầu qua máy chủ chuyển tiếp sẽ chuyển sang đường trực tiếp ngay khi có, và phản ứng ngay khi mạng thay đổi thay vì chờ im lặng.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x5.t">Ứng dụng Windows</h3>
-            <p data-i18n="rm.x5.d">Ứng dụng gốc cho Windows 11. Được ký khi tiền quyên góp đủ chi trả chứng chỉ.</p>
-            <span class="rm-plat">Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x6.t">Arch User Repository</h3>
-            <p data-i18n="rm.x6.d">Cài đặt và cập nhật bằng trình trợ giúp AUR của bạn.</p>
-            <span class="rm-plat">Linux</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/32"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #32</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c1.t">Thư mục khổng lồ, ít bộ nhớ</h3>
+          <p data-i18n="rm.c1.d">Danh sách tệp được đọc từng phần, nên ngay cả thư mục có danh sách rất dài cũng cần ít bộ nhớ ở bên nhận.</p>
+          <p class="rm-status" data-i18n="rm.c1.s">Ở các bản phát hành tiếp theo: giải mã luồng cho danh sách tệp và thông điệp giao thức trong lõi.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/47"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #47</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f2.t">Flathub và Steam Deck</h3>
+          <p data-i18n="rm.f2.d">TotalDrop trên Flathub, và được thử trên Steam Deck ở chế độ máy tính và chế độ chơi game. Vẫn là ứng dụng Linux đó, không phải ứng dụng riêng.</p>
+          <p class="rm-status" data-i18n="rm.f2.s">Đã xong: Flatpak được dựng trong CI của chúng tôi. Tiếp theo: nộp lên Flathub.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · Steam Deck</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/295"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #295</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x6.t">Trình quản lý gói</h3>
+          <p data-i18n="rm.x6.d">Chương trình dòng lệnh dựng sẵn từ CI của chúng tôi, sau đó Homebrew, Scoop, AUR và winget.</p>
+          <p class="rm-status" data-i18n="rm.x6.s">Đã thiết kế (quyết định 0015); đã thêm Arch PKGBUILD và bước chuẩn bị cho AUR. Tiếp theo: bản CLI dựng sẵn, Homebrew, Scoop và winget.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · macOS · Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/34"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #34</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/344"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #344</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-later">
+    <section class="block rm-phase" aria-labelledby="rm-later">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.later.state">Sau này</span>
         <h2 id="rm-later" data-i18n="rm.later.when">2027</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.l1.t">iPhone, iPad và Mac</h3>
-            <p data-i18n="rm.l1.d">Ứng dụng gốc, khi tiền quyên góp đủ chi trả tài khoản nhà phát triển Apple.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.l3.t">Tài khoản mà máy chủ không bao giờ lưu</h3>
+          <p data-i18n="rm.l3.d">Tùy chọn: không email, điện thoại, mật khẩu hay số để nhập. Thiết bị của bạn tự giữ tài khoản; các thiết bị của bạn gửi cho nhau, và danh bạ đã lưu gửi cho bạn, mà không cần mã.</p>
+          <p class="rm-status" data-i18n="rm.l3.s">Đã thiết kế (quyết định 0013); sáu mô hình hình thức của nó được kiểm tra bằng bộ chứng minh Tamarin. Tiếp theo: các mô hình còn lại và đánh giá độc lập của một nhà mật mã học, sau đó là máy chủ và ứng dụng.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/37"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #37</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/251"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #251</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l4.t">Danh bạ đã lưu</h3>
+          <p data-i18n="rm.l4.d">Ghép nối một lần, kiểm tra bốn từ, rồi gửi lại cho người đó mà không cần mã.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/38"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #38</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x5.t">Ứng dụng Windows</h3>
+          <p data-i18n="rm.x5.d">Ứng dụng Windows 11 gốc từ Microsoft Store.</p>
+          <p class="rm-status" data-i18n="rm.x5.s">Đã thiết kế (quyết định 0016).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/33"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #33</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l1.t">iPhone, iPad và Mac</h3>
+          <p data-i18n="rm.l1.d">Ứng dụng gốc, khi tiền quyên góp đủ chi trả tài khoản nhà phát triển Apple.</p>
+          <p class="rm-meta">
             <span class="rm-plat">iOS · macOS</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l2.t">Liên kết và gửi ngoại tuyến</h3>
-            <p data-i18n="rm.l2.d">Gửi cho người đang không trực tuyến: một bản sao mã hóa chờ tối đa 7 ngày, và chỉ liên kết mới mở được.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/35"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #35</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l2.t">Liên kết và gửi ngoại tuyến</h3>
+          <p data-i18n="rm.l2.d">Gửi cho người đang không trực tuyến: một bản sao mã hóa chờ tối đa 7 ngày, và chỉ liên kết mới mở được.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l3.t">Tài khoản mà máy chủ không bao giờ lưu</h3>
-            <p data-i18n="rm.l3.d">Tùy chọn: không email, điện thoại, mật khẩu hay số để nhập. Thiết bị của bạn tự giữ tài khoản; các thiết bị của bạn gửi cho nhau, và danh bạ đã lưu gửi cho bạn, mà không cần mã.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/36"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #36</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c2.t">Thêm nhiều đường trực tiếp</h3>
+          <p data-i18n="rm.c2.d">Tìm thiết bị trong cùng mạng kể cả khi không có internet, vượt qua bộ định tuyến khắt khe thường xuyên hơn và đo máy chủ chuyển tiếp thứ hai có thể nhanh hơn.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l4.t">Danh bạ đã lưu</h3>
-            <p data-i18n="rm.l4.d">Ghép nối một lần, kiểm tra bốn từ, rồi gửi lại cho người đó mà không cần mã.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/401"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #401</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l5.t">Chế độ riêng tư qua Tor</h3>
+          <p data-i18n="rm.l5.d">Kết nối tới máy chủ chuyển tiếp qua Tor, với kích thước được đệm, để ngay cả máy chủ của chúng tôi cũng không thấy địa chỉ IP của bạn.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l5.t">Chế độ riêng tư qua Tor</h3>
-            <p data-i18n="rm.l5.d">Kết nối tới máy chủ chuyển tiếp qua Tor, với kích thước được đệm, để ngay cả máy chủ của chúng tôi cũng không thấy địa chỉ IP của bạn.</p>
-            <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/39"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #39</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-v1">
+    <section class="block rm-phase" aria-labelledby="rm-v1">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.v1.state">Phiên bản 1.0</span>
         <h2 id="rm-v1" data-i18n="rm.v1.when">Sau đợt kiểm định</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.v1.t">Kiểm định bảo mật độc lập</h3>
-            <p data-i18n="rm.v1.d">Một công ty bên ngoài đánh giá giao thức, mật mã và phần mã xử lý dữ liệu đầu vào không đáng tin cậy. Toàn bộ báo cáo được công bố.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.v1.t">Kiểm định bảo mật độc lập</h3>
+          <p data-i18n="rm.v1.d">Một công ty bên ngoài đánh giá giao thức, mật mã và phần mã xử lý dữ liệu đầu vào không đáng tin cậy. Toàn bộ báo cáo được công bố.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v2.t">Mô hình hình thức của quá trình bắt tay</h3>
-            <p data-i18n="rm.v2.d">Một chứng minh bằng ProVerif hoặc Tamarin rằng quá trình bắt tay lai giữ đúng cam kết.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/40"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #40</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v2.t">Mô hình hình thức của quá trình bắt tay</h3>
+          <p data-i18n="rm.v2.d">Một chứng minh bằng Tamarin rằng quá trình bắt tay lai giữ đúng cam kết.</p>
+          <p class="rm-status" data-i18n="rm.v2.s">Đã xong trong kho mã nguồn: mô hình Tamarin cho bắt tay lai v0.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v3.t">Chữ ký hậu lượng tử</h3>
-            <p data-i18n="rm.v3.d">Khóa thiết bị bổ sung ML-DSA-65 bên cạnh Ed25519, để ngay cả máy tính lượng tử trong tương lai cũng không thể mạo danh bạn.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/41"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #41</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v3.t">Chữ ký hậu lượng tử</h3>
+          <p data-i18n="rm.v3.d">Khóa thiết bị bổ sung ML-DSA-65 bên cạnh Ed25519, để ngay cả máy tính lượng tử trong tương lai cũng không thể mạo danh bạn.</p>
+          <p class="rm-status" data-i18n="rm.v3.s">Đang tiến hành: đã thêm chứng chỉ thiết bị lai Ed25519 + ML-DSA-65 trong lõi.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v4.t">Máy chủ chuyển tiếp cộng đồng</h3>
-            <p data-i18n="rm.v4.d">Ai chọn tham gia có thể dùng máy chủ chuyển tiếp do người khác vận hành, từ một danh sách đã ký.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/42"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #42</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v4.t">Máy chủ chuyển tiếp cộng đồng</h3>
+          <p data-i18n="rm.v4.d">Ai chọn tham gia có thể dùng máy chủ chuyển tiếp do người khác vận hành, từ một danh sách đã ký.</p>
+          <p class="rm-status" data-i18n="rm.v4.s">Đang tiến hành: đã hợp nhất danh bạ máy chủ chuyển tiếp cộng đồng có chữ ký và tùy chọn bật tường minh trong CLI.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mọi nền tảng</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/43"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #43</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="block rm-phase is-no" aria-labelledby="rm-no">
+      <header class="rm-head">
+        <span class="road-state" data-i18n="rm.no.state">Không có kế hoạch</span>
+        <h2 id="rm-no" data-i18n="rm.no.when">Những gì chúng tôi quyết định không làm</h2>
+      </header>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.no1.t">Gửi hoặc nhận trong trình duyệt</h3>
+          <p data-i18n="rm.no1.d">Cả hai luôn diễn ra trong ứng dụng TotalDrop. Mã của một trang web đến từ máy chủ của chúng tôi mỗi lần mở, nên ai kiểm soát trang web đều có thể đọc tệp. Ứng dụng được ký và chỉ cần kiểm tra một lần.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/221"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #221</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/30"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #30</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no2.t">Chạm điện thoại (NFC)</h3>
+          <p data-i18n="rm.no2.d">Nó chỉ giúp giữa hai điện thoại. Quét mã QR sẽ làm điều tương tự trên mọi thiết bị.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/505"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #505</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no3.t">Bầy như BitTorrent</h3>
+          <p data-i18n="rm.no3.d">Chúng giúp nhiều người chia sẻ một tệp, không phải lần truyền riêng tư giữa hai thiết bị, và cho người lạ thấy đang chia sẻ gì và từ địa chỉ IP nào.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/506"><span class="visually-hidden" data-i18n="rm.issue">Vấn đề</span> #506</a>
+          </p>
+        </li>
       </ul>
     </section>
 
@@ -272,7 +458,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

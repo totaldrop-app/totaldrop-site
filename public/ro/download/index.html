@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Descărcați TotalDrop</title>
-  <meta name="description" content="Descărcați TotalDrop pentru Linux, Android și linia de comandă. Windows, macOS, iOS și browserul urmează.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Descărcați TotalDrop pentru Linux, Android și linia de comandă. Windows, macOS și iOS urmează.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/ro/download/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/download/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/download/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/download/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/download/">
   <meta property="og:title" content="Descărcați TotalDrop">
-  <meta property="og:description" content="Descărcați TotalDrop pentru Linux, Android și linia de comandă. Windows, macOS, iOS și browserul urmează.">
+  <meta property="og:description" content="Descărcați TotalDrop pentru Linux, Android și linia de comandă. Windows, macOS și iOS urmează.">
   <meta property="og:url" content="https://totaldrop.app/ro/download/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="download">
   <a class="skip" href="#main" data-i18n="skip">Salt la conținut</a>
 
   <header class="top">
     <a class="brand" href="/ro/" aria-label="Pagina principală TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Meniu principal" data-i18n-label="nav.label">
       <a href="/ro/#why" data-i18n="nav.why">De ce TotalDrop</a>
       <a href="/ro/#how" data-i18n="nav.how">Cum funcționează</a>
       <a href="/ro/#security" data-i18n="nav.security">Securitate</a>
-      <a href="/ro/download/" data-i18n="nav.download" aria-current="page">Descărcare</a>
+      <a class="nav-dl" href="/ro/download/" aria-current="page"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Descărcare</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Comută la tema închisă</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Comută la tema deschisă</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Limbă</a>
       <select class="lang" id="lang-select" aria-label="Limbă" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,18 +85,18 @@
   <main id="main">
     <p class="lang-note" role="note">Această traducere este o ciornă și este în curs de verificare.</p>
     <section class="dl-hero" aria-labelledby="dl-title">
-      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.6</span> · <time datetime="2026-11-07" data-i18n="dl.date">7 noiembrie 2026</time></p>
+      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.7</span> · <time datetime="2026-11-28" data-i18n="dl.date">28 noiembrie 2026</time></p>
       <h1 id="dl-title" data-i18n="dl.title">Descărcați TotalDrop</h1>
       <p class="lede" data-i18n="dl.lede">Gratuit, open source, fără cont. Alegeți dispozitivul; cel pe care îl folosiți acum este marcat.</p>
     </section>
 
     <section class="block" aria-labelledby="dl-platforms">
       <h2 id="dl-platforms" class="visually-hidden" data-i18n="dl.platforms">Platforme</h2>
-      <ul class="platforms">
+      <ul class="platforms" role="list">
         <li class="platform" data-platform="android">
           <span class="yours" data-i18n="dl.yours">Pentru acest dispozitiv</span>
           <header><h3 data-i18n="dl.android">Android</h3><span class="pill is-beta" data-i18n="dl.beta">Beta</span></header>
-          <p data-i18n="dl.android.d">Aplicația completă, în limba dvs., în culorile telefonului dvs.</p>
+          <p data-i18n="dl.android.d">Aplicația completă, în limba dvs., urmând culorile telefonului, cu trimitere din meniul de partajare și din clipboard.</p>
           <ul>
             <li data-i18n="dl.android.r1">Android 15 sau mai nou, pe 64 de biți</li>
             <li data-i18n="dl.android.r2">Testare pe Google Play, pe bază de invitație cât timp beta este închisă</li>
@@ -95,13 +106,24 @@
         <li class="platform" data-platform="cli">
           <span class="yours" data-i18n="dl.yours">Pentru acest dispozitiv</span>
           <header><h3 data-i18n="dl.cli">Linie de comandă</h3><span class="pill is-ready" data-i18n="dl.ready">Disponibil</span></header>
-          <p data-i18n="dl.cli.d">Pentru terminalele Linux, macOS și Windows. Trimite fișiere și dosare întregi.</p>
-          <pre class="cmd" tabindex="0" role="group" aria-label="Comanda de instalare" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
+          <p data-i18n="dl.cli.d">Precompilat astăzi în pachetele Linux, sau compilat din codul sursă cu Cargo. Trimite fișiere, dosare întregi și text din argumente sau de la intrarea standard.</p>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">cargo</span>
+              <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">Copiază comanda</button>
+            </div>
+            <pre tabindex="0" role="group" aria-label="Comanda de instalare" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
   --git https://github.com/totaldrop-app/totaldrop \
   totaldrop-cli</code></pre>
-          <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">Copiază comanda</button>
-          <pre class="cmd" tabindex="0" role="group" aria-label="Exemplu de utilizare" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+          </div>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">shell</span>
+            </div>
+            <pre tabindex="0" role="group" aria-label="Exemplu de utilizare" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+totaldrop send --text "hello"
 totaldrop receive 7-harbor-rocket</code></pre>
+          </div>
         </li>
         <li class="platform" data-platform="linux">
           <span class="yours" data-i18n="dl.yours">Pentru acest dispozitiv</span>
@@ -109,15 +131,15 @@ totaldrop receive 7-harbor-rocket</code></pre>
           <p data-i18n="dl.linux.d">Construită cu Qt 6 pentru Wayland. Își ia culorile, fonturile și pictogramele de pe desktopul dvs.: Plasma, Hyprland, Omarchy, GNOME.</p>
           <ul>
             <li data-i18n="dl.linux.r1">Un pachet separat pentru fiecare familie de distribuții: toate pentru x86-64; Debian, Ubuntu și Fedora și pentru ARM64</li>
-            <li data-i18n="dl.linux.r2">Pachetele .pkg, .deb și .rpm instalează și comanda totaldrop</li>
+            <li data-i18n="dl.linux.r2">Pachetele .pkg, .deb și .rpm instalează și comanda totaldrop și meniurile de clic dreapta pentru Dolphin, Fișiere și Nemo</li>
             <li data-i18n="dl.linux.r3">Folosiți un singur pachet Linux odată. Flatpak-ul și pachetul .pkg, .deb sau .rpm au același nume, așa că, dacă unul este deschis, pornirea celuilalt aduce în față fereastra deschisă în loc să deschidă una nouă.</li>
           </ul>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0_beta.6-1-x86_64.pkg.tar.zst" aria-label="Arch, Omarchy, Manjaro, x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch, Omarchy, Manjaro</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_amd64.deb" aria-label="Debian, Ubuntu (.deb), x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian, Ubuntu (.deb)</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.x86_64.rpm" aria-label="Fedora (.rpm), x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora (.rpm)</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-x86_64.flatpak" aria-label="Flatpak, x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
-            <p class="arch-alt"><span data-i18n="dl.linux.arm">Butoanele de mai sus sunt pentru x86-64. Pentru ARM64:</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian, Ubuntu (.deb, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora (.rpm, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak (ARM64)</a></p>
+            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0_beta.7-1-x86_64.pkg.tar.zst" aria-label="Arch, Omarchy, Manjaro, x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch, Omarchy, Manjaro</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_amd64.deb" aria-label="Debian, Ubuntu (.deb), x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian, Ubuntu (.deb)</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.x86_64.rpm" aria-label="Fedora (.rpm), x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora (.rpm)</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-x86_64.flatpak" aria-label="Flatpak, x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
+            <p class="arch-alt"><span data-i18n="dl.linux.arm">Butoanele de mai sus sunt pentru x86-64. Pentru ARM64:</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian, Ubuntu (.deb, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora (.rpm, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak (ARM64)</a></p>
           </div>
         </li>
       </ul>
@@ -125,16 +147,11 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-soon">
       <h2 id="dl-soon" data-i18n="dl.soon">În curând</h2>
-      <ul class="platforms soon">
-        <li class="platform" data-platform="web">
-          <span class="yours" data-i18n="dl.yours">Pentru acest dispozitiv</span>
-          <header><h3 data-i18n="dl.web">În browser</h3><span class="pill" data-i18n="rm.now.when">Noiembrie 2026</span></header>
-          <p data-i18n="dl.web.d">Primiți fără să instalați nimic: deschideți un link, introduceți codul, salvați fișierele.</p>
-        </li>
+      <ul class="platforms soon" role="list">
         <li class="platform" data-platform="windows">
           <span class="yours" data-i18n="dl.yours">Pentru acest dispozitiv</span>
-          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.next.when">Iarna 2026–27</span></header>
-          <p data-i18n="dl.windows.d">Pentru Windows 11. Primele versiuni nu sunt semnate, așa că Windows va avertiza la prima rulare până când semnarea codului va fi finanțată.</p>
+          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.later.when">2027</span></header>
+          <p data-i18n="dl.windows.d">Pentru Windows 11, din Microsoft Store.</p>
         </li>
         <li class="platform" data-platform="macos">
           <span class="yours" data-i18n="dl.yours">Pentru acest dispozitiv</span>
@@ -161,13 +178,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
         </ul>
       </div>
       <div class="notes-group">
-        <h3>Linux 0.3.0-beta.6</h3>
+        <h3>Linux 0.3.0-beta.7</h3>
         <ul class="notes">
-          <li data-i18n="dl.new.ltext">Trimiterea unui text: „Trimite text” pe ecranul de trimitere sau „Trimite clipboardul” în meniul lansatorului aplicației, care deschide ecranul de trimitere cu textul din clipboard. Un text primit este afișat, nu salvat; caracterele ascunse apar după nume, iar „Copiază textul” îl copiază exact cum a venit. În linia de comandă: totaldrop send --text "…" sau totaldrop send - pentru textul de la intrarea standard.</li>
-          <li data-i18n="dl.new.lfiles">Trimitere din managerul de fișiere: „Trimite cu TotalDrop” în meniul contextual din Dolphin, Nemo și Fișiere (cu nautilus-python). Clic dreapta pe TotalDrop în bara de activități sau în lansator oferă „Trimiteți fișiere”, „Primiți fișiere” și „Trimite clipboardul”. Aceste meniuri nu sunt în Flatpak.</li>
-          <li data-i18n="dl.new.flatpak">Flatpak: pentru x86-64 și ARM64; se instalează fără a atinge sistemul, și acolo unde sistemul este doar în citire, și ajunge doar la rețea, la ~/Downloads/TotalDrop, la fișierele alese și la câteva servicii ale desktopului.</li>
-          <li data-i18n="dl.new.lang">Limba dumneavoastră, peste tot: centrele de software descriu TotalDrop în toate cele 35 de limbi ale aplicației. Cu Qt 6.11 sau mai nou, meniul contextual al câmpurilor de text este în limba aplicației. Setările spun că codurile și cuvintele de verificare rămân în engleză.</li>
-          <li data-i18n="dl.new.security">Securitate: un dispozitiv care trimite nu se mai conectează la releul său când cel care primește folosește altul sau niciunul; acel releu nu mai vede adresa IP a expeditorului. Linia de comandă numește caracterele de control din detaliile erorilor în loc să le transmită terminalului (GHSA-c6jh-7p7q-8gg4).</li>
+          <li data-i18n="dl.new.lipv6">Conexiuni directe. Când ambele dispozitive au IPv6, transferurile încearcă și o cale directă IPv6 fără a expune adrese derivate din adresa fizică a plăcii de rețea. În timpul unui transfer, TotalDrop cere routerelor cu PCP, NAT-PMP sau UPnP un port temporar de două minute, îl reînnoiește pe parcurs și îl închide la final sau la ieșire (niciodată în modul de confidențialitate).</li>
+          <li data-i18n="dl.new.lawake">Rămâne treaz în timpul transferurilor. În timp ce are loc o trimitere sau o primire, TotalDrop cere sistemului să nu intre în repaus la inactivitate, lăsând ecranul să se estompeze și să se blocheze. Folosește systemd-logind în pachetele de sistem și portalul desktop în Flatpak.</li>
+          <li data-i18n="dl.new.lstop">Oprire și revenire mai rapide. Oprirea unui transfer sau închiderea ferestrei anunță imediat celălalt dispozitiv și eliberează rapid porturile deschise pe router; când o conexiune directă revine după trecerea pe releu, transferul își reia imediat ritmul.</li>
+          <li data-i18n="dl.new.lfixes">Linux, Flatpak și Fedora 44. Pachetele Fedora vizează acum Fedora 44. Linia de comandă din Flatpak salvează fișierele primite în ~/Downloads/TotalDrop în loc de un dosar temporar al sandbox-ului. Cititoarele de ecran precum Orca anunță fiecare pas, Enter deschide cardurile focalizate pe KDE Plasma, Deschide dosarul gestionează #, ? și % în căi, iar spațiul liber pe disc este verificat înainte de primire.</li>
+          <li data-i18n="dl.new.lsec">Securitate. Dispozitivele nu mai apelează adrese broadcast sau multicast anunțate de celălalt partener, serverele de întâlnire și releu refuză conexiunile WebSocket din browsere și limitează abuzurile, iar dependența tranzitivă url a fost actualizată la 2.5.9 (RUSTSEC-2026-0592).</li>
         </ul>
       </div>
       <p class="note"><a href="https://github.com/totaldrop-app/totaldrop/releases" data-i18n="dl.all">Toate versiunile și notele de lansare</a></p>
@@ -175,13 +192,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-req">
       <h2 id="dl-req" data-i18n="dl.req.title">Cerințe</h2>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="dl-req">
         <table class="req">
           <thead><tr><th scope="col" data-i18n="dl.req.platform">Platformă</th><th scope="col" data-i18n="dl.req.min">Minim</th><th scope="col" data-i18n="dl.req.notes">Note</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15, ARM pe 64 de biți</td><td data-i18n="dl.req.android.n">Doar permisiunea de internet</td></tr>
-            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8: Debian 13, Ubuntu 25.04, Fedora 43, Arch</td><td data-i18n="dl.req.linux.n">Wayland sau X11; x86-64 și ARM64 (.deb, .rpm, Flatpak; Arch doar x86-64)</td></tr>
-            <tr><th scope="row" data-i18n="dl.cli">Linie de comandă</th><td data-i18n="dl.req.cli">Rust 1.99 pentru compilare</td><td data-i18n="dl.req.cli.n">Linux, macOS, Windows</td></tr>
+            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15, ARM pe 64 de biți</td><td data-i18n="dl.req.android.n">Permisiuni pentru rețea, transfer în fundal și notificări; biblioteci native aliniate la pagini de 16 KB</td></tr>
+            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8: Debian 13, Ubuntu 25.04, Fedora 44, Arch</td><td data-i18n="dl.req.linux.n">Wayland sau X11; x86-64 și ARM64 (.deb, .rpm, Flatpak; Arch doar x86-64)</td></tr>
+            <tr><th scope="row" data-i18n="dl.cli">Linie de comandă</th><td data-i18n="dl.req.cli">Rust 1.99 pentru compilare</td><td data-i18n="dl.req.cli.n">Precompilat pe Linux; compilat din sursă cu Cargo în rest (binare precompilate pentru macOS și Windows planificate)</td></tr>
             <tr><th scope="row" data-i18n="dl.req.net">Rețea</th><td data-i18n="dl.req.net.m">Internet sau aceeași rețea</td><td data-i18n="dl.req.net.n">Direct unde se poate, altfel prin serverul releu</td></tr>
           </tbody>
         </table>
@@ -218,7 +235,6 @@ totaldrop receive 7-harbor-rocket</code></pre>
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

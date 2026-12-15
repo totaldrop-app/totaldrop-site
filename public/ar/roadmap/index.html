@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>خارطة طريق TotalDrop</title>
   <meta name="description" content="ما أُنجز، وما يأتي بعده، وما يأتي لاحقًا في TotalDrop، منصة تلو أخرى، في الطريق إلى الإصدار 1.0.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/ar/roadmap/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/roadmap/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/roadmap/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="ما أُنجز، وما يأتي بعده، وما يأتي لاحقًا في TotalDrop، منصة تلو أخرى، في الطريق إلى الإصدار 1.0.">
   <meta property="og:url" content="https://totaldrop.app/ar/roadmap/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="roadmap">
   <a class="skip" href="#main" data-i18n="skip">الانتقال إلى المحتوى</a>
 
   <header class="top">
     <a class="brand" href="/ar/" aria-label="الصفحة الرئيسية لـ TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="القائمة الرئيسية" data-i18n-label="nav.label">
       <a href="/ar/#why" data-i18n="nav.why">لماذا TotalDrop</a>
       <a href="/ar/#how" data-i18n="nav.how">طريقة العمل</a>
       <a href="/ar/#security" data-i18n="nav.security">الأمان</a>
-      <a href="/ar/download/" data-i18n="nav.download">تنزيل</a>
+      <a class="nav-dl" href="/ar/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">تنزيل</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">التبديل إلى السمة الداكنة</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">التبديل إلى السمة الفاتحة</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">اللغة</a>
       <select class="lang" id="lang-select" aria-label="اللغة" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,174 +85,349 @@
   <main id="main">
     <p class="lang-note" role="note">هذه الترجمة مسودة وقيد المراجعة.</p>
     <section class="dl-hero" aria-labelledby="rm-title">
-      <p class="eyebrow" data-i18n="rm.eyebrow">خارطة الطريق · آخر تحديث 30 أكتوبر 2026</p>
+      <p class="eyebrow" data-i18n="rm.eyebrow">خارطة الطريق · آخر تحديث ديسمبر 2026</p>
       <h1 id="rm-title" data-i18n="rm.title">ما القادم إلى TotalDrop</h1>
       <p class="lede" data-i18n="rm.lede">التواريخ أهداف لا وعود: لا تصدر الميزة إلا عندما تكون آمنة. يمكن متابعة كل خطوة في المستودع المفتوح.</p>
+    </section>
+
+    <section class="block" aria-labelledby="rm-order">
+      <h2 id="rm-order" data-i18n="rm.o.title">الترتيب الذي نعمل به</h2>
+      <ol class="rm-order" role="list">
+        <li>
+          <h3 data-i18n="rm.o1.t">الثبات</h3>
+          <p data-i18n="rm.o1.d">يصل كل نقل، على أي شبكة وحتى بعد انقطاع الاتصال.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o2.t">الحساب الاختياري</h3>
+          <p data-i18n="rm.o2.d">أجهزتك وجهات الاتصال المحفوظة، بلا رموز وبلا حسابات على خوادمنا.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o3.t">منصات أخرى</h3>
+          <p data-i18n="rm.o3.d">Windows وiPhone وiPad وMac.</p>
+        </li>
+      </ol>
+      <p class="note" data-i18n="rm.o.note">تنضم الفكرة الجديدة إلى هذا الترتيب ولا تتخطاه.</p>
     </section>
 
     <section class="block rm-phase is-done" aria-labelledby="rm-done">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.done.state">أُنجز</span>
-        <h2 id="rm-done" data-i18n="rm.done.when">أكتوبر 2026</h2>
+        <h2 id="rm-done" data-i18n="rm.done.when">أكتوبر ونوفمبر 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.d1.t">بروتوكول مفتوح</h3>
-            <p data-i18n="rm.d1.d">بروتوكول TotalDrop الإصدار v0: رموز نقل عبر CPace، وNoise XXpsk3 مع ML-KEM-768 المقاوم للحوسبة الكمومية، وQUIC بمفاتيح تُستخدم مرة واحدة. موثّق كتابيًا ليتمكن أي شخص من بناء تطبيق متوافق.</p>
-            <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d2.t">عميل سطر الأوامر</h3>
-            <p data-i18n="rm.d2.d">الإرسال والاستلام من الطرفية على Linux وmacOS وWindows.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d3.t">نسخة Android التجريبية</h3>
-            <p data-i18n="rm.d3.d">الإرسال والاستلام برمز، بلغتك، مع اتباع ألوان الهاتف. على Google Play بدعوة.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.d1.t">بروتوكول مفتوح</h3>
+          <p data-i18n="rm.d1.d">بروتوكول TotalDrop الإصدار v0: رموز نقل عبر CPace، وNoise XXpsk3 مع ML-KEM-768 المقاوم للحوسبة الكمومية، وQUIC بمفاتيح تُستخدم مرة واحدة. موثّق كتابيًا ليتمكن أي شخص من بناء تطبيق متوافق.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d2.t">عميل سطر الأوامر</h3>
+          <p data-i18n="rm.d2.d">الإرسال والاستلام من طرفية Linux، أو البناء من المصدر عبر Cargo (نسخ macOS وWindows الجاهزة قيد التخطيط).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d3.t">نسخة Android التجريبية</h3>
+          <p data-i18n="rm.d3.d">الإرسال والاستلام برمز، بلغتك، مع اتباع ألوان الهاتف. على Google Play بدعوة.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d4.t">تطبيق Linux</h3>
-            <p data-i18n="rm.d4.d">Qt 6 وWayland أصلي. يتبع سمة KDE Plasma وHyprland وOmarchy مباشرة. حزم لـ Arch وDebian وUbuntu وFedora.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d4.t">تطبيق Linux</h3>
+          <p data-i18n="rm.d4.d">Qt 6 وWayland أصلي. يتبع سمة KDE Plasma وHyprland وOmarchy مباشرة. حزم لـ Arch وDebian وUbuntu وFedora.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d5.t">عبر جدران الحماية</h3>
-            <p data-i18n="rm.d5.d">كلا الجهازين يستمع ويتصل، لذا لم يعد جدار حماية على أحد الطرفين يوقف النقل.</p>
-            <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n1.t">عبر الإنترنت</h3>
-            <p data-i18n="rm.n1.d">تعثر الأجهزة على عنوانها العام عبر STUN وتتصل مباشرة من خلال معظم الموجّهات المنزلية. وعندما يتعذر ذلك، تمر الحركة المشفّرة عبر خادم الترحيل لدينا على Cloudflare، الذي لا يستطيع قراءتها.</p>
-            <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n2.t">وضع الخصوصية في سطر الأوامر</h3>
-            <p data-i18n="rm.n2.d">عبر خادم الترحيل فقط: لا يعرف الطرف الآخر عنوان IP الخاص بك أبدًا.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x7.t">وضع الخصوصية في التطبيقات</h3>
-            <p data-i18n="rm.x7.d">مفتاح واحد في الإعدادات: يمر كل شيء عبر خادم الترحيل، فلا يعرف الجهاز الآخر عنوان IP الخاص بك أبدًا.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d5.t">عبر جدران الحماية</h3>
+          <p data-i18n="rm.d5.d">كلا الجهازين يستمع ويتصل، لذا لم يعد جدار حماية على أحد الطرفين يوقف النقل.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n1.t">عبر الإنترنت</h3>
+          <p data-i18n="rm.n1.d">تعثر الأجهزة على عنوانها العام عبر STUN وتتصل مباشرة من خلال معظم الموجّهات المنزلية. وعندما يتعذر ذلك، تمر الحركة المشفّرة عبر خادم الترحيل لدينا على Cloudflare، الذي لا يستطيع قراءتها.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n2.t">وضع الخصوصية في سطر الأوامر</h3>
+          <p data-i18n="rm.n2.d">عبر خادم الترحيل فقط: لا يعرف الطرف الآخر عنوان IP الخاص بك أبدًا.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/68"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #68</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x7.t">وضع الخصوصية في التطبيقات</h3>
+          <p data-i18n="rm.x7.d">مفتاح واحد في الإعدادات: يمر كل شيء عبر خادم الترحيل، فلا يعرف الجهاز الآخر عنوان IP الخاص بك أبدًا.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android · Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x8.t">Linux على ARM</h3>
-            <p data-i18n="rm.x8.d">حزم .deb و.rpm لحواسيب ARM64 مثل Snapdragon X وNVIDIA RTX Spark.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/124"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #124</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x8.t">Linux على ARM</h3>
+          <p data-i18n="rm.x8.d">حزم .deb و.rpm لحواسيب ARM64 مثل Snapdragon X وNVIDIA RTX Spark.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x9.t">بلغتك</h3>
-            <p data-i18n="rm.x9.d">التطبيقات وهذا الموقع بـ35 لغة، مع تنسيقات الأرقام في منطقتك. يراجع متحدثون أصليون المسودات.</p>
-            <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/86"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #86</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x9.t">بلغتك</h3>
+          <p data-i18n="rm.x9.d">التطبيقات وهذا الموقع بـ35 لغة، مع تنسيقات الأرقام في منطقتك. يراجع متحدثون أصليون المسودات.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/52"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #52</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/127"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #127</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d6.t">إرسال النصوص والحافظة</h3>
+          <p data-i18n="rm.d6.d">أرسل ملاحظة أو رابطًا أو ما نسخته. يصل نصًا يمكن نسخه، لا ملفًا.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/313"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #313</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/326"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #326</a>
+          </p>
+        </li>
       </ul>
     </section>
     <section class="block rm-phase is-now" aria-labelledby="rm-now">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.now.state">الآن</span>
-        <h2 id="rm-now" data-i18n="rm.now.when">نوفمبر 2026</h2>
+        <h2 id="rm-now" data-i18n="rm.now.when">ديسمبر 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x1.t">مسح رمز QR بالكاميرا</h3>
-            <p data-i18n="rm.x1.d">وجّه الهاتف إلى شاشة المرسل بدلًا من كتابة الرمز.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.s1.t">نقل أكثر ثباتًا</h3>
+          <p data-i18n="rm.s1.d">يجب أن يستمر النقل حين يغادر الهاتف الشاشة أو يريد الحاسوب أن ينام أو حين لا يمر إلا خادم الترحيل.</p>
+          <p class="rm-status" data-i18n="rm.s1.s">تم: انقطاع الشبكة القصير لم يعد ينهي النقل، وLinux يُبقي الحاسوب مستيقظاً أثناء النقل (0.3.0-beta.7). في إصدار Android القادم: يطلب مرة واحدة العمل دون قيود البطارية. التالي: العمل في الخلفية ومنع السكون على المنصات الأخرى، ونقل أسرع وأكثر ثباتاً عبر المرحّل فقط.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/340"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #340</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/185"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #185</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d8.t">اتصال مباشر أكثر</h3>
+          <p data-i18n="rm.d8.d">مسارات IPv6، وعلى Linux منفذ يُفتح في الموجّه المنزلي للنقل فقط ثم يُغلق بعده، لتحتاج عمليات نقل أقل إلى خادم الترحيل.</p>
+          <p class="rm-status" data-i18n="rm.d8.s">تم على Linux (0.3.0-beta.7): مسارات IPv6 المباشرة وفتح منفذ مؤقت في الموجّه. في إصدار Android القادم: مسارات IPv6.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/403"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #403</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/406"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #406</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f1.t">أرسل من حيث أنت</h3>
+          <p data-i18n="rm.f1.d">أرسل دون فتح TotalDrop أولًا: من قائمة المشاركة أو من نص محدد أو من مدير الملفات.</p>
+          <p class="rm-status" data-i18n="rm.f1.s">تم: قائمة المشاركة وتحديد النص والحافظة واختصارات الأيقونة على Android؛ وروابط الاستلام وإجراء الحافظة في المشغّل والنقر بالزر الأيمن في Dolphin وNautilus وNemo على Linux. في الإصدارات القادمة: روابط استلام تفتح التطبيق على Android. التالي: مربع في الإعدادات السريعة على Android وقائمة المشاركة في KDE على Linux.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/53"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #53</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/54"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #54</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x1.t">مسح رمز QR بالكاميرا</h3>
+          <p data-i18n="rm.x1.d">وجّه الهاتف إلى شاشة المرسل بدلًا من كتابة الرمز.</p>
+          <p class="rm-status" data-i18n="rm.x1.s">في إصدار Android القادم: عرض رموز QR ومسحها بالكاميرا.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x2.t">الاستلام في المتصفح</h3>
-            <p data-i18n="rm.x2.d">افتح رابطًا، واكتب الرمز، واحفظ الملفات. لا شيء لتثبيته، ويبقى التشفير بين الطرفين.</p>
-            <span class="rm-plat">Web</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/29"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #29</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-next">
+    <section class="block rm-phase" aria-labelledby="rm-next">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.next.state">التالي</span>
         <h2 id="rm-next" data-i18n="rm.next.when">شتاء 2026–27</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x3.t">استئناف عمليات النقل المنقطعة</h3>
-            <p data-i18n="rm.x3.d">يستأنف الاتصال المنقطع من حيث توقف، دون إعادة إرسال ما وصل.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.x3.t">استئناف عمليات النقل المنقطعة</h3>
+          <p data-i18n="rm.x3.d">يستأنف الاتصال المنقطع من حيث توقف، دون إعادة إرسال ما وصل.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x4.t">التحويل من الترحيل إلى الاتصال المباشر</h3>
-            <p data-i18n="rm.x4.d">ينتقل النقل الذي بدأ عبر خادم الترحيل إلى مسار مباشر بمجرد أن يُفتح أحدها.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/31"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #31</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x4.t">التحويل من الترحيل إلى الاتصال المباشر</h3>
+          <p data-i18n="rm.x4.d">ينتقل النقل الذي بدأ عبر خادم الترحيل إلى مسار مباشر بمجرد أن يُفتح أحدها، ويستجيب فورًا عند تغيّر الشبكة بدل انتظار الصمت.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x5.t">تطبيق Windows</h3>
-            <p data-i18n="rm.x5.d">تطبيق أصلي لـ Windows 11. موقّع بعد أن تغطي التبرعات الشهادة.</p>
-            <span class="rm-plat">Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x6.t">Arch User Repository</h3>
-            <p data-i18n="rm.x6.d">ثبّته وحدّثه بمساعد AUR الذي تستخدمه.</p>
-            <span class="rm-plat">Linux</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/32"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #32</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c1.t">مجلدات ضخمة وذاكرة قليلة</h3>
+          <p data-i18n="rm.c1.d">تُقرأ قائمة الملفات جزءًا جزءًا، فحتى المجلد ذو القائمة الطويلة جدًا لا يحتاج إلا إلى ذاكرة قليلة لدى المستلم.</p>
+          <p class="rm-status" data-i18n="rm.c1.s">في الإصدارات القادمة: فك ترميز متدفق لقائمة الملفات ورسائل البروتوكول في النواة.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/47"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #47</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f2.t">Flathub وSteam Deck</h3>
+          <p data-i18n="rm.f2.d">TotalDrop على Flathub، ومُجرَّب على Steam Deck في وضع سطح المكتب ووضع الألعاب. تطبيق Linux نفسه، لا تطبيق منفصل.</p>
+          <p class="rm-status" data-i18n="rm.f2.s">تم: تُبنى حزمة Flatpak في نظام CI لدينا. التالي: التقديم إلى Flathub.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · Steam Deck</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/295"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #295</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x6.t">مديرو الحزم</h3>
+          <p data-i18n="rm.x6.d">برامج سطر أوامر جاهزة مبنية في نظام CI لدينا، ثم Homebrew وScoop وAUR وwinget.</p>
+          <p class="rm-status" data-i18n="rm.x6.s">مُصمَّم (القرار 0015)؛ تمت إضافة Arch PKGBUILD وتجهيز AUR. التالي: ملفات CLI جاهزة وHomebrew وScoop وwinget.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · macOS · Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/34"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #34</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/344"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #344</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-later">
+    <section class="block rm-phase" aria-labelledby="rm-later">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.later.state">لاحقًا</span>
         <h2 id="rm-later" data-i18n="rm.later.when">2027</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.l1.t">iPhone وiPad وMac</h3>
-            <p data-i18n="rm.l1.d">تطبيقات أصلية، بعد أن تغطي التبرعات حساب المطوّر لدى Apple.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.l3.t">حساب لا يحتفظ به الخادم أبدًا</h3>
+          <p data-i18n="rm.l3.d">اختياري: بلا بريد إلكتروني أو هاتف أو كلمة مرور أو رقم تكتبه. أجهزتك هي التي تحمل الحساب؛ أجهزتك ترسل إلى بعضها، وجهات الاتصال المحفوظة ترسل إليك، دون رمز.</p>
+          <p class="rm-status" data-i18n="rm.l3.s">صُمّم (القرار 0013)، وتُفحص ستة نماذج رسمية له بأداة البرهان Tamarin. التالي: النماذج المتبقية ومراجعة مستقلة من خبير تشفير، ثم الخادم والتطبيقات.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/37"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #37</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/251"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #251</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l4.t">جهات اتصال محفوظة</h3>
+          <p data-i18n="rm.l4.d">اقترن مرة واحدة، وتحقق من أربع كلمات، ثم أرسل إلى ذلك الشخص مجددًا دون رمز.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/38"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #38</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x5.t">تطبيق Windows</h3>
+          <p data-i18n="rm.x5.d">تطبيق أصلي لـ Windows 11 من Microsoft Store.</p>
+          <p class="rm-status" data-i18n="rm.x5.s">صُمّم (القرار 0016).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/33"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #33</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l1.t">iPhone وiPad وMac</h3>
+          <p data-i18n="rm.l1.d">تطبيقات أصلية، بعد أن تغطي التبرعات حساب المطوّر لدى Apple.</p>
+          <p class="rm-meta">
             <span class="rm-plat">iOS · macOS</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l2.t">الروابط والتسليم دون اتصال</h3>
-            <p data-i18n="rm.l2.d">أرسل إلى شخص غير متصل: تنتظر نسخة مشفّرة حتى 7 أيام، ولا يفتحها إلا الرابط.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/35"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #35</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l2.t">الروابط والتسليم دون اتصال</h3>
+          <p data-i18n="rm.l2.d">أرسل إلى شخص غير متصل: تنتظر نسخة مشفّرة حتى 7 أيام، ولا يفتحها إلا الرابط.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l3.t">حساب لا يحتفظ به الخادم أبدًا</h3>
-            <p data-i18n="rm.l3.d">اختياري: بلا بريد إلكتروني أو هاتف أو كلمة مرور أو رقم تكتبه. أجهزتك هي التي تحمل الحساب؛ أجهزتك ترسل إلى بعضها، وجهات الاتصال المحفوظة ترسل إليك، دون رمز.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/36"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #36</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c2.t">مسارات مباشرة أكثر</h3>
+          <p data-i18n="rm.c2.d">العثور على جهاز في الشبكة نفسها حتى دون إنترنت، وعبور الموجّهات الصارمة أكثر، وقياس خادم ترحيل ثانٍ قد يكون أسرع.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l4.t">جهات اتصال محفوظة</h3>
-            <p data-i18n="rm.l4.d">اقترن مرة واحدة، وتحقق من أربع كلمات، ثم أرسل إلى ذلك الشخص مجددًا دون رمز.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/401"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #401</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l5.t">وضع الخصوصية عبر Tor</h3>
+          <p data-i18n="rm.l5.d">الوصول إلى خادم الترحيل عبر Tor، مع إخفاء الأحجام بالحشو، فلا ترى حتى خوادمنا عنوان IP الخاص بك.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l5.t">وضع الخصوصية عبر Tor</h3>
-            <p data-i18n="rm.l5.d">الوصول إلى خادم الترحيل عبر Tor، مع إخفاء الأحجام بالحشو، فلا ترى حتى خوادمنا عنوان IP الخاص بك.</p>
-            <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/39"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #39</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-v1">
+    <section class="block rm-phase" aria-labelledby="rm-v1">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.v1.state">الإصدار 1.0</span>
         <h2 id="rm-v1" data-i18n="rm.v1.when">بعد التدقيق</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.v1.t">تدقيق أمني مستقل</h3>
-            <p data-i18n="rm.v1.d">تراجع شركة خارجية البروتوكول والتشفير والشيفرة التي تعالج المدخلات غير الموثوقة. ويُنشر التقرير كاملًا.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.v1.t">تدقيق أمني مستقل</h3>
+          <p data-i18n="rm.v1.d">تراجع شركة خارجية البروتوكول والتشفير والشيفرة التي تعالج المدخلات غير الموثوقة. ويُنشر التقرير كاملًا.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v2.t">نموذج رسمي للمصافحة</h3>
-            <p data-i18n="rm.v2.d">برهان بـ ProVerif أو Tamarin على أن المصافحة الهجينة تفي بوعودها.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/40"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #40</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v2.t">نموذج رسمي للمصافحة</h3>
+          <p data-i18n="rm.v2.d">برهان بـ Tamarin على أن المصافحة الهجينة تفي بوعودها.</p>
+          <p class="rm-status" data-i18n="rm.v2.s">تم في المستودع: نموذج Tamarin لمصافحة v0 الهجينة.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v3.t">تواقيع مقاومة للحوسبة الكمومية</h3>
-            <p data-i18n="rm.v3.d">تضيف مفاتيح الأجهزة ML-DSA-65 إلى جانب Ed25519، فلا يستطيع حتى حاسوب كمومي مستقبلي انتحال شخصيتك.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/41"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #41</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v3.t">تواقيع مقاومة للحوسبة الكمومية</h3>
+          <p data-i18n="rm.v3.d">تضيف مفاتيح الأجهزة ML-DSA-65 إلى جانب Ed25519، فلا يستطيع حتى حاسوب كمومي مستقبلي انتحال شخصيتك.</p>
+          <p class="rm-status" data-i18n="rm.v3.s">قيد العمل: إضافة شهادات الأجهزة الهجينة Ed25519 + ML-DSA-65 في النواة.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v4.t">خوادم ترحيل مجتمعية</h3>
-            <p data-i18n="rm.v4.d">يمكن لمن يختار ذلك استخدام خوادم ترحيل يشغّلها آخرون، من قائمة موقّعة.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/42"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #42</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v4.t">خوادم ترحيل مجتمعية</h3>
+          <p data-i18n="rm.v4.d">يمكن لمن يختار ذلك استخدام خوادم ترحيل يشغّلها آخرون، من قائمة موقّعة.</p>
+          <p class="rm-status" data-i18n="rm.v4.s">قيد العمل: دمج دليل المرحّلات المجتمعية الموقَّع والاختيار الصريح في سطر الأوامر.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">كل المنصات</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/43"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #43</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="block rm-phase is-no" aria-labelledby="rm-no">
+      <header class="rm-head">
+        <span class="road-state" data-i18n="rm.no.state">غير مخطط له</span>
+        <h2 id="rm-no" data-i18n="rm.no.when">ما قررنا ألا نفعله</h2>
+      </header>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.no1.t">الإرسال أو الاستلام في المتصفح</h3>
+          <p data-i18n="rm.no1.d">يحدث كلاهما دائمًا في تطبيق TotalDrop. تأتي شيفرة صفحة الويب من خادمنا في كل مرة تُفتح فيها، لذا يستطيع من يتحكم في الموقع قراءة الملفات. أما التطبيق فموقّع ويُتحقق منه مرة واحدة.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/221"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #221</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/30"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #30</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no2.t">تلامس الهواتف (NFC)</h3>
+          <p data-i18n="rm.no2.d">لن يفيد إلا بين هاتفين. وسيؤدي مسح رمز QR الغرض نفسه على كل جهاز.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/505"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #505</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no3.t">أسراب مثل BitTorrent</h3>
+          <p data-i18n="rm.no3.d">تساعد كثيرين على مشاركة ملف واحد، لا نقلًا خاصًا بين جهازين، وتكشف للغرباء ما يُشارَك ومن أي عنوان IP.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/506"><span class="visually-hidden" data-i18n="rm.issue">بلاغ</span> #506</a>
+          </p>
+        </li>
       </ul>
     </section>
 
@@ -272,7 +458,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TotalDrop 为什么需要捐赠</title>
-  <meta name="description" content="TotalDrop 免费，没有广告也没有投资人。这里列出了现在以及迈向 1.0 版本途中运营它的每一项费用，以及捐款的用途。">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="TotalDrop 免费且无广告、无投资人。不设筹款目标：我们公开每一笔捐赠，仅按实际收到的金额用于此处列出的成本。">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/zh-Hans/donate/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/donate/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/donate/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/donate/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/donate/">
   <meta property="og:title" content="TotalDrop 为什么需要捐赠">
-  <meta property="og:description" content="TotalDrop 免费，没有广告也没有投资人。这里列出了现在以及迈向 1.0 版本途中运营它的每一项费用，以及捐款的用途。">
+  <meta property="og:description" content="TotalDrop 免费且无广告、无投资人。不设筹款目标：我们公开每一笔捐赠，仅按实际收到的金额用于此处列出的成本。">
   <meta property="og:url" content="https://totaldrop.app/zh-Hans/donate/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="donate">
   <a class="skip" href="#main" data-i18n="skip">跳到正文</a>
 
   <header class="top">
     <a class="brand" href="/zh-Hans/" aria-label="TotalDrop 首页" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="主菜单" data-i18n-label="nav.label">
       <a href="/zh-Hans/#why" data-i18n="nav.why">为什么选择 TotalDrop</a>
       <a href="/zh-Hans/#how" data-i18n="nav.how">工作原理</a>
       <a href="/zh-Hans/#security" data-i18n="nav.security">安全</a>
-      <a href="/zh-Hans/download/" data-i18n="nav.download">下载</a>
+      <a class="nav-dl" href="/zh-Hans/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">下载</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">切换到深色主题</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">切换到浅色主题</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">语言</a>
       <select class="lang" id="lang-select" aria-label="语言" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,9 +85,9 @@
   <main id="main">
     <p class="lang-note" role="note">此翻译为草稿，正在审校。</p>
     <section class="dl-hero" aria-labelledby="don-title">
-      <p class="eyebrow" data-i18n="don.eyebrow">捐赠 · 价格截至 2026年10月28日</p>
+      <p class="eyebrow" data-i18n="don.eyebrow">捐赠 · 更新于 2026年12月</p>
       <h1 id="don-title" data-i18n="don.title">TotalDrop 为什么需要捐赠</h1>
-      <p class="lede" data-i18n="don.lede">TotalDrop 对所有人免费，并将一直免费：没有广告，没有付费版，没有投资人，也没有可出售的数据。但有些东西仍然需要花钱。本页列出了每一项，让你清楚地看到捐款用在了哪里。</p>
+      <p class="lede" data-i18n="don.lede">TotalDrop 对所有人免费，并将一直如此：无广告、无付费版、无投资人、不出售数据。我们不设筹款目标，收到多少就按以下顺序支出多少。</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://github.com/sponsors/ozdil" data-i18n="don.cta">在 GitHub 上赞助</a>
       </div>
@@ -84,39 +95,38 @@
 
     <section class="block" aria-labelledby="don-raised">
       <h2 id="don-raised" data-i18n="don.raised.title">目前筹款</h2>
-      <dl class="costs">
+      <dl class="costs costs-2">
         <div><dt data-i18n="don.raised.t1">已筹 0 USD</dt><dd data-i18n="don.raised.d1">项目启动以来收到的捐款</dd></div>
-        <div><dt data-i18n="don.raised.t2">已支出 39.20 USD</dt><dd data-i18n="don.raised.d2">域名和 Google Play 账号，目前由维护者支付。Claude 席位改由捐款支付后，才计入这里</dd></div>
-        <div><dt data-i18n="don.raised.t3">目标 2,575 USD</dt><dd data-i18n="don.raised.d3">本页所有费用一年的总和</dd></div>
+        <div><dt data-i18n="don.raised.t2">已支出 39.20 USD</dt><dd data-i18n="don.raised.d2">域名和 Google Play 账号，目前由项目负责人支付。其他费用只有在由捐赠支付时才计入此处。</dd></div>
       </dl>
-      <progress class="goal" value="0" max="2575" aria-labelledby="don-goal-label">0%</progress>
-      <p class="note" id="don-goal-label" data-i18n="don.raised.goal">第一年目标 2,575 USD，已筹 0 USD：0%。更新于 2026年11月11日。</p>
-      <div class="compare-wrap">
+      <p class="note" data-i18n="don.raised.note">不设筹款目标：收到多少支出多少。账目更新于 2026年12月。</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-ledger-caption">
         <table class="req narrow">
-          <caption data-i18n="don.ledger.caption">每月，逐条列出</caption>
+          <caption id="don-ledger-caption" data-i18n="don.ledger.caption">每月，逐条列出</caption>
           <thead><tr><th scope="col" data-i18n="don.ledger.month">月份</th><th scope="col" data-i18n="don.ledger.in">收入</th><th scope="col" data-i18n="don.ledger.out">支出</th><th scope="col" data-i18n="don.ledger.what">用途</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.ledger.m1">2026年10月</th><td>0 USD</td><td data-i18n="don.m.3920">39.20 USD</td><td data-i18n="don.ledger.m1.w">totaldrop.app 域名，14.20 USD；Google Play 开发者账号，25 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m2">2026年11月</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.free">0 USD</td><td data-i18n="don.ledger.m2.w">未收到捐赠，也未产生共享基础设施费用；维护者个人承担了最高档位的 Google AI Ultra (Gemini) 和 Claude 订阅</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m1">2026年10月</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.m.3920">39.20 USD</td><td data-i18n="don.ledger.m1.w">totaldrop.app 域名，14.20 USD；Google Play 开发者账号，25 USD</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
     <section class="block" aria-labelledby="don-budget">
-      <h2 id="don-budget" data-i18n="don.budget.title">每一项费用，逐条列出</h2>
-      <div class="compare-wrap">
+      <h2 id="don-budget" data-i18n="don.budget.title">捐赠的支出顺序</h2>
+      <p data-i18n="don.budget.d">项目可列支的成本及其参考价格，按捐赠覆盖的先后顺序排列。没有年度总计或筹款目标：我们仅按实际收到的金额从上到下支出，原本免费的项目继续保持免费。</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-budget">
         <table class="req stack">
-          <thead><tr><th scope="col" data-i18n="don.col.item">项目</th><th scope="col" data-i18n="don.col.for">用途</th><th scope="col" data-i18n="don.col.when">时间</th><th scope="col" data-i18n="don.col.year">每年</th></tr></thead>
+          <thead><tr><th scope="col" data-i18n="don.col.item">项目</th><th scope="col" data-i18n="don.col.for">用途</th><th scope="col" data-i18n="don.col.when">时间</th><th scope="col" data-i18n="don.col.cost">参考费用</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.b1">totaldrop.app 域名</th><td data-i18n="don.b1.f">网站和所有服务器的地址，在 Cloudflare 以成本价注册</td><td class="when" data-i18n="don.b1.w">现在</td><td class="cost" data-i18n="don.m.1420">14.20 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">网站、中介服务器和中继服务器。在中继流量超过每日免费额度之前免费；之后每月 5 USD，包含 100 万次请求和 40 万 GB-秒</td><td class="when" data-i18n="don.b2.w">中继繁忙时</td><td class="cost">60 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple 只允许经过签名和公证的应用在 iPhone、iPad 和 Mac 上无警告运行</td><td class="when" data-i18n="don.b3.w">推出 iOS 和 macOS 版之前</td><td class="cost">99 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.b1">totaldrop.app 域名</th><td data-i18n="don.b1.f">网站和所有服务器的地址，在 Cloudflare 以成本价注册</td><td class="when" data-i18n="don.b1.w">现在</td><td class="cost" data-i18n="don.m.1420y">14.20 USD / 年</td></tr>
+            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">网站、中介服务器和中继服务器。在中继流量超过每日免费额度之前免费；之后每月 5 USD，包含 100 万次请求和 40 万 GB-秒</td><td class="when" data-i18n="don.b2.w">中继繁忙时</td><td class="cost" data-i18n="don.m.5m">5 USD / 月</td></tr>
+            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple 只允许经过签名和公证的应用在 iPhone、iPad 和 Mac 上无警告运行</td><td class="when" data-i18n="don.b3.w">推出 iOS 和 macOS 版之前</td><td class="cost" data-i18n="don.m.99y">99 USD / 年</td></tr>
+            <tr><th scope="row" data-i18n="don.b9">AI 开发工具</th><td data-i18n="don.b9.f">维护者用于编写、审查和翻译代码与网站的 AI 助手（Claude、Antigravity / Gemini 及类似工具）。仅在捐赠允许的范围内支付；其余由维护者自费承担。</td><td class="when" data-i18n="don.b9.w">视捐赠情况而定</td><td class="cost" data-i18n="don.flex">无固定金额</td></tr>
             <tr><th scope="row" data-i18n="don.b5">Cloudflare STUN</th><td data-i18n="don.b5.f">告诉每台设备它的公网地址，使两台设备可以直接连接</td><td class="when" data-i18n="don.b5.w">现在</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b6">GitHub</th><td data-i18n="don.b6.f">代码、自动构建和发行版下载，对开源项目免费</td><td class="when" data-i18n="don.b5.w">现在</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b7">Google Play 开发者账号</th><td data-i18n="don.b7.f">发布 Android 应用；一次性费用，已支付</td><td class="when" data-i18n="don.b7.w">已一次性支付</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b9">Claude Team，2 个高级席位</th><td data-i18n="don.b9.f">两位维护者用来编写、审查和翻译代码与网站的 AI 助手。Anthropic Team 方案的高级席位按年付费每席每月 100 USD，按月付费 125 USD。目前由维护者自行支付。来源：claude.com/pricing （2026年11月11日）</td><td class="when" data-i18n="don.b5.w">现在</td><td class="cost" data-i18n="don.m.2400">2,400 USD</td></tr>
           </tbody>
-          <tfoot><tr><th scope="row" colspan="3" data-i18n="don.total">合计</th><td class="cost" data-i18n="don.total.c">约 2,575 USD</td></tr></tfoot>
         </table>
       </div>
     </section>
@@ -124,7 +134,7 @@
     <section class="block" aria-labelledby="don-relay">
       <h2 id="don-relay" data-i18n="don.relay.title">如果中继流量增长</h2>
       <p data-i18n="don.relay.d">大多数传输都能直接连接，不产生任何费用。无法直接连接的传输会经过中继服务器。如果需要更快的速度，Cloudflare Realtime TURN 会在靠近每位用户的地方通过 UDP 转发：每月前 1,000 GB 免费，之后每 GB 0.05 USD。随着流量增长，这部分费用将由捐赠支付。</p>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-relay">
         <table class="req narrow">
           <thead><tr><th scope="col" data-i18n="don.relay.c1">每月中继流量</th><th scope="col" data-i18n="don.relay.c2">每月</th><th scope="col" data-i18n="don.relay.c3">每年</th></tr></thead>
           <tbody>
@@ -148,6 +158,7 @@
       <ul class="notes">
         <li data-i18n="don.how.h1">捐款通过项目负责人的个人 GitHub Sponsors 页面（一次性或按月）或 Buy Me a Coffee 页面进行。项目壮大后，将转到以 TotalDrop 名义开设的账户。</li>
         <li data-i18n="don.how.h2">捐款只用于本页列出的费用。增加或变更某项费用时，会先更新本页。</li>
+        <li data-i18n="don.how.h5">不设筹款目标。我们仅按实际收到的金额依上述顺序支出，结余部分将留存用于未来成本和独立安全审计。</li>
         <li data-i18n="don.how.h3">每个月，我们都会在这里和项目仓库中公布收到了多少、花在了哪里。</li>
         <li data-i18n="don.how.h4">捐赠不能换取功能、优先权或对应用的影响力。每个人用到的都是同一个 TotalDrop。</li>
       </ul>
@@ -176,7 +187,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

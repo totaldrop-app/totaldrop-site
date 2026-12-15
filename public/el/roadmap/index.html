@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Οδικός χάρτης του TotalDrop</title>
   <meta name="description" content="Τι έχει ολοκληρωθεί, τι ακολουθεί και τι έρχεται αργότερα στο TotalDrop, πλατφόρμα προς πλατφόρμα, στον δρόμο προς την έκδοση 1.0.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/el/roadmap/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/roadmap/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/roadmap/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="Τι έχει ολοκληρωθεί, τι ακολουθεί και τι έρχεται αργότερα στο TotalDrop, πλατφόρμα προς πλατφόρμα, στον δρόμο προς την έκδοση 1.0.">
   <meta property="og:url" content="https://totaldrop.app/el/roadmap/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="roadmap">
   <a class="skip" href="#main" data-i18n="skip">Μετάβαση στο περιεχόμενο</a>
 
   <header class="top">
     <a class="brand" href="/el/" aria-label="Αρχική σελίδα TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Κύριο μενού" data-i18n-label="nav.label">
       <a href="/el/#why" data-i18n="nav.why">Γιατί TotalDrop</a>
       <a href="/el/#how" data-i18n="nav.how">Πώς λειτουργεί</a>
       <a href="/el/#security" data-i18n="nav.security">Ασφάλεια</a>
-      <a href="/el/download/" data-i18n="nav.download">Λήψη</a>
+      <a class="nav-dl" href="/el/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Λήψη</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Εναλλαγή σε σκούρο θέμα</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Εναλλαγή σε ανοιχτό θέμα</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Γλώσσα</a>
       <select class="lang" id="lang-select" aria-label="Γλώσσα" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,174 +85,349 @@
   <main id="main">
     <p class="lang-note" role="note">Αυτή η μετάφραση είναι πρόχειρη και ελέγχεται.</p>
     <section class="dl-hero" aria-labelledby="rm-title">
-      <p class="eyebrow" data-i18n="rm.eyebrow">Οδικός χάρτης · ενημέρωση 30 Οκτωβρίου 2026</p>
+      <p class="eyebrow" data-i18n="rm.eyebrow">Οδικός χάρτης · ενημέρωση Δεκέμβριος 2026</p>
       <h1 id="rm-title" data-i18n="rm.title">Τι έρχεται στο TotalDrop</h1>
       <p class="lede" data-i18n="rm.lede">Οι ημερομηνίες είναι στόχοι, όχι υποσχέσεις: μια λειτουργία κυκλοφορεί μόνο όταν είναι ασφαλής. Κάθε βήμα φαίνεται στο ανοιχτό αποθετήριο.</p>
+    </section>
+
+    <section class="block" aria-labelledby="rm-order">
+      <h2 id="rm-order" data-i18n="rm.o.title">Η σειρά με την οποία δουλεύουμε</h2>
+      <ol class="rm-order" role="list">
+        <li>
+          <h3 data-i18n="rm.o1.t">Σταθερότητα</h3>
+          <p data-i18n="rm.o1.d">Κάθε μεταφορά φτάνει, σε κάθε δίκτυο και μετά από μια σύνδεση που κόπηκε.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o2.t">Ο προαιρετικός λογαριασμός</h3>
+          <p data-i18n="rm.o2.d">Οι δικές σας συσκευές και οι αποθηκευμένες επαφές σας, χωρίς κωδικούς και χωρίς λογαριασμούς στους διακομιστές μας.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o3.t">Περισσότερες πλατφόρμες</h3>
+          <p data-i18n="rm.o3.d">Windows, iPhone, iPad και Mac.</p>
+        </li>
+      </ol>
+      <p class="note" data-i18n="rm.o.note">Μια νέα ιδέα μπαίνει σε αυτή τη σειρά· δεν την προσπερνά.</p>
     </section>
 
     <section class="block rm-phase is-done" aria-labelledby="rm-done">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.done.state">Ολοκληρώθηκε</span>
-        <h2 id="rm-done" data-i18n="rm.done.when">Οκτώβριος 2026</h2>
+        <h2 id="rm-done" data-i18n="rm.done.when">Οκτώβριος και Νοέμβριος 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.d1.t">Ένα ανοιχτό πρωτόκολλο</h3>
-            <p data-i18n="rm.d1.d">TotalDrop Protocol v0: κωδικοί μεταφοράς με CPace, Noise XXpsk3 με μετακβαντικό ML-KEM-768, QUIC με κλειδιά μίας χρήσης. Καταγεγραμμένο, ώστε οποιοσδήποτε να μπορεί να φτιάξει συμβατή εφαρμογή.</p>
-            <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d2.t">Πρόγραμμα γραμμής εντολών</h3>
-            <p data-i18n="rm.d2.d">Αποστολή και λήψη από τερματικό σε Linux, macOS και Windows.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d3.t">Beta για Android</h3>
-            <p data-i18n="rm.d3.d">Αποστολή και λήψη με κωδικό, στη γλώσσα σας, με τα χρώματα του τηλεφώνου. Στο Google Play με πρόσκληση.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.d1.t">Ένα ανοιχτό πρωτόκολλο</h3>
+          <p data-i18n="rm.d1.d">TotalDrop Protocol v0: κωδικοί μεταφοράς με CPace, Noise XXpsk3 με μετακβαντικό ML-KEM-768, QUIC με κλειδιά μίας χρήσης. Καταγεγραμμένο, ώστε οποιοσδήποτε να μπορεί να φτιάξει συμβατή εφαρμογή.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d2.t">Πρόγραμμα γραμμής εντολών</h3>
+          <p data-i18n="rm.d2.d">Αποστολή και λήψη από τερματικό Linux, ή χτίσιμο από τον πηγαίο κώδικα με το Cargo (έτοιμα εκτελέσιμα για macOS και Windows προγραμματίζονται).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d3.t">Beta για Android</h3>
+          <p data-i18n="rm.d3.d">Αποστολή και λήψη με κωδικό, στη γλώσσα σας, με τα χρώματα του τηλεφώνου. Στο Google Play με πρόσκληση.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d4.t">Εφαρμογή για Linux</h3>
-            <p data-i18n="rm.d4.d">Qt 6 και εγγενές Wayland. Ακολουθεί ζωντανά το θέμα του KDE Plasma, του Hyprland και του Omarchy. Πακέτα για Arch, Debian, Ubuntu και Fedora.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d4.t">Εφαρμογή για Linux</h3>
+          <p data-i18n="rm.d4.d">Qt 6 και εγγενές Wayland. Ακολουθεί ζωντανά το θέμα του KDE Plasma, του Hyprland και του Omarchy. Πακέτα για Arch, Debian, Ubuntu και Fedora.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d5.t">Μέσα από τείχη προστασίας</h3>
-            <p data-i18n="rm.d5.d">Και οι δύο συσκευές ακούν και καλούν, οπότε ένα τείχος προστασίας στη μία πλευρά δεν σταματά πια τη μεταφορά.</p>
-            <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n1.t">Μέσω διαδικτύου</h3>
-            <p data-i18n="rm.n1.d">Οι συσκευές βρίσκουν τη δημόσια διεύθυνσή τους με STUN και συνδέονται απευθείας μέσα από τους περισσότερους οικιακούς δρομολογητές. Όταν αυτό είναι αδύνατο, η κρυπτογραφημένη κίνηση περνά από τον διακομιστή αναμετάδοσής μας στην Cloudflare, που δεν μπορεί να τη διαβάσει.</p>
-            <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n2.t">Λειτουργία απορρήτου στη γραμμή εντολών</h3>
-            <p data-i18n="rm.n2.d">Μόνο μέσω αναμετάδοσης: η άλλη πλευρά δεν μαθαίνει ποτέ τη διεύθυνση IP σας.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x7.t">Λειτουργία απορρήτου στις εφαρμογές</h3>
-            <p data-i18n="rm.x7.d">Ένας διακόπτης στις Ρυθμίσεις: όλα περνούν από τον διακομιστή αναμετάδοσης, ώστε η άλλη συσκευή να μη μάθει ποτέ τη διεύθυνση IP σας.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d5.t">Μέσα από τείχη προστασίας</h3>
+          <p data-i18n="rm.d5.d">Και οι δύο συσκευές ακούν και καλούν, οπότε ένα τείχος προστασίας στη μία πλευρά δεν σταματά πια τη μεταφορά.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n1.t">Μέσω διαδικτύου</h3>
+          <p data-i18n="rm.n1.d">Οι συσκευές βρίσκουν τη δημόσια διεύθυνσή τους με STUN και συνδέονται απευθείας μέσα από τους περισσότερους οικιακούς δρομολογητές. Όταν αυτό είναι αδύνατο, η κρυπτογραφημένη κίνηση περνά από τον διακομιστή αναμετάδοσής μας στην Cloudflare, που δεν μπορεί να τη διαβάσει.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n2.t">Λειτουργία απορρήτου στη γραμμή εντολών</h3>
+          <p data-i18n="rm.n2.d">Μόνο μέσω αναμετάδοσης: η άλλη πλευρά δεν μαθαίνει ποτέ τη διεύθυνση IP σας.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/68"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #68</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x7.t">Λειτουργία απορρήτου στις εφαρμογές</h3>
+          <p data-i18n="rm.x7.d">Ένας διακόπτης στις Ρυθμίσεις: όλα περνούν από τον διακομιστή αναμετάδοσης, ώστε η άλλη συσκευή να μη μάθει ποτέ τη διεύθυνση IP σας.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android · Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x8.t">Linux σε ARM</h3>
-            <p data-i18n="rm.x8.d">Πακέτα .deb και .rpm για υπολογιστές ARM64 όπως Snapdragon X και NVIDIA RTX Spark.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/124"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #124</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x8.t">Linux σε ARM</h3>
+          <p data-i18n="rm.x8.d">Πακέτα .deb και .rpm για υπολογιστές ARM64 όπως Snapdragon X και NVIDIA RTX Spark.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x9.t">Στη γλώσσα σας</h3>
-            <p data-i18n="rm.x9.d">Οι εφαρμογές και αυτός ο ιστότοπος σε 35 γλώσσες, με τις μορφές αριθμών της περιοχής σας. Φυσικοί ομιλητές ελέγχουν τα προσχέδια.</p>
-            <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/86"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #86</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x9.t">Στη γλώσσα σας</h3>
+          <p data-i18n="rm.x9.d">Οι εφαρμογές και αυτός ο ιστότοπος σε 35 γλώσσες, με τις μορφές αριθμών της περιοχής σας. Φυσικοί ομιλητές ελέγχουν τα προσχέδια.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/52"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #52</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/127"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #127</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d6.t">Αποστολή κειμένου και προχείρου</h3>
+          <p data-i18n="rm.d6.d">Στείλτε μια σημείωση, έναν σύνδεσμο ή ό,τι αντιγράψατε. Φτάνει ως κείμενο που αντιγράφεται, όχι ως αρχείο.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/313"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #313</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/326"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #326</a>
+          </p>
+        </li>
       </ul>
     </section>
     <section class="block rm-phase is-now" aria-labelledby="rm-now">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.now.state">Τώρα</span>
-        <h2 id="rm-now" data-i18n="rm.now.when">Νοέμβριος 2026</h2>
+        <h2 id="rm-now" data-i18n="rm.now.when">Δεκέμβριος 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x1.t">Σάρωση του κωδικού QR με την κάμερα</h3>
-            <p data-i18n="rm.x1.d">Στρέψτε το τηλέφωνο στην οθόνη του αποστολέα αντί να πληκτρολογείτε τον κωδικό.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.s1.t">Πιο σταθερές μεταφορές</h3>
+          <p data-i18n="rm.s1.d">Μια μεταφορά πρέπει να συνεχίζει όταν το τηλέφωνο φεύγει από την οθόνη, ο φορητός θέλει να μπει σε αναστολή ή περνά μόνο ο διακομιστής αναμετάδοσης.</p>
+          <p class="rm-status" data-i18n="rm.s1.s">Έτοιμο: μια σύντομη διακοπή δικτύου δεν τερματίζει πλέον τη μεταφορά και το Linux κρατά τον υπολογιστή ενεργό κατά τη μεταφορά (0.3.0-beta.7). Στην επόμενη έκδοση Android: ζητά μία φορά εκτέλεση χωρίς περιορισμούς μπαταρίας. Επόμενο: παρασκήνιο και αναστολή στις υπόλοιπες πλατφόρμες, και πιο σταθερές, ταχύτερες μεταφορές μέσω αναμεταδότη.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/340"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #340</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/185"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #185</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d8.t">Πιο συχνά απευθείας συνδέσεις</h3>
+          <p data-i18n="rm.d8.d">Διαδρομές IPv6 και, στο Linux, μια θύρα στον δρομολογητή του σπιτιού που ανοίγει μόνο για τη μεταφορά και κλείνει μετά, ώστε λιγότερες μεταφορές να χρειάζονται τον διακομιστή αναμετάδοσης.</p>
+          <p class="rm-status" data-i18n="rm.d8.s">Έτοιμο σε Linux (0.3.0-beta.7): άμεσες διαδρομές IPv6 και προσωρινό άνοιγμα θύρας στον δρομολογητή. Στην επόμενη έκδοση Android: διαδρομές IPv6.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/403"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #403</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/406"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #406</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f1.t">Στείλτε από εκεί που βρίσκεστε</h3>
+          <p data-i18n="rm.f1.d">Στείλτε χωρίς να ανοίξετε πρώτα το TotalDrop: από το μενού κοινοποίησης, από επιλεγμένο κείμενο ή από τη διαχείριση αρχείων.</p>
+          <p class="rm-status" data-i18n="rm.f1.s">Έγινε: μενού κοινοποίησης, επιλογή κειμένου, πρόχειρο και συντομεύσεις εικονιδίου στο Android· σύνδεσμοι λήψης, ενέργεια προχείρου στον εκκινητή και δεξί κλικ στα Dolphin, Nautilus και Nemo στο Linux. Στις επόμενες εκδόσεις: σύνδεσμοι λήψης που ανοίγουν την εφαρμογή στο Android. Επόμενο: ένα πλακίδιο στις Γρήγορες ρυθμίσεις στο Android και το μενού Κοινοποίηση του KDE στο Linux.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/53"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #53</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/54"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #54</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x1.t">Σάρωση του κωδικού QR με την κάμερα</h3>
+          <p data-i18n="rm.x1.d">Στρέψτε το τηλέφωνο στην οθόνη του αποστολέα αντί να πληκτρολογείτε τον κωδικό.</p>
+          <p class="rm-status" data-i18n="rm.x1.s">Στην επόμενη έκδοση Android: εμφάνιση και σάρωση κωδικών QR με την κάμερα.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x2.t">Λήψη στο πρόγραμμα περιήγησης</h3>
-            <p data-i18n="rm.x2.d">Ανοίξτε έναν σύνδεσμο, πληκτρολογήστε τον κωδικό, αποθηκεύστε τα αρχεία. Τίποτα για εγκατάσταση, πάντα με κρυπτογράφηση από άκρο σε άκρο.</p>
-            <span class="rm-plat">Web</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/29"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #29</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-next">
+    <section class="block rm-phase" aria-labelledby="rm-next">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.next.state">Επόμενο</span>
         <h2 id="rm-next" data-i18n="rm.next.when">Χειμώνας 2026–27</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x3.t">Συνέχιση διακομμένων μεταφορών</h3>
-            <p data-i18n="rm.x3.d">Μια σύνδεση που διακόπηκε συνεχίζει από εκεί που σταμάτησε, χωρίς να ξαναστέλνει ό,τι έχει ήδη φτάσει.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.x3.t">Συνέχιση διακομμένων μεταφορών</h3>
+          <p data-i18n="rm.x3.d">Μια σύνδεση που διακόπηκε συνεχίζει από εκεί που σταμάτησε, χωρίς να ξαναστέλνει ό,τι έχει ήδη φτάσει.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x4.t">Από αναμετάδοση σε απευθείας</h3>
-            <p data-i18n="rm.x4.d">Μια μεταφορά που ξεκίνησε μέσω αναμετάδοσης περνά σε απευθείας διαδρομή μόλις ανοίξει μία.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/31"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #31</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x4.t">Από αναμετάδοση σε απευθείας</h3>
+          <p data-i18n="rm.x4.d">Μια μεταφορά που ξεκίνησε μέσω αναμετάδοσης περνά σε απευθείας διαδρομή μόλις ανοίξει μία, και αντιδρά αμέσως όταν αλλάζει το δίκτυο αντί να περιμένει σιωπή.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x5.t">Εφαρμογή για Windows</h3>
-            <p data-i18n="rm.x5.d">Εγγενής εφαρμογή για Windows 11. Υπογεγραμμένη μόλις οι δωρεές καλύψουν το πιστοποιητικό.</p>
-            <span class="rm-plat">Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x6.t">Arch User Repository</h3>
-            <p data-i18n="rm.x6.d">Εγκατάσταση και ενημέρωση με τον βοηθό AUR σας.</p>
-            <span class="rm-plat">Linux</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/32"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #32</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c1.t">Τεράστιοι φάκελοι, λίγη μνήμη</h3>
+          <p data-i18n="rm.c1.d">Η λίστα αρχείων διαβάζεται κομμάτι κομμάτι, έτσι ακόμη και ένας φάκελος με πολύ μεγάλη λίστα χρειάζεται λίγη μνήμη στον παραλήπτη.</p>
+          <p class="rm-status" data-i18n="rm.c1.s">Στις επόμενες εκδόσεις: τμηματική αποκωδικοποίηση λίστας αρχείων και πρωτοκόλλου στον πυρήνα.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/47"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #47</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f2.t">Flathub και Steam Deck</h3>
+          <p data-i18n="rm.f2.d">Το TotalDrop στο Flathub, δοκιμασμένο στο Steam Deck σε λειτουργία επιφάνειας εργασίας και σε λειτουργία παιχνιδιού. Η ίδια εφαρμογή Linux, όχι ξεχωριστή.</p>
+          <p class="rm-status" data-i18n="rm.f2.s">Έγινε: το Flatpak χτίζεται στο CI μας. Επόμενο: η υποβολή στο Flathub.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · Steam Deck</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/295"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #295</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x6.t">Διαχειριστές πακέτων</h3>
+          <p data-i18n="rm.x6.d">Έτοιμα προγράμματα γραμμής εντολών από το CI μας, έπειτα Homebrew, Scoop, AUR και winget.</p>
+          <p class="rm-status" data-i18n="rm.x6.s">Σχεδιασμένο (απόφαση 0015)· προστέθηκαν Arch PKGBUILD και προετοιμασία AUR. Επόμενο: έτοιμα εκτελέσιμα CLI, Homebrew, Scoop και winget.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · macOS · Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/34"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #34</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/344"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #344</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-later">
+    <section class="block rm-phase" aria-labelledby="rm-later">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.later.state">Αργότερα</span>
         <h2 id="rm-later" data-i18n="rm.later.when">2027</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.l1.t">iPhone, iPad και Mac</h3>
-            <p data-i18n="rm.l1.d">Εγγενείς εφαρμογές, μόλις οι δωρεές καλύψουν τον λογαριασμό προγραμματιστή της Apple.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.l3.t">Ένας λογαριασμός που ο διακομιστής δεν κρατά ποτέ</h3>
+          <p data-i18n="rm.l3.d">Προαιρετικό: χωρίς email, τηλέφωνο, κωδικό πρόσβασης ή αριθμό για πληκτρολόγηση. Τον λογαριασμό τον κρατούν οι συσκευές σας· οι συσκευές σας στέλνουν η μία στην άλλη και οι αποθηκευμένες επαφές στέλνουν σε εσάς, χωρίς κωδικό.</p>
+          <p class="rm-status" data-i18n="rm.l3.s">Σχεδιάστηκε (απόφαση 0013)· έξι τυπικά μοντέλα του ελέγχονται με τον αποδείκτη Tamarin. Επόμενο: τα υπόλοιπα μοντέλα και ανεξάρτητος έλεγχος από κρυπτογράφο, μετά ο διακομιστής και οι εφαρμογές.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/37"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #37</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/251"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #251</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l4.t">Αποθηκευμένες επαφές</h3>
+          <p data-i18n="rm.l4.d">Αντιστοιχίστε μία φορά, ελέγξτε τέσσερις λέξεις και στείλτε ξανά σε αυτό το άτομο χωρίς κωδικό.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/38"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #38</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x5.t">Εφαρμογή για Windows</h3>
+          <p data-i18n="rm.x5.d">Εγγενής εφαρμογή για Windows 11 από το Microsoft Store.</p>
+          <p class="rm-status" data-i18n="rm.x5.s">Σχεδιάστηκε (απόφαση 0016).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/33"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #33</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l1.t">iPhone, iPad και Mac</h3>
+          <p data-i18n="rm.l1.d">Εγγενείς εφαρμογές, μόλις οι δωρεές καλύψουν τον λογαριασμό προγραμματιστή της Apple.</p>
+          <p class="rm-meta">
             <span class="rm-plat">iOS · macOS</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l2.t">Σύνδεσμοι και παράδοση εκτός σύνδεσης</h3>
-            <p data-i18n="rm.l2.d">Στείλτε σε κάποιον που δεν είναι συνδεδεμένος: ένα κρυπτογραφημένο αντίγραφο περιμένει έως 7 ημέρες και μόνο ο σύνδεσμος το ανοίγει.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/35"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #35</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l2.t">Σύνδεσμοι και παράδοση εκτός σύνδεσης</h3>
+          <p data-i18n="rm.l2.d">Στείλτε σε κάποιον που δεν είναι συνδεδεμένος: ένα κρυπτογραφημένο αντίγραφο περιμένει έως 7 ημέρες και μόνο ο σύνδεσμος το ανοίγει.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l3.t">Ένας λογαριασμός που ο διακομιστής δεν κρατά ποτέ</h3>
-            <p data-i18n="rm.l3.d">Προαιρετικό: χωρίς email, τηλέφωνο, κωδικό πρόσβασης ή αριθμό για πληκτρολόγηση. Τον λογαριασμό τον κρατούν οι συσκευές σας· οι συσκευές σας στέλνουν η μία στην άλλη και οι αποθηκευμένες επαφές στέλνουν σε εσάς, χωρίς κωδικό.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/36"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #36</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c2.t">Ακόμη περισσότερες απευθείας διαδρομές</h3>
+          <p data-i18n="rm.c2.d">Εύρεση συσκευής στο ίδιο δίκτυο ακόμη και χωρίς internet, συχνότερο πέρασμα από αυστηρούς δρομολογητές και μέτρηση ενός δεύτερου αναμεταδότη που ίσως είναι ταχύτερος.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l4.t">Αποθηκευμένες επαφές</h3>
-            <p data-i18n="rm.l4.d">Αντιστοιχίστε μία φορά, ελέγξτε τέσσερις λέξεις και στείλτε ξανά σε αυτό το άτομο χωρίς κωδικό.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/401"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #401</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l5.t">Λειτουργία απορρήτου μέσω Tor</h3>
+          <p data-i18n="rm.l5.d">Ο διακομιστής αναμετάδοσης μέσω Tor, με συμπληρωμένα μεγέθη, ώστε ούτε οι διακομιστές μας να βλέπουν τη διεύθυνση IP σας.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l5.t">Λειτουργία απορρήτου μέσω Tor</h3>
-            <p data-i18n="rm.l5.d">Ο διακομιστής αναμετάδοσης μέσω Tor, με συμπληρωμένα μεγέθη, ώστε ούτε οι διακομιστές μας να βλέπουν τη διεύθυνση IP σας.</p>
-            <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/39"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #39</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-v1">
+    <section class="block rm-phase" aria-labelledby="rm-v1">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.v1.state">Έκδοση 1.0</span>
         <h2 id="rm-v1" data-i18n="rm.v1.when">Μετά τον έλεγχο</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.v1.t">Ανεξάρτητος έλεγχος ασφαλείας</h3>
-            <p data-i18n="rm.v1.d">Μια εξωτερική εταιρεία ελέγχει το πρωτόκολλο, την κρυπτογραφία και τον κώδικα που χειρίζεται μη αξιόπιστα δεδομένα εισόδου. Η πλήρης αναφορά δημοσιεύεται.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.v1.t">Ανεξάρτητος έλεγχος ασφαλείας</h3>
+          <p data-i18n="rm.v1.d">Μια εξωτερική εταιρεία ελέγχει το πρωτόκολλο, την κρυπτογραφία και τον κώδικα που χειρίζεται μη αξιόπιστα δεδομένα εισόδου. Η πλήρης αναφορά δημοσιεύεται.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v2.t">Τυπικό μοντέλο της χειραψίας</h3>
-            <p data-i18n="rm.v2.d">Μια απόδειξη σε ProVerif ή Tamarin ότι η υβριδική χειραψία τηρεί τις υποσχέσεις της.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/40"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #40</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v2.t">Τυπικό μοντέλο της χειραψίας</h3>
+          <p data-i18n="rm.v2.d">Μια απόδειξη σε Tamarin ότι η υβριδική χειραψία τηρεί τις υποσχέσεις της.</p>
+          <p class="rm-status" data-i18n="rm.v2.s">Έτοιμο στο αποθετήριο: μοντέλο Tamarin της υβριδικής χειραψίας v0.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v3.t">Μετακβαντικές υπογραφές</h3>
-            <p data-i18n="rm.v3.d">Τα κλειδιά συσκευής προσθέτουν ML-DSA-65 δίπλα στο Ed25519, ώστε ούτε ένας μελλοντικός κβαντικός υπολογιστής να μπορεί να σας υποδυθεί.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/41"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #41</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v3.t">Μετακβαντικές υπογραφές</h3>
+          <p data-i18n="rm.v3.d">Τα κλειδιά συσκευής προσθέτουν ML-DSA-65 δίπλα στο Ed25519, ώστε ούτε ένας μελλοντικός κβαντικός υπολογιστής να μπορεί να σας υποδυθεί.</p>
+          <p class="rm-status" data-i18n="rm.v3.s">Σε εξέλιξη: προστέθηκαν υβριδικά πιστοποιητικά συσκευής Ed25519 + ML-DSA-65 στον πυρήνα.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v4.t">Διακομιστές αναμετάδοσης της κοινότητας</h3>
-            <p data-i18n="rm.v4.d">Όσοι το επιλέξουν μπορούν να χρησιμοποιούν διακομιστές αναμετάδοσης άλλων, από μια υπογεγραμμένη λίστα.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/42"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #42</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v4.t">Διακομιστές αναμετάδοσης της κοινότητας</h3>
+          <p data-i18n="rm.v4.d">Όσοι το επιλέξουν μπορούν να χρησιμοποιούν διακομιστές αναμετάδοσης άλλων, από μια υπογεγραμμένη λίστα.</p>
+          <p class="rm-status" data-i18n="rm.v4.s">Σε εξέλιξη: ενσωματώθηκε υπογεγραμμένος κατάλογος κοινοτικών αναμεταδοτών και ρητή επιλογή στο CLI.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Όλες οι πλατφόρμες</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/43"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #43</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="block rm-phase is-no" aria-labelledby="rm-no">
+      <header class="rm-head">
+        <span class="road-state" data-i18n="rm.no.state">Δεν σχεδιάζεται</span>
+        <h2 id="rm-no" data-i18n="rm.no.when">Τι αποφασίσαμε να μην κάνουμε</h2>
+      </header>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.no1.t">Αποστολή ή λήψη σε πρόγραμμα περιήγησης</h3>
+          <p data-i18n="rm.no1.d">Και τα δύο γίνονται πάντα σε μια εφαρμογή TotalDrop. Ο κώδικας μιας ιστοσελίδας έρχεται από τον διακομιστή μας κάθε φορά που ανοίγει, οπότε όποιος ελέγχει τον ιστότοπο θα μπορούσε να διαβάσει τα αρχεία. Μια εφαρμογή είναι υπογεγραμμένη και ελέγχεται μία φορά.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/221"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #221</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/30"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #30</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no2.t">Άγγιγμα τηλεφώνων (NFC)</h3>
+          <p data-i18n="rm.no2.d">Θα βοηθούσε μόνο ανάμεσα σε δύο τηλέφωνα. Η σάρωση του κωδικού QR θα κάνει το ίδιο σε κάθε συσκευή.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/505"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #505</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no3.t">Σμήνη όπως το BitTorrent</h3>
+          <p data-i18n="rm.no3.d">Βοηθούν πολλούς να μοιραστούν ένα αρχείο, όχι μια ιδιωτική μεταφορά ανάμεσα σε δύο συσκευές, και δείχνουν σε αγνώστους τι μοιράζεται και από ποια διεύθυνση IP.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/506"><span class="visually-hidden" data-i18n="rm.issue">Ζήτημα</span> #506</a>
+          </p>
+        </li>
       </ul>
     </section>
 
@@ -272,7 +458,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TotalDrop ब्रांड</title>
   <meta name="description" content="TotalDrop का चिह्न, उसकी गति, रंग, टाइप, बटन और आइकन, उनका इस्तेमाल, और डाउनलोड के लिए लोगो फ़ाइलें।">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/hi/brand/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/brand/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/brand/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="TotalDrop का चिह्न, उसकी गति, रंग, टाइप, बटन और आइकन, उनका इस्तेमाल, और डाउनलोड के लिए लोगो फ़ाइलें।">
   <meta property="og:url" content="https://totaldrop.app/hi/brand/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="brand">
   <a class="skip" href="#main" data-i18n="skip">सामग्री पर जाएँ</a>
 
   <header class="top">
     <a class="brand" href="/hi/" aria-label="TotalDrop होम" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="मुख्य" data-i18n-label="nav.label">
       <a href="/hi/#why" data-i18n="nav.why">TotalDrop क्यों</a>
       <a href="/hi/#how" data-i18n="nav.how">यह कैसे काम करता है</a>
       <a href="/hi/#security" data-i18n="nav.security">सुरक्षा</a>
-      <a href="/hi/download/" data-i18n="nav.download">डाउनलोड</a>
+      <a class="nav-dl" href="/hi/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">डाउनलोड</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">गहरी थीम पर जाएँ</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">हल्की थीम पर जाएँ</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">भाषा</a>
       <select class="lang" id="lang-select" aria-label="भाषा" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -76,7 +87,7 @@
     <section class="dl-hero bk-hero" aria-labelledby="bk-title">
       <p class="eyebrow" data-i18n="bk.eyebrow">ब्रांड दिशानिर्देश</p>
       <h1 id="bk-title" data-i18n="bk.title">TotalDrop ब्रांड</h1>
-      <p class="lede" data-i18n="bk.lede">एक चिह्न, एक उभार रंग, दो टाइपफ़ेस। बाकी सब कुछ उस सिस्टम से आता है जिस पर TotalDrop चलता है। यह पेज हिस्से, उनका इस्तेमाल और उन्हें डाउनलोड करने की जगह दिखाता है।</p>
+      <p class="lede" data-i18n="bk.lede">एक चिह्न, शांत तटस्थ सतहें, एक इंटरैक्टिव उभार रंग, तीन टाइपफ़ेस। बाकी सब कुछ उस सिस्टम से आता है जिस पर TotalDrop चलता है। यह पेज हिस्से, उनका इस्तेमाल और उन्हें डाउनलोड करने की जगह दिखाता है।</p>
       <div class="actions">
         <a class="btn btn-primary" href="#files" data-i18n="bk.cta">लोगो डाउनलोड करें</a>
         <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/blob/main/docs/tasarim.md" data-i18n="bk.source">रिपॉज़िटरी में डिज़ाइन नियम</a>
@@ -97,6 +108,7 @@
           <li><a href="#voice" data-i18n="bk.vo.title">लहजा</a></li>
           <li><a href="#use" data-i18n="bk.use.title">नाम और चिह्न का उपयोग</a></li>
           <li><a href="#files" data-i18n="bk.files.title">डाउनलोड</a></li>
+          <li><a href="#social-kit" data-i18n="bk.social.title">सोशल मीडिया और प्रेस किट</a></li>
         </ul>
       </nav>
     </section>
@@ -104,14 +116,14 @@
     <section class="block" id="principles" aria-labelledby="principles-title">
       <h2 id="principles-title" data-i18n="bk.p.title">कम, पर बेहतर</h2>
       <p data-i18n="bk.p.lede">TotalDrop डीटर राम्स के रास्ते पर चलता है: हर तत्व का एक काम है, और जिसका कोई काम नहीं, उसे हटा दिया जाता है।</p>
-      <ul class="reasons">
+      <ul class="reasons" role="list">
         <li>
           <h3 data-i18n="bk.p1.t">सिस्टम का हिस्सा</h3>
           <p data-i18n="bk.p1.d">ऐप्स रंग, हल्की या गहरी थीम, आइकन और विंडो सिस्टम से लेते हैं, और Linux पर फ़ॉन्ट भी। सिर्फ़ चिह्न और उसके रंग हर जगह एक जैसे रहते हैं।</p>
         </li>
         <li>
           <h3 data-i18n="bk.p2.t">हर स्क्रीन पर एक उभार</h3>
-          <p data-i18n="bk.p2.d">बैंगनी रंग अगले एकमात्र कदम, लिंक और फ़ोकस रिंग को दर्शाता है। बाकी सब कागज़ पर स्याही है।</p>
+          <p data-i18n="bk.p2.d">Beam Drop चिह्न शुद्ध Monochrome Ink रहता है (हल्के में #14161D, गहरे में #F2F4F8)। वेब पर कोबाल्ट मुख्य क्रिया, लिंक और फ़ोकस रिंग दिखाता है जबकि Mineral सतहें टेक्स्ट साफ़ रखती हैं।</p>
         </li>
         <li>
           <h3 data-i18n="bk.p3.t">कोई इफ़ेक्ट नहीं</h3>
@@ -126,62 +138,63 @@
 
     <section class="block" id="mark" aria-labelledby="mark-title">
       <h2 id="mark-title" data-i18n="bk.mark.title">चिह्न</h2>
-      <p data-i18n="bk.mark.lede">चिह्न का नाम Köşe है, तुर्की में «कोना»: एक वृत्त जिसका एक कोना चौकोर है। वृत्त पूरा है (Total); कोना उसे बूँद (Drop) बनाता है और उस ओर इशारा करता है जहाँ फ़ाइल जाती है। यह किसी फ़ाइल और किसी डिवाइस की स्क्रीन का कोना भी है।</p>
+      <p data-i18n="bk.mark.lede">इस चिह्न का नाम Beam Drop है: 45° तिरछी ट्रांसफ़र किरण से साफ़ तौर पर दो भागों में बँटी एक सीधी ज्यामितीय बूँद। पूरा आकार ट्रांसफ़र (Total) को दर्शाता है और स्पष्ट नेगेटिव-स्पेस चैनल डेटा के एक डिवाइस से दूसरे तक सीधे जाने (Drop) को दिखाता है।</p>
       <div class="bk-grid bk-grid-3">
         <figure class="bk-fig">
           <div class="bk-stage bk-on-light">
-            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-violet" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-ink" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.light">हल्की पृष्ठभूमि पर</span>
-            <code>#6D4AE0</code>
+            <code>#14161D</code>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-on-dark">
-            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-glow" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-chalk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.dark">गहरी पृष्ठभूमि पर</span>
-            <code>#A68BFF</code>
+            <code>#F2F4F8</code>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage">
             <svg viewBox="0 0 112 112" aria-hidden="true">
               <rect class="bk-guide" x="0.5" y="0.5" width="111" height="111"/>
-              <circle class="bk-guide bk-dash" cx="55" cy="57" r="42"/>
-              <path class="bk-ghost" d="M55 15H97V57A42 42 0 1 1 55 15Z"/>
-              <path class="bk-line" d="M55 15H97V57"/>
-              <circle class="bk-dot" cx="55" cy="57" r="2.5"/>
-              <circle class="bk-dot" cx="97" cy="15" r="2.5"/>
+              <line class="bk-guide bk-dash" x1="56" y1="6" x2="56" y2="106"/>
+              <circle class="bk-guide bk-dash" cx="56" cy="62.5" r="35"/>
+              <path class="bk-ghost" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/>
+              <line class="bk-line" x1="20" y1="98.5" x2="92" y2="26.5"/>
+              <circle class="bk-dot" cx="56" cy="62.5" r="2.5"/>
+              <circle class="bk-dot" cx="56" cy="13" r="2.5"/>
             </svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.build">बनावट</span>
-            <span data-i18n="bk.mark.build.d">112 इकाई के वर्ग पर: त्रिज्या 42 का वृत्त जिसका केंद्र 55, 57 पर है, और जिसका ऊपरी दायाँ चौथाई हिस्सा 97, 15 पर चौकोर कोने तक भरा है। वृत्त केंद्र से एक इकाई बाएँ और नीचे है, ताकि कोने वाली भारी तरफ़ बीच में लगे।</span>
+            <span data-i18n="bk.mark.build.d">112 इकाइयों के वर्ग पर: 56, 62.5 केंद्र और 35 त्रिज्या वाला आधार वृत्त 90° स्पर्शरेखाओं के साथ 56, 13 शीर्ष तक उठता है (चौड़ाई 70, ऊँचाई 84.5)। 9.5 इकाई चौड़ी 45° नेगेटिव-स्पेस किरण बूँद को भेजने वाले और पाने वाले दो हिस्सों में बाँटती है।</span>
           </figcaption>
         </figure>
       </div>
       <div class="bk-grid bk-grid-2">
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg viewBox="-14 -12 140 140" aria-hidden="true">
-              <rect class="bk-guide bk-dash" x="-8" y="-6" width="126" height="126"/>
-              <rect class="bk-guide" x="13" y="15" width="84" height="84"/>
-              <path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/>
+            <svg viewBox="-14 -18 140 146" aria-hidden="true">
+              <rect class="bk-guide bk-dash" x="0" y="-8" width="112" height="126.5"/>
+              <rect class="bk-guide" x="21" y="13" width="70" height="84.5"/>
+              <path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/>
             </svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.space">खाली जगह</span>
-            <span data-i18n="bk.mark.space.d">हर तरफ़ कम से कम आधी त्रिज्या (21 इकाई, चिह्न की चौड़ाई का चौथाई) खाली छोड़ें। इस जगह में और कुछ नहीं आता: न टेक्स्ट, न किनारा, न कोई और लोगो।</span>
+            <span data-i18n="bk.mark.space.d">चिह्न के हर ओर कम से कम 21 इकाई खाली स्थान रखें। इसमें कोई टेक्स्ट, किनारा या अन्य लोगो नहीं आना चाहिए।</span>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-sizes">
-            <svg class="bk-s64" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
-            <svg class="bk-s32" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
-            <svg class="bk-s16" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg class="bk-s64" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
+            <svg class="bk-s32" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
+            <svg class="bk-s16" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.min">सबसे छोटा आकार</span>
@@ -189,43 +202,87 @@
           </figcaption>
         </figure>
       </div>
-      <p class="note" data-i18n="bk.mark.rtl">दाएँ से बाएँ लिखी जाने वाली भाषाओं में लेआउट उलट जाता है, पर चिह्न नहीं: ठहराव में उसका कोना हमेशा ऊपर दाईं ओर होता है।</p>
+      <p class="note" data-i18n="bk.mark.rtl">दाएँ से बाएँ भाषाओं में लेआउट उलट जाता है, लेकिन चिह्न नहीं: इसका शीर्ष हमेशा सीधे ऊपर रहता है और तिरछी किरण हमेशा नीचे-बाएँ से ऊपर-दाएँ जाती है।</p>
     </section>
 
     <section class="block" id="motion" aria-labelledby="motion-title">
       <h2 id="motion-title" data-i18n="bk.mo.title">गति</h2>
-      <p data-i18n="bk.mo.lede">ट्रांसफ़र के दौरान चिह्न अपने वृत्त के केंद्र के चारों ओर घड़ी की दिशा में एक बार में चौथाई चक्कर घूमता है, और उसका कोना बारी-बारी से हर तरफ़ इशारा करता है: हर डिवाइस से हर डिवाइस तक। वेबसाइट, Android ऐप और Linux ऐप एक जैसे मान इस्तेमाल करते हैं।</p>
+      <p data-i18n="bk.mo.lede">लोड होने पर फ़ोन के किनारे एक तरल बूँद बनती है, गुरुत्व, स्प्लैश क्राउन और तरंगों के साथ सीधे डेस्कटॉप स्क्रीन में गिरती है और स्क्रीन मिटने पर स्थिर Beam Drop चिह्न में ढल जाती है। बीच में कोई मध्यस्थ नहीं और 35 भाषाओं में किसी टेक्स्ट की ज़रूरत नहीं।</p>
       <div class="bk-grid bk-grid-2 bk-motion">
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg class="bk-turning" viewBox="-34 -32 178 178" aria-hidden="true">
-              <path class="mk mk-turn" d="M55 15H97V57A42 42 0 1 1 55 15Z"/>
-              <g class="dv dv-ne" transform="translate(118 -30)"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></g>
-              <g class="dv dv-se" transform="translate(118 120)"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></g>
-              <g class="dv dv-sw" transform="translate(-32 120)"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></g>
-              <g class="dv dv-nw" transform="translate(-32 -30)"><rect x="3.5" y="2" width="17" height="20" rx="2.5"/><path d="M11 18h2"/></g>
-            </svg>
+            <button class="hero-stage-btn" type="button" data-drop-replay disabled aria-label="स्थानांतरण एनीमेशन फिर से चलाएँ" data-i18n-label="hero.replay">
+              <svg class="hero-mark" data-drop-sim viewBox="120 0 280 226" aria-hidden="true">
+                <defs>
+                  <clipPath id="td-clip-glass-brand">
+                    <rect x="-48" y="-31" width="96" height="58" rx="4"/>
+                  </clipPath>
+                </defs>
+                <g data-part="phone" transform="translate(260 36)" opacity="0">
+                  <rect data-part="phone-body" class="hw-body" x="-17" y="-27" width="34" height="54" rx="8"/>
+                  <rect class="hw-screen" x="-13.5" y="-23" width="27" height="46" rx="5"/>
+                  <rect data-part="phone-liquid" class="hw-tint" x="-13.5" y="-2" width="27" height="25" rx="4" opacity="0"/>
+                  <line class="hw-detail" x1="-3.5" y1="-19.5" x2="3.5" y2="-19.5"/>
+                  <line class="hw-detail" x1="-4.5" y1="19.5" x2="4.5" y2="19.5"/>
+                </g>
+                <g data-part="pc-rig" transform="translate(260 113) scale(1.54)">
+                  <g data-part="pc-shell" opacity="0">
+                    <path data-part="pc-neck" class="hw-stand" d="M-8 32L-12 43H12L8 32Z"/>
+                    <line data-part="pc-base" class="hw-body" x1="-22" y1="43.5" x2="22" y2="43.5"/>
+                    <rect data-part="pc-body" class="hw-body" x="-52" y="-36" width="104" height="68" rx="8"/>
+                    <rect class="hw-screen" x="-48" y="-31" width="96" height="58" rx="4"/>
+                    <rect data-part="pc-tint" class="hw-tint" x="-48" y="-31" width="96" height="58" rx="4" opacity="0"/>
+                    <circle class="hw-dot" cx="-41" cy="-25.5" r="1.4"/>
+                    <circle class="hw-dot" cx="-36" cy="-25.5" r="1.4"/>
+                    <circle class="hw-dot" cx="-31" cy="-25.5" r="1.4"/>
+                  </g>
+                  <g clip-path="url(#td-clip-glass-brand)">
+                    <ellipse data-part="rip-0" class="td-ripple" cx="0" cy="17" rx="0" ry="0" opacity="0"/>
+                    <ellipse data-part="rip-1" class="td-ripple" cx="0" cy="17" rx="0" ry="0" opacity="0"/>
+                    <ellipse data-part="rip-2" class="td-ripple" cx="0" cy="17" rx="0" ry="0" opacity="0"/>
+                    <path data-part="crown" class="td-drop" d="" opacity="0"/>
+                    <path data-part="jet" class="td-drop" d="" opacity="0"/>
+                    <circle data-part="ej-0" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-1" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-2" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-3" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-4" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-5" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                  </g>
+                  <circle data-part="halo" class="td-halo" cx="0" cy="2" r="34" opacity="0"/>
+                  <g data-part="logo-rig" transform="translate(0 0) scale(0.68)">
+                    <g transform="translate(-56 -56)">
+                      <path class="td-drop" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/>
+                    </g>
+                  </g>
+                </g>
+                <g>
+                  <path data-part="pendant" class="td-drop" d="" opacity="0"/>
+                  <path data-part="stub" class="td-drop" d="" opacity="0"/>
+                  <path data-part="falling" class="td-drop" d="" opacity="0"/>
+                  <path data-part="sat" class="td-drop" d="" opacity="0"/>
+                </g>
+              </svg>
+              <span class="hero-replay-cue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></span>
+            </button>
           </div>
           <figcaption>
-            <span class="bk-cap-t" data-i18n="bk.mo.devices">आसपास के डिवाइस</span>
-            <span data-i18n="bk.mo.devices.d">होम पेज पर एक डेस्कटॉप, एक फ़ोन, एक लैपटॉप और एक टैबलेट खाली जगह के बाहर खड़े हैं, हर एक वहाँ जहाँ हर चौथाई के बाद कोना इशारा करता है; जिस तक वह पहुँचता है, वह जगमगा उठता है। ये चिह्न का हिस्सा नहीं हैं और ऐप्स इन्हें नहीं दिखाते।</span>
+            <span class="bk-cap-t" data-i18n="bk.mo.devices">फ़ोन से सीधे डेस्कटॉप तक</span>
+            <span data-i18n="bk.mo.devices.d">3.55-सेकंड का स्थानांतरण दोहराने के लिए मंच सक्रिय करें। उपकरणों की रेखाएँ बूँद को घेरती हैं और Beam Drop चिह्न स्थिर होते ही पूरी तरह गायब हो जाती हैं; वे स्थिर लोगो का हिस्सा नहीं होतीं।</span>
           </figcaption>
         </figure>
         <div class="bk-spec">
           <dl class="bk-dl">
-            <div><dt data-i18n="bk.mo.cycle">चक्र</dt><dd data-i18n="bk.mo.cycle.d">3.2 सेकंड, दोहराता हुआ: चार चौथाई, फिर वहीं जहाँ से शुरू हुआ।</dd></div>
-            <div><dt data-i18n="bk.mo.quarter">हर चौथाई</dt><dd data-i18n="bk.mo.quarter.d">0.8 सेकंड: 0.6 सेकंड में 90° का मोड़, फिर 0.2 सेकंड का विराम।</dd></div>
-            <div><dt data-i18n="bk.mo.ease">गति का वक्र</dt><dd><code>cubic-bezier(0.65, 0, 0.35, 1)</code></dd></div>
-            <div><dt data-i18n="bk.mo.reduce">कम गति</dt><dd data-i18n="bk.mo.reduce.d">जब सिस्टम कम गति माँगता है, तो चिह्न ठहरा रहता है और प्रगति बार और प्रतिशत से दिखती है।</dd></div>
+            <div><dt data-i18n="bk.mo.cycle">अवधि</dt><dd data-i18n="bk.mo.cycle.d">लोड पर एक बार 3.55 सेकंड, फिर स्थायी स्थिर अवस्था (0% निष्क्रिय CPU)। फिर चलाने के लिए मंच सक्रिय करें।</dd></div>
+            <div><dt data-i18n="bk.mo.quarter">चरण</dt><dd data-i18n="bk.mo.quarter.d">उभार और Plateau–Rayleigh संकुचन (0–0.86 से.), मुक्त पतन और दोलन (0.86–1.24 से.), स्प्लैश क्राउन और Worthington उछाल (1.24–1.72 से.), स्क्रीन ज़ूम (1.72–2.44 से.), शुद्ध चिह्न में विलय (2.44–3.55 से.)।</dd></div>
+            <div><dt data-i18n="bk.mo.ease">भौतिकी</dt><dd><code>y = y₀ + v₀t + ½gt² · r ∝ t^0.72</code></dd></div>
+            <div><dt data-i18n="bk.mo.reduce">कम गति</dt><dd data-i18n="bk.mo.reduce.d">जब सिस्टम कम गति माँगे या स्क्रिप्ट बंद हों, तो मंच तुरंत स्थिर केंद्रित Beam Drop चिह्न दिखाता है।</dd></div>
           </dl>
           <div class="bk-timeline" aria-hidden="true">
-            <span class="bk-turn"></span><span class="bk-rest"></span>
-            <span class="bk-turn"></span><span class="bk-rest"></span>
-            <span class="bk-turn"></span><span class="bk-rest"></span>
-            <span class="bk-turn"></span><span class="bk-rest"></span>
+            <span class="bk-turn"></span><span class="bk-turn"></span><span class="bk-turn"></span><span class="bk-rest"></span><span class="bk-rest"></span>
           </div>
-          <p class="bk-legend"><span class="bk-key bk-key-turn"></span><span data-i18n="bk.mo.turn">मोड़</span> <span class="bk-key bk-key-rest"></span><span data-i18n="bk.mo.rest">विराम</span></p>
-          <p class="note" data-i18n="bk.mo.only">यह ब्रांड की इकलौती एनिमेशन है। स्क्रीनें प्लैटफ़ॉर्म के अपने ट्रांज़िशन से बदलती हैं: न उछाल, न चमक, न कॉन्फ़ेटी।</p>
+          <p class="bk-legend"><span class="bk-key bk-key-turn"></span><span data-i18n="bk.mo.turn">तरल बूँद</span> <span class="bk-key bk-key-rest"></span><span data-i18n="bk.mo.rest">स्थिरता और विराम</span></p>
+          <p class="note" data-i18n="bk.mo.only">यह एक-बार चलने वाला स्थानांतरण वेबसाइट का विशिष्ट एनीमेशन है। अन्य स्क्रीन प्लेटफ़ॉर्म के मूल संक्रमण उपयोग करती हैं: कोई अनंत लूप या चमक-दमक नहीं।</p>
         </div>
       </div>
     </section>
@@ -235,7 +292,7 @@
       <div class="bk-grid bk-grid-2">
         <figure class="bk-fig">
           <div class="bk-stage bk-on-light bk-wide">
-            <img src="/brand/files/totaldrop-logo.svg" alt="TotalDrop" width="456" height="97">
+            <img src="/brand/files/totaldrop-logo.svg" alt="TotalDrop" width="456" height="99" loading="lazy" decoding="async">
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.logo.word">लोगो</span>
@@ -244,37 +301,37 @@
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-on-dark bk-wide">
-            <img src="/brand/files/totaldrop-logo-dark.svg" alt="TotalDrop" width="456" height="97">
+            <img src="/brand/files/totaldrop-logo-dark.svg" alt="TotalDrop" width="456" height="99" loading="lazy" decoding="async">
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.logo.dark">गहरी पृष्ठभूमि पर लोगो</span>
-            <span data-i18n="bk.logo.dark.d">चिह्न चमकीला बैंगनी और नाम कागज़ी सफ़ेद हो जाता है।</span>
+            <span data-i18n="bk.logo.dark.d">Beam Drop चिह्न और वर्डमार्क दोनों ऑब्सिडियन (#0F1116) पर स्पष्ट रूप से चॉक सफ़ेद (#F2F4F8) में बदल जाते हैं।</span>
           </figcaption>
         </figure>
       </div>
       <div class="bk-grid bk-grid-3">
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg class="bk-icon" viewBox="0 0 128 128" aria-hidden="true"><rect class="bk-violet" x="8" y="8" width="112" height="112" rx="28"/><g transform="translate(25.92 25.92) scale(0.68)"><path class="bk-paper" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></g></svg>
+            <svg class="bk-icon" viewBox="0 0 128 128" aria-hidden="true"><rect class="bk-ink" x="8" y="8" width="112" height="112" rx="28"/><g transform="translate(25.92 25.92) scale(0.68)"><path class="bk-chalk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></g></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.icon">ऐप आइकन</span>
-            <span data-i18n="bk.icon.d">बैंगनी पर कागज़ी सफ़ेद चिह्न, टाइल की आधी चौड़ाई में। Android के अडैप्टिव आइकन में यह छोटा है, ताकि इसका कोना हर लॉन्चर आकार के किनारे से दूर रहे; एक-रंगी परत सफ़ेद है।</span>
+            <span data-i18n="bk.icon.d">ऑब्सिडियन स्याही (#14161D) टाइल पर चॉक सफ़ेद (#F2F4F8) Beam Drop चिह्न, हर लॉन्चर मास्क के भीतर पर्याप्त खाली स्थान के साथ।</span>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/><path class="bk-check" d="M37 58L50 71L74 45"/></svg>
+            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L80.75 37.75A35.00 35.00 0 1 1 31.25 37.75Z"/><path class="bk-check" d="M41 63L52 74L72 52"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.done">पूरा हुआ</span>
-            <span data-i18n="bk.done.d">जब फ़ाइलें पहुँच जाती हैं, तो चिह्न अपने वृत्त में एक सही के निशान के साथ ठहरता है: हल्की थीम में कागज़ी सफ़ेद, गहरी में स्याही रंग।</span>
+            <span data-i18n="bk.done.d">फ़ाइलें पहुँचने पर दोनों हिस्से एक बूँद में मिल जाते हैं और भीतर सही का निशान होता है: हल्की पृष्ठभूमि पर सफ़ेद, गहरे पर ऑब्सीडियन स्याही।</span>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-sizes">
-            <svg class="bk-s32 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
-            <svg class="bk-s16 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg class="bk-s32 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
+            <svg class="bk-s16 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.symbolic">प्रतीकात्मक आइकन</span>
@@ -287,44 +344,44 @@
     <section class="block" id="misuse" aria-labelledby="misuse-title">
       <h2 id="misuse-title" data-i18n="bk.no.title">क्या न करें</h2>
       <p data-i18n="bk.no.lede">चिह्न एक सपाट रंग है और जैसा है वैसा इस्तेमाल होता है। ये आम गलतियाँ हैं।</p>
-      <ul class="bk-grid bk-grid-4 bk-donts">
+      <ul class="bk-grid bk-grid-4 bk-donts" role="list">
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H83A14 14 0 0 1 97 29V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L80.75 37.75A35.00 35.00 0 1 1 31.25 37.75Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">न करें</p>
-          <p data-i18n="bk.no1">कोने को गोल करना।</p>
+          <p data-i18n="bk.no1">तिरछी ट्रांसफ़र किरण को न भरें और न हटाएँ।</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(55 57) scale(1.22 0.78) translate(-55 -57)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(56 56) scale(1.24 0.78) translate(-56 -56)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">न करें</p>
-          <p data-i18n="bk.no2">वृत्त को खींचकर दीर्घवृत्त बनाना।</p>
+          <p data-i18n="bk.no2">बूँद को अनुपात बिगाड़कर न खींचें और न दबाएँ।</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><circle class="bk-ring" cx="56" cy="56" r="52"/><path class="mk" transform="translate(56 56) scale(0.72) translate(-55 -57)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><circle class="bk-ring" cx="56" cy="56" r="52"/><path class="mk" transform="translate(56 56) scale(0.72) translate(-56 -56)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">न करें</p>
           <p data-i18n="bk.no3">इसे फ़्रेम, छल्ले या बॉक्स में रखना।</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-wrong" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-wrong" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">न करें</p>
           <p data-i18n="bk.no4">इसे किसी और रंग में रंगना।</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><defs><linearGradient id="bk-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7AC6"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs><path fill="url(#bk-grad)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><defs><linearGradient id="bk-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7AC6"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs><path fill="url(#bk-grad)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">न करें</p>
           <p data-i18n="bk.no5">ग्रेडिएंट, छाया या आउटलाइन जोड़ना।</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="rotate(90 55 57)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="rotate(90 56 56)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">न करें</p>
-          <p data-i18n="bk.no6">ठहराव में इसे घुमाना: कोना ऊपर दाईं ओर रहता है।</p>
+          <p data-i18n="bk.no6">विराम अवस्था में इसे न झुकाएँ और न घुमाएँ: शीर्ष हमेशा ऊपर रहे।</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(110 0) scale(-1 1)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(112 0) scale(-1 1)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">न करें</p>
           <p data-i18n="bk.no7">इसे उलटना, दाएँ से बाएँ वाली भाषाओं के लिए भी नहीं।</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage bk-busy"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage bk-busy"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">न करें</p>
           <p data-i18n="bk.no8">इसे भरी-भरी तस्वीर या बहुत कम कंट्रास्ट वाली पृष्ठभूमि पर रखना।</p>
         </li>
@@ -334,45 +391,48 @@
 
     <section class="block" id="colour" aria-labelledby="colour-title">
       <h2 id="colour-title" data-i18n="bk.col.title">रंग</h2>
-      <p data-i18n="bk.col.lede">ऐप्स उस सिस्टम के रंग इस्तेमाल करते हैं जिस पर वे चलते हैं: Android पर Material You, Linux पर डेस्कटॉप थीम। नीचे दिया Aurora पैलेट तब इस्तेमाल होता है जब सिस्टम कोई रंग न दे, और इस वेबसाइट पर। पेज की पृष्ठभूमि पर टेक्स्ट दोनों थीम में 4.5:1 से ऊपर रहता है।</p>
+      <p data-i18n="bk.col.lede">ऐप्स अपने सिस्टम के रंग अपनाते हैं: Android पर Material You और Linux पर डेस्कटॉप थीम। इस वेबसाइट पर Mineral पैलेट तटस्थ सतहों को कोबाल्ट नियंत्रणों के साथ जोड़ता है जबकि Beam Drop चिह्न शुद्ध Monochrome Ink (#14161D हल्का, #F2F4F8 गहरा) रहता है। हर टेक्स्ट और नियंत्रण WCAG AA और चिह्न दोनों थीम में WCAG AAA पास करता है।</p>
       <div class="bk-swatches bk-brand">
-        <div class="bk-sw"><span class="bk-chip bk-c-violet"></span><span class="bk-sw-name">Violet</span><code>#6D4AE0</code><span class="bk-sw-use" data-i18n="bk.col.violet">हल्की पृष्ठभूमि पर चिह्न और उभार।</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-glow"></span><span class="bk-sw-name">Glow</span><code>#A68BFF</code><span class="bk-sw-use" data-i18n="bk.col.glow">गहरी पृष्ठभूमि पर चिह्न और उभार।</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-paper"></span><span class="bk-sw-name">Paper</span><code>#F4F2FB</code><span class="bk-sw-use" data-i18n="bk.col.paper">हल्की पृष्ठभूमि; ऐप आइकन पर चिह्न।</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-ink"></span><span class="bk-sw-name">Ink</span><code>#22184F</code><span class="bk-sw-use" data-i18n="bk.col.ink">हल्की पृष्ठभूमि पर टेक्स्ट।</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-night"></span><span class="bk-sw-name">Night</span><code>#140E33</code><span class="bk-sw-use" data-i18n="bk.col.night">गहरी पृष्ठभूमि।</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-mist"></span><span class="bk-sw-name">Mist</span><code>#E2DCF6</code><span class="bk-sw-use" data-i18n="bk.col.mist">हल्की पृष्ठभूमि पर शांत उभरी सतह।</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-carbon"></span><span class="bk-sw-name">Obsidian Ink</span><code>#14161D</code><span class="bk-sw-use" data-i18n="bk.col.ink">हल्के पृष्ठभूमि पर Beam Drop चिह्न, मुख्य स्याही और ऐप आइकन टाइल।</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-chalk"></span><span class="bk-sw-name">Chalk White</span><code>#F2F4F8</code><span class="bk-sw-use" data-i18n="bk.col.chalk">गहरे पृष्ठभूमि पर Beam Drop चिह्न और डार्क थीम की मुख्य स्याही।</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-cobalt"></span><span class="bk-sw-name">Cobalt</span><code>#1E47B8</code><span class="bk-sw-use" data-i18n="bk.col.cobalt">हल्की पृष्ठभूमि पर मुख्य क्रियाएँ, लिंक और फ़ोकस रिंग।</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-ice"></span><span class="bk-sw-name">Ice Cobalt</span><code>#7DB4FF</code><span class="bk-sw-use" data-i18n="bk.col.ice">गहरी पृष्ठभूमि पर मुख्य क्रियाएँ, लिंक और फ़ोकस रिंग।</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-alabaster"></span><span class="bk-sw-name">Alabaster</span><code>#F7F7F5</code><span class="bk-sw-use" data-i18n="bk.col.paper">पेज की हल्की पृष्ठभूमि, शुद्ध सफ़ेद कार्ड के साथ।</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-obsidian"></span><span class="bk-sw-name">Obsidian</span><code>#0F1116</code><span class="bk-sw-use" data-i18n="bk.col.night">पेज की गहरी पृष्ठभूमि, ग्रेफ़ाइट कार्ड के साथ।</span></div>
       </div>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="bk-col-tokens">
         <table class="req bk-tokens">
-          <caption data-i18n="bk.col.tokens">रंगों की भूमिकाएँ, हल्की और गहरी थीम</caption>
+          <caption id="bk-col-tokens" data-i18n="bk.col.tokens">रंगों की भूमिकाएँ, हल्की और गहरी थीम</caption>
           <thead>
             <tr><th scope="col" data-i18n="bk.col.role">भूमिका</th><th scope="col" data-i18n="bk.col.light">हल्की</th><th scope="col" data-i18n="bk.col.dark">गहरी</th><th scope="col" data-i18n="bk.col.use">इस्तेमाल</th></tr>
           </thead>
           <tbody>
-            <tr><th scope="row"><code>bg</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-paper"></span><code>#F4F2FB</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-night"></span><code>#140E33</code></td><td data-i18n="bk.col.bg">पेज और स्क्रीन की पृष्ठभूमि।</td></tr>
-            <tr><th scope="row"><code>bg-raised</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-mist"></span><code>#E2DCF6</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-night2"></span><code>#1E1648</code></td><td data-i18n="bk.col.raised">शांत दूसरी सतह, जैसे «प्राप्त करें» कार्ड।</td></tr>
-            <tr><th scope="row"><code>rule</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-mist"></span><code>#E2DCF6</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-rule"></span><code>#2E2566</code></td><td data-i18n="bk.col.rule">विभाजक रेखाएँ; सिर्फ़ सजावट।</td></tr>
-            <tr><th scope="row"><code>outline</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-muted"></span><code>#463D72</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-glowmuted"></span><code>#B9B1E0</code></td><td data-i18n="bk.col.outline">फ़ील्ड और आउटलाइन बटनों के किनारे।</td></tr>
-            <tr><th scope="row"><code>ink</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-ink"></span><code>#22184F</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-paper"></span><code>#F4F2FB</code></td><td data-i18n="bk.col.text">टेक्स्ट और शीर्षक।</td></tr>
-            <tr><th scope="row"><code>ink-muted</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-muted"></span><code>#463D72</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-glowmuted"></span><code>#B9B1E0</code></td><td data-i18n="bk.col.muted">गौण टेक्स्ट: विवरण, नोट, इकाइयाँ।</td></tr>
-            <tr><th scope="row"><code>accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-violet"></span><code>#6D4AE0</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-glow"></span><code>#A68BFF</code></td><td data-i18n="bk.col.accent">एकमात्र मुख्य क्रिया, लिंक, फ़ोकस रिंग। हर स्क्रीन पर एक बार।</td></tr>
-            <tr><th scope="row"><code>on-accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-white"></span><code>#FFFFFF</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-night"></span><code>#140E33</code></td><td data-i18n="bk.col.onaccent">उभार रंग की भराई पर टेक्स्ट; गहरी थीम में गहरा, क्योंकि वहाँ उभार रंग हल्का है।</td></tr>
-            <tr><th scope="row"><code>success</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-success"></span><code>#0A7357</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-success-d"></span><code>#7ED9B5</code></td><td data-i18n="bk.col.success">पूरा हुआ। हमेशा आइकन या शब्द के साथ, कभी सिर्फ़ रंग नहीं।</td></tr>
-            <tr><th scope="row"><code>error</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-error"></span><code>#BA1A1A</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-error-d"></span><code>#FFB4AB</code></td><td data-i18n="bk.col.error">कुछ गलत हुआ। हमेशा आइकन या शब्द के साथ।</td></tr>
+            <tr><th scope="row"><code>mark</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-carbon"></span><code>#14161D</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-chalk"></span><code>#F2F4F8</code></td><td data-i18n="bk.col.mark">शुद्ध मोनोक्रोम स्याही में Beam Drop चिह्न (16.8:1 हल्का, 17.2:1 गहरा)।</td></tr>
+            <tr><th scope="row"><code>bg</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-alabaster"></span><code>#F7F7F5</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-obsidian"></span><code>#0F1116</code></td><td data-i18n="bk.col.bg">पेज और स्क्रीन की पृष्ठभूमि।</td></tr>
+            <tr><th scope="row"><code>surface</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-surface"></span><code>#FFFFFF</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-graphite"></span><code>#161922</code></td><td data-i18n="bk.col.surface">कार्ड, ट्रांसफ़र नमूने, ऐप फ़्रेम और तालिकाएँ।</td></tr>
+            <tr><th scope="row"><code>bg-raised</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-stone"></span><code>#EEEEEC</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-elevated"></span><code>#1E222E</code></td><td data-i18n="bk.col.raised">कोड ब्लॉक और टैग के लिए शांत धँसी हुई सतह।</td></tr>
+            <tr><th scope="row"><code>rule</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-rule-l"></span><code>#DFDFE2</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-rule-d"></span><code>#282E3D</code></td><td data-i18n="bk.col.rule">विभाजक रेखाएँ; सिर्फ़ सजावट।</td></tr>
+            <tr><th scope="row"><code>outline</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-outline-l"></span><code>#646A78</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-outline-d"></span><code>#8790A1</code></td><td data-i18n="bk.col.outline">फ़ील्ड और आउटलाइन बटनों के किनारे।</td></tr>
+            <tr><th scope="row"><code>text</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-carbon"></span><code>#14161D</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-chalk"></span><code>#F2F4F8</code></td><td data-i18n="bk.col.text">टेक्स्ट और शीर्षक।</td></tr>
+            <tr><th scope="row"><code>text-2</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-slate"></span><code>#4A4F5C</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-silver"></span><code>#A3ABB9</code></td><td data-i18n="bk.col.muted">गौण टेक्स्ट: विवरण, नोट, इकाइयाँ।</td></tr>
+            <tr><th scope="row"><code>accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-cobalt"></span><code>#1E47B8</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-ice"></span><code>#7DB4FF</code></td><td data-i18n="bk.col.accent">एकमात्र मुख्य क्रिया, लिंक, फ़ोकस रिंग। हर स्क्रीन पर एक बार।</td></tr>
+            <tr><th scope="row"><code>on-accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-white"></span><code>#FFFFFF</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-navy"></span><code>#0B1220</code></td><td data-i18n="bk.col.onaccent">उभार रंग की भराई पर टेक्स्ट; गहरी थीम में गहरा, क्योंकि वहाँ उभार रंग हल्का है।</td></tr>
+            <tr><th scope="row"><code>success</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-success"></span><code>#0B6E4F</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-success-d"></span><code>#6EE7B7</code></td><td data-i18n="bk.col.success">पूरा हुआ। हमेशा आइकन या शब्द के साथ, कभी सिर्फ़ रंग नहीं।</td></tr>
+            <tr><th scope="row"><code>error</code></th><td><span class="bk-mode" data-i18n="bk.col.light">हल्की</span><span class="bk-dot-sw bk-c-error"></span><code>#B81D24</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">गहरी</span><span class="bk-dot-sw bk-c-error-d"></span><code>#FCA5A5</code></td><td data-i18n="bk.col.error">कुछ गलत हुआ। हमेशा आइकन या शब्द के साथ।</td></tr>
           </tbody>
         </table>
       </div>
       <dl class="facts bk-contrast">
-        <div><dt data-i18n="bk.col.c1">पृष्ठभूमि पर टेक्स्ट</dt><dd data-i18n="bk.col.c1.d">कागज़ पर स्याही 14.4:1, रात पर कागज़ 16.6:1।</dd></div>
-        <div><dt data-i18n="bk.col.c2">टेक्स्ट के रूप में उभार</dt><dd data-i18n="bk.col.c2.d">कागज़ पर बैंगनी 5.1:1, रात पर चमक 6.8:1। उभरी सतह पर उभार और सफलता के रंग सिर्फ़ बड़े टेक्स्ट और आइकन के लिए हैं।</dd></div>
+        <div><dt data-i18n="bk.col.c1">पृष्ठभूमि पर टेक्स्ट</dt><dd data-i18n="bk.col.c1.d">अलाबास्टर पर ऑब्सिडियन स्याही 16.8:1; ऑब्सिडियन पर चॉक सफ़ेद 17.2:1।</dd></div>
+        <div><dt data-i18n="bk.col.c2">टेक्स्ट और भराव के रूप में उभार रंग</dt><dd data-i18n="bk.col.c2.d">ऐलाबास्टर पर कोबाल्ट 7.4:1 (कोबाल्ट पर सफ़ेद 7.9:1); ऑब्सिडियन पर आइस कोबाल्ट 8.9:1 (आइस कोबाल्ट पर नेवी 8.8:1)।</dd></div>
       </dl>
+      <p class="note" data-i18n="bk.col.theme">डिफ़ॉल्ट रूप से साइट color-scheme मेटाडेटा के ज़रिए हल्की ऐलाबास्टर और गहरी ऑब्सिडियन थीम के बीच सिस्टम की थीम अपनाती है। हेडर का टॉगल बिना किसी कुकी या सर्वर अनुरोध के इसी ब्राउज़र में स्थानीय रूप से थीम बदलता है; सिस्टम थीम से मेल खाने वाले विकल्प पर लौटने से सहेजी गई पसंद हट जाती है।</p>
     </section>
 
     <section class="block" id="type" aria-labelledby="type-title">
       <h2 id="type-title" data-i18n="bk.type.title">टाइप</h2>
-      <p data-i18n="bk.type.lede">SIL Open Font License के तहत दो खुले टाइपफ़ेस, इसी साइट से दिए जाते हैं। जहाँ कोई लिपि शामिल नहीं होती, वहाँ सिस्टम का अपना फ़ॉन्ट ले लेता है।</p>
-      <div class="bk-grid bk-grid-2">
+      <p data-i18n="bk.type.lede">SIL Open Font License के तहत तीन खुले टाइपफ़ेस, इसी साइट से दिए जाते हैं। जहाँ कोई लिपि शामिल नहीं होती, वहाँ सिस्टम का अपना फ़ॉन्ट ले लेता है।</p>
+      <div class="bk-grid bk-grid-3">
         <div class="bk-face">
           <p class="bk-face-sample bk-display" aria-hidden="true">Aa</p>
           <h3>Bricolage Grotesque</h3>
@@ -383,13 +443,19 @@
           <h3>Atkinson Hyperlegible</h3>
           <p data-i18n="bk.type.body">बाकी सब: सामान्य टेक्स्ट, बटन और फ़ील्ड। Braille Institute ने बनाया ताकि I, l और 1 जैसे मिलते-जुलते अक्षर अलग पहचाने जाएँ।</p>
         </div>
+        <div class="bk-face">
+          <p class="bk-face-sample bk-mono-face" aria-hidden="true">01</p>
+          <h3>IBM Plex Mono</h3>
+          <p data-i18n="bk.type.mono">ट्रांसफ़र कोड, सत्यापन शब्द, CLI कमांड, तकनीकी विवरण और क्रिप्टोग्राफ़िक पहचानकर्ता, SIL OFL-1.1 के तहत रेगुलर (400) और सेमीबोल्ड (600) लैटिन WOFF2 में।</p>
+        </div>
       </div>
-      <ol class="bk-scale">
-        <li><span class="bk-scale-meta"><code>h1</code> <span>Bricolage 800 · clamp(2.6rem, 6.4vw, 4.75rem) · −0.035em</span></span><span class="bk-t-hero" data-i18n="bk.type.s1">हर डिवाइस से हर डिवाइस तक</span></li>
-        <li><span class="bk-scale-meta"><code>h2</code> <span>Bricolage 800 · clamp(1.75rem, 3.6vw, 2.5rem) · −0.025em</span></span><span class="bk-t-section" data-i18n="nav.how">यह कैसे काम करता है</span></li>
-        <li><span class="bk-scale-meta"><code>h3</code> <span>Bricolage 700 · 1.25rem</span></span><span class="bk-t-title" data-i18n="how.s2.t">कोड साझा करें</span></li>
+      <ol class="bk-scale" role="list">
+        <li><span class="bk-scale-meta"><code>h1</code> <span>Bricolage 800 · clamp(2.15rem, 1.1rem + 4.4vw, 4.4rem) · −0.035em</span></span><span class="bk-t-hero" data-i18n="bk.type.s1">हर डिवाइस से हर डिवाइस तक</span></li>
+        <li><span class="bk-scale-meta"><code>h2</code> <span>Bricolage 800 · clamp(1.65rem, 1.1rem + 2vw, 2.45rem) · −0.025em</span></span><span class="bk-t-section" data-i18n="nav.how">यह कैसे काम करता है</span></li>
+        <li><span class="bk-scale-meta"><code>h3</code> <span>Bricolage 700 · 1.225rem</span></span><span class="bk-t-title" data-i18n="how.s2.t">कोड साझा करें</span></li>
         <li><span class="bk-scale-meta"><code>body</code> <span>Atkinson 400 · 1.0625rem · 1.6</span></span><span class="bk-t-body" data-i18n="why.r1.d">फ़ाइलें आपके डिवाइस से उनके डिवाइस तक जाती हैं। किसी कंपनी के सर्वर पर कोई कॉपी इंतज़ार नहीं करती, और कोई लिंक एक हफ़्ते में खत्म नहीं होता।</span></li>
-        <li><span class="bk-scale-meta"><code>small</code> <span>Atkinson 700 · 0.875rem · +0.06em</span></span><span class="eyebrow" data-i18n="hero.eyebrow">मुफ़्त · ओपन सोर्स · बीटा</span></li>
+        <li><span class="bk-scale-meta"><code>small</code> <span>Atkinson 700 · 0.8125rem · +0.06em</span></span><span class="eyebrow" data-i18n="hero.eyebrow">मुफ़्त · ओपन सोर्स · बीटा</span></li>
+        <li><span class="bk-scale-meta"><code>mono</code> <span>IBM Plex Mono 400 / 600 · 0.875rem · tabular-nums</span></span><span class="bk-t-mono" lang="en">7-harbor-rocket · Noise_XXpsk3 + ML-KEM-768</span></li>
       </ol>
       <p class="note" data-i18n="bk.type.rules">सामान्य टेक्स्ट की पंक्तियाँ 44rem से कम रहती हैं। एक के नीचे एक आने वाली संख्याएँ, जैसे आकार और प्रतिशत, सारणी अंक इस्तेमाल करती हैं। अरबी लिपि वाली भाषाओं में अक्षरों के बीच की दूरी हटा दी जाती है, क्योंकि वह जोड़ तोड़ देगी।</p>
     </section>
@@ -400,7 +466,7 @@
       <h3 data-i18n="bk.btn.kinds">तीन तरह के बटन</h3>
       <div class="bk-grid bk-grid-3">
         <figure class="bk-fig">
-          <div class="bk-stage bk-stage-ui"><span class="btn btn-primary" aria-hidden="true" data-i18n="how.s1.t">फ़ाइलें चुनें</span></div>
+          <div class="bk-stage bk-stage-ui"><span class="btn btn-primary" aria-hidden="true" data-i18n="bk.cmp.choose">फ़ाइलें चुनें</span></div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.btn.main">मुख्य क्रिया</span>
             <span data-i18n="bk.btn.main.d">उभार रंग से भरा, लेबल उभार पर टेक्स्ट के रंग में। हर स्क्रीन पर एक, उस काम के लिए जो ज़्यादातर लोग आगे करते हैं।</span>
@@ -494,7 +560,7 @@
       <div class="bk-grid bk-grid-2">
         <div class="bk-col">
           <h3 data-i18n="bk.sp.scale">दूरी</h3>
-          <ul class="bk-bars">
+          <ul class="bk-bars" role="list">
             <li><span class="bk-bar bk-w8"></span><code>8</code><span data-i18n="bk.sp.8">आइकन से लेबल, शीर्षक से टेक्स्ट</span></li>
             <li><span class="bk-bar bk-w16"></span><code>16</code><span data-i18n="bk.sp.16">कार्डों के बीच, ब्लॉक के अंदर</span></li>
             <li><span class="bk-bar bk-w24"></span><code>24</code><span data-i18n="bk.sp.24">कार्ड के अंदर, स्क्रीन का किनारा (फ़ोन पर 16)</span></li>
@@ -504,7 +570,7 @@
         </div>
         <div class="bk-col">
           <h3 data-i18n="bk.sp.radius">कोने</h3>
-          <ul class="bk-radii">
+          <ul class="bk-radii" role="list">
             <li><span class="bk-rad bk-r8"></span><code>8</code><span data-i18n="bk.sp.r8">प्रगति बार</span></li>
             <li><span class="bk-rad bk-r16"></span><code>16</code><span data-i18n="bk.sp.r16">टेक्स्ट फ़ील्ड, कोड बॉक्स</span></li>
             <li><span class="bk-rad bk-r28"></span><code>28</code><span data-i18n="bk.sp.r28">कार्ड</span></li>
@@ -536,7 +602,7 @@
 
     <section class="block" id="voice" aria-labelledby="voice-title">
       <h2 id="voice-title" data-i18n="bk.vo.title">लहजा</h2>
-      <ul class="reasons">
+      <ul class="reasons" role="list">
         <li>
           <h3 data-i18n="bk.vo1.t">बताएँ कि क्या हो रहा है</h3>
           <p data-i18n="bk.vo1.d">बटन अपनी क्रिया का नाम लेता है: «फ़ाइलें चुनें», «स्वीकार करें»। त्रुटि बताती है कि क्या गलत हुआ और आगे क्या करें, बिना माफ़ी माँगे।</p>
@@ -559,7 +625,7 @@
     <section class="block" id="use" aria-labelledby="use-title">
       <h2 id="use-title" data-i18n="bk.use.title">नाम और चिह्न का उपयोग</h2>
       <p data-i18n="bk.use.lede">TotalDrop ओपन सोर्स है, लेकिन इसके लाइसेंस कोड पर लागू होते हैं, TotalDrop के नाम और चिह्न पर नहीं। ये नियम इसलिए हैं ताकि TotalDrop नाम वाला ऐप सच में इसी प्रोजेक्ट से आए।</p>
-      <ul class="reasons bk-use-yes">
+      <ul class="reasons bk-use-yes" role="list">
         <li>
           <h3 data-i18n="bk.use1.t">इसके बारे में लिखें</h3>
           <p data-i18n="bk.use1.d">totaldrop.app का लिंक दें और लेखों, समीक्षाओं, वीडियो और कक्षाओं में TotalDrop का ज़िक्र नाम और बिना बदले चिह्न के साथ करें। अनुमति माँगने की ज़रूरत नहीं।</p>
@@ -577,7 +643,7 @@
           <p data-i18n="bk.use4.d">लाइसेंस आपको कोड बदलने देते हैं। अपना संस्करण अपने नाम और चिह्न के साथ प्रकाशित करें। आप कह सकते हैं कि यह TotalDrop पर आधारित है, लेकिन यह संकेत न दें कि TotalDrop इसे अनुमोदित करता है।</p>
         </li>
       </ul>
-      <ul class="reasons bk-use-no">
+      <ul class="reasons bk-use-no" role="list">
         <li>
           <p class="bk-no" data-i18n="bk.no.label">न करें</p>
           <p data-i18n="bk.use.no1">किसी भी चीज़ को TotalDrop का आधिकारिक संस्करण, साझेदार या अनुमोदित उत्पाद बताना।</p>
@@ -600,48 +666,96 @@
         <li><a href="https://www.instagram.com/totaldropapp/" rel="me" dir="ltr">instagram.com/totaldropapp</a></li>
         <li><a href="https://www.threads.com/@totaldropapp" rel="me" dir="ltr">threads.com/@totaldropapp</a></li>
       </ul>
-      <p class="actions"><a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/blob/main/docs/marka.md" hreflang="tr" data-i18n="bk.use.rules">पूरे नियम रिपॉज़िटरी में (तुर्की में)</a></p>
+      <p class="actions"><a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/blob/main/docs/marka.md" hreflang="en" data-i18n="bk.use.rules">पूरे नियम रिपॉज़िटरी में</a></p>
     </section>
 
     <section class="block" id="files" aria-labelledby="files-title">
       <h2 id="files-title" data-i18n="bk.files.title">डाउनलोड</h2>
       <p data-i18n="bk.files.lede">प्रिंट और स्क्रीन के लिए वेक्टर फ़ाइलें (SVG), और पारदर्शी पृष्ठभूमि वाली PNG फ़ाइलें। इन्हें जैसी हैं वैसी इस्तेमाल करें।</p>
-      <ul class="platforms bk-files">
+      <ul class="platforms bk-files" role="list">
         <li class="platform">
-          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-mark.svg" alt="" width="96" height="96"></div>
+          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-mark.svg" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
           <h3 id="f-mark" data-i18n="bk.f.mark">हल्की पृष्ठभूमि के लिए चिह्न</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-mark" href="/brand/files/totaldrop-mark.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-mark" href="/brand/files/totaldrop-mark.png" download>PNG · 1024</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-mark-dark.svg" alt="" width="96" height="96"></div>
+          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-mark-dark.svg" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
           <h3 id="f-markdark" data-i18n="bk.f.markdark">गहरी पृष्ठभूमि के लिए चिह्न</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-markdark" href="/brand/files/totaldrop-mark-dark.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-markdark" href="/brand/files/totaldrop-mark-dark.png" download>PNG · 1024</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-logo.svg" alt="" width="226" height="48"></div>
+          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-logo.svg" alt="" width="226" height="48" loading="lazy" decoding="async"></div>
           <h3 id="f-logo" data-i18n="bk.f.logo">हल्की पृष्ठभूमि के लिए लोगो</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-logo" href="/brand/files/totaldrop-logo.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-logo" href="/brand/files/totaldrop-logo.png" download>PNG · 2400</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-logo-dark.svg" alt="" width="226" height="48"></div>
+          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-logo-dark.svg" alt="" width="226" height="48" loading="lazy" decoding="async"></div>
           <h3 id="f-logodark" data-i18n="bk.f.logodark">गहरी पृष्ठभूमि के लिए लोगो</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-logodark" href="/brand/files/totaldrop-logo-dark.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-logodark" href="/brand/files/totaldrop-logo-dark.png" download>PNG · 2400</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-file-prev"><img src="/brand/files/totaldrop-icon.svg" alt="" width="96" height="96"></div>
+          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-icon.svg" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
           <h3 id="f-icon" data-i18n="bk.f.icon">ऐप आइकन</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-icon" href="/brand/files/totaldrop-icon.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-icon" href="/brand/files/totaldrop-icon.png" download>PNG · 1024</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-mono bk-file-prev"><img src="/brand/files/totaldrop-mark-black.svg" alt="" width="48" height="48"><img class="bk-on-black" src="/brand/files/totaldrop-mark-white.svg" alt="" width="48" height="48"></div>
+          <div class="bk-stage bk-mono bk-file-prev"><img src="/brand/files/totaldrop-mark-black.svg" alt="" width="48" height="48" loading="lazy" decoding="async"><img class="bk-on-black" src="/brand/files/totaldrop-mark-white.svg" alt="" width="48" height="48" loading="lazy" decoding="async"></div>
           <h3 id="f-mono" data-i18n="bk.f.mono">एक रंग, काला या सफ़ेद</h3>
-          <p data-i18n="bk.f.mono.d">सिर्फ़ वहाँ जहाँ रंगीन छपाई न हो सके, जैसे मुहर या नक्काशी।</p>
+          <p data-i18n="bk.f.mono.d">एकल-स्याही मुद्रण, मोहर या उत्कीर्णन के लिए शुद्ध #000000 और #FFFFFF वेक्टर।</p>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-mono" href="/brand/files/totaldrop-mark-black.svg" download data-i18n="bk.f.black">काला SVG</a><a class="btn btn-quiet" aria-describedby="f-mono" href="/brand/files/totaldrop-mark-white.svg" download data-i18n="bk.f.white">सफ़ेद SVG</a></p>
         </li>
       </ul>
       <dl class="facts">
-        <div><dt data-i18n="bk.f.fonts">फ़ॉन्ट</dt><dd data-i18n="bk.f.fonts.d">Bricolage Grotesque और Atkinson Hyperlegible, SIL Open Font License के तहत मुफ़्त हैं; इन्हें उनके निर्माताओं से या Google Fonts से लें।</dd></div>
+        <div>
+          <dt data-i18n="bk.f.fonts">फ़ॉन्ट</dt>
+          <dd data-i18n="bk.f.fonts.d">Bricolage Grotesque, Atkinson Hyperlegible और IBM Plex Mono, SIL Open Font License (OFL-1.1) के तहत मुफ़्त हैं; यह साइट बिना किसी बाहरी अनुरोध के अपनी WOFF2 प्रतियाँ खुद परोसती है।</dd>
+        </div>
+        <div>
+          <dt data-i18n="bk.f.licenses">फ़ॉन्ट लाइसेंस</dt>
+          <dd class="bk-font-links">
+            <a href="/fonts/LICENSE-bricolage-grotesque.txt">Bricolage Grotesque (OFL-1.1)</a>
+            <a href="/fonts/LICENSE-atkinson-hyperlegible.txt">Atkinson Hyperlegible (OFL-1.1)</a>
+            <a href="/fonts/LICENSE-ibm-plex-mono.txt">IBM Plex Mono (OFL-1.1)</a>
+          </dd>
+        </div>
       </dl>
+    </section>
+
+    <section class="block" id="social-kit" aria-labelledby="social-kit-title">
+      <h2 id="social-kit-title" data-i18n="bk.social.title">सोशल मीडिया और प्रेस किट</h2>
+      <p data-i18n="bk.social.lede">आधिकारिक चैनलों, प्रेस कवरेज और सामुदायिक साझाकरण के लिए प्रमुख सोशल आकारों (Instagram, Threads, X, Facebook और TikTok सहित) में अपलोड के लिए तैयार Monochrome Ink फ़ाइलें। हर PNG स्व-होस्ट फ़ॉन्ट के साथ मूल Beam Drop वेक्टर से बनी है।</p>
+      <ul class="platforms bk-files" role="list">
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-avatar-dark.png" alt="" width="144" height="144" loading="lazy" decoding="async"></div>
+          <h3 id="f-avatar" data-i18n="bk.f.avatar">प्रोफ़ाइल अवतार</h3>
+          <p data-i18n="bk.f.avatar.d">Instagram, Threads, X, Facebook और TikTok पर गोल क्रॉप के लिए 1080 × 1080 वर्गाकार अवतार।</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-avatar" href="/brand/files/totaldrop-avatar-dark.png" download><span><span data-i18n="bk.col.dark">गहरी</span> · 1080</span></a><a class="btn btn-quiet" aria-describedby="f-avatar" href="/brand/files/totaldrop-avatar-light.png" download><span><span data-i18n="bk.col.light">हल्की</span> · 1080</span></a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-banner-x-dark.png" alt="" width="300" height="100" loading="lazy" decoding="async"></div>
+          <h3 id="f-bannerx" data-i18n="bk.f.bannerx">X हेडर बैनर</h3>
+          <p data-i18n="bk.f.bannerx.d">मोबाइल और डेस्कटॉप अवतार के सुरक्षित स्थान के साथ 1500 × 500 प्रोफ़ाइल हेडर।</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-bannerx" href="/brand/files/totaldrop-banner-x-dark.png" download><span><span data-i18n="bk.col.dark">गहरी</span> · 1500</span></a><a class="btn btn-quiet" aria-describedby="f-bannerx" href="/brand/files/totaldrop-banner-x-light.png" download><span><span data-i18n="bk.col.light">हल्की</span> · 1500</span></a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-banner-facebook-dark.png" alt="" width="284" height="108" loading="lazy" decoding="async"></div>
+          <h3 id="f-bannerfb" data-i18n="bk.f.bannerfb">Facebook पेज कवर</h3>
+          <p data-i18n="bk.f.bannerfb.d">डेस्कटॉप और मोबाइल की साझा सुरक्षित सीमा के अनुरूप 1640 × 624 कवर चित्र।</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-bannerfb" href="/brand/files/totaldrop-banner-facebook-dark.png" download><span><span data-i18n="bk.col.dark">गहरी</span> · 1640</span></a><a class="btn btn-quiet" aria-describedby="f-bannerfb" href="/brand/files/totaldrop-banner-facebook-light.png" download><span><span data-i18n="bk.col.light">हल्की</span> · 1640</span></a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-social-square-dark.png" alt="" width="144" height="144" loading="lazy" decoding="async"></div>
+          <h3 id="f-posts" data-i18n="bk.f.posts">फ़ीड, कैरोसेल और Reels टेम्पलेट</h3>
+          <p data-i18n="bk.f.posts.d">Instagram, Threads, X और TikTok के लिए वर्गाकार (1080 × 1080), 4:5 (1080 × 1350) और 9:16 (1080 × 1920) डार्क कार्ड।</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-posts" href="/brand/files/totaldrop-social-square-dark.png" download>1:1 · 1080</a><a class="btn btn-quiet" aria-describedby="f-posts" href="/brand/files/totaldrop-social-portrait-dark.png" download>4:5 · 1350</a><a class="btn btn-quiet" aria-describedby="f-posts" href="/brand/files/totaldrop-social-vertical-dark.png" download>9:16 · 1920</a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-press-card-dark.png" alt="" width="256" height="144" loading="lazy" decoding="async"></div>
+          <h3 id="f-press" data-i18n="bk.f.press">प्रेस और लिंक कार्ड</h3>
+          <p data-i18n="bk.f.press.d">लेखों और वीडियो के लिए 16:9 प्रेस कार्ड (1600 × 900) और 1280 × 640 OpenGraph पूर्वावलोकन कार्ड।</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-press" href="/brand/files/totaldrop-press-card-dark.png" download><span><span data-i18n="bk.col.dark">गहरी</span> · 1600</span></a><a class="btn btn-quiet" aria-describedby="f-press" href="/brand/files/totaldrop-press-card-light.png" download><span><span data-i18n="bk.col.light">हल्की</span> · 1600</span></a><a class="btn btn-quiet" aria-describedby="f-press" href="/social-preview.png" download>OG · 1280</a></p>
+        </li>
+      </ul>
     </section>
   </main>
 
@@ -663,7 +777,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

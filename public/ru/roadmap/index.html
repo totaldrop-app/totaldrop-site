@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Планы TotalDrop</title>
   <meta name="description" content="Что сделано, что дальше и что позже в TotalDrop, по платформам, на пути к версии 1.0.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/ru/roadmap/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/roadmap/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/roadmap/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="Что сделано, что дальше и что позже в TotalDrop, по платформам, на пути к версии 1.0.">
   <meta property="og:url" content="https://totaldrop.app/ru/roadmap/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="roadmap">
   <a class="skip" href="#main" data-i18n="skip">Перейти к содержимому</a>
 
   <header class="top">
     <a class="brand" href="/ru/" aria-label="Главная страница TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Основное меню" data-i18n-label="nav.label">
       <a href="/ru/#why" data-i18n="nav.why">Почему TotalDrop</a>
       <a href="/ru/#how" data-i18n="nav.how">Как это работает</a>
       <a href="/ru/#security" data-i18n="nav.security">Безопасность</a>
-      <a href="/ru/download/" data-i18n="nav.download">Скачать</a>
+      <a class="nav-dl" href="/ru/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Скачать</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Переключить на тёмную тему</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Переключить на светлую тему</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Язык</a>
       <select class="lang" id="lang-select" aria-label="Язык" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,174 +85,349 @@
   <main id="main">
     <p class="lang-note" role="note">Этот перевод — черновик, он проверяется.</p>
     <section class="dl-hero" aria-labelledby="rm-title">
-      <p class="eyebrow" data-i18n="rm.eyebrow">Планы · обновлено 30 октября 2026</p>
+      <p class="eyebrow" data-i18n="rm.eyebrow">Планы · обновлено: декабрь 2026</p>
       <h1 id="rm-title" data-i18n="rm.title">Что ждёт TotalDrop</h1>
       <p class="lede" data-i18n="rm.lede">Сроки — это цели, а не обещания: функция выходит, только когда она безопасна. Каждый шаг можно отслеживать в открытом репозитории.</p>
+    </section>
+
+    <section class="block" aria-labelledby="rm-order">
+      <h2 id="rm-order" data-i18n="rm.o.title">Порядок нашей работы</h2>
+      <ol class="rm-order" role="list">
+        <li>
+          <h3 data-i18n="rm.o1.t">Стабильность</h3>
+          <p data-i18n="rm.o1.d">Каждая передача доходит до конца в любой сети и даже после обрыва соединения.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o2.t">Необязательный аккаунт</h3>
+          <p data-i18n="rm.o2.d">Ваши собственные устройства и сохранённые контакты, без кодов и без аккаунтов на наших серверах.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o3.t">Новые платформы</h3>
+          <p data-i18n="rm.o3.d">Windows, iPhone, iPad и Mac.</p>
+        </li>
+      </ol>
+      <p class="note" data-i18n="rm.o.note">Новая идея встаёт в эту очередь, а не обходит её.</p>
     </section>
 
     <section class="block rm-phase is-done" aria-labelledby="rm-done">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.done.state">Готово</span>
-        <h2 id="rm-done" data-i18n="rm.done.when">Октябрь 2026</h2>
+        <h2 id="rm-done" data-i18n="rm.done.when">Октябрь и ноябрь 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.d1.t">Открытый протокол</h3>
-            <p data-i18n="rm.d1.d">TotalDrop Protocol v0: коды передачи на CPace, Noise XXpsk3 с постквантовым ML-KEM-768, QUIC с одноразовыми ключами. Описан, чтобы любой мог создать совместимое приложение.</p>
-            <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d2.t">Клиент командной строки</h3>
-            <p data-i18n="rm.d2.d">Отправка и получение из терминала в Linux, macOS и Windows.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d3.t">Бета для Android</h3>
-            <p data-i18n="rm.d3.d">Отправка и получение по коду, на вашем языке, в цветах телефона. В Google Play по приглашениям.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.d1.t">Открытый протокол</h3>
+          <p data-i18n="rm.d1.d">TotalDrop Protocol v0: коды передачи на CPace, Noise XXpsk3 с постквантовым ML-KEM-768, QUIC с одноразовыми ключами. Описан, чтобы любой мог создать совместимое приложение.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d2.t">Клиент командной строки</h3>
+          <p data-i18n="rm.d2.d">Отправка и получение из терминала в Linux или сборка из исходного кода через Cargo (готовые сборки для macOS и Windows в планах).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d3.t">Бета для Android</h3>
+          <p data-i18n="rm.d3.d">Отправка и получение по коду, на вашем языке, в цветах телефона. В Google Play по приглашениям.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d4.t">Приложение для Linux</h3>
-            <p data-i18n="rm.d4.d">Qt 6 и нативный Wayland. На лету следует теме KDE Plasma, Hyprland и Omarchy. Пакеты для Arch, Debian, Ubuntu и Fedora.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d4.t">Приложение для Linux</h3>
+          <p data-i18n="rm.d4.d">Qt 6 и нативный Wayland. На лету следует теме KDE Plasma, Hyprland и Omarchy. Пакеты для Arch, Debian, Ubuntu и Fedora.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d5.t">Сквозь файрволы</h3>
-            <p data-i18n="rm.d5.d">Оба устройства и слушают, и подключаются сами, поэтому файрвол на одной стороне больше не мешает передаче.</p>
-            <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n1.t">Через интернет</h3>
-            <p data-i18n="rm.n1.d">Устройства узнают свой публичный адрес через STUN и соединяются напрямую через большинство домашних роутеров. Когда это невозможно, зашифрованный трафик идёт через наш ретранслятор в Cloudflare, который не может его прочитать.</p>
-            <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n2.t">Режим конфиденциальности в командной строке</h3>
-            <p data-i18n="rm.n2.d">Только через ретранслятор: другая сторона никогда не узнает ваш IP-адрес.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x7.t">Режим конфиденциальности в приложениях</h3>
-            <p data-i18n="rm.x7.d">Один переключатель в настройках: всё идёт через ретранслятор, поэтому другое устройство никогда не узнает ваш IP-адрес.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d5.t">Сквозь файрволы</h3>
+          <p data-i18n="rm.d5.d">Оба устройства и слушают, и подключаются сами, поэтому файрвол на одной стороне больше не мешает передаче.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n1.t">Через интернет</h3>
+          <p data-i18n="rm.n1.d">Устройства узнают свой публичный адрес через STUN и соединяются напрямую через большинство домашних роутеров. Когда это невозможно, зашифрованный трафик идёт через наш ретранслятор в Cloudflare, который не может его прочитать.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n2.t">Режим конфиденциальности в командной строке</h3>
+          <p data-i18n="rm.n2.d">Только через ретранслятор: другая сторона никогда не узнает ваш IP-адрес.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/68"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #68</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x7.t">Режим конфиденциальности в приложениях</h3>
+          <p data-i18n="rm.x7.d">Один переключатель в настройках: всё идёт через ретранслятор, поэтому другое устройство никогда не узнает ваш IP-адрес.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android · Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x8.t">Linux на ARM</h3>
-            <p data-i18n="rm.x8.d">Пакеты .deb и .rpm для компьютеров на ARM64, таких как Snapdragon X и NVIDIA RTX Spark.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/124"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #124</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x8.t">Linux на ARM</h3>
+          <p data-i18n="rm.x8.d">Пакеты .deb и .rpm для компьютеров на ARM64, таких как Snapdragon X и NVIDIA RTX Spark.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x9.t">На вашем языке</h3>
-            <p data-i18n="rm.x9.d">Приложения и этот сайт на 35 языках, с числовыми форматами вашего региона. Носители языка проверяют черновики.</p>
-            <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/86"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #86</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x9.t">На вашем языке</h3>
+          <p data-i18n="rm.x9.d">Приложения и этот сайт на 35 языках, с числовыми форматами вашего региона. Носители языка проверяют черновики.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/52"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #52</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/127"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #127</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d6.t">Отправка текста и буфера обмена</h3>
+          <p data-i18n="rm.d6.d">Отправьте заметку, ссылку или то, что скопировали. Это придёт как текст, который можно скопировать, а не как файл.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/313"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #313</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/326"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #326</a>
+          </p>
+        </li>
       </ul>
     </section>
     <section class="block rm-phase is-now" aria-labelledby="rm-now">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.now.state">Сейчас</span>
-        <h2 id="rm-now" data-i18n="rm.now.when">Ноябрь 2026</h2>
+        <h2 id="rm-now" data-i18n="rm.now.when">Декабрь 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x1.t">Сканирование QR-кода камерой</h3>
-            <p data-i18n="rm.x1.d">Наведите телефон на экран отправителя вместо ввода кода.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.s1.t">Более стабильные передачи</h3>
+          <p data-i18n="rm.s1.d">Передача должна продолжаться, когда телефон уходит с экрана, ноутбук хочет уснуть или проходит только ретранслятор.</p>
+          <p class="rm-status" data-i18n="rm.s1.s">Готово: краткий обрыв сети больше не завершает передачу, а Linux не даёт компьютеру уснуть во время передачи (0.3.0-beta.7). В следующем релизе Android: один раз запрашивает работу без ограничений батареи. Далее: фон и сон на других платформах, а также более стабильная и быстрая передача через ретранслятор.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/340"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #340</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/185"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #185</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d8.t">Чаще прямое соединение</h3>
+          <p data-i18n="rm.d8.d">Пути через IPv6, а в Linux — порт на домашнем роутере, открытый только на время передачи и закрытый после неё, чтобы меньше передач шло через ретранслятор.</p>
+          <p class="rm-status" data-i18n="rm.d8.s">Готово в Linux (0.3.0-beta.7): прямые маршруты IPv6 и временный проброс порта на роутере. В следующем релизе Android: маршруты IPv6.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/403"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #403</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/406"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #406</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f1.t">Отправляйте оттуда, где вы</h3>
+          <p data-i18n="rm.f1.d">Отправляйте, не открывая сначала TotalDrop: из меню «Поделиться», выделенного текста или файлового менеджера.</p>
+          <p class="rm-status" data-i18n="rm.f1.s">Готово: меню «Поделиться», выделение текста, буфер обмена и ярлыки значка в Android; ссылки для приёма, действие для буфера обмена в меню запуска и правый клик в Dolphin, Nautilus и Nemo в Linux. В следующих версиях: ссылки для приёма, открывающие приложение в Android. Дальше: плитка в быстрых настройках на Android и меню «Поделиться» в KDE на Linux.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/53"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #53</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/54"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #54</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x1.t">Сканирование QR-кода камерой</h3>
+          <p data-i18n="rm.x1.d">Наведите телефон на экран отправителя вместо ввода кода.</p>
+          <p class="rm-status" data-i18n="rm.x1.s">В следующем релизе Android: показ и сканирование QR-кодов камерой.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x2.t">Получение в браузере</h3>
-            <p data-i18n="rm.x2.d">Откройте ссылку, введите код, сохраните файлы. Ничего не нужно устанавливать, и всё так же со сквозным шифрованием.</p>
-            <span class="rm-plat">Web</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/29"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #29</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-next">
+    <section class="block rm-phase" aria-labelledby="rm-next">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.next.state">Далее</span>
         <h2 id="rm-next" data-i18n="rm.next.when">Зима 2026–27</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x3.t">Возобновление прерванных передач</h3>
-            <p data-i18n="rm.x3.d">Оборвавшееся соединение продолжает с места остановки, не отправляя заново то, что уже пришло.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.x3.t">Возобновление прерванных передач</h3>
+          <p data-i18n="rm.x3.d">Оборвавшееся соединение продолжает с места остановки, не отправляя заново то, что уже пришло.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x4.t">Переход с ретранслятора на прямое соединение</h3>
-            <p data-i18n="rm.x4.d">Передача, начавшаяся через ретранслятор, переходит на прямой путь, как только он появляется.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/31"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #31</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x4.t">Переход с ретранслятора на прямое соединение</h3>
+          <p data-i18n="rm.x4.d">Передача, начавшаяся через ретранслятор, переходит на прямой путь, как только он появляется, и сразу реагирует на смену сети, а не ждёт тишины.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x5.t">Приложение для Windows</h3>
-            <p data-i18n="rm.x5.d">Нативное приложение для Windows 11. С подписью, когда пожертвования покроют сертификат.</p>
-            <span class="rm-plat">Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x6.t">Arch User Repository</h3>
-            <p data-i18n="rm.x6.d">Установка и обновление через ваш AUR-помощник.</p>
-            <span class="rm-plat">Linux</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/32"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #32</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c1.t">Огромные папки, мало памяти</h3>
+          <p data-i18n="rm.c1.d">Список файлов читается по частям, поэтому даже папке с очень длинным списком у получателя нужно мало памяти.</p>
+          <p class="rm-status" data-i18n="rm.c1.s">В ближайших релизах: потоковое декодирование манифеста и сообщений протокола в ядре.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/47"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #47</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f2.t">Flathub и Steam Deck</h3>
+          <p data-i18n="rm.f2.d">TotalDrop во Flathub и проверка на Steam Deck в режиме рабочего стола и игровом режиме. То же приложение для Linux, а не отдельное.</p>
+          <p class="rm-status" data-i18n="rm.f2.s">Готово: Flatpak собирается в нашем CI. Дальше: заявка во Flathub.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · Steam Deck</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/295"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #295</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x6.t">Менеджеры пакетов</h3>
+          <p data-i18n="rm.x6.d">Готовые программы командной строки из нашего CI, затем Homebrew, Scoop, AUR и winget.</p>
+          <p class="rm-status" data-i18n="rm.x6.s">Спроектировано (решение 0015); добавлены Arch PKGBUILD и подготовка для AUR. Далее: готовые бинарники CLI, Homebrew, Scoop и winget.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · macOS · Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/34"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #34</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/344"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #344</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-later">
+    <section class="block rm-phase" aria-labelledby="rm-later">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.later.state">Позже</span>
         <h2 id="rm-later" data-i18n="rm.later.when">2027</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.l1.t">iPhone, iPad и Mac</h3>
-            <p data-i18n="rm.l1.d">Нативные приложения, когда пожертвования покроют аккаунт разработчика Apple.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.l3.t">Аккаунт, который сервер никогда не хранит</h3>
+          <p data-i18n="rm.l3.d">Необязательно: без почты, телефона, пароля и номера для ввода. Аккаунт хранят ваши устройства; ваши устройства отправляют файлы друг другу, а сохранённые контакты — вам, без кода.</p>
+          <p class="rm-status" data-i18n="rm.l3.s">Спроектировано (решение 0013); шесть формальных моделей проверяются с помощью Tamarin. Дальше: остальные модели и независимая проверка криптографом, затем сервер и приложения.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/37"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #37</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/251"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #251</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l4.t">Сохранённые контакты</h3>
+          <p data-i18n="rm.l4.d">Свяжите устройства один раз, сверьте четыре слова и отправляйте этому человеку файлы без кода.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/38"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #38</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x5.t">Приложение для Windows</h3>
+          <p data-i18n="rm.x5.d">Нативное приложение для Windows 11 из Microsoft Store.</p>
+          <p class="rm-status" data-i18n="rm.x5.s">Спроектировано (решение 0016).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/33"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #33</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l1.t">iPhone, iPad и Mac</h3>
+          <p data-i18n="rm.l1.d">Нативные приложения, когда пожертвования покроют аккаунт разработчика Apple.</p>
+          <p class="rm-meta">
             <span class="rm-plat">iOS · macOS</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l2.t">Ссылки и доставка офлайн</h3>
-            <p data-i18n="rm.l2.d">Отправка тому, кто не в сети: зашифрованная копия ждёт до 7 дней, и открыть её можно только по ссылке.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/35"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #35</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l2.t">Ссылки и доставка офлайн</h3>
+          <p data-i18n="rm.l2.d">Отправка тому, кто не в сети: зашифрованная копия ждёт до 7 дней, и открыть её можно только по ссылке.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l3.t">Аккаунт, который сервер никогда не хранит</h3>
-            <p data-i18n="rm.l3.d">Необязательно: без почты, телефона, пароля и номера для ввода. Аккаунт хранят ваши устройства; ваши устройства отправляют файлы друг другу, а сохранённые контакты — вам, без кода.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/36"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #36</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c2.t">Ещё больше прямых путей</h3>
+          <p data-i18n="rm.c2.d">Находить устройство в той же сети даже без интернета, чаще проходить через строгие роутеры и измерить второй ретранслятор, который может оказаться быстрее.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l4.t">Сохранённые контакты</h3>
-            <p data-i18n="rm.l4.d">Свяжите устройства один раз, сверьте четыре слова и отправляйте этому человеку файлы без кода.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/401"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #401</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l5.t">Режим конфиденциальности через Tor</h3>
+          <p data-i18n="rm.l5.d">Доступ к ретранслятору через Tor с выравниванием размеров, чтобы даже наши серверы не видели ваш IP-адрес.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l5.t">Режим конфиденциальности через Tor</h3>
-            <p data-i18n="rm.l5.d">Доступ к ретранслятору через Tor с выравниванием размеров, чтобы даже наши серверы не видели ваш IP-адрес.</p>
-            <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/39"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #39</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-v1">
+    <section class="block rm-phase" aria-labelledby="rm-v1">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.v1.state">Версия 1.0</span>
         <h2 id="rm-v1" data-i18n="rm.v1.when">После аудита</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.v1.t">Независимый аудит безопасности</h3>
-            <p data-i18n="rm.v1.d">Сторонняя компания проверяет протокол, криптографию и код, обрабатывающий недоверенные данные. Полный отчёт публикуется.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.v1.t">Независимый аудит безопасности</h3>
+          <p data-i18n="rm.v1.d">Сторонняя компания проверяет протокол, криптографию и код, обрабатывающий недоверенные данные. Полный отчёт публикуется.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v2.t">Формальная модель рукопожатия</h3>
-            <p data-i18n="rm.v2.d">Доказательство в ProVerif или Tamarin того, что гибридное рукопожатие выполняет свои обещания.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/40"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #40</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v2.t">Формальная модель рукопожатия</h3>
+          <p data-i18n="rm.v2.d">Доказательство в Tamarin того, что гибридное рукопожатие выполняет свои обещания.</p>
+          <p class="rm-status" data-i18n="rm.v2.s">Готово в репозитории: модель Tamarin для гибридного рукопожатия v0.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v3.t">Постквантовые подписи</h3>
-            <p data-i18n="rm.v3.d">К ключам устройств рядом с Ed25519 добавляется ML-DSA-65, чтобы даже будущий квантовый компьютер не смог выдать себя за вас.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/41"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #41</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v3.t">Постквантовые подписи</h3>
+          <p data-i18n="rm.v3.d">К ключам устройств рядом с Ed25519 добавляется ML-DSA-65, чтобы даже будущий квантовый компьютер не смог выдать себя за вас.</p>
+          <p class="rm-status" data-i18n="rm.v3.s">В работе: в ядро добавлены гибридные сертификаты устройств Ed25519 + ML-DSA-65.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v4.t">Ретрансляторы сообщества</h3>
-            <p data-i18n="rm.v4.d">Желающие смогут использовать ретрансляторы, которые держат другие люди, из подписанного списка.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/42"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #42</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v4.t">Ретрансляторы сообщества</h3>
+          <p data-i18n="rm.v4.d">Желающие смогут использовать ретрансляторы, которые держат другие люди, из подписанного списка.</p>
+          <p class="rm-status" data-i18n="rm.v4.s">В работе: объединён подписанный каталог ретрансляторов сообщества и явное включение в CLI.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Все платформы</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/43"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #43</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="block rm-phase is-no" aria-labelledby="rm-no">
+      <header class="rm-head">
+        <span class="road-state" data-i18n="rm.no.state">Не планируется</span>
+        <h2 id="rm-no" data-i18n="rm.no.when">От чего мы решили отказаться</h2>
+      </header>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.no1.t">Отправка или получение в браузере</h3>
+          <p data-i18n="rm.no1.d">И то и другое всегда происходит в приложении TotalDrop. Код веб-страницы приходит с нашего сервера при каждом открытии, поэтому тот, кто управляет сайтом, мог бы прочитать файлы. Приложение подписано и проверяется один раз.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/221"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #221</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/30"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #30</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no2.t">Касание телефонов (NFC)</h3>
+          <p data-i18n="rm.no2.d">Это помогло бы только между двумя телефонами. Сканирование QR-кода сделает то же самое на любом устройстве.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/505"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #505</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no3.t">Рои вроде BitTorrent</h3>
+          <p data-i18n="rm.no3.d">Они помогают многим людям делиться одним файлом, а не частной передаче между двумя устройствами, и показывают посторонним, что передаётся и с какого IP-адреса.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/506"><span class="visually-hidden" data-i18n="rm.issue">Задача</span> #506</a>
+          </p>
+        </li>
       </ul>
     </section>
 
@@ -272,7 +458,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

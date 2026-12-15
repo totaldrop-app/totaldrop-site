@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TotalDropin tiekartta</title>
   <meta name="description" content="Mitä TotalDropissa on valmiina, mitä tulee seuraavaksi ja mitä myöhemmin, alusta kerrallaan, matkalla versioon 1.0.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/fi/roadmap/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/roadmap/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/roadmap/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="Mitä TotalDropissa on valmiina, mitä tulee seuraavaksi ja mitä myöhemmin, alusta kerrallaan, matkalla versioon 1.0.">
   <meta property="og:url" content="https://totaldrop.app/fi/roadmap/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="roadmap">
   <a class="skip" href="#main" data-i18n="skip">Siirry sisältöön</a>
 
   <header class="top">
     <a class="brand" href="/fi/" aria-label="TotalDropin etusivu" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Päävalikko" data-i18n-label="nav.label">
       <a href="/fi/#why" data-i18n="nav.why">Miksi TotalDrop</a>
       <a href="/fi/#how" data-i18n="nav.how">Miten se toimii</a>
       <a href="/fi/#security" data-i18n="nav.security">Tietoturva</a>
-      <a href="/fi/download/" data-i18n="nav.download">Lataa</a>
+      <a class="nav-dl" href="/fi/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Lataa</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Vaihda tummaan teemaan</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Vaihda vaaleaan teemaan</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Kieli</a>
       <select class="lang" id="lang-select" aria-label="Kieli" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,174 +85,349 @@
   <main id="main">
     <p class="lang-note" role="note">Tämä käännös on luonnos, ja sitä tarkistetaan.</p>
     <section class="dl-hero" aria-labelledby="rm-title">
-      <p class="eyebrow" data-i18n="rm.eyebrow">Tiekartta · päivitetty 30. lokakuuta 2026</p>
+      <p class="eyebrow" data-i18n="rm.eyebrow">Tiekartta · päivitetty joulukuu 2026</p>
       <h1 id="rm-title" data-i18n="rm.title">Mitä TotalDropiin on tulossa</h1>
       <p class="lede" data-i18n="rm.lede">Päivämäärät ovat tavoitteita, eivät lupauksia: ominaisuus julkaistaan vasta, kun se on turvallinen. Jokaista vaihetta voi seurata avoimessa repositoriossa.</p>
+    </section>
+
+    <section class="block" aria-labelledby="rm-order">
+      <h2 id="rm-order" data-i18n="rm.o.title">Järjestys, jossa teemme työtä</h2>
+      <ol class="rm-order" role="list">
+        <li>
+          <h3 data-i18n="rm.o1.t">Vakaus</h3>
+          <p data-i18n="rm.o1.d">Jokainen siirto perillä, missä tahansa verkossa ja myös katkenneen yhteyden jälkeen.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o2.t">Valinnainen tili</h3>
+          <p data-i18n="rm.o2.d">Omat laitteesi ja tallennetut yhteystietosi ilman koodeja ja ilman tilejä palvelimillamme.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o3.t">Lisää alustoja</h3>
+          <p data-i18n="rm.o3.d">Windows, iPhone, iPad ja Mac.</p>
+        </li>
+      </ol>
+      <p class="note" data-i18n="rm.o.note">Uusi idea liittyy tähän järjestykseen; se ei ohita jonoa.</p>
     </section>
 
     <section class="block rm-phase is-done" aria-labelledby="rm-done">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.done.state">Valmis</span>
-        <h2 id="rm-done" data-i18n="rm.done.when">Lokakuu 2026</h2>
+        <h2 id="rm-done" data-i18n="rm.done.when">Lokakuu ja marraskuu 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.d1.t">Avoin protokolla</h3>
-            <p data-i18n="rm.d1.d">TotalDrop Protocol v0: siirtokoodit CPacella, Noise XXpsk3 kvanttiturvallisella ML-KEM-768:lla, QUIC kertakäyttöisillä avaimilla. Kirjattu ylös, jotta kuka tahansa voi tehdä yhteensopivan sovelluksen.</p>
-            <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d2.t">Komentoriviasiakas</h3>
-            <p data-i18n="rm.d2.d">Lähetä ja vastaanota päätteestä Linuxissa, macOS:ssä ja Windowsissa.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d3.t">Android-beta</h3>
-            <p data-i18n="rm.d3.d">Lähetä ja vastaanota koodilla, omalla kielelläsi, puhelimen väreissä. Google Playssa kutsusta.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.d1.t">Avoin protokolla</h3>
+          <p data-i18n="rm.d1.d">TotalDrop Protocol v0: siirtokoodit CPacella, Noise XXpsk3 kvanttiturvallisella ML-KEM-768:lla, QUIC kertakäyttöisillä avaimilla. Kirjattu ylös, jotta kuka tahansa voi tehdä yhteensopivan sovelluksen.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d2.t">Komentoriviasiakas</h3>
+          <p data-i18n="rm.d2.d">Lähetä ja vastaanota Linux-päätteestä tai käännä lähdekoodista Cargolla (esikäännetyt macOS- ja Windows-binäärit suunnitteilla).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d3.t">Android-beta</h3>
+          <p data-i18n="rm.d3.d">Lähetä ja vastaanota koodilla, omalla kielelläsi, puhelimen väreissä. Google Playssa kutsusta.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d4.t">Linux-sovellus</h3>
-            <p data-i18n="rm.d4.d">Qt 6 ja natiivi Wayland. Seuraa KDE Plasman, Hyprlandin ja Omarchyn teemaa reaaliajassa. Paketit Archille, Debianille, Ubuntulle ja Fedoralle.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d4.t">Linux-sovellus</h3>
+          <p data-i18n="rm.d4.d">Qt 6 ja natiivi Wayland. Seuraa KDE Plasman, Hyprlandin ja Omarchyn teemaa reaaliajassa. Paketit Archille, Debianille, Ubuntulle ja Fedoralle.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d5.t">Palomuurien läpi</h3>
-            <p data-i18n="rm.d5.d">Molemmat laitteet kuuntelevat ja soittavat, joten toisen puolen palomuuri ei enää pysäytä siirtoa.</p>
-            <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n1.t">Internetin yli</h3>
-            <p data-i18n="rm.n1.d">Laitteet selvittävät julkisen osoitteensa STUNilla ja yhdistävät suoraan useimpien kotireitittimien läpi. Kun se ei onnistu, salattu liikenne kulkee Cloudflaressa olevan välityspalvelimemme kautta, joka ei voi lukea sitä.</p>
-            <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n2.t">Yksityisyystila komentorivillä</h3>
-            <p data-i18n="rm.n2.d">Vain välityspalvelimen kautta: toinen osapuoli ei koskaan saa tietää IP-osoitettasi.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x7.t">Yksityisyystila sovelluksissa</h3>
-            <p data-i18n="rm.x7.d">Yksi kytkin asetuksissa: kaikki kulkee välityspalvelimen kautta, joten toinen laite ei koskaan saa tietää IP-osoitettasi.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d5.t">Palomuurien läpi</h3>
+          <p data-i18n="rm.d5.d">Molemmat laitteet kuuntelevat ja soittavat, joten toisen puolen palomuuri ei enää pysäytä siirtoa.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n1.t">Internetin yli</h3>
+          <p data-i18n="rm.n1.d">Laitteet selvittävät julkisen osoitteensa STUNilla ja yhdistävät suoraan useimpien kotireitittimien läpi. Kun se ei onnistu, salattu liikenne kulkee Cloudflaressa olevan välityspalvelimemme kautta, joka ei voi lukea sitä.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n2.t">Yksityisyystila komentorivillä</h3>
+          <p data-i18n="rm.n2.d">Vain välityspalvelimen kautta: toinen osapuoli ei koskaan saa tietää IP-osoitettasi.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/68"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #68</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x7.t">Yksityisyystila sovelluksissa</h3>
+          <p data-i18n="rm.x7.d">Yksi kytkin asetuksissa: kaikki kulkee välityspalvelimen kautta, joten toinen laite ei koskaan saa tietää IP-osoitettasi.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android · Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x8.t">Linux ARMilla</h3>
-            <p data-i18n="rm.x8.d">Paketit muodoissa .deb ja .rpm ARM64-tietokoneille, kuten Snapdragon X ja NVIDIA RTX Spark.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/124"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #124</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x8.t">Linux ARMilla</h3>
+          <p data-i18n="rm.x8.d">Paketit muodoissa .deb ja .rpm ARM64-tietokoneille, kuten Snapdragon X ja NVIDIA RTX Spark.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x9.t">Omalla kielelläsi</h3>
-            <p data-i18n="rm.x9.d">Sovellukset ja tämä sivusto 35 kielellä, alueesi numeromuodoin. Äidinkieliset puhujat tarkistavat luonnoksia.</p>
-            <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/86"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #86</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x9.t">Omalla kielelläsi</h3>
+          <p data-i18n="rm.x9.d">Sovellukset ja tämä sivusto 35 kielellä, alueesi numeromuodoin. Äidinkieliset puhujat tarkistavat luonnoksia.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/52"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #52</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/127"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #127</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d6.t">Tekstin ja leikepöydän lähetys</h3>
+          <p data-i18n="rm.d6.d">Lähetä muistiinpano, linkki tai kopioimasi sisältö. Se saapuu kopioitavana tekstinä, ei tiedostona.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/313"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #313</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/326"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #326</a>
+          </p>
+        </li>
       </ul>
     </section>
     <section class="block rm-phase is-now" aria-labelledby="rm-now">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.now.state">Nyt</span>
-        <h2 id="rm-now" data-i18n="rm.now.when">Marraskuu 2026</h2>
+        <h2 id="rm-now" data-i18n="rm.now.when">Joulukuu 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x1.t">Skannaa QR-koodi kameralla</h3>
-            <p data-i18n="rm.x1.d">Osoita puhelimella lähettäjän näyttöä koodin kirjoittamisen sijaan.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.s1.t">Vakaammat siirrot</h3>
+          <p data-i18n="rm.s1.d">Siirron pitää jatkua, kun puhelin poistuu näytöltä, kannettava haluaa lepotilaan tai vain välityspalvelin pääsee läpi.</p>
+          <p class="rm-status" data-i18n="rm.s1.s">Valmis: lyhyt verkkokatkos ei enää keskeytä siirtoa, ja Linux pitää tietokoneen hereillä siirron ajan (0.3.0-beta.7). Seuraavassa Android-julkaisussa: pyytää kerran lupaa toimia ilman akkurajoituksia. Seuraavaksi: tausta-ajo ja lepotila muilla alustoilla sekä vakaammat ja nopeammat välityspalvelinsiirrot.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/340"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #340</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/185"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #185</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d8.t">Suoria yhteyksiä useammin</h3>
+          <p data-i18n="rm.d8.d">IPv6-reitit ja Linuxissa kotireitittimeen vain siirtoa varten avattu ja sen jälkeen suljettu portti, jotta yhä harvempi siirto tarvitsee välityspalvelinta.</p>
+          <p class="rm-status" data-i18n="rm.d8.s">Valmis Linuxilla (0.3.0-beta.7): suorat IPv6-yhteydet ja tilapäinen portinohjaus reitittimessä. Seuraavassa Android-julkaisussa: IPv6-yhteydet.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/403"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #403</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/406"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #406</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f1.t">Lähetä sieltä, missä olet</h3>
+          <p data-i18n="rm.f1.d">Lähetä avaamatta ensin TotalDropia: jakovalikosta, valitusta tekstistä tai tiedostonhallinnasta.</p>
+          <p class="rm-status" data-i18n="rm.f1.s">Valmista: jakovalikko, tekstin valinta, leikepöytä ja kuvakkeen pikakuvakkeet Androidissa; vastaanottolinkit, käynnistimen leikepöytätoiminto ja hiiren oikea painike Dolphinissa, Nautiluksessa ja Nemossa Linuxissa. Seuraavissa versioissa: sovelluksen avaavat vastaanottolinkit Androidissa. Seuraavaksi: ruutu pika-asetuksiin Androidissa ja KDE:n Jaa-valikko Linuxissa.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/53"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #53</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/54"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #54</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x1.t">Skannaa QR-koodi kameralla</h3>
+          <p data-i18n="rm.x1.d">Osoita puhelimella lähettäjän näyttöä koodin kirjoittamisen sijaan.</p>
+          <p class="rm-status" data-i18n="rm.x1.s">Seuraavassa Android-julkaisussa: QR-koodien näyttäminen ja lukeminen kameralla.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x2.t">Vastaanota selaimessa</h3>
-            <p data-i18n="rm.x2.d">Avaa linkki, kirjoita koodi, tallenna tiedostot. Ei mitään asennettavaa, silti päästä päähän salattu.</p>
-            <span class="rm-plat">Web</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/29"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #29</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-next">
+    <section class="block rm-phase" aria-labelledby="rm-next">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.next.state">Seuraavaksi</span>
         <h2 id="rm-next" data-i18n="rm.next.when">Talvi 2026–27</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x3.t">Jatka keskeytyneitä siirtoja</h3>
-            <p data-i18n="rm.x3.d">Katkennut yhteys jatkaa siitä, mihin se jäi, lähettämättä uudelleen jo saapunutta.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.x3.t">Jatka keskeytyneitä siirtoja</h3>
+          <p data-i18n="rm.x3.d">Katkennut yhteys jatkaa siitä, mihin se jäi, lähettämättä uudelleen jo saapunutta.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x4.t">Välityksestä suoraan</h3>
-            <p data-i18n="rm.x4.d">Välityspalvelimen kautta alkanut siirto siirtyy suoralle reitille heti, kun sellainen avautuu.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/31"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #31</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x4.t">Välityksestä suoraan</h3>
+          <p data-i18n="rm.x4.d">Välityspalvelimen kautta alkanut siirto siirtyy suoralle reitille heti, kun sellainen avautuu, ja reagoi heti verkon vaihtuessa sen sijaan, että odottaisi hiljaisuutta.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x5.t">Windows-sovellus</h3>
-            <p data-i18n="rm.x5.d">Natiivi Windows 11 -sovellus. Allekirjoitettu, kun lahjoitukset kattavat varmenteen.</p>
-            <span class="rm-plat">Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x6.t">Arch User Repository</h3>
-            <p data-i18n="rm.x6.d">Asenna ja päivitä AUR-apuohjelmallasi.</p>
-            <span class="rm-plat">Linux</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/32"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #32</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c1.t">Valtavat kansiot, vähän muistia</h3>
+          <p data-i18n="rm.c1.d">Tiedostoluettelo luetaan pala kerrallaan, joten hyvin pitkän luettelon kansiokin vie vastaanottajalta vähän muistia.</p>
+          <p class="rm-status" data-i18n="rm.c1.s">Seuraavissa julkaisuissa: tiedostoluettelon ja protokollaviestien suoratoistopurkaminen ytimessä.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/47"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #47</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f2.t">Flathub ja Steam Deck</h3>
+          <p data-i18n="rm.f2.d">TotalDrop Flathubissa ja testattuna Steam Deckillä työpöytätilassa ja pelitilassa. Sama Linux-sovellus, ei erillinen.</p>
+          <p class="rm-status" data-i18n="rm.f2.s">Valmista: Flatpak käännetään CI:ssämme. Seuraavaksi: Flathub-hakemus.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · Steam Deck</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/295"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #295</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x6.t">Paketinhallinnat</h3>
+          <p data-i18n="rm.x6.d">Valmiiksi käännetyt komentoriviohjelmat CI:stämme, sitten Homebrew, Scoop, AUR ja winget.</p>
+          <p class="rm-status" data-i18n="rm.x6.s">Suunniteltu (päätös 0015); Arch PKGBUILD ja AUR-valmistelu lisätty. Seuraavaksi: valmiit CLI-binäärit, Homebrew, Scoop ja winget.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · macOS · Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/34"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #34</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/344"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #344</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-later">
+    <section class="block rm-phase" aria-labelledby="rm-later">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.later.state">Myöhemmin</span>
         <h2 id="rm-later" data-i18n="rm.later.when">2027</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.l1.t">iPhone, iPad ja Mac</h3>
-            <p data-i18n="rm.l1.d">Natiivisovellukset, kun lahjoitukset kattavat Applen kehittäjätilin.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.l3.t">Tili, jota palvelin ei koskaan säilytä</h3>
+          <p data-i18n="rm.l3.d">Valinnainen: ei sähköpostia, puhelinta, salasanaa eikä kirjoitettavaa numeroa. Laitteesi pitävät tilin itse; omat laitteesi lähettävät toisilleen ja tallennetut yhteystiedot sinulle ilman koodia.</p>
+          <p class="rm-status" data-i18n="rm.l3.s">Suunniteltu (päätös 0013); sen kuusi formaalia mallia tarkistetaan Tamarin-todistimella. Seuraavaksi: loput mallit ja kryptografin riippumaton arvio, sitten palvelin ja sovellukset.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/37"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #37</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/251"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #251</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l4.t">Tallennetut yhteystiedot</h3>
+          <p data-i18n="rm.l4.d">Muodosta pari kerran, tarkista neljä sanaa ja lähetä samalle henkilölle uudelleen ilman koodia.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/38"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #38</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x5.t">Windows-sovellus</h3>
+          <p data-i18n="rm.x5.d">Natiivi Windows 11 -sovellus Microsoft Storesta.</p>
+          <p class="rm-status" data-i18n="rm.x5.s">Suunniteltu (päätös 0016).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/33"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #33</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l1.t">iPhone, iPad ja Mac</h3>
+          <p data-i18n="rm.l1.d">Natiivisovellukset, kun lahjoitukset kattavat Applen kehittäjätilin.</p>
+          <p class="rm-meta">
             <span class="rm-plat">iOS · macOS</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l2.t">Linkit ja toimitus offline-tilaan</h3>
-            <p data-i18n="rm.l2.d">Lähetä jollekulle, joka ei ole verkossa: salattu kopio odottaa enintään 7 päivää, ja vain linkki avaa sen.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/35"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #35</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l2.t">Linkit ja toimitus offline-tilaan</h3>
+          <p data-i18n="rm.l2.d">Lähetä jollekulle, joka ei ole verkossa: salattu kopio odottaa enintään 7 päivää, ja vain linkki avaa sen.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l3.t">Tili, jota palvelin ei koskaan säilytä</h3>
-            <p data-i18n="rm.l3.d">Valinnainen: ei sähköpostia, puhelinta, salasanaa eikä kirjoitettavaa numeroa. Laitteesi pitävät tilin itse; omat laitteesi lähettävät toisilleen ja tallennetut yhteystiedot sinulle ilman koodia.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/36"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #36</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c2.t">Vielä enemmän suoria reittejä</h3>
+          <p data-i18n="rm.c2.d">Laitteen löytäminen samasta verkosta myös ilman internetiä, tiukkojen reitittimien läpäiseminen useammin ja toisen, mahdollisesti nopeamman välityspalvelimen mittaaminen.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l4.t">Tallennetut yhteystiedot</h3>
-            <p data-i18n="rm.l4.d">Muodosta pari kerran, tarkista neljä sanaa ja lähetä samalle henkilölle uudelleen ilman koodia.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/401"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #401</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l5.t">Yksityisyystila Torin kautta</h3>
+          <p data-i18n="rm.l5.d">Välityspalvelimeen yhdistetään Torin kautta, koot täytettyinä, joten edes palvelimemme eivät näe IP-osoitettasi.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l5.t">Yksityisyystila Torin kautta</h3>
-            <p data-i18n="rm.l5.d">Välityspalvelimeen yhdistetään Torin kautta, koot täytettyinä, joten edes palvelimemme eivät näe IP-osoitettasi.</p>
-            <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/39"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #39</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-v1">
+    <section class="block rm-phase" aria-labelledby="rm-v1">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.v1.state">Versio 1.0</span>
         <h2 id="rm-v1" data-i18n="rm.v1.when">Tarkastuksen jälkeen</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.v1.t">Riippumaton tietoturvatarkastus</h3>
-            <p data-i18n="rm.v1.d">Ulkopuolinen yritys tarkastaa protokollan, kryptografian ja koodin, joka käsittelee epäluotettavaa syötettä. Koko raportti julkaistaan.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.v1.t">Riippumaton tietoturvatarkastus</h3>
+          <p data-i18n="rm.v1.d">Ulkopuolinen yritys tarkastaa protokollan, kryptografian ja koodin, joka käsittelee epäluotettavaa syötettä. Koko raportti julkaistaan.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v2.t">Kättelyn formaali malli</h3>
-            <p data-i18n="rm.v2.d">ProVerif- tai Tamarin-todistus siitä, että hybridikättely pitää lupauksensa.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/40"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #40</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v2.t">Kättelyn formaali malli</h3>
+          <p data-i18n="rm.v2.d">Tamarin-todistus siitä, että hybridikättely pitää lupauksensa.</p>
+          <p class="rm-status" data-i18n="rm.v2.s">Valmis koodivarastossa: Tamarin-malli v0-hybridikättelystä.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v3.t">Kvanttiturvalliset allekirjoitukset</h3>
-            <p data-i18n="rm.v3.d">Laiteavaimiin lisätään ML-DSA-65 Ed25519:n rinnalle, joten edes tuleva kvanttitietokone ei voi esiintyä sinuna.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/41"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #41</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v3.t">Kvanttiturvalliset allekirjoitukset</h3>
+          <p data-i18n="rm.v3.d">Laiteavaimiin lisätään ML-DSA-65 Ed25519:n rinnalle, joten edes tuleva kvanttitietokone ei voi esiintyä sinuna.</p>
+          <p class="rm-status" data-i18n="rm.v3.s">Työn alla: hybridilaitetodistukset Ed25519 + ML-DSA-65 lisätty ytimeen.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v4.t">Yhteisön välityspalvelimet</h3>
-            <p data-i18n="rm.v4.d">Halukkaat voivat käyttää muiden ylläpitämiä välityspalvelimia allekirjoitetulta listalta.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/42"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #42</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v4.t">Yhteisön välityspalvelimet</h3>
+          <p data-i18n="rm.v4.d">Halukkaat voivat käyttää muiden ylläpitämiä välityspalvelimia allekirjoitetulta listalta.</p>
+          <p class="rm-status" data-i18n="rm.v4.s">Työn alla: allekirjoitettu yhteisövälitysluettelo ja erillinen CLI-käyttöönotto yhdistetty.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Kaikki alustat</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/43"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #43</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="block rm-phase is-no" aria-labelledby="rm-no">
+      <header class="rm-head">
+        <span class="road-state" data-i18n="rm.no.state">Ei suunnitelmissa</span>
+        <h2 id="rm-no" data-i18n="rm.no.when">Mitä päätimme olla tekemättä</h2>
+      </header>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.no1.t">Lähettäminen tai vastaanottaminen selaimessa</h3>
+          <p data-i18n="rm.no1.d">Molemmat tapahtuvat aina TotalDrop-sovelluksessa. Verkkosivun koodi tulee palvelimeltamme joka kerta, kun sivu avataan, joten sivustoa hallitseva voisi lukea tiedostot. Sovellus on allekirjoitettu ja tarkistetaan kerran.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/221"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #221</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/30"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #30</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no2.t">Puhelinten koskettaminen (NFC)</h3>
+          <p data-i18n="rm.no2.d">Siitä olisi apua vain kahden puhelimen välillä. QR-koodin skannaus tekee saman kaikilla laitteilla.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/505"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #505</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no3.t">BitTorrentin kaltaiset parvet</h3>
+          <p data-i18n="rm.no3.d">Ne auttavat monia jakamaan yhden tiedoston, eivät kahden laitteen välistä yksityistä siirtoa, ja ne näyttävät vieraille, mitä jaetaan ja mistä IP-osoitteesta.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/506"><span class="visually-hidden" data-i18n="rm.issue">Tiketti</span> #506</a>
+          </p>
+        </li>
       </ul>
     </section>
 
@@ -272,7 +458,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

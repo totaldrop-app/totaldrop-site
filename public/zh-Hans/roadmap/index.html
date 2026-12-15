@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TotalDrop 路线图</title>
   <meta name="description" content="TotalDrop 已完成的、接下来的以及之后的工作，按平台逐一列出，直至 1.0 版本。">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/zh-Hans/roadmap/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/roadmap/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/roadmap/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="TotalDrop 已完成的、接下来的以及之后的工作，按平台逐一列出，直至 1.0 版本。">
   <meta property="og:url" content="https://totaldrop.app/zh-Hans/roadmap/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="roadmap">
   <a class="skip" href="#main" data-i18n="skip">跳到正文</a>
 
   <header class="top">
     <a class="brand" href="/zh-Hans/" aria-label="TotalDrop 首页" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="主菜单" data-i18n-label="nav.label">
       <a href="/zh-Hans/#why" data-i18n="nav.why">为什么选择 TotalDrop</a>
       <a href="/zh-Hans/#how" data-i18n="nav.how">工作原理</a>
       <a href="/zh-Hans/#security" data-i18n="nav.security">安全</a>
-      <a href="/zh-Hans/download/" data-i18n="nav.download">下载</a>
+      <a class="nav-dl" href="/zh-Hans/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">下载</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">切换到深色主题</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">切换到浅色主题</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">语言</a>
       <select class="lang" id="lang-select" aria-label="语言" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,174 +85,349 @@
   <main id="main">
     <p class="lang-note" role="note">此翻译为草稿，正在审校。</p>
     <section class="dl-hero" aria-labelledby="rm-title">
-      <p class="eyebrow" data-i18n="rm.eyebrow">路线图 · 更新于 2026年10月30日</p>
+      <p class="eyebrow" data-i18n="rm.eyebrow">路线图 · 更新于 2026年12月</p>
       <h1 id="rm-title" data-i18n="rm.title">TotalDrop 即将推出的功能</h1>
       <p class="lede" data-i18n="rm.lede">日期是目标，不是承诺：功能只有在安全时才会发布。每一步都可以在公开仓库中跟进。</p>
+    </section>
+
+    <section class="block" aria-labelledby="rm-order">
+      <h2 id="rm-order" data-i18n="rm.o.title">我们的工作顺序</h2>
+      <ol class="rm-order" role="list">
+        <li>
+          <h3 data-i18n="rm.o1.t">稳定性</h3>
+          <p data-i18n="rm.o1.d">无论在什么网络，即使连接中断，每次传输都能送达。</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o2.t">可选账号</h3>
+          <p data-i18n="rm.o2.d">在自己的设备和已保存的联系人之间免代码发送，我们的服务器上不存账号。</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o3.t">更多平台</h3>
+          <p data-i18n="rm.o3.d">Windows、iPhone、iPad 和 Mac。</p>
+        </li>
+      </ol>
+      <p class="note" data-i18n="rm.o.note">新想法会排进这个顺序，而不是插队。</p>
     </section>
 
     <section class="block rm-phase is-done" aria-labelledby="rm-done">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.done.state">已完成</span>
-        <h2 id="rm-done" data-i18n="rm.done.when">2026年10月</h2>
+        <h2 id="rm-done" data-i18n="rm.done.when">2026年10月和11月</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.d1.t">开放协议</h3>
-            <p data-i18n="rm.d1.d">TotalDrop Protocol v0：基于 CPace 的传输代码，结合后量子 ML-KEM-768 的 Noise XXpsk3，以及使用一次性密钥的 QUIC。已写成文档，任何人都能开发兼容的应用。</p>
-            <span class="rm-plat" data-i18n="rm.all">所有平台</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d2.t">命令行客户端</h3>
-            <p data-i18n="rm.d2.d">在 Linux、macOS 和 Windows 的终端中发送和接收。</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d3.t">Android 测试版</h3>
-            <p data-i18n="rm.d3.d">用代码发送和接收，使用你的语言，跟随手机的配色。在 Google Play 上通过邀请提供。</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.d1.t">开放协议</h3>
+          <p data-i18n="rm.d1.d">TotalDrop Protocol v0：基于 CPace 的传输代码，结合后量子 ML-KEM-768 的 Noise XXpsk3，以及使用一次性密钥的 QUIC。已写成文档，任何人都能开发兼容的应用。</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d2.t">命令行客户端</h3>
+          <p data-i18n="rm.d2.d">在 Linux 终端中发送和接收，或通过 Cargo 从源码构建（计划提供 macOS 和 Windows 预编译二进制文件）。</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d3.t">Android 测试版</h3>
+          <p data-i18n="rm.d3.d">用代码发送和接收，使用你的语言，跟随手机的配色。在 Google Play 上通过邀请提供。</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d4.t">Linux 应用</h3>
-            <p data-i18n="rm.d4.d">Qt 6 与原生 Wayland。实时跟随 KDE Plasma、Hyprland 和 Omarchy 的主题。提供 Arch、Debian、Ubuntu 和 Fedora 软件包。</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d4.t">Linux 应用</h3>
+          <p data-i18n="rm.d4.d">Qt 6 与原生 Wayland。实时跟随 KDE Plasma、Hyprland 和 Omarchy 的主题。提供 Arch、Debian、Ubuntu 和 Fedora 软件包。</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d5.t">穿越防火墙</h3>
-            <p data-i18n="rm.d5.d">两台设备都会监听并主动连接，因此一方的防火墙不会再阻止传输。</p>
-            <span class="rm-plat" data-i18n="rm.all">所有平台</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n1.t">通过互联网</h3>
-            <p data-i18n="rm.n1.d">设备通过 STUN 获知自己的公网地址，并能穿过大多数家用路由器直接连接。无法直连时，加密流量会经过我们部署在 Cloudflare 上的中继服务器，中继无法读取内容。</p>
-            <span class="rm-plat" data-i18n="rm.all">所有平台</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n2.t">命令行中的隐私模式</h3>
-            <p data-i18n="rm.n2.d">仅使用中继：对方永远不会知道你的 IP 地址。</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x7.t">应用中的隐私模式</h3>
-            <p data-i18n="rm.x7.d">设置中的一个开关：所有内容都经由中继服务器，对方设备永远不会知道你的 IP 地址。</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d5.t">穿越防火墙</h3>
+          <p data-i18n="rm.d5.d">两台设备都会监听并主动连接，因此一方的防火墙不会再阻止传输。</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n1.t">通过互联网</h3>
+          <p data-i18n="rm.n1.d">设备通过 STUN 获知自己的公网地址，并能穿过大多数家用路由器直接连接。无法直连时，加密流量会经过我们部署在 Cloudflare 上的中继服务器，中继无法读取内容。</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n2.t">命令行中的隐私模式</h3>
+          <p data-i18n="rm.n2.d">仅使用中继：对方永远不会知道你的 IP 地址。</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/68"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #68</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x7.t">应用中的隐私模式</h3>
+          <p data-i18n="rm.x7.d">设置中的一个开关：所有内容都经由中继服务器，对方设备永远不会知道你的 IP 地址。</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android · Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x8.t">ARM 上的 Linux</h3>
-            <p data-i18n="rm.x8.d">适用于 Snapdragon X 和 NVIDIA RTX Spark 等 ARM64 电脑的 .deb 和 .rpm 软件包。</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/124"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #124</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x8.t">ARM 上的 Linux</h3>
+          <p data-i18n="rm.x8.d">适用于 Snapdragon X 和 NVIDIA RTX Spark 等 ARM64 电脑的 .deb 和 .rpm 软件包。</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x9.t">使用你的语言</h3>
-            <p data-i18n="rm.x9.d">应用和本网站支持 35 种语言，并使用你所在地区的数字格式。母语者正在检查草稿。</p>
-            <span class="rm-plat" data-i18n="rm.all">所有平台</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/86"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #86</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x9.t">使用你的语言</h3>
+          <p data-i18n="rm.x9.d">应用和本网站支持 35 种语言，并使用你所在地区的数字格式。母语者正在检查草稿。</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/52"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #52</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/127"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #127</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d6.t">发送文本和剪贴板</h3>
+          <p data-i18n="rm.d6.d">发送一条笔记、一个链接或你复制的内容。它以可复制的文本送达，而不是文件。</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/313"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #313</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/326"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #326</a>
+          </p>
+        </li>
       </ul>
     </section>
     <section class="block rm-phase is-now" aria-labelledby="rm-now">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.now.state">现在</span>
-        <h2 id="rm-now" data-i18n="rm.now.when">2026年11月</h2>
+        <h2 id="rm-now" data-i18n="rm.now.when">2026年12月</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x1.t">用相机扫描二维码</h3>
-            <p data-i18n="rm.x1.d">无需输入代码，把手机对准发送方的屏幕即可。</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.s1.t">更稳定的传输</h3>
+          <p data-i18n="rm.s1.d">手机离开屏幕、笔记本想要休眠，或者只有中继能连通时，传输也应继续。</p>
+          <p class="rm-status" data-i18n="rm.s1.s">已完成：短暂断网不再中断传输，Linux 在传输期间会保持电脑唤醒（0.3.0-beta.7）。在下一个 Android 版本中：仅请求一次无电池限制运行。接下来：其他平台的后台与防休眠，以及更稳更快的中继传输。</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">所有平台</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/340"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #340</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/185"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #185</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d8.t">更常直接连接</h3>
+          <p data-i18n="rm.d8.d">IPv6 路径；在 Linux 上，还会在家用路由器上只为这次传输打开一个端口，结束后关闭，让需要中继的传输更少。</p>
+          <p class="rm-status" data-i18n="rm.d8.s">Linux 已完成（0.3.0-beta.7）：直连 IPv6 路径与路由器临时端口映射。在下一个 Android 版本中：IPv6 路径。</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">所有平台</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/403"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #403</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/406"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #406</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f1.t">在当前位置直接发送</h3>
+          <p data-i18n="rm.f1.d">无需先打开 TotalDrop：从分享菜单、选中的文本或文件管理器发送。</p>
+          <p class="rm-status" data-i18n="rm.f1.s">已完成：Android 上的分享菜单、文本选择、剪贴板和图标快捷方式；Linux 上的接收链接、启动器剪贴板操作，以及 Dolphin、Nautilus 和 Nemo 的右键菜单。在接下来的版本中：Android 上能打开应用的接收链接。接下来：Android 上的快速设置磁贴和 Linux 上 KDE 的分享菜单。</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/53"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #53</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/54"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #54</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x1.t">用相机扫描二维码</h3>
+          <p data-i18n="rm.x1.d">无需输入代码，把手机对准发送方的屏幕即可。</p>
+          <p class="rm-status" data-i18n="rm.x1.s">在下一个 Android 版本中：用相机显示和扫描二维码。</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x2.t">在浏览器中接收</h3>
-            <p data-i18n="rm.x2.d">打开链接，输入代码，保存文件。无需安装，依然端到端加密。</p>
-            <span class="rm-plat">Web</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/29"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #29</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-next">
+    <section class="block rm-phase" aria-labelledby="rm-next">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.next.state">接下来</span>
         <h2 id="rm-next" data-i18n="rm.next.when">2026–27 年冬季</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x3.t">继续中断的传输</h3>
-            <p data-i18n="rm.x3.d">连接中断后会从中断处继续，不会重复发送已经收到的部分。</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.x3.t">继续中断的传输</h3>
+          <p data-i18n="rm.x3.d">连接中断后会从中断处继续，不会重复发送已经收到的部分。</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">所有平台</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x4.t">从中继切换为直连</h3>
-            <p data-i18n="rm.x4.d">经由中继开始的传输，一旦有直接路径可用，就会立即切换过去。</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/31"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #31</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x4.t">从中继切换为直连</h3>
+          <p data-i18n="rm.x4.d">经由中继开始的传输，一旦有直接路径可用，就会立即切换过去；网络变化时会马上响应，而不是等待静默。</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">所有平台</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x5.t">Windows 应用</h3>
-            <p data-i18n="rm.x5.d">原生 Windows 11 应用。待捐款足以支付证书后进行签名。</p>
-            <span class="rm-plat">Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x6.t">Arch User Repository</h3>
-            <p data-i18n="rm.x6.d">用你的 AUR 助手安装和更新。</p>
-            <span class="rm-plat">Linux</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/32"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #32</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c1.t">超大文件夹，少量内存</h3>
+          <p data-i18n="rm.c1.d">文件列表分段读取，因此即使文件夹的列表很长，接收方也只需少量内存。</p>
+          <p class="rm-status" data-i18n="rm.c1.s">在接下来的版本中：核心中的流式清单与协议消息解码。</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">所有平台</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/47"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #47</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f2.t">Flathub 和 Steam Deck</h3>
+          <p data-i18n="rm.f2.d">在 Flathub 上提供 TotalDrop，并在 Steam Deck 的桌面模式和游戏模式中测试。是同一个 Linux 应用，不是单独的应用。</p>
+          <p class="rm-status" data-i18n="rm.f2.s">已完成：Flatpak 在我们的 CI 中构建。接下来：提交到 Flathub。</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · Steam Deck</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/295"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #295</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x6.t">包管理器</h3>
+          <p data-i18n="rm.x6.d">先提供在我们的 CI 中构建好的命令行程序，然后是 Homebrew、Scoop、AUR 和 winget。</p>
+          <p class="rm-status" data-i18n="rm.x6.s">已完成设计（决定 0015）；已添加 Arch PKGBUILD 与 AUR 准备。接下来：预构建 CLI 程序、Homebrew、Scoop 和 winget。</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · macOS · Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/34"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #34</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/344"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #344</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-later">
+    <section class="block rm-phase" aria-labelledby="rm-later">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.later.state">以后</span>
         <h2 id="rm-later" data-i18n="rm.later.when">2027年</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.l1.t">iPhone、iPad 和 Mac</h3>
-            <p data-i18n="rm.l1.d">待捐款足以支付 Apple 开发者账号后推出原生应用。</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.l3.t">服务器从不保存的账号</h3>
+          <p data-i18n="rm.l3.d">可选：无需邮箱、手机号、密码，也无需输入任何号码。账号由你的设备保存；你自己的设备之间，以及已保存的联系人向你，都无需代码即可发送。</p>
+          <p class="rm-status" data-i18n="rm.l3.s">已设计（决定 0013）；其六个形式化模型用证明器 Tamarin 检查。接下来：其余模型和一位密码学家的独立审查，然后是服务器和应用。</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">所有平台</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/37"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #37</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/251"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #251</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l4.t">已保存的联系人</h3>
+          <p data-i18n="rm.l4.d">配对一次，核对四个单词，之后再给这个人发送就无需代码。</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">所有平台</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/38"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #38</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x5.t">Windows 应用</h3>
+          <p data-i18n="rm.x5.d">来自 Microsoft Store 的原生 Windows 11 应用。</p>
+          <p class="rm-status" data-i18n="rm.x5.s">已设计（决定 0016）。</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/33"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #33</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l1.t">iPhone、iPad 和 Mac</h3>
+          <p data-i18n="rm.l1.d">待捐款足以支付 Apple 开发者账号后推出原生应用。</p>
+          <p class="rm-meta">
             <span class="rm-plat">iOS · macOS</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l2.t">链接与离线送达</h3>
-            <p data-i18n="rm.l2.d">发送给不在线的人：加密副本最多等待 7 天，只有链接能打开它。</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/35"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #35</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l2.t">链接与离线送达</h3>
+          <p data-i18n="rm.l2.d">发送给不在线的人：加密副本最多等待 7 天，只有链接能打开它。</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">所有平台</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l3.t">服务器从不保存的账号</h3>
-            <p data-i18n="rm.l3.d">可选：无需邮箱、手机号、密码，也无需输入任何号码。账号由你的设备保存；你自己的设备之间，以及已保存的联系人向你，都无需代码即可发送。</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/36"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #36</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c2.t">更多直接路径</h3>
+          <p data-i18n="rm.c2.d">即使没有互联网也能找到同一网络中的设备，更常穿过严格的路由器，并测试可能更快的第二个中继。</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">所有平台</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l4.t">已保存的联系人</h3>
-            <p data-i18n="rm.l4.d">配对一次，核对四个单词，之后再给这个人发送就无需代码。</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/401"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #401</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l5.t">通过 Tor 的隐私模式</h3>
+          <p data-i18n="rm.l5.d">通过 Tor 连接中继服务器，并对大小进行填充，连我们的服务器也看不到你的 IP 地址。</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">所有平台</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l5.t">通过 Tor 的隐私模式</h3>
-            <p data-i18n="rm.l5.d">通过 Tor 连接中继服务器，并对大小进行填充，连我们的服务器也看不到你的 IP 地址。</p>
-            <span class="rm-plat" data-i18n="rm.all">所有平台</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/39"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #39</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-v1">
+    <section class="block rm-phase" aria-labelledby="rm-v1">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.v1.state">1.0 版本</span>
         <h2 id="rm-v1" data-i18n="rm.v1.when">审计之后</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.v1.t">独立安全审计</h3>
-            <p data-i18n="rm.v1.d">由外部公司审查协议、密码学实现以及处理不可信输入的代码。完整报告将会公开。</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.v1.t">独立安全审计</h3>
+          <p data-i18n="rm.v1.d">由外部公司审查协议、密码学实现以及处理不可信输入的代码。完整报告将会公开。</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">所有平台</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v2.t">握手的形式化模型</h3>
-            <p data-i18n="rm.v2.d">用 ProVerif 或 Tamarin 证明混合握手兑现了它的承诺。</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/40"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #40</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v2.t">握手的形式化模型</h3>
+          <p data-i18n="rm.v2.d">用 Tamarin 证明混合握手兑现了它的承诺。</p>
+          <p class="rm-status" data-i18n="rm.v2.s">已在仓库中完成：v0 混合握手的 Tamarin 模型。</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">所有平台</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v3.t">后量子签名</h3>
-            <p data-i18n="rm.v3.d">设备密钥在 Ed25519 之外增加 ML-DSA-65，即使未来的量子计算机也无法冒充你。</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/41"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #41</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v3.t">后量子签名</h3>
+          <p data-i18n="rm.v3.d">设备密钥在 Ed25519 之外增加 ML-DSA-65，即使未来的量子计算机也无法冒充你。</p>
+          <p class="rm-status" data-i18n="rm.v3.s">进行中：已在核心中加入混合 Ed25519 + ML-DSA-65 设备证书。</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">所有平台</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v4.t">社区中继</h3>
-            <p data-i18n="rm.v4.d">愿意的用户可以从一份签名列表中选用他人运营的中继服务器。</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/42"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #42</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v4.t">社区中继</h3>
+          <p data-i18n="rm.v4.d">愿意的用户可以从一份签名列表中选用他人运营的中继服务器。</p>
+          <p class="rm-status" data-i18n="rm.v4.s">进行中：已合并签名社区中继目录与 CLI 显式启用选项。</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">所有平台</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/43"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #43</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="block rm-phase is-no" aria-labelledby="rm-no">
+      <header class="rm-head">
+        <span class="road-state" data-i18n="rm.no.state">不在计划内</span>
+        <h2 id="rm-no" data-i18n="rm.no.when">我们决定不做的事</h2>
+      </header>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.no1.t">在浏览器中发送或接收</h3>
+          <p data-i18n="rm.no1.d">两者始终在 TotalDrop 应用中进行。网页的代码每次打开时都来自我们的服务器，因此控制网站的人就可能读取文件。应用经过签名，只需验证一次。</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/221"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #221</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/30"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #30</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no2.t">手机碰一碰（NFC）</h3>
+          <p data-i18n="rm.no2.d">它只在两部手机之间有用。扫描二维码将在每台设备上做到同样的事。</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/505"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #505</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no3.t">BitTorrent 这样的蜂群</h3>
+          <p data-i18n="rm.no3.d">它们适合很多人共享同一个文件，不适合两台设备之间的私密传输，而且会让陌生人看到共享了什么、来自哪个 IP 地址。</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/506"><span class="visually-hidden" data-i18n="rm.issue">议题</span> #506</a>
+          </p>
+        </li>
       </ul>
     </section>
 
@@ -272,7 +458,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

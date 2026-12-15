@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TotalDrop 브랜드</title>
   <meta name="description" content="TotalDrop 마크와 그 움직임, 색, 서체, 버튼, 아이콘, 사용법, 그리고 내려받을 수 있는 로고 파일.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/ko/brand/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/brand/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/brand/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="TotalDrop 마크와 그 움직임, 색, 서체, 버튼, 아이콘, 사용법, 그리고 내려받을 수 있는 로고 파일.">
   <meta property="og:url" content="https://totaldrop.app/ko/brand/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="brand">
   <a class="skip" href="#main" data-i18n="skip">본문으로 건너뛰기</a>
 
   <header class="top">
     <a class="brand" href="/ko/" aria-label="TotalDrop 홈" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="주 메뉴" data-i18n-label="nav.label">
       <a href="/ko/#why" data-i18n="nav.why">TotalDrop을 쓰는 이유</a>
       <a href="/ko/#how" data-i18n="nav.how">작동 방식</a>
       <a href="/ko/#security" data-i18n="nav.security">보안</a>
-      <a href="/ko/download/" data-i18n="nav.download">다운로드</a>
+      <a class="nav-dl" href="/ko/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">다운로드</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">어두운 테마로 전환</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">밝은 테마로 전환</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">언어</a>
       <select class="lang" id="lang-select" aria-label="언어" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -76,7 +87,7 @@
     <section class="dl-hero bk-hero" aria-labelledby="bk-title">
       <p class="eyebrow" data-i18n="bk.eyebrow">브랜드 가이드라인</p>
       <h1 id="bk-title" data-i18n="bk.title">TotalDrop 브랜드</h1>
-      <p class="lede" data-i18n="bk.lede">마크 하나, 강조 색 하나, 서체 둘. 나머지는 모두 TotalDrop이 실행되는 시스템에서 가져옵니다. 이 페이지는 각 요소와 사용법, 내려받을 곳을 보여 줍니다.</p>
+      <p class="lede" data-i18n="bk.lede">마크 하나, 차분한 중성 표면, 대화형 강조 색 하나, 서체 셋. 나머지는 모두 TotalDrop이 실행되는 시스템에서 가져옵니다. 이 페이지는 각 요소와 사용법, 내려받을 곳을 보여 줍니다.</p>
       <div class="actions">
         <a class="btn btn-primary" href="#files" data-i18n="bk.cta">로고 내려받기</a>
         <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/blob/main/docs/tasarim.md" data-i18n="bk.source">저장소의 디자인 규칙</a>
@@ -97,6 +108,7 @@
           <li><a href="#voice" data-i18n="bk.vo.title">말투</a></li>
           <li><a href="#use" data-i18n="bk.use.title">이름과 마크 사용</a></li>
           <li><a href="#files" data-i18n="bk.files.title">내려받기</a></li>
+          <li><a href="#social-kit" data-i18n="bk.social.title">소셜 미디어 및 프레스 키트</a></li>
         </ul>
       </nav>
     </section>
@@ -104,14 +116,14 @@
     <section class="block" id="principles" aria-labelledby="principles-title">
       <h2 id="principles-title" data-i18n="bk.p.title">더 적게, 그러나 더 좋게</h2>
       <p data-i18n="bk.p.lede">TotalDrop은 디터 람스를 따릅니다. 모든 요소에는 할 일이 있고, 할 일이 없는 것은 뺍니다.</p>
-      <ul class="reasons">
+      <ul class="reasons" role="list">
         <li>
           <h3 data-i18n="bk.p1.t">시스템의 일부</h3>
           <p data-i18n="bk.p1.d">앱은 색, 밝은 테마나 어두운 테마, 아이콘, 창을 시스템에서 가져오고, Linux에서는 글꼴도 가져옵니다. 어디서나 같은 것은 마크와 그 색뿐입니다.</p>
         </li>
         <li>
           <h3 data-i18n="bk.p2.t">화면마다 강조는 하나</h3>
-          <p data-i18n="bk.p2.d">보라색은 다음에 할 단 하나의 일, 링크, 포커스 링을 표시합니다. 나머지는 모두 종이 위의 잉크입니다.</p>
+          <p data-i18n="bk.p2.d">Beam Drop 마크는 순수 Monochrome Ink(라이트 #14161D, 다크 #F2F4F8)를 유지합니다. 웹에서는 코발트가 핵심 동작, 링크, 포커스 링을 표시하고 중립 Mineral 표면이 텍스트를 선명하게 지켜 줍니다.</p>
         </li>
         <li>
           <h3 data-i18n="bk.p3.t">효과 없음</h3>
@@ -126,62 +138,63 @@
 
     <section class="block" id="mark" aria-labelledby="mark-title">
       <h2 id="mark-title" data-i18n="bk.mark.title">마크</h2>
-      <p data-i18n="bk.mark.lede">마크의 이름은 Köşe, 터키어로 '모서리'라는 뜻입니다. 모서리 하나가 직각인 원입니다. 원은 전체(Total)이고, 모서리는 원을 물방울(Drop)로 바꾸며 파일이 가는 쪽을 가리킵니다. 파일의 모서리이자 기기 화면의 모서리이기도 합니다.</p>
+      <p data-i18n="bk.mark.lede">마크의 이름은 Beam Drop입니다. 곧게 선 기하학적 물방울을 45° 대각선 전송 빔이 깔끔하게 가로지릅니다. 온전한 윤곽은 전송(Total)을, 선명한 여백 통로는 기기에서 기기로 데이터가 곧장 건너가는 흐름(Drop)을 뜻합니다.</p>
       <div class="bk-grid bk-grid-3">
         <figure class="bk-fig">
           <div class="bk-stage bk-on-light">
-            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-violet" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-ink" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.light">밝은 배경에서</span>
-            <code>#6D4AE0</code>
+            <code>#14161D</code>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-on-dark">
-            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-glow" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-chalk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.dark">어두운 배경에서</span>
-            <code>#A68BFF</code>
+            <code>#F2F4F8</code>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage">
             <svg viewBox="0 0 112 112" aria-hidden="true">
               <rect class="bk-guide" x="0.5" y="0.5" width="111" height="111"/>
-              <circle class="bk-guide bk-dash" cx="55" cy="57" r="42"/>
-              <path class="bk-ghost" d="M55 15H97V57A42 42 0 1 1 55 15Z"/>
-              <path class="bk-line" d="M55 15H97V57"/>
-              <circle class="bk-dot" cx="55" cy="57" r="2.5"/>
-              <circle class="bk-dot" cx="97" cy="15" r="2.5"/>
+              <line class="bk-guide bk-dash" x1="56" y1="6" x2="56" y2="106"/>
+              <circle class="bk-guide bk-dash" cx="56" cy="62.5" r="35"/>
+              <path class="bk-ghost" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/>
+              <line class="bk-line" x1="20" y1="98.5" x2="92" y2="26.5"/>
+              <circle class="bk-dot" cx="56" cy="62.5" r="2.5"/>
+              <circle class="bk-dot" cx="56" cy="13" r="2.5"/>
             </svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.build">구성</span>
-            <span data-i18n="bk.mark.build.d">112단위 정사각형 위에 중심이 55, 57이고 반지름이 42인 원을 놓고, 오른쪽 위 사분원을 97, 15의 직각 모서리까지 채웁니다. 원은 중심에서 왼쪽과 아래로 1단위 옮겨져 있어, 무거운 모서리 쪽이 가운데에 있는 것처럼 보입니다.</span>
+            <span data-i18n="bk.mark.build.d">112단위 정사각형 위에서 중심 56, 62.5, 반지름 35인 밑원이 90° 접선을 따라 꼭짓점 56, 13까지 올라갑니다(너비 70, 높이 84.5). 너비 9.5단위의 45° 여백 빔이 물방울을 보내는 쪽과 받는 쪽 절반으로 나눕니다.</span>
           </figcaption>
         </figure>
       </div>
       <div class="bk-grid bk-grid-2">
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg viewBox="-14 -12 140 140" aria-hidden="true">
-              <rect class="bk-guide bk-dash" x="-8" y="-6" width="126" height="126"/>
-              <rect class="bk-guide" x="13" y="15" width="84" height="84"/>
-              <path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/>
+            <svg viewBox="-14 -18 140 146" aria-hidden="true">
+              <rect class="bk-guide bk-dash" x="0" y="-8" width="112" height="126.5"/>
+              <rect class="bk-guide" x="21" y="13" width="70" height="84.5"/>
+              <path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/>
             </svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.space">여백 영역</span>
-            <span data-i18n="bk.mark.space.d">사방에 최소한 반지름의 절반(21단위, 마크 너비의 4분의 1)을 비워 둡니다. 이 영역에는 글자, 테두리, 다른 로고 등 아무것도 들어오지 않습니다.</span>
+            <span data-i18n="bk.mark.space.d">마크 사방에 최소 21단위의 여백을 비워 두세요. 글자, 테두리, 다른 로고가 들어오면 안 됩니다.</span>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-sizes">
-            <svg class="bk-s64" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
-            <svg class="bk-s32" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
-            <svg class="bk-s16" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg class="bk-s64" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
+            <svg class="bk-s32" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
+            <svg class="bk-s16" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.min">최소 크기</span>
@@ -189,43 +202,87 @@
           </figcaption>
         </figure>
       </div>
-      <p class="note" data-i18n="bk.mark.rtl">오른쪽에서 왼쪽으로 쓰는 언어에서는 레이아웃이 뒤집히지만 마크는 뒤집히지 않습니다. 멈춰 있을 때 모서리는 항상 오른쪽 위입니다.</p>
+      <p class="note" data-i18n="bk.mark.rtl">오른쪽에서 왼쪽으로 쓰는 언어에서는 레이아웃이 반전되지만 마크는 반전하지 않습니다. 꼭짓점은 항상 곧장 위를 향하고 대각선 빔은 항상 왼쪽 아래에서 오른쪽 위로 기울어집니다.</p>
     </section>
 
     <section class="block" id="motion" aria-labelledby="motion-title">
       <h2 id="motion-title" data-i18n="bk.mo.title">움직임</h2>
-      <p data-i18n="bk.mo.lede">전송하는 동안 마크는 원의 중심을 축으로 시계 방향으로 한 번에 4분의 1바퀴씩 돌고, 모서리가 차례로 모든 방향을 가리킵니다. 모든 기기에서 모든 기기로. 웹사이트, Android 앱, Linux 앱은 같은 값을 씁니다.</p>
+      <p data-i18n="bk.mo.lede">페이지가 열리면 휴대폰 가장자리에서 액체 방울이 부풀어 올라 중력, 물보라 왕관, 잔물결과 함께 데스크톱 화면으로 바로 떨어진 뒤 화면이 사라지며 정지된 Beam Drop 마크로 완성됩니다. 중개자도, 35개 언어의 글자 라벨도 필요 없습니다.</p>
       <div class="bk-grid bk-grid-2 bk-motion">
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg class="bk-turning" viewBox="-34 -32 178 178" aria-hidden="true">
-              <path class="mk mk-turn" d="M55 15H97V57A42 42 0 1 1 55 15Z"/>
-              <g class="dv dv-ne" transform="translate(118 -30)"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></g>
-              <g class="dv dv-se" transform="translate(118 120)"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></g>
-              <g class="dv dv-sw" transform="translate(-32 120)"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></g>
-              <g class="dv dv-nw" transform="translate(-32 -30)"><rect x="3.5" y="2" width="17" height="20" rx="2.5"/><path d="M11 18h2"/></g>
-            </svg>
+            <button class="hero-stage-btn" type="button" data-drop-replay disabled aria-label="전송 애니메이션 다시 재생" data-i18n-label="hero.replay">
+              <svg class="hero-mark" data-drop-sim viewBox="120 0 280 226" aria-hidden="true">
+                <defs>
+                  <clipPath id="td-clip-glass-brand">
+                    <rect x="-48" y="-31" width="96" height="58" rx="4"/>
+                  </clipPath>
+                </defs>
+                <g data-part="phone" transform="translate(260 36)" opacity="0">
+                  <rect data-part="phone-body" class="hw-body" x="-17" y="-27" width="34" height="54" rx="8"/>
+                  <rect class="hw-screen" x="-13.5" y="-23" width="27" height="46" rx="5"/>
+                  <rect data-part="phone-liquid" class="hw-tint" x="-13.5" y="-2" width="27" height="25" rx="4" opacity="0"/>
+                  <line class="hw-detail" x1="-3.5" y1="-19.5" x2="3.5" y2="-19.5"/>
+                  <line class="hw-detail" x1="-4.5" y1="19.5" x2="4.5" y2="19.5"/>
+                </g>
+                <g data-part="pc-rig" transform="translate(260 113) scale(1.54)">
+                  <g data-part="pc-shell" opacity="0">
+                    <path data-part="pc-neck" class="hw-stand" d="M-8 32L-12 43H12L8 32Z"/>
+                    <line data-part="pc-base" class="hw-body" x1="-22" y1="43.5" x2="22" y2="43.5"/>
+                    <rect data-part="pc-body" class="hw-body" x="-52" y="-36" width="104" height="68" rx="8"/>
+                    <rect class="hw-screen" x="-48" y="-31" width="96" height="58" rx="4"/>
+                    <rect data-part="pc-tint" class="hw-tint" x="-48" y="-31" width="96" height="58" rx="4" opacity="0"/>
+                    <circle class="hw-dot" cx="-41" cy="-25.5" r="1.4"/>
+                    <circle class="hw-dot" cx="-36" cy="-25.5" r="1.4"/>
+                    <circle class="hw-dot" cx="-31" cy="-25.5" r="1.4"/>
+                  </g>
+                  <g clip-path="url(#td-clip-glass-brand)">
+                    <ellipse data-part="rip-0" class="td-ripple" cx="0" cy="17" rx="0" ry="0" opacity="0"/>
+                    <ellipse data-part="rip-1" class="td-ripple" cx="0" cy="17" rx="0" ry="0" opacity="0"/>
+                    <ellipse data-part="rip-2" class="td-ripple" cx="0" cy="17" rx="0" ry="0" opacity="0"/>
+                    <path data-part="crown" class="td-drop" d="" opacity="0"/>
+                    <path data-part="jet" class="td-drop" d="" opacity="0"/>
+                    <circle data-part="ej-0" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-1" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-2" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-3" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-4" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-5" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                  </g>
+                  <circle data-part="halo" class="td-halo" cx="0" cy="2" r="34" opacity="0"/>
+                  <g data-part="logo-rig" transform="translate(0 0) scale(0.68)">
+                    <g transform="translate(-56 -56)">
+                      <path class="td-drop" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/>
+                    </g>
+                  </g>
+                </g>
+                <g>
+                  <path data-part="pendant" class="td-drop" d="" opacity="0"/>
+                  <path data-part="stub" class="td-drop" d="" opacity="0"/>
+                  <path data-part="falling" class="td-drop" d="" opacity="0"/>
+                  <path data-part="sat" class="td-drop" d="" opacity="0"/>
+                </g>
+              </svg>
+              <span class="hero-replay-cue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></span>
+            </button>
           </div>
           <figcaption>
-            <span class="bk-cap-t" data-i18n="bk.mo.devices">주변의 기기</span>
-            <span data-i18n="bk.mo.devices.d">홈페이지에서는 데스크톱, 휴대폰, 노트북, 태블릿이 여백 영역 밖에 서 있고, 각각 4분의 1바퀴마다 모서리가 가리키는 자리에 있습니다. 모서리가 닿은 기기가 밝아집니다. 이들은 마크의 일부가 아니며 앱에는 나오지 않습니다.</span>
+            <span class="bk-cap-t" data-i18n="bk.mo.devices">휴대폰에서 데스크톱으로 직접</span>
+            <span data-i18n="bk.mo.devices.d">무대를 활성화하면 3.55초 전송을 다시 재생합니다. 기기 윤곽은 물방울을 감싼 뒤 Beam Drop 마크가 자리 잡으면 완전히 사라지며 정적 로고의 일부가 아닙니다.</span>
           </figcaption>
         </figure>
         <div class="bk-spec">
           <dl class="bk-dl">
-            <div><dt data-i18n="bk.mo.cycle">주기</dt><dd data-i18n="bk.mo.cycle.d">3.2초, 반복. 4분의 1바퀴 네 번으로 처음 자리로 돌아옵니다.</dd></div>
-            <div><dt data-i18n="bk.mo.quarter">4분의 1바퀴마다</dt><dd data-i18n="bk.mo.quarter.d">0.8초. 0.6초 동안 90° 돌고 0.2초 멈춥니다.</dd></div>
-            <div><dt data-i18n="bk.mo.ease">이징</dt><dd><code>cubic-bezier(0.65, 0, 0.35, 1)</code></dd></div>
-            <div><dt data-i18n="bk.mo.reduce">동작 줄이기</dt><dd data-i18n="bk.mo.reduce.d">시스템이 동작을 줄이도록 요청하면 마크는 멈춰 있고, 진행 상황은 막대와 백분율로 보여 줍니다.</dd></div>
+            <div><dt data-i18n="bk.mo.cycle">재생 시간</dt><dd data-i18n="bk.mo.cycle.d">로드 시 한 번 3.55초 재생한 뒤 완전히 정지합니다(유휴 CPU 0%). 무대를 클릭하거나 활성화하면 다시 재생됩니다.</dd></div>
+            <div><dt data-i18n="bk.mo.quarter">단계</dt><dd data-i18n="bk.mo.quarter.d">팽창과 Plateau–Rayleigh 목 조임(0–0.86초), 자유 낙하와 진동(0.86–1.24초), 물보라 왕관과 Worthington 반동(1.24–1.72초), 화면 확대(1.72–2.44초), 순수 마크로 수렴(2.44–3.55초).</dd></div>
+            <div><dt data-i18n="bk.mo.ease">물리 효과</dt><dd><code>y = y₀ + v₀t + ½gt² · r ∝ t^0.72</code></dd></div>
+            <div><dt data-i18n="bk.mo.reduce">동작 줄이기</dt><dd data-i18n="bk.mo.reduce.d">시스템이 동작 줄이기를 요청하거나 스크립트가 꺼져 있으면 정지된 중앙 Beam Drop 마크를 즉시 표시합니다.</dd></div>
           </dl>
           <div class="bk-timeline" aria-hidden="true">
-            <span class="bk-turn"></span><span class="bk-rest"></span>
-            <span class="bk-turn"></span><span class="bk-rest"></span>
-            <span class="bk-turn"></span><span class="bk-rest"></span>
-            <span class="bk-turn"></span><span class="bk-rest"></span>
+            <span class="bk-turn"></span><span class="bk-turn"></span><span class="bk-turn"></span><span class="bk-rest"></span><span class="bk-rest"></span>
           </div>
-          <p class="bk-legend"><span class="bk-key bk-key-turn"></span><span data-i18n="bk.mo.turn">회전</span> <span class="bk-key bk-key-rest"></span><span data-i18n="bk.mo.rest">멈춤</span></p>
-          <p class="note" data-i18n="bk.mo.only">이것이 브랜드의 유일한 애니메이션입니다. 화면은 플랫폼 고유의 전환으로 바뀌며, 튀거나 반짝이거나 색종이가 날리지 않습니다.</p>
+          <p class="bk-legend"><span class="bk-key bk-key-turn"></span><span data-i18n="bk.mo.turn">유체 방울</span> <span class="bk-key bk-key-rest"></span><span data-i18n="bk.mo.rest">수렴과 정지</span></p>
+          <p class="note" data-i18n="bk.mo.only">이 일회성 전송이 웹사이트의 대표 애니메이션입니다. 화면 전환은 각 플랫폼 기본 동작을 따르며 무한 반복이나 폭죽 효과는 쓰지 않습니다.</p>
         </div>
       </div>
     </section>
@@ -235,7 +292,7 @@
       <div class="bk-grid bk-grid-2">
         <figure class="bk-fig">
           <div class="bk-stage bk-on-light bk-wide">
-            <img src="/brand/files/totaldrop-logo.svg" alt="TotalDrop" width="456" height="97">
+            <img src="/brand/files/totaldrop-logo.svg" alt="TotalDrop" width="456" height="99" loading="lazy" decoding="async">
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.logo.word">로고</span>
@@ -244,37 +301,37 @@
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-on-dark bk-wide">
-            <img src="/brand/files/totaldrop-logo-dark.svg" alt="TotalDrop" width="456" height="97">
+            <img src="/brand/files/totaldrop-logo-dark.svg" alt="TotalDrop" width="456" height="99" loading="lazy" decoding="async">
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.logo.dark">어두운 배경의 로고</span>
-            <span data-i18n="bk.logo.dark.d">마크는 밝은 보라색, 이름은 종이 흰색이 됩니다.</span>
+            <span data-i18n="bk.logo.dark.d">Beam Drop 마크와 워드마크 모두 옵시디언(#0F1116) 위에서 선명한 초크 화이트(#F2F4F8)로 전환됩니다.</span>
           </figcaption>
         </figure>
       </div>
       <div class="bk-grid bk-grid-3">
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg class="bk-icon" viewBox="0 0 128 128" aria-hidden="true"><rect class="bk-violet" x="8" y="8" width="112" height="112" rx="28"/><g transform="translate(25.92 25.92) scale(0.68)"><path class="bk-paper" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></g></svg>
+            <svg class="bk-icon" viewBox="0 0 128 128" aria-hidden="true"><rect class="bk-ink" x="8" y="8" width="112" height="112" rx="28"/><g transform="translate(25.92 25.92) scale(0.68)"><path class="bk-chalk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></g></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.icon">앱 아이콘</span>
-            <span data-i18n="bk.icon.d">보라색 위에 종이 흰색 마크, 타일 너비의 절반 크기. Android 적응형 아이콘에서는 더 작게 두어 모서리가 어떤 런처 모양의 가장자리에서도 충분히 떨어지게 하며, 단색 레이어는 흰색입니다.</span>
+            <span data-i18n="bk.icon.d">옵시디언 잉크(#14161D) 타일 위의 초크 화이트(#F2F4F8) Beam Drop 마크로, 모든 런처 마스크 안에서 넉넉한 여백을 유지합니다.</span>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/><path class="bk-check" d="M37 58L50 71L74 45"/></svg>
+            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L80.75 37.75A35.00 35.00 0 1 1 31.25 37.75Z"/><path class="bk-check" d="M41 63L52 74L72 52"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.done">완료</span>
-            <span data-i18n="bk.done.d">파일이 도착하면 마크는 원 안에 체크 표시를 넣고 멈춥니다. 밝은 테마에서는 종이 흰색, 어두운 테마에서는 잉크색입니다.</span>
+            <span data-i18n="bk.done.d">파일이 도착하면 두 절반이 하나의 물방울로 합쳐지며 안에 확인 표시가 놓입니다. 밝은 배경에서는 흰색, 어두운 배경에서는 옵시디언 잉크입니다.</span>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-sizes">
-            <svg class="bk-s32 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
-            <svg class="bk-s16 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg class="bk-s32 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
+            <svg class="bk-s16 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.symbolic">심볼릭 아이콘</span>
@@ -287,44 +344,44 @@
     <section class="block" id="misuse" aria-labelledby="misuse-title">
       <h2 id="misuse-title" data-i18n="bk.no.title">하지 말아야 할 것</h2>
       <p data-i18n="bk.no.lede">마크는 평평한 단색이며 있는 그대로 씁니다. 흔한 실수는 다음과 같습니다.</p>
-      <ul class="bk-grid bk-grid-4 bk-donts">
+      <ul class="bk-grid bk-grid-4 bk-donts" role="list">
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H83A14 14 0 0 1 97 29V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L80.75 37.75A35.00 35.00 0 1 1 31.25 37.75Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">금지</p>
-          <p data-i18n="bk.no1">모서리를 둥글게 하기.</p>
+          <p data-i18n="bk.no1">대각선 전송 빔을 채우거나 지우지 마세요.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(55 57) scale(1.22 0.78) translate(-55 -57)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(56 56) scale(1.24 0.78) translate(-56 -56)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">금지</p>
-          <p data-i18n="bk.no2">원을 늘여 타원으로 만들기.</p>
+          <p data-i18n="bk.no2">물방울의 비율을 깨뜨려 늘리거나 납작하게 만들지 마세요.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><circle class="bk-ring" cx="56" cy="56" r="52"/><path class="mk" transform="translate(56 56) scale(0.72) translate(-55 -57)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><circle class="bk-ring" cx="56" cy="56" r="52"/><path class="mk" transform="translate(56 56) scale(0.72) translate(-56 -56)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">금지</p>
           <p data-i18n="bk.no3">틀, 고리, 상자 안에 넣기.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-wrong" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-wrong" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">금지</p>
           <p data-i18n="bk.no4">다른 색으로 칠하기.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><defs><linearGradient id="bk-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7AC6"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs><path fill="url(#bk-grad)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><defs><linearGradient id="bk-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7AC6"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs><path fill="url(#bk-grad)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">금지</p>
           <p data-i18n="bk.no5">그라데이션, 그림자, 외곽선 더하기.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="rotate(90 55 57)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="rotate(90 56 56)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">금지</p>
-          <p data-i18n="bk.no6">멈춰 있을 때 돌리기. 모서리는 오른쪽 위에 있습니다.</p>
+          <p data-i18n="bk.no6">정지 상태에서 기울이거나 회전하지 마세요. 꼭짓점은 항상 위를 향합니다.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(110 0) scale(-1 1)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(112 0) scale(-1 1)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">금지</p>
           <p data-i18n="bk.no7">뒤집기. 오른쪽에서 왼쪽으로 쓰는 언어에서도 마찬가지입니다.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage bk-busy"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage bk-busy"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">금지</p>
           <p data-i18n="bk.no8">복잡한 이미지나 대비가 너무 낮은 배경 위에 놓기.</p>
         </li>
@@ -334,45 +391,48 @@
 
     <section class="block" id="colour" aria-labelledby="colour-title">
       <h2 id="colour-title" data-i18n="bk.col.title">색</h2>
-      <p data-i18n="bk.col.lede">앱은 실행 중인 시스템의 색을 씁니다. Android에서는 Material You, Linux에서는 데스크톱 테마입니다. 아래 Aurora 팔레트는 시스템이 색을 주지 않을 때와 이 웹사이트에서 씁니다. 페이지 배경 위의 글자는 두 테마 모두에서 4.5:1을 넘습니다.</p>
+      <p data-i18n="bk.col.lede">앱은 실행 중인 시스템의 색상을 따릅니다(Android의 Material You, Linux의 데스크톱 테마). 이 웹사이트에서는 Mineral 팔레트가 중립 표면과 코발트 컨트롤을 조합하며 Beam Drop 마크는 순수 Monochrome Ink(#14161D 라이트, #F2F4F8 다크)를 유지합니다. 모든 텍스트와 컨트롤은 WCAG AA를, 마크는 두 테마 모두 WCAG AAA를 충족합니다.</p>
       <div class="bk-swatches bk-brand">
-        <div class="bk-sw"><span class="bk-chip bk-c-violet"></span><span class="bk-sw-name">Violet</span><code>#6D4AE0</code><span class="bk-sw-use" data-i18n="bk.col.violet">밝은 배경에서의 마크와 강조.</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-glow"></span><span class="bk-sw-name">Glow</span><code>#A68BFF</code><span class="bk-sw-use" data-i18n="bk.col.glow">어두운 배경에서의 마크와 강조.</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-paper"></span><span class="bk-sw-name">Paper</span><code>#F4F2FB</code><span class="bk-sw-use" data-i18n="bk.col.paper">밝은 배경. 앱 아이콘 위의 마크.</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-ink"></span><span class="bk-sw-name">Ink</span><code>#22184F</code><span class="bk-sw-use" data-i18n="bk.col.ink">밝은 배경 위의 글자.</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-night"></span><span class="bk-sw-name">Night</span><code>#140E33</code><span class="bk-sw-use" data-i18n="bk.col.night">어두운 배경.</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-mist"></span><span class="bk-sw-name">Mist</span><code>#E2DCF6</code><span class="bk-sw-use" data-i18n="bk.col.mist">밝은 배경 위의 차분한 돋운 면.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-carbon"></span><span class="bk-sw-name">Obsidian Ink</span><code>#14161D</code><span class="bk-sw-use" data-i18n="bk.col.ink">밝은 배경의 Beam Drop 마크, 기본 잉크 색상, 앱 아이콘 타일.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-chalk"></span><span class="bk-sw-name">Chalk White</span><code>#F2F4F8</code><span class="bk-sw-use" data-i18n="bk.col.chalk">어두운 배경의 Beam Drop 마크 및 다크 테마 기본 잉크 색상.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-cobalt"></span><span class="bk-sw-name">Cobalt</span><code>#1E47B8</code><span class="bk-sw-use" data-i18n="bk.col.cobalt">밝은 배경에서의 주요 동작, 링크, 포커스 링.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-ice"></span><span class="bk-sw-name">Ice Cobalt</span><code>#7DB4FF</code><span class="bk-sw-use" data-i18n="bk.col.ice">어두운 배경에서의 주요 동작, 링크, 포커스 링.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-alabaster"></span><span class="bk-sw-name">Alabaster</span><code>#F7F7F5</code><span class="bk-sw-use" data-i18n="bk.col.paper">밝은 페이지 배경, 순백색 카드와 짝을 이룹니다.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-obsidian"></span><span class="bk-sw-name">Obsidian</span><code>#0F1116</code><span class="bk-sw-use" data-i18n="bk.col.night">어두운 페이지 배경, 그라파이트 카드와 짝을 이룹니다.</span></div>
       </div>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="bk-col-tokens">
         <table class="req bk-tokens">
-          <caption data-i18n="bk.col.tokens">색의 역할, 밝은 테마와 어두운 테마</caption>
+          <caption id="bk-col-tokens" data-i18n="bk.col.tokens">색의 역할, 밝은 테마와 어두운 테마</caption>
           <thead>
             <tr><th scope="col" data-i18n="bk.col.role">역할</th><th scope="col" data-i18n="bk.col.light">밝은 테마</th><th scope="col" data-i18n="bk.col.dark">어두운 테마</th><th scope="col" data-i18n="bk.col.use">용도</th></tr>
           </thead>
           <tbody>
-            <tr><th scope="row"><code>bg</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-paper"></span><code>#F4F2FB</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-night"></span><code>#140E33</code></td><td data-i18n="bk.col.bg">페이지와 화면의 배경.</td></tr>
-            <tr><th scope="row"><code>bg-raised</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-mist"></span><code>#E2DCF6</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-night2"></span><code>#1E1648</code></td><td data-i18n="bk.col.raised">차분한 두 번째 면. 예: '받기' 카드.</td></tr>
-            <tr><th scope="row"><code>rule</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-mist"></span><code>#E2DCF6</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-rule"></span><code>#2E2566</code></td><td data-i18n="bk.col.rule">구분선. 장식용으로만.</td></tr>
-            <tr><th scope="row"><code>outline</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-muted"></span><code>#463D72</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-glowmuted"></span><code>#B9B1E0</code></td><td data-i18n="bk.col.outline">입력란과 외곽선 버튼의 테두리.</td></tr>
-            <tr><th scope="row"><code>ink</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-ink"></span><code>#22184F</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-paper"></span><code>#F4F2FB</code></td><td data-i18n="bk.col.text">본문과 제목.</td></tr>
-            <tr><th scope="row"><code>ink-muted</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-muted"></span><code>#463D72</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-glowmuted"></span><code>#B9B1E0</code></td><td data-i18n="bk.col.muted">보조 글자. 설명, 메모, 단위.</td></tr>
-            <tr><th scope="row"><code>accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-violet"></span><code>#6D4AE0</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-glow"></span><code>#A68BFF</code></td><td data-i18n="bk.col.accent">단 하나의 주요 동작, 링크, 포커스 링. 화면마다 한 번.</td></tr>
-            <tr><th scope="row"><code>on-accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-white"></span><code>#FFFFFF</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-night"></span><code>#140E33</code></td><td data-i18n="bk.col.onaccent">강조 색 채우기 위의 글자. 어두운 테마에서는 강조 색이 더 밝아서 어두운 색입니다.</td></tr>
-            <tr><th scope="row"><code>success</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-success"></span><code>#0A7357</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-success-d"></span><code>#7ED9B5</code></td><td data-i18n="bk.col.success">완료. 항상 아이콘이나 낱말과 함께, 색만으로 나타내지 않습니다.</td></tr>
-            <tr><th scope="row"><code>error</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-error"></span><code>#BA1A1A</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-error-d"></span><code>#FFB4AB</code></td><td data-i18n="bk.col.error">문제가 생겼습니다. 항상 아이콘이나 낱말과 함께.</td></tr>
+            <tr><th scope="row"><code>mark</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-carbon"></span><code>#14161D</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-chalk"></span><code>#F2F4F8</code></td><td data-i18n="bk.col.mark">순수 단색 잉크의 Beam Drop 마크(라이트 16.8:1, 다크 17.2:1).</td></tr>
+            <tr><th scope="row"><code>bg</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-alabaster"></span><code>#F7F7F5</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-obsidian"></span><code>#0F1116</code></td><td data-i18n="bk.col.bg">페이지와 화면의 배경.</td></tr>
+            <tr><th scope="row"><code>surface</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-surface"></span><code>#FFFFFF</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-graphite"></span><code>#161922</code></td><td data-i18n="bk.col.surface">카드, 전송 예시, 앱 프레임, 표.</td></tr>
+            <tr><th scope="row"><code>bg-raised</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-stone"></span><code>#EEEEEC</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-elevated"></span><code>#1E222E</code></td><td data-i18n="bk.col.raised">코드 블록과 태그를 위한 차분하게 들어간 표면.</td></tr>
+            <tr><th scope="row"><code>rule</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-rule-l"></span><code>#DFDFE2</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-rule-d"></span><code>#282E3D</code></td><td data-i18n="bk.col.rule">구분선. 장식용으로만.</td></tr>
+            <tr><th scope="row"><code>outline</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-outline-l"></span><code>#646A78</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-outline-d"></span><code>#8790A1</code></td><td data-i18n="bk.col.outline">입력란과 외곽선 버튼의 테두리.</td></tr>
+            <tr><th scope="row"><code>text</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-carbon"></span><code>#14161D</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-chalk"></span><code>#F2F4F8</code></td><td data-i18n="bk.col.text">본문과 제목.</td></tr>
+            <tr><th scope="row"><code>text-2</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-slate"></span><code>#4A4F5C</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-silver"></span><code>#A3ABB9</code></td><td data-i18n="bk.col.muted">보조 글자. 설명, 메모, 단위.</td></tr>
+            <tr><th scope="row"><code>accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-cobalt"></span><code>#1E47B8</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-ice"></span><code>#7DB4FF</code></td><td data-i18n="bk.col.accent">단 하나의 주요 동작, 링크, 포커스 링. 화면마다 한 번.</td></tr>
+            <tr><th scope="row"><code>on-accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-white"></span><code>#FFFFFF</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-navy"></span><code>#0B1220</code></td><td data-i18n="bk.col.onaccent">강조 색 채우기 위의 글자. 어두운 테마에서는 강조 색이 더 밝아서 어두운 색입니다.</td></tr>
+            <tr><th scope="row"><code>success</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-success"></span><code>#0B6E4F</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-success-d"></span><code>#6EE7B7</code></td><td data-i18n="bk.col.success">완료. 항상 아이콘이나 낱말과 함께, 색만으로 나타내지 않습니다.</td></tr>
+            <tr><th scope="row"><code>error</code></th><td><span class="bk-mode" data-i18n="bk.col.light">밝은 테마</span><span class="bk-dot-sw bk-c-error"></span><code>#B81D24</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">어두운 테마</span><span class="bk-dot-sw bk-c-error-d"></span><code>#FCA5A5</code></td><td data-i18n="bk.col.error">문제가 생겼습니다. 항상 아이콘이나 낱말과 함께.</td></tr>
           </tbody>
         </table>
       </div>
       <dl class="facts bk-contrast">
-        <div><dt data-i18n="bk.col.c1">배경 위의 글자</dt><dd data-i18n="bk.col.c1.d">종이 위의 잉크 14.4:1, 밤 위의 종이 16.6:1.</dd></div>
-        <div><dt data-i18n="bk.col.c2">글자로 쓴 강조 색</dt><dd data-i18n="bk.col.c2.d">종이 위의 보라 5.1:1, 밤 위의 글로 6.8:1. 돋운 면에서는 강조 색과 성공 색을 큰 글자와 아이콘에만 씁니다.</dd></div>
+        <div><dt data-i18n="bk.col.c1">배경 위의 글자</dt><dd data-i18n="bk.col.c1.d">알라바스터 위 옵시디언 잉크 16.8:1, 옵시디언 위 초크 화이트 17.2:1.</dd></div>
+        <div><dt data-i18n="bk.col.c2">글자와 채우기로 쓴 강조 색</dt><dd data-i18n="bk.col.c2.d">설화석고 위의 코발트 7.4:1(코발트 위의 흰색 7.9:1), 흑요석 위의 아이스 코발트 8.9:1(아이스 코발트 위의 네이비 8.8:1).</dd></div>
       </dl>
+      <p class="note" data-i18n="bk.col.theme">기본적으로 이 사이트는 color-scheme 메타데이터를 통해 설화석고 밝은 테마와 흑요석 어두운 테마 사이에서 시스템 테마를 따릅니다. 상단 전환 버튼은 쿠키나 서버 요청 없이 이 브라우저 안에서만 테마를 바꾸며, 시스템 테마와 일치하도록 되돌리면 저장된 선택이 지워집니다.</p>
     </section>
 
     <section class="block" id="type" aria-labelledby="type-title">
       <h2 id="type-title" data-i18n="bk.type.title">서체</h2>
-      <p data-i18n="bk.type.lede">SIL Open Font License를 따르는 오픈 서체 두 가지를 이 사이트에서 제공합니다. 지원하지 않는 문자 체계에서는 시스템 글꼴이 대신합니다.</p>
-      <div class="bk-grid bk-grid-2">
+      <p data-i18n="bk.type.lede">SIL Open Font License를 따르는 오픈 서체 세 가지를 이 사이트에서 제공합니다. 지원하지 않는 문자 체계에서는 시스템 글꼴이 대신합니다.</p>
+      <div class="bk-grid bk-grid-3">
         <div class="bk-face">
           <p class="bk-face-sample bk-display" aria-hidden="true">Aa</p>
           <h3>Bricolage Grotesque</h3>
@@ -383,13 +443,19 @@
           <h3>Atkinson Hyperlegible</h3>
           <p data-i18n="bk.type.body">나머지 모두. 본문, 버튼, 입력란에. I, l, 1처럼 비슷한 글자가 구분되도록 Braille Institute가 만들었습니다.</p>
         </div>
+        <div class="bk-face">
+          <p class="bk-face-sample bk-mono-face" aria-hidden="true">01</p>
+          <h3>IBM Plex Mono</h3>
+          <p data-i18n="bk.type.mono">전송 코드, 확인 단어, CLI 명령, 기술 사양 및 암호화 식별자에 쓰이며, SIL OFL-1.1에 따른 레귤러(400)와 세미볼드(600) 라틴 WOFF2로 제공됩니다.</p>
+        </div>
       </div>
-      <ol class="bk-scale">
-        <li><span class="bk-scale-meta"><code>h1</code> <span>Bricolage 800 · clamp(2.6rem, 6.4vw, 4.75rem) · −0.035em</span></span><span class="bk-t-hero" data-i18n="bk.type.s1">모든 기기에서 모든 기기로</span></li>
-        <li><span class="bk-scale-meta"><code>h2</code> <span>Bricolage 800 · clamp(1.75rem, 3.6vw, 2.5rem) · −0.025em</span></span><span class="bk-t-section" data-i18n="nav.how">작동 방식</span></li>
-        <li><span class="bk-scale-meta"><code>h3</code> <span>Bricolage 700 · 1.25rem</span></span><span class="bk-t-title" data-i18n="how.s2.t">코드 공유</span></li>
+      <ol class="bk-scale" role="list">
+        <li><span class="bk-scale-meta"><code>h1</code> <span>Bricolage 800 · clamp(2.15rem, 1.1rem + 4.4vw, 4.4rem) · −0.035em</span></span><span class="bk-t-hero" data-i18n="bk.type.s1">모든 기기에서 모든 기기로</span></li>
+        <li><span class="bk-scale-meta"><code>h2</code> <span>Bricolage 800 · clamp(1.65rem, 1.1rem + 2vw, 2.45rem) · −0.025em</span></span><span class="bk-t-section" data-i18n="nav.how">작동 방식</span></li>
+        <li><span class="bk-scale-meta"><code>h3</code> <span>Bricolage 700 · 1.225rem</span></span><span class="bk-t-title" data-i18n="how.s2.t">코드 공유</span></li>
         <li><span class="bk-scale-meta"><code>body</code> <span>Atkinson 400 · 1.0625rem · 1.6</span></span><span class="bk-t-body" data-i18n="why.r1.d">파일은 내 기기에서 상대 기기로 갑니다. 기업 서버에서 기다리는 사본도, 일주일 뒤 만료되는 링크도 없습니다.</span></li>
-        <li><span class="bk-scale-meta"><code>small</code> <span>Atkinson 700 · 0.875rem · +0.06em</span></span><span class="eyebrow" data-i18n="hero.eyebrow">무료 · 오픈 소스 · 베타</span></li>
+        <li><span class="bk-scale-meta"><code>small</code> <span>Atkinson 700 · 0.8125rem · +0.06em</span></span><span class="eyebrow" data-i18n="hero.eyebrow">무료 · 오픈 소스 · 베타</span></li>
+        <li><span class="bk-scale-meta"><code>mono</code> <span>IBM Plex Mono 400 / 600 · 0.875rem · tabular-nums</span></span><span class="bk-t-mono" lang="en">7-harbor-rocket · Noise_XXpsk3 + ML-KEM-768</span></li>
       </ol>
       <p class="note" data-i18n="bk.type.rules">본문 줄은 44rem보다 짧게 둡니다. 크기나 백분율처럼 세로로 맞추는 숫자는 고정폭 숫자를 씁니다. 아랍 문자 언어에서는 글자 연결이 끊기므로 자간을 두지 않습니다.</p>
     </section>
@@ -400,7 +466,7 @@
       <h3 data-i18n="bk.btn.kinds">버튼의 세 종류</h3>
       <div class="bk-grid bk-grid-3">
         <figure class="bk-fig">
-          <div class="bk-stage bk-stage-ui"><span class="btn btn-primary" aria-hidden="true" data-i18n="how.s1.t">파일 선택</span></div>
+          <div class="bk-stage bk-stage-ui"><span class="btn btn-primary" aria-hidden="true" data-i18n="bk.cmp.choose">파일 선택</span></div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.btn.main">주요 동작</span>
             <span data-i18n="bk.btn.main.d">강조 색으로 채우고, 레이블은 강조 색 위의 글자 색. 화면마다 하나, 대부분의 사람이 다음에 할 일에 씁니다.</span>
@@ -494,7 +560,7 @@
       <div class="bk-grid bk-grid-2">
         <div class="bk-col">
           <h3 data-i18n="bk.sp.scale">간격</h3>
-          <ul class="bk-bars">
+          <ul class="bk-bars" role="list">
             <li><span class="bk-bar bk-w8"></span><code>8</code><span data-i18n="bk.sp.8">아이콘과 레이블, 제목과 본문</span></li>
             <li><span class="bk-bar bk-w16"></span><code>16</code><span data-i18n="bk.sp.16">카드 사이, 블록 안</span></li>
             <li><span class="bk-bar bk-w24"></span><code>24</code><span data-i18n="bk.sp.24">카드 안, 화면 가장자리(휴대폰에서는 16)</span></li>
@@ -504,7 +570,7 @@
         </div>
         <div class="bk-col">
           <h3 data-i18n="bk.sp.radius">모서리</h3>
-          <ul class="bk-radii">
+          <ul class="bk-radii" role="list">
             <li><span class="bk-rad bk-r8"></span><code>8</code><span data-i18n="bk.sp.r8">진행 막대</span></li>
             <li><span class="bk-rad bk-r16"></span><code>16</code><span data-i18n="bk.sp.r16">텍스트 입력란, 코드 상자</span></li>
             <li><span class="bk-rad bk-r28"></span><code>28</code><span data-i18n="bk.sp.r28">카드</span></li>
@@ -536,7 +602,7 @@
 
     <section class="block" id="voice" aria-labelledby="voice-title">
       <h2 id="voice-title" data-i18n="bk.vo.title">말투</h2>
-      <ul class="reasons">
+      <ul class="reasons" role="list">
         <li>
           <h3 data-i18n="bk.vo1.t">무슨 일이 일어나는지 말하기</h3>
           <p data-i18n="bk.vo1.d">버튼은 동작의 이름을 말합니다: '파일 선택', '수락'. 오류는 무엇이 잘못되었고 다음에 무엇을 하면 되는지, 사과하지 않고 말합니다.</p>
@@ -559,7 +625,7 @@
     <section class="block" id="use" aria-labelledby="use-title">
       <h2 id="use-title" data-i18n="bk.use.title">이름과 마크 사용</h2>
       <p data-i18n="bk.use.lede">TotalDrop은 오픈 소스이지만, 라이선스는 코드에 적용될 뿐 TotalDrop의 이름과 마크에는 적용되지 않습니다. 이 규칙은 TotalDrop이라는 이름의 앱이 정말로 이 프로젝트에서 나오도록 하기 위한 것입니다.</p>
-      <ul class="reasons bk-use-yes">
+      <ul class="reasons bk-use-yes" role="list">
         <li>
           <h3 data-i18n="bk.use1.t">소개하기</h3>
           <p data-i18n="bk.use1.d">totaldrop.app 사이트에 링크하고 기사, 리뷰, 영상, 수업에서 이름과 변경하지 않은 마크로 TotalDrop을 소개하세요. 허락을 받을 필요가 없습니다.</p>
@@ -577,7 +643,7 @@
           <p data-i18n="bk.use4.d">라이선스는 코드 변경을 허용합니다. 바꾼 버전은 자체 이름과 마크로 배포하세요. TotalDrop을 기반으로 한다고 말할 수는 있지만, TotalDrop이 보증하는 것처럼 암시해서는 안 됩니다.</p>
         </li>
       </ul>
-      <ul class="reasons bk-use-no">
+      <ul class="reasons bk-use-no" role="list">
         <li>
           <p class="bk-no" data-i18n="bk.no.label">금지</p>
           <p data-i18n="bk.use.no1">무엇이든 TotalDrop의 공식 릴리스, 파트너, 보증 제품처럼 보이게 하기.</p>
@@ -600,48 +666,96 @@
         <li><a href="https://www.instagram.com/totaldropapp/" rel="me" dir="ltr">instagram.com/totaldropapp</a></li>
         <li><a href="https://www.threads.com/@totaldropapp" rel="me" dir="ltr">threads.com/@totaldropapp</a></li>
       </ul>
-      <p class="actions"><a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/blob/main/docs/marka.md" hreflang="tr" data-i18n="bk.use.rules">전체 규칙은 저장소에 (튀르키예어)</a></p>
+      <p class="actions"><a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/blob/main/docs/marka.md" hreflang="en" data-i18n="bk.use.rules">전체 규칙은 저장소에</a></p>
     </section>
 
     <section class="block" id="files" aria-labelledby="files-title">
       <h2 id="files-title" data-i18n="bk.files.title">내려받기</h2>
       <p data-i18n="bk.files.lede">인쇄와 화면용 벡터 파일(SVG)과 배경이 투명한 PNG 파일. 손대지 말고 그대로 쓰세요.</p>
-      <ul class="platforms bk-files">
+      <ul class="platforms bk-files" role="list">
         <li class="platform">
-          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-mark.svg" alt="" width="96" height="96"></div>
+          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-mark.svg" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
           <h3 id="f-mark" data-i18n="bk.f.mark">밝은 배경용 마크</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-mark" href="/brand/files/totaldrop-mark.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-mark" href="/brand/files/totaldrop-mark.png" download>PNG · 1024</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-mark-dark.svg" alt="" width="96" height="96"></div>
+          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-mark-dark.svg" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
           <h3 id="f-markdark" data-i18n="bk.f.markdark">어두운 배경용 마크</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-markdark" href="/brand/files/totaldrop-mark-dark.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-markdark" href="/brand/files/totaldrop-mark-dark.png" download>PNG · 1024</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-logo.svg" alt="" width="226" height="48"></div>
+          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-logo.svg" alt="" width="226" height="48" loading="lazy" decoding="async"></div>
           <h3 id="f-logo" data-i18n="bk.f.logo">밝은 배경용 로고</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-logo" href="/brand/files/totaldrop-logo.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-logo" href="/brand/files/totaldrop-logo.png" download>PNG · 2400</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-logo-dark.svg" alt="" width="226" height="48"></div>
+          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-logo-dark.svg" alt="" width="226" height="48" loading="lazy" decoding="async"></div>
           <h3 id="f-logodark" data-i18n="bk.f.logodark">어두운 배경용 로고</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-logodark" href="/brand/files/totaldrop-logo-dark.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-logodark" href="/brand/files/totaldrop-logo-dark.png" download>PNG · 2400</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-file-prev"><img src="/brand/files/totaldrop-icon.svg" alt="" width="96" height="96"></div>
+          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-icon.svg" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
           <h3 id="f-icon" data-i18n="bk.f.icon">앱 아이콘</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-icon" href="/brand/files/totaldrop-icon.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-icon" href="/brand/files/totaldrop-icon.png" download>PNG · 1024</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-mono bk-file-prev"><img src="/brand/files/totaldrop-mark-black.svg" alt="" width="48" height="48"><img class="bk-on-black" src="/brand/files/totaldrop-mark-white.svg" alt="" width="48" height="48"></div>
+          <div class="bk-stage bk-mono bk-file-prev"><img src="/brand/files/totaldrop-mark-black.svg" alt="" width="48" height="48" loading="lazy" decoding="async"><img class="bk-on-black" src="/brand/files/totaldrop-mark-white.svg" alt="" width="48" height="48" loading="lazy" decoding="async"></div>
           <h3 id="f-mono" data-i18n="bk.f.mono">한 가지 색, 검정 또는 흰색</h3>
-          <p data-i18n="bk.f.mono.d">도장이나 각인처럼 색을 인쇄할 수 없을 때만.</p>
+          <p data-i18n="bk.f.mono.d">단색 인쇄, 도장, 각인용 순수 #000000 및 #FFFFFF 벡터.</p>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-mono" href="/brand/files/totaldrop-mark-black.svg" download data-i18n="bk.f.black">검정 SVG</a><a class="btn btn-quiet" aria-describedby="f-mono" href="/brand/files/totaldrop-mark-white.svg" download data-i18n="bk.f.white">흰색 SVG</a></p>
         </li>
       </ul>
       <dl class="facts">
-        <div><dt data-i18n="bk.f.fonts">글꼴</dt><dd data-i18n="bk.f.fonts.d">Bricolage Grotesque와 Atkinson Hyperlegible은 SIL Open Font License에 따라 무료입니다. 제작자나 Google Fonts에서 받을 수 있습니다.</dd></div>
+        <div>
+          <dt data-i18n="bk.f.fonts">글꼴</dt>
+          <dd data-i18n="bk.f.fonts.d">Bricolage Grotesque, Atkinson Hyperlegible, IBM Plex Mono는 SIL Open Font License(OFL-1.1)에 따라 무료이며, 이 사이트는 외부 요청 없이 자체 WOFF2 사본을 제공합니다.</dd>
+        </div>
+        <div>
+          <dt data-i18n="bk.f.licenses">글꼴 라이선스</dt>
+          <dd class="bk-font-links">
+            <a href="/fonts/LICENSE-bricolage-grotesque.txt">Bricolage Grotesque (OFL-1.1)</a>
+            <a href="/fonts/LICENSE-atkinson-hyperlegible.txt">Atkinson Hyperlegible (OFL-1.1)</a>
+            <a href="/fonts/LICENSE-ibm-plex-mono.txt">IBM Plex Mono (OFL-1.1)</a>
+          </dd>
+        </div>
       </dl>
+    </section>
+
+    <section class="block" id="social-kit" aria-labelledby="social-kit-title">
+      <h2 id="social-kit-title" data-i18n="bk.social.title">소셜 미디어 및 프레스 키트</h2>
+      <p data-i18n="bk.social.lede">공식 채널, 언론 보도, 커뮤니티 공유를 위해 주요 소셜 규격(Instagram, Threads, X, Facebook, TikTok 크기 포함)으로 바로 올릴 수 있는 Monochrome Ink 자료입니다. 모든 PNG는 자체 호스팅 글꼴과 표준 Beam Drop 벡터로 렌더링됩니다.</p>
+      <ul class="platforms bk-files" role="list">
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-avatar-dark.png" alt="" width="144" height="144" loading="lazy" decoding="async"></div>
+          <h3 id="f-avatar" data-i18n="bk.f.avatar">프로필 아바타</h3>
+          <p data-i18n="bk.f.avatar.d">Instagram, Threads, X, Facebook, TikTok의 원형 자르기에 맞춘 1080 × 1080 정사각형 아바타.</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-avatar" href="/brand/files/totaldrop-avatar-dark.png" download><span><span data-i18n="bk.col.dark">어두운 테마</span> · 1080</span></a><a class="btn btn-quiet" aria-describedby="f-avatar" href="/brand/files/totaldrop-avatar-light.png" download><span><span data-i18n="bk.col.light">밝은 테마</span> · 1080</span></a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-banner-x-dark.png" alt="" width="300" height="100" loading="lazy" decoding="async"></div>
+          <h3 id="f-bannerx" data-i18n="bk.f.bannerx">X 헤더 배너</h3>
+          <p data-i18n="bk.f.bannerx.d">모바일·데스크톱 아바타 안전 여백을 둔 1500 × 500 프로필 헤더.</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-bannerx" href="/brand/files/totaldrop-banner-x-dark.png" download><span><span data-i18n="bk.col.dark">어두운 테마</span> · 1500</span></a><a class="btn btn-quiet" aria-describedby="f-bannerx" href="/brand/files/totaldrop-banner-x-light.png" download><span><span data-i18n="bk.col.light">밝은 테마</span> · 1500</span></a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-banner-facebook-dark.png" alt="" width="284" height="108" loading="lazy" decoding="async"></div>
+          <h3 id="f-bannerfb" data-i18n="bk.f.bannerfb">Facebook 페이지 커버</h3>
+          <p data-i18n="bk.f.bannerfb.d">데스크톱과 모바일 공통 안전 영역에 맞춘 1640 × 624 커버 이미지.</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-bannerfb" href="/brand/files/totaldrop-banner-facebook-dark.png" download><span><span data-i18n="bk.col.dark">어두운 테마</span> · 1640</span></a><a class="btn btn-quiet" aria-describedby="f-bannerfb" href="/brand/files/totaldrop-banner-facebook-light.png" download><span><span data-i18n="bk.col.light">밝은 테마</span> · 1640</span></a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-social-square-dark.png" alt="" width="144" height="144" loading="lazy" decoding="async"></div>
+          <h3 id="f-posts" data-i18n="bk.f.posts">피드·캐러셀·Reels 템플릿</h3>
+          <p data-i18n="bk.f.posts.d">Instagram, Threads, X, TikTok용 정사각형(1080 × 1080), 4:5 세로(1080 × 1350), 9:16 세로(1080 × 1920) 다크 카드.</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-posts" href="/brand/files/totaldrop-social-square-dark.png" download>1:1 · 1080</a><a class="btn btn-quiet" aria-describedby="f-posts" href="/brand/files/totaldrop-social-portrait-dark.png" download>4:5 · 1350</a><a class="btn btn-quiet" aria-describedby="f-posts" href="/brand/files/totaldrop-social-vertical-dark.png" download>9:16 · 1920</a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-press-card-dark.png" alt="" width="256" height="144" loading="lazy" decoding="async"></div>
+          <h3 id="f-press" data-i18n="bk.f.press">프레스 및 링크 카드</h3>
+          <p data-i18n="bk.f.press.d">기사·영상용 16:9 프레스 카드(1600 × 900)와 1280 × 640 OpenGraph 미리보기 카드.</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-press" href="/brand/files/totaldrop-press-card-dark.png" download><span><span data-i18n="bk.col.dark">어두운 테마</span> · 1600</span></a><a class="btn btn-quiet" aria-describedby="f-press" href="/brand/files/totaldrop-press-card-light.png" download><span><span data-i18n="bk.col.light">밝은 테마</span> · 1600</span></a><a class="btn btn-quiet" aria-describedby="f-press" href="/social-preview.png" download>OG · 1280</a></p>
+        </li>
+      </ul>
     </section>
   </main>
 
@@ -663,7 +777,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

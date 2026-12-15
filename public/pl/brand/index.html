@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Marka TotalDrop</title>
   <meta name="description" content="Znak TotalDrop, jego ruch, kolory, typografia, przyciski i ikony, sposób ich użycia oraz pliki logo do pobrania.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/pl/brand/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/brand/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/brand/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="Znak TotalDrop, jego ruch, kolory, typografia, przyciski i ikony, sposób ich użycia oraz pliki logo do pobrania.">
   <meta property="og:url" content="https://totaldrop.app/pl/brand/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="brand">
   <a class="skip" href="#main" data-i18n="skip">Przejdź do treści</a>
 
   <header class="top">
     <a class="brand" href="/pl/" aria-label="Strona główna TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Menu główne" data-i18n-label="nav.label">
       <a href="/pl/#why" data-i18n="nav.why">Dlaczego TotalDrop</a>
       <a href="/pl/#how" data-i18n="nav.how">Jak to działa</a>
       <a href="/pl/#security" data-i18n="nav.security">Bezpieczeństwo</a>
-      <a href="/pl/download/" data-i18n="nav.download">Pobierz</a>
+      <a class="nav-dl" href="/pl/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Pobierz</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Przełącz na ciemny motyw</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Przełącz na jasny motyw</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Język</a>
       <select class="lang" id="lang-select" aria-label="Język" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -76,7 +87,7 @@
     <section class="dl-hero bk-hero" aria-labelledby="bk-title">
       <p class="eyebrow" data-i18n="bk.eyebrow">Księga znaku</p>
       <h1 id="bk-title" data-i18n="bk.title">Marka TotalDrop</h1>
-      <p class="lede" data-i18n="bk.lede">Jeden znak, jeden kolor akcentu, dwa kroje pisma. Wszystko inne pochodzi z systemu, na którym działa TotalDrop. Ta strona pokazuje elementy, sposób ich użycia i miejsce, skąd można je pobrać.</p>
+      <p class="lede" data-i18n="bk.lede">Jeden znak, spokojne neutralne powierzchnie, jeden interaktywny akcent, trzy kroje pisma. Wszystko inne pochodzi z systemu, na którym działa TotalDrop. Ta strona pokazuje elementy, sposób ich użycia i miejsce, skąd można je pobrać.</p>
       <div class="actions">
         <a class="btn btn-primary" href="#files" data-i18n="bk.cta">Pobierz logo</a>
         <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/blob/main/docs/tasarim.md" data-i18n="bk.source">Zasady projektowe w repozytorium</a>
@@ -97,6 +108,7 @@
           <li><a href="#voice" data-i18n="bk.vo.title">Styl wypowiedzi</a></li>
           <li><a href="#use" data-i18n="bk.use.title">Używanie nazwy i znaku</a></li>
           <li><a href="#files" data-i18n="bk.files.title">Do pobrania</a></li>
+          <li><a href="#social-kit" data-i18n="bk.social.title">Zestaw prasowy i do mediów społecznościowych</a></li>
         </ul>
       </nav>
     </section>
@@ -104,14 +116,14 @@
     <section class="block" id="principles" aria-labelledby="principles-title">
       <h2 id="principles-title" data-i18n="bk.p.title">Mniej, ale lepiej</h2>
       <p data-i18n="bk.p.lede">TotalDrop idzie za Dieterem Ramsem: każdy element ma zadanie, a to, co go nie ma, zostaje pominięte.</p>
-      <ul class="reasons">
+      <ul class="reasons" role="list">
         <li>
           <h3 data-i18n="bk.p1.t">Część systemu</h3>
           <p data-i18n="bk.p1.d">Aplikacje biorą z systemu kolory, jasny lub ciemny motyw, ikony i okna, a w Linuksie także czcionki. Tylko znak i jego kolory są wszędzie takie same.</p>
         </li>
         <li>
           <h3 data-i18n="bk.p2.t">Jeden akcent na widok</h3>
-          <p data-i18n="bk.p2.d">Fiolet oznacza jedną następną czynność, linki i pierścień fokusu. Cała reszta to atrament na papierze.</p>
+          <p data-i18n="bk.p2.d">Znak Beam Drop pozostaje w czystym Monochrome Ink (#14161D na jasnym, #F2F4F8 na ciemnym). W sieci kobalt wyróżnia główną akcję, linki i obrys fokusu, a neutralne powierzchnie Mineral zapewniają wyraźny tekst.</p>
         </li>
         <li>
           <h3 data-i18n="bk.p3.t">Bez efektów</h3>
@@ -126,62 +138,63 @@
 
     <section class="block" id="mark" aria-labelledby="mark-title">
       <h2 id="mark-title" data-i18n="bk.mark.title">Znak</h2>
-      <p data-i18n="bk.mark.lede">Znak nazywa się Köşe, po turecku narożnik: koło z jednym prostym narożnikiem. Koło to całość (Total); narożnik zmienia je w kroplę (Drop) i wskazuje, dokąd idzie plik. To także róg pliku i ekranu urządzenia.</p>
+      <p data-i18n="bk.mark.lede">Znak nazywa się Beam Drop: pionowa geometryczna kropla czysto przecięta skośną wiązką transferu pod kątem 45°. Pełna sylwetka symbolizuje przesyłanie (Total), a ostry kanał negatywowej przestrzeni pokazuje dane przechodzące bezpośrednio z jednego urządzenia na drugie (Drop).</p>
       <div class="bk-grid bk-grid-3">
         <figure class="bk-fig">
           <div class="bk-stage bk-on-light">
-            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-violet" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-ink" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.light">Na jasnym tle</span>
-            <code>#6D4AE0</code>
+            <code>#14161D</code>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-on-dark">
-            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-glow" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-chalk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.dark">Na ciemnym tle</span>
-            <code>#A68BFF</code>
+            <code>#F2F4F8</code>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage">
             <svg viewBox="0 0 112 112" aria-hidden="true">
               <rect class="bk-guide" x="0.5" y="0.5" width="111" height="111"/>
-              <circle class="bk-guide bk-dash" cx="55" cy="57" r="42"/>
-              <path class="bk-ghost" d="M55 15H97V57A42 42 0 1 1 55 15Z"/>
-              <path class="bk-line" d="M55 15H97V57"/>
-              <circle class="bk-dot" cx="55" cy="57" r="2.5"/>
-              <circle class="bk-dot" cx="97" cy="15" r="2.5"/>
+              <line class="bk-guide bk-dash" x1="56" y1="6" x2="56" y2="106"/>
+              <circle class="bk-guide bk-dash" cx="56" cy="62.5" r="35"/>
+              <path class="bk-ghost" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/>
+              <line class="bk-line" x1="20" y1="98.5" x2="92" y2="26.5"/>
+              <circle class="bk-dot" cx="56" cy="62.5" r="2.5"/>
+              <circle class="bk-dot" cx="56" cy="13" r="2.5"/>
             </svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.build">Konstrukcja</span>
-            <span data-i18n="bk.mark.build.d">Na kwadracie o boku 112 jednostek: koło o promieniu 42 ze środkiem w 55, 57, którego prawa górna ćwiartka jest dopełniona do prostego narożnika w 97, 15. Koło jest przesunięte o jedną jednostkę w lewo i w dół od środka, aby cięższa strona z narożnikiem wyglądała na wyśrodkowaną.</span>
+            <span data-i18n="bk.mark.build.d">Na kwadracie o 112 jednostkach: okrąg bazowy o promieniu 35 ze środkiem w 56, 62,5 wznosi się wzdłuż stycznych 90° do wierzchołka w 56, 13 (szerokość 70, wysokość 84,5). Wiązka negatywowej przestrzeni pod kątem 45° o szerokości 9,5 jednostki dzieli kroplę na połowę nadawcy i odbiorcy.</span>
           </figcaption>
         </figure>
       </div>
       <div class="bk-grid bk-grid-2">
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg viewBox="-14 -12 140 140" aria-hidden="true">
-              <rect class="bk-guide bk-dash" x="-8" y="-6" width="126" height="126"/>
-              <rect class="bk-guide" x="13" y="15" width="84" height="84"/>
-              <path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/>
+            <svg viewBox="-14 -18 140 146" aria-hidden="true">
+              <rect class="bk-guide bk-dash" x="0" y="-8" width="112" height="126.5"/>
+              <rect class="bk-guide" x="21" y="13" width="70" height="84.5"/>
+              <path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/>
             </svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.space">Pole ochronne</span>
-            <span data-i18n="bk.mark.space.d">Z każdej strony zostaw wolne co najmniej pół promienia (21 jednostek, jedna czwarta szerokości znaku). Nic innego nie wchodzi w ten obszar: żaden tekst, żadna krawędź, żadne inne logo.</span>
+            <span data-i18n="bk.mark.space.d">Zachowaj co najmniej 21 jednostek wolnego pola wokół każdej strony znaku. Nie mogą tam wchodzić teksty, krawędzie ani inne logotypy.</span>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-sizes">
-            <svg class="bk-s64" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
-            <svg class="bk-s32" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
-            <svg class="bk-s16" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg class="bk-s64" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
+            <svg class="bk-s32" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
+            <svg class="bk-s16" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.min">Najmniejszy rozmiar</span>
@@ -189,43 +202,87 @@
           </figcaption>
         </figure>
       </div>
-      <p class="note" data-i18n="bk.mark.rtl">W językach pisanych od prawej do lewej układ jest odbijany, ale znak nie: w spoczynku jego narożnik jest zawsze w prawym górnym rogu.</p>
+      <p class="note" data-i18n="bk.mark.rtl">W językach pisanych od prawej do lewej układ się odbija, ale znak nie: jego wierzchołek zawsze wskazuje prosto w górę, a skośna wiązka zawsze biegnie z lewego dołu ku prawej górze.</p>
     </section>
 
     <section class="block" id="motion" aria-labelledby="motion-title">
       <h2 id="motion-title" data-i18n="bk.mo.title">Ruch</h2>
-      <p data-i18n="bk.mo.lede">Podczas przesyłania znak obraca się zgodnie z ruchem wskazówek zegara o ćwierć obrotu wokół środka koła, a jego narożnik wskazuje kolejno każdą stronę: z każdego urządzenia na każde urządzenie. Strona, aplikacja na Androida i aplikacja na Linuksa używają tych samych wartości.</p>
+      <p data-i18n="bk.mo.lede">Podczas ładowania pojedyncza kropla płynu wzbiera na krawędzi telefonu, spada z grawitacją, koroną rozprysku i falami kapilarnymi wprost na ekran komputera, po czym zastyga w nieruchomy znak Beam Drop, gdy ekran znika. Bez pośredników i bez napisów w 35 językach.</p>
       <div class="bk-grid bk-grid-2 bk-motion">
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg class="bk-turning" viewBox="-34 -32 178 178" aria-hidden="true">
-              <path class="mk mk-turn" d="M55 15H97V57A42 42 0 1 1 55 15Z"/>
-              <g class="dv dv-ne" transform="translate(118 -30)"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></g>
-              <g class="dv dv-se" transform="translate(118 120)"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></g>
-              <g class="dv dv-sw" transform="translate(-32 120)"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></g>
-              <g class="dv dv-nw" transform="translate(-32 -30)"><rect x="3.5" y="2" width="17" height="20" rx="2.5"/><path d="M11 18h2"/></g>
-            </svg>
+            <button class="hero-stage-btn" type="button" data-drop-replay disabled aria-label="Odtwórz ponownie animację transferu" data-i18n-label="hero.replay">
+              <svg class="hero-mark" data-drop-sim viewBox="120 0 280 226" aria-hidden="true">
+                <defs>
+                  <clipPath id="td-clip-glass-brand">
+                    <rect x="-48" y="-31" width="96" height="58" rx="4"/>
+                  </clipPath>
+                </defs>
+                <g data-part="phone" transform="translate(260 36)" opacity="0">
+                  <rect data-part="phone-body" class="hw-body" x="-17" y="-27" width="34" height="54" rx="8"/>
+                  <rect class="hw-screen" x="-13.5" y="-23" width="27" height="46" rx="5"/>
+                  <rect data-part="phone-liquid" class="hw-tint" x="-13.5" y="-2" width="27" height="25" rx="4" opacity="0"/>
+                  <line class="hw-detail" x1="-3.5" y1="-19.5" x2="3.5" y2="-19.5"/>
+                  <line class="hw-detail" x1="-4.5" y1="19.5" x2="4.5" y2="19.5"/>
+                </g>
+                <g data-part="pc-rig" transform="translate(260 113) scale(1.54)">
+                  <g data-part="pc-shell" opacity="0">
+                    <path data-part="pc-neck" class="hw-stand" d="M-8 32L-12 43H12L8 32Z"/>
+                    <line data-part="pc-base" class="hw-body" x1="-22" y1="43.5" x2="22" y2="43.5"/>
+                    <rect data-part="pc-body" class="hw-body" x="-52" y="-36" width="104" height="68" rx="8"/>
+                    <rect class="hw-screen" x="-48" y="-31" width="96" height="58" rx="4"/>
+                    <rect data-part="pc-tint" class="hw-tint" x="-48" y="-31" width="96" height="58" rx="4" opacity="0"/>
+                    <circle class="hw-dot" cx="-41" cy="-25.5" r="1.4"/>
+                    <circle class="hw-dot" cx="-36" cy="-25.5" r="1.4"/>
+                    <circle class="hw-dot" cx="-31" cy="-25.5" r="1.4"/>
+                  </g>
+                  <g clip-path="url(#td-clip-glass-brand)">
+                    <ellipse data-part="rip-0" class="td-ripple" cx="0" cy="17" rx="0" ry="0" opacity="0"/>
+                    <ellipse data-part="rip-1" class="td-ripple" cx="0" cy="17" rx="0" ry="0" opacity="0"/>
+                    <ellipse data-part="rip-2" class="td-ripple" cx="0" cy="17" rx="0" ry="0" opacity="0"/>
+                    <path data-part="crown" class="td-drop" d="" opacity="0"/>
+                    <path data-part="jet" class="td-drop" d="" opacity="0"/>
+                    <circle data-part="ej-0" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-1" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-2" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-3" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-4" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-5" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                  </g>
+                  <circle data-part="halo" class="td-halo" cx="0" cy="2" r="34" opacity="0"/>
+                  <g data-part="logo-rig" transform="translate(0 0) scale(0.68)">
+                    <g transform="translate(-56 -56)">
+                      <path class="td-drop" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/>
+                    </g>
+                  </g>
+                </g>
+                <g>
+                  <path data-part="pendant" class="td-drop" d="" opacity="0"/>
+                  <path data-part="stub" class="td-drop" d="" opacity="0"/>
+                  <path data-part="falling" class="td-drop" d="" opacity="0"/>
+                  <path data-part="sat" class="td-drop" d="" opacity="0"/>
+                </g>
+              </svg>
+              <span class="hero-replay-cue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></span>
+            </button>
           </div>
           <figcaption>
-            <span class="bk-cap-t" data-i18n="bk.mo.devices">Urządzenia wokół</span>
-            <span data-i18n="bk.mo.devices.d">Na stronie głównej komputer, telefon, laptop i tablet stoją poza polem ochronnym, każde tam, gdzie narożnik wskazuje po kolejnej ćwiartce; to, do którego dociera, podświetla się. Nie są częścią znaku i aplikacje ich nie pokazują.</span>
+            <span class="bk-cap-t" data-i18n="bk.mo.devices">Bezpośrednio z telefonu na komputer</span>
+            <span data-i18n="bk.mo.devices.d">Aktywuj scenę, aby powtórzyć 3,55-sekundowy transfer. Zarysy urządzeń otaczają kroplę i całkowicie znikają po ułożeniu znaku Beam Drop; nigdy nie są częścią statycznego logo.</span>
           </figcaption>
         </figure>
         <div class="bk-spec">
           <dl class="bk-dl">
-            <div><dt data-i18n="bk.mo.cycle">Cykl</dt><dd data-i18n="bk.mo.cycle.d">3,2 sekundy, powtarzane: cztery ćwiartki i powrót do początku.</dd></div>
-            <div><dt data-i18n="bk.mo.quarter">Każda ćwiartka</dt><dd data-i18n="bk.mo.quarter.d">0,8 sekundy: obrót o 90° w 0,6 sekundy, potem 0,2 sekundy przerwy.</dd></div>
-            <div><dt data-i18n="bk.mo.ease">Krzywa ruchu</dt><dd><code>cubic-bezier(0.65, 0, 0.35, 1)</code></dd></div>
-            <div><dt data-i18n="bk.mo.reduce">Ograniczony ruch</dt><dd data-i18n="bk.mo.reduce.d">Gdy system prosi o mniej ruchu, znak pozostaje w spoczynku, a postęp pokazują pasek i procent.</dd></div>
+            <div><dt data-i18n="bk.mo.cycle">Czas trwania</dt><dd data-i18n="bk.mo.cycle.d">3,55 sekundy raz przy wczytaniu, a potem stały bezruch (0% obciążenia CPU w spoczynku). Aktywuj scenę, aby odtworzyć ponownie.</dd></div>
+            <div><dt data-i18n="bk.mo.quarter">Fazy</dt><dd data-i18n="bk.mo.quarter.d">Wzrost i przewężenie Plateau–Rayleigha (0–0,86 s), swobodny spadek i oscylacja (0,86–1,24 s), korona i odrzut Worthingtona (1,24–1,72 s), zbliżenie ekranu (1,72–2,44 s), zanik do czystego znaku (2,44–3,55 s).</dd></div>
+            <div><dt data-i18n="bk.mo.ease">Fizyka</dt><dd><code>y = y₀ + v₀t + ½gt² · r ∝ t^0.72</code></dd></div>
+            <div><dt data-i18n="bk.mo.reduce">Ograniczony ruch</dt><dd data-i18n="bk.mo.reduce.d">Gdy system prosi o ograniczenie ruchu lub skrypty są wyłączone, scena od razu pokazuje nieruchomy wyśrodkowany znak Beam Drop.</dd></div>
           </dl>
           <div class="bk-timeline" aria-hidden="true">
-            <span class="bk-turn"></span><span class="bk-rest"></span>
-            <span class="bk-turn"></span><span class="bk-rest"></span>
-            <span class="bk-turn"></span><span class="bk-rest"></span>
-            <span class="bk-turn"></span><span class="bk-rest"></span>
+            <span class="bk-turn"></span><span class="bk-turn"></span><span class="bk-turn"></span><span class="bk-rest"></span><span class="bk-rest"></span>
           </div>
-          <p class="bk-legend"><span class="bk-key bk-key-turn"></span><span data-i18n="bk.mo.turn">Obrót</span> <span class="bk-key bk-key-rest"></span><span data-i18n="bk.mo.rest">Przerwa</span></p>
-          <p class="note" data-i18n="bk.mo.only">To jedyna animacja marki. Ekrany zmieniają się z przejściami samej platformy: bez odbić, iskier i konfetti.</p>
+          <p class="bk-legend"><span class="bk-key bk-key-turn"></span><span data-i18n="bk.mo.turn">Kropla cieczy</span> <span class="bk-key bk-key-rest"></span><span data-i18n="bk.mo.rest">Zastygnięcie i spoczynek</span></p>
+          <p class="note" data-i18n="bk.mo.only">Ten jednorazowy transfer to rozpoznawalna animacja strony. Ekrany używają natywnych przejść platformy: bez nieskończonych pętli, podskoków i konfetti.</p>
         </div>
       </div>
     </section>
@@ -235,7 +292,7 @@
       <div class="bk-grid bk-grid-2">
         <figure class="bk-fig">
           <div class="bk-stage bk-on-light bk-wide">
-            <img src="/brand/files/totaldrop-logo.svg" alt="TotalDrop" width="456" height="97">
+            <img src="/brand/files/totaldrop-logo.svg" alt="TotalDrop" width="456" height="99" loading="lazy" decoding="async">
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.logo.word">Logo</span>
@@ -244,37 +301,37 @@
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-on-dark bk-wide">
-            <img src="/brand/files/totaldrop-logo-dark.svg" alt="TotalDrop" width="456" height="97">
+            <img src="/brand/files/totaldrop-logo-dark.svg" alt="TotalDrop" width="456" height="99" loading="lazy" decoding="async">
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.logo.dark">Logo na ciemnym tle</span>
-            <span data-i18n="bk.logo.dark.d">Znak staje się jasnofioletowy, a nazwa papierowo biała.</span>
+            <span data-i18n="bk.logo.dark.d">Zarówno znak Beam Drop, jak i logotyp przechodzą czysto na kredową biel (#F2F4F8) na obsydianie (#0F1116).</span>
           </figcaption>
         </figure>
       </div>
       <div class="bk-grid bk-grid-3">
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg class="bk-icon" viewBox="0 0 128 128" aria-hidden="true"><rect class="bk-violet" x="8" y="8" width="112" height="112" rx="28"/><g transform="translate(25.92 25.92) scale(0.68)"><path class="bk-paper" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></g></svg>
+            <svg class="bk-icon" viewBox="0 0 128 128" aria-hidden="true"><rect class="bk-ink" x="8" y="8" width="112" height="112" rx="28"/><g transform="translate(25.92 25.92) scale(0.68)"><path class="bk-chalk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></g></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.icon">Ikona aplikacji</span>
-            <span data-i18n="bk.icon.d">Znak w papierowej bieli na fiolecie, o połowie szerokości kafelka. W adaptacyjnej ikonie Androida jest mniejszy, by jego róg trzymał się z dala od krawędzi każdego kształtu launchera; warstwa jednobarwna jest biała.</span>
+            <span data-i18n="bk.icon.d">Znak Beam Drop w kredowej bieli (#F2F4F8) na kafelku z tuszu obsydianowego (#14161D), z wygodnym polem ochronnym w każdej masce ikony.</span>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/><path class="bk-check" d="M37 58L50 71L74 45"/></svg>
+            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L80.75 37.75A35.00 35.00 0 1 1 31.25 37.75Z"/><path class="bk-check" d="M41 63L52 74L72 52"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.done">Gotowe</span>
-            <span data-i18n="bk.done.d">Gdy pliki dotrą, znak spoczywa z ptaszkiem w kole: papierowo białym w jasnym motywie, atramentowym w ciemnym.</span>
+            <span data-i18n="bk.done.d">Gdy pliki dotrą, obie połowy łączą się w jedną kroplę ze znacznikiem wyboru w środku: białym na jasnym tle, w kolorze obsydianowego tuszu na ciemnym.</span>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-sizes">
-            <svg class="bk-s32 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
-            <svg class="bk-s16 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg class="bk-s32 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
+            <svg class="bk-s16 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.symbolic">Ikona symboliczna</span>
@@ -287,44 +344,44 @@
     <section class="block" id="misuse" aria-labelledby="misuse-title">
       <h2 id="misuse-title" data-i18n="bk.no.title">Czego nie robić</h2>
       <p data-i18n="bk.no.lede">Znak to jeden płaski kolor używany bez zmian. Oto częste błędy.</p>
-      <ul class="bk-grid bk-grid-4 bk-donts">
+      <ul class="bk-grid bk-grid-4 bk-donts" role="list">
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H83A14 14 0 0 1 97 29V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L80.75 37.75A35.00 35.00 0 1 1 31.25 37.75Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">Nie należy</p>
-          <p data-i18n="bk.no1">Zaokrąglać narożnika.</p>
+          <p data-i18n="bk.no1">Nie wypełniaj ani nie usuwaj skośnej wiązki transferu.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(55 57) scale(1.22 0.78) translate(-55 -57)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(56 56) scale(1.24 0.78) translate(-56 -56)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">Nie należy</p>
-          <p data-i18n="bk.no2">Rozciągać koła w elipsę.</p>
+          <p data-i18n="bk.no2">Nie rozciągaj ani nie spłaszczaj kropli z utratą proporcji.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><circle class="bk-ring" cx="56" cy="56" r="52"/><path class="mk" transform="translate(56 56) scale(0.72) translate(-55 -57)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><circle class="bk-ring" cx="56" cy="56" r="52"/><path class="mk" transform="translate(56 56) scale(0.72) translate(-56 -56)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">Nie należy</p>
           <p data-i18n="bk.no3">Umieszczać go w ramce, pierścieniu ani pudełku.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-wrong" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-wrong" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">Nie należy</p>
           <p data-i18n="bk.no4">Malować go na inny kolor.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><defs><linearGradient id="bk-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7AC6"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs><path fill="url(#bk-grad)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><defs><linearGradient id="bk-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7AC6"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs><path fill="url(#bk-grad)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">Nie należy</p>
           <p data-i18n="bk.no5">Dodawać gradientu, cienia ani obrysu.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="rotate(90 55 57)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="rotate(90 56 56)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">Nie należy</p>
-          <p data-i18n="bk.no6">Obracać go w spoczynku: narożnik zostaje w prawym górnym rogu.</p>
+          <p data-i18n="bk.no6">Nie przechylaj ani nie obracaj jej w spoczynku: wierzchołek zawsze wskazuje górę.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(110 0) scale(-1 1)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(112 0) scale(-1 1)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">Nie należy</p>
           <p data-i18n="bk.no7">Odbijać go lustrzanie, także w językach pisanych od prawej do lewej.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage bk-busy"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage bk-busy"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">Nie należy</p>
           <p data-i18n="bk.no8">Kłaść go na niespokojnym zdjęciu ani na tle o zbyt małym kontraście.</p>
         </li>
@@ -334,45 +391,48 @@
 
     <section class="block" id="colour" aria-labelledby="colour-title">
       <h2 id="colour-title" data-i18n="bk.col.title">Kolor</h2>
-      <p data-i18n="bk.col.lede">Aplikacje używają kolorów systemu, na którym działają: Material You na Androidzie, motywu pulpitu na Linuksie. Poniższa paleta Aurora jest używana, gdy system nie podaje kolorów, oraz na tej stronie. Tekst na tle strony przekracza 4,5:1 w obu motywach.</p>
+      <p data-i18n="bk.col.lede">Aplikacje korzystają z kolorów systemu: Material You na Androidzie i motywu pulpitu na Linuksie. Na tej stronie paleta Mineral łączy neutralne powierzchnie z kobaltowymi elementami sterującymi, a znak Beam Drop pozostaje w czystym Monochrome Ink (#14161D jasny, #F2F4F8 ciemny). Każdy element tekstu i interfejsu spełnia WCAG AA, a znak WCAG AAA w obu motywach.</p>
       <div class="bk-swatches bk-brand">
-        <div class="bk-sw"><span class="bk-chip bk-c-violet"></span><span class="bk-sw-name">Violet</span><code>#6D4AE0</code><span class="bk-sw-use" data-i18n="bk.col.violet">Znak i akcent na jasnym tle.</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-glow"></span><span class="bk-sw-name">Glow</span><code>#A68BFF</code><span class="bk-sw-use" data-i18n="bk.col.glow">Znak i akcent na ciemnym tle.</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-paper"></span><span class="bk-sw-name">Paper</span><code>#F4F2FB</code><span class="bk-sw-use" data-i18n="bk.col.paper">Jasne tło; znak na ikonie aplikacji.</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-ink"></span><span class="bk-sw-name">Ink</span><code>#22184F</code><span class="bk-sw-use" data-i18n="bk.col.ink">Tekst na jasnym tle.</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-night"></span><span class="bk-sw-name">Night</span><code>#140E33</code><span class="bk-sw-use" data-i18n="bk.col.night">Ciemne tło.</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-mist"></span><span class="bk-sw-name">Mist</span><code>#E2DCF6</code><span class="bk-sw-use" data-i18n="bk.col.mist">Spokojna podniesiona powierzchnia na jasnym tle.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-carbon"></span><span class="bk-sw-name">Obsidian Ink</span><code>#14161D</code><span class="bk-sw-use" data-i18n="bk.col.ink">Znak Beam Drop na jasnym tle, główny tusz oraz kafelek ikony aplikacji.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-chalk"></span><span class="bk-sw-name">Chalk White</span><code>#F2F4F8</code><span class="bk-sw-use" data-i18n="bk.col.chalk">Znak Beam Drop na ciemnym tle oraz główny tusz ciemnego motywu.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-cobalt"></span><span class="bk-sw-name">Cobalt</span><code>#1E47B8</code><span class="bk-sw-use" data-i18n="bk.col.cobalt">Główne czynności, linki i pierścień fokusu na jasnym tle.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-ice"></span><span class="bk-sw-name">Ice Cobalt</span><code>#7DB4FF</code><span class="bk-sw-use" data-i18n="bk.col.ice">Główne czynności, linki i pierścień fokusu na ciemnym tle.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-alabaster"></span><span class="bk-sw-name">Alabaster</span><code>#F7F7F5</code><span class="bk-sw-use" data-i18n="bk.col.paper">Jasne tło strony w parze z czysto białymi kartami.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-obsidian"></span><span class="bk-sw-name">Obsidian</span><code>#0F1116</code><span class="bk-sw-use" data-i18n="bk.col.night">Ciemne tło strony w parze z grafitowymi kartami.</span></div>
       </div>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="bk-col-tokens">
         <table class="req bk-tokens">
-          <caption data-i18n="bk.col.tokens">Role kolorów, motyw jasny i ciemny</caption>
+          <caption id="bk-col-tokens" data-i18n="bk.col.tokens">Role kolorów, motyw jasny i ciemny</caption>
           <thead>
             <tr><th scope="col" data-i18n="bk.col.role">Rola</th><th scope="col" data-i18n="bk.col.light">Jasny</th><th scope="col" data-i18n="bk.col.dark">Ciemny</th><th scope="col" data-i18n="bk.col.use">Zastosowanie</th></tr>
           </thead>
           <tbody>
-            <tr><th scope="row"><code>bg</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-paper"></span><code>#F4F2FB</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-night"></span><code>#140E33</code></td><td data-i18n="bk.col.bg">Tło strony i ekranu.</td></tr>
-            <tr><th scope="row"><code>bg-raised</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-mist"></span><code>#E2DCF6</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-night2"></span><code>#1E1648</code></td><td data-i18n="bk.col.raised">Spokojna druga powierzchnia, np. karta Odbierz.</td></tr>
-            <tr><th scope="row"><code>rule</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-mist"></span><code>#E2DCF6</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-rule"></span><code>#2E2566</code></td><td data-i18n="bk.col.rule">Linie podziału; tylko dekoracja.</td></tr>
-            <tr><th scope="row"><code>outline</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-muted"></span><code>#463D72</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-glowmuted"></span><code>#B9B1E0</code></td><td data-i18n="bk.col.outline">Krawędzie pól i przycisków z obrysem.</td></tr>
-            <tr><th scope="row"><code>ink</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-ink"></span><code>#22184F</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-paper"></span><code>#F4F2FB</code></td><td data-i18n="bk.col.text">Tekst i nagłówki.</td></tr>
-            <tr><th scope="row"><code>ink-muted</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-muted"></span><code>#463D72</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-glowmuted"></span><code>#B9B1E0</code></td><td data-i18n="bk.col.muted">Tekst drugorzędny: opisy, uwagi, jednostki.</td></tr>
-            <tr><th scope="row"><code>accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-violet"></span><code>#6D4AE0</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-glow"></span><code>#A68BFF</code></td><td data-i18n="bk.col.accent">Jedna główna czynność, linki, pierścień fokusu. Raz na widok.</td></tr>
-            <tr><th scope="row"><code>on-accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-white"></span><code>#FFFFFF</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-night"></span><code>#140E33</code></td><td data-i18n="bk.col.onaccent">Tekst na wypełnieniu akcentem; ciemny w ciemnym motywie, bo tam akcent jest jaśniejszy.</td></tr>
-            <tr><th scope="row"><code>success</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-success"></span><code>#0A7357</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-success-d"></span><code>#7ED9B5</code></td><td data-i18n="bk.col.success">Gotowe. Zawsze z ikoną lub słowem, nigdy sam kolor.</td></tr>
-            <tr><th scope="row"><code>error</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-error"></span><code>#BA1A1A</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-error-d"></span><code>#FFB4AB</code></td><td data-i18n="bk.col.error">Coś poszło nie tak. Zawsze z ikoną lub słowem.</td></tr>
+            <tr><th scope="row"><code>mark</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-carbon"></span><code>#14161D</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-chalk"></span><code>#F2F4F8</code></td><td data-i18n="bk.col.mark">Znak Beam Drop w czystym monochromatycznym tuszu (16,8:1 jasny, 17,2:1 ciemny).</td></tr>
+            <tr><th scope="row"><code>bg</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-alabaster"></span><code>#F7F7F5</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-obsidian"></span><code>#0F1116</code></td><td data-i18n="bk.col.bg">Tło strony i ekranu.</td></tr>
+            <tr><th scope="row"><code>surface</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-surface"></span><code>#FFFFFF</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-graphite"></span><code>#161922</code></td><td data-i18n="bk.col.surface">Karty, przykłady transferów, ramki aplikacji i tabele.</td></tr>
+            <tr><th scope="row"><code>bg-raised</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-stone"></span><code>#EEEEEC</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-elevated"></span><code>#1E222E</code></td><td data-i18n="bk.col.raised">Spokojna zagłębiona powierzchnia dla bloków kodu i etykiet.</td></tr>
+            <tr><th scope="row"><code>rule</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-rule-l"></span><code>#DFDFE2</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-rule-d"></span><code>#282E3D</code></td><td data-i18n="bk.col.rule">Linie podziału; tylko dekoracja.</td></tr>
+            <tr><th scope="row"><code>outline</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-outline-l"></span><code>#646A78</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-outline-d"></span><code>#8790A1</code></td><td data-i18n="bk.col.outline">Krawędzie pól i przycisków z obrysem.</td></tr>
+            <tr><th scope="row"><code>text</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-carbon"></span><code>#14161D</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-chalk"></span><code>#F2F4F8</code></td><td data-i18n="bk.col.text">Tekst i nagłówki.</td></tr>
+            <tr><th scope="row"><code>text-2</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-slate"></span><code>#4A4F5C</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-silver"></span><code>#A3ABB9</code></td><td data-i18n="bk.col.muted">Tekst drugorzędny: opisy, uwagi, jednostki.</td></tr>
+            <tr><th scope="row"><code>accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-cobalt"></span><code>#1E47B8</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-ice"></span><code>#7DB4FF</code></td><td data-i18n="bk.col.accent">Jedna główna czynność, linki, pierścień fokusu. Raz na widok.</td></tr>
+            <tr><th scope="row"><code>on-accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-white"></span><code>#FFFFFF</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-navy"></span><code>#0B1220</code></td><td data-i18n="bk.col.onaccent">Tekst na wypełnieniu akcentem; ciemny w ciemnym motywie, bo tam akcent jest jaśniejszy.</td></tr>
+            <tr><th scope="row"><code>success</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-success"></span><code>#0B6E4F</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-success-d"></span><code>#6EE7B7</code></td><td data-i18n="bk.col.success">Gotowe. Zawsze z ikoną lub słowem, nigdy sam kolor.</td></tr>
+            <tr><th scope="row"><code>error</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Jasny</span><span class="bk-dot-sw bk-c-error"></span><code>#B81D24</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Ciemny</span><span class="bk-dot-sw bk-c-error-d"></span><code>#FCA5A5</code></td><td data-i18n="bk.col.error">Coś poszło nie tak. Zawsze z ikoną lub słowem.</td></tr>
           </tbody>
         </table>
       </div>
       <dl class="facts bk-contrast">
-        <div><dt data-i18n="bk.col.c1">Tekst na tle</dt><dd data-i18n="bk.col.c1.d">Atrament na papierze 14,4:1, papier na nocy 16,6:1.</dd></div>
-        <div><dt data-i18n="bk.col.c2">Akcent jako tekst</dt><dd data-i18n="bk.col.c2.d">Fiolet na papierze 5,1:1, poświata na nocy 6,8:1. Na podniesionej powierzchni kolory akcentu i sukcesu służą tylko dużemu tekstowi i ikonom.</dd></div>
+        <div><dt data-i18n="bk.col.c1">Tekst na tle</dt><dd data-i18n="bk.col.c1.d">Tusz obsydianowy na alabastrze 16,8:1; kredowa biel na obsydianie 17,2:1.</dd></div>
+        <div><dt data-i18n="bk.col.c2">Akcent jako tekst i wypełnienie</dt><dd data-i18n="bk.col.c2.d">Kobalt na alabastrze 7,4:1 (biel na kobalcie 7,9:1); lodowy kobalt na obsydianie 8,9:1 (granat na lodowym kobalcie 8,8:1).</dd></div>
       </dl>
+      <p class="note" data-i18n="bk.col.theme">Domyślnie strona dopasowuje się do motywu systemu między jasnym alabastrem a ciemnym obsydianem dzięki metadanym color-scheme. Przełącznik w nagłówku zmienia motyw lokalnie w tej przeglądarce bez plików cookie i zapytań do serwera; powrót do motywu zgodnego z systemem usuwa zapisane ustawienie.</p>
     </section>
 
     <section class="block" id="type" aria-labelledby="type-title">
       <h2 id="type-title" data-i18n="bk.type.title">Typografia</h2>
-      <p data-i18n="bk.type.lede">Dwa otwarte kroje na licencji SIL Open Font License, serwowane z tej strony. Gdy pismo nie jest obsługiwane, zastępuje je czcionka systemu.</p>
-      <div class="bk-grid bk-grid-2">
+      <p data-i18n="bk.type.lede">Trzy otwarte kroje na licencji SIL Open Font License, serwowane z tej strony. Gdy pismo nie jest obsługiwane, zastępuje je czcionka systemu.</p>
+      <div class="bk-grid bk-grid-3">
         <div class="bk-face">
           <p class="bk-face-sample bk-display" aria-hidden="true">Aa</p>
           <h3>Bricolage Grotesque</h3>
@@ -383,13 +443,19 @@
           <h3>Atkinson Hyperlegible</h3>
           <p data-i18n="bk.type.body">Wszystko inne: tekst ciągły, przyciski i pola. Stworzony przez Braille Institute, aby podobne znaki, takie jak I, l i 1, dało się odróżnić.</p>
         </div>
+        <div class="bk-face">
+          <p class="bk-face-sample bk-mono-face" aria-hidden="true">01</p>
+          <h3>IBM Plex Mono</h3>
+          <p data-i18n="bk.type.mono">Kody przesyłania, słowa weryfikacyjne, polecenia wiersza poleceń, specyfikacje techniczne i identyfikatory kryptograficzne w odmianach regular (400) i semibold (600) jako łacińskie WOFF2 na licencji SIL OFL-1.1.</p>
+        </div>
       </div>
-      <ol class="bk-scale">
-        <li><span class="bk-scale-meta"><code>h1</code> <span>Bricolage 800 · clamp(2.6rem, 6.4vw, 4.75rem) · −0.035em</span></span><span class="bk-t-hero" data-i18n="bk.type.s1">Z każdego urządzenia na każde urządzenie</span></li>
-        <li><span class="bk-scale-meta"><code>h2</code> <span>Bricolage 800 · clamp(1.75rem, 3.6vw, 2.5rem) · −0.025em</span></span><span class="bk-t-section" data-i18n="nav.how">Jak to działa</span></li>
-        <li><span class="bk-scale-meta"><code>h3</code> <span>Bricolage 700 · 1.25rem</span></span><span class="bk-t-title" data-i18n="how.s2.t">Przekaż kod</span></li>
+      <ol class="bk-scale" role="list">
+        <li><span class="bk-scale-meta"><code>h1</code> <span>Bricolage 800 · clamp(2.15rem, 1.1rem + 4.4vw, 4.4rem) · −0.035em</span></span><span class="bk-t-hero" data-i18n="bk.type.s1">Z każdego urządzenia na każde urządzenie</span></li>
+        <li><span class="bk-scale-meta"><code>h2</code> <span>Bricolage 800 · clamp(1.65rem, 1.1rem + 2vw, 2.45rem) · −0.025em</span></span><span class="bk-t-section" data-i18n="nav.how">Jak to działa</span></li>
+        <li><span class="bk-scale-meta"><code>h3</code> <span>Bricolage 700 · 1.225rem</span></span><span class="bk-t-title" data-i18n="how.s2.t">Przekaż kod</span></li>
         <li><span class="bk-scale-meta"><code>body</code> <span>Atkinson 400 · 1.0625rem · 1.6</span></span><span class="bk-t-body" data-i18n="why.r1.d">Pliki idą z twojego urządzenia na urządzenie odbiorcy. Żadna kopia nie czeka na serwerze firmy i żaden link nie wygasa po tygodniu.</span></li>
-        <li><span class="bk-scale-meta"><code>small</code> <span>Atkinson 700 · 0.875rem · +0.06em</span></span><span class="eyebrow" data-i18n="hero.eyebrow">Za darmo · Otwarte źródła · Beta</span></li>
+        <li><span class="bk-scale-meta"><code>small</code> <span>Atkinson 700 · 0.8125rem · +0.06em</span></span><span class="eyebrow" data-i18n="hero.eyebrow">Za darmo · Otwarte źródła · Beta</span></li>
+        <li><span class="bk-scale-meta"><code>mono</code> <span>IBM Plex Mono 400 / 600 · 0.875rem · tabular-nums</span></span><span class="bk-t-mono" lang="en">7-harbor-rocket · Noise_XXpsk3 + ML-KEM-768</span></li>
       </ol>
       <p class="note" data-i18n="bk.type.rules">Wiersze tekstu ciągłego mieszczą się poniżej 44rem. Liczby w kolumnach, np. rozmiary i procenty, używają cyfr tabelarycznych. W językach pisanych alfabetem arabskim odstępy między literami są usuwane, bo zrywałyby połączenia.</p>
     </section>
@@ -400,7 +466,7 @@
       <h3 data-i18n="bk.btn.kinds">Trzy rodzaje przycisków</h3>
       <div class="bk-grid bk-grid-3">
         <figure class="bk-fig">
-          <div class="bk-stage bk-stage-ui"><span class="btn btn-primary" aria-hidden="true" data-i18n="how.s1.t">Wybierz pliki</span></div>
+          <div class="bk-stage bk-stage-ui"><span class="btn btn-primary" aria-hidden="true" data-i18n="bk.cmp.choose">Wybierz pliki</span></div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.btn.main">Główna czynność</span>
             <span data-i18n="bk.btn.main.d">Wypełniony kolorem akcentu, etykieta w kolorze tekstu na akcencie. Jeden na widok, dla tego, co większość osób robi dalej.</span>
@@ -494,7 +560,7 @@
       <div class="bk-grid bk-grid-2">
         <div class="bk-col">
           <h3 data-i18n="bk.sp.scale">Odstępy</h3>
-          <ul class="bk-bars">
+          <ul class="bk-bars" role="list">
             <li><span class="bk-bar bk-w8"></span><code>8</code><span data-i18n="bk.sp.8">Ikona do etykiety, nagłówek do tekstu</span></li>
             <li><span class="bk-bar bk-w16"></span><code>16</code><span data-i18n="bk.sp.16">Między kartami, wewnątrz bloku</span></li>
             <li><span class="bk-bar bk-w24"></span><code>24</code><span data-i18n="bk.sp.24">Wewnątrz karty, krawędź ekranu (16 na telefonach)</span></li>
@@ -504,7 +570,7 @@
         </div>
         <div class="bk-col">
           <h3 data-i18n="bk.sp.radius">Narożniki</h3>
-          <ul class="bk-radii">
+          <ul class="bk-radii" role="list">
             <li><span class="bk-rad bk-r8"></span><code>8</code><span data-i18n="bk.sp.r8">Pasek postępu</span></li>
             <li><span class="bk-rad bk-r16"></span><code>16</code><span data-i18n="bk.sp.r16">Pole tekstowe, pole kodu</span></li>
             <li><span class="bk-rad bk-r28"></span><code>28</code><span data-i18n="bk.sp.r28">Karty</span></li>
@@ -536,7 +602,7 @@
 
     <section class="block" id="voice" aria-labelledby="voice-title">
       <h2 id="voice-title" data-i18n="bk.vo.title">Styl wypowiedzi</h2>
-      <ul class="reasons">
+      <ul class="reasons" role="list">
         <li>
           <h3 data-i18n="bk.vo1.t">Mów, co się dzieje</h3>
           <p data-i18n="bk.vo1.d">Przycisk nazywa swoją czynność: „Wybierz pliki”, „Akceptuj”. Błąd mówi, co poszło nie tak i co zrobić dalej, bez przepraszania.</p>
@@ -559,7 +625,7 @@
     <section class="block" id="use" aria-labelledby="use-title">
       <h2 id="use-title" data-i18n="bk.use.title">Używanie nazwy i znaku</h2>
       <p data-i18n="bk.use.lede">TotalDrop jest otwartoźródłowy, ale jego licencje obejmują kod, a nie nazwę i znak TotalDrop. Te zasady istnieją po to, by aplikacja o nazwie TotalDrop naprawdę pochodziła z tego projektu.</p>
-      <ul class="reasons bk-use-yes">
+      <ul class="reasons bk-use-yes" role="list">
         <li>
           <h3 data-i18n="bk.use1.t">Pisz o nim</h3>
           <p data-i18n="bk.use1.d">Linkuj do totaldrop.app i wspominaj o TotalDrop w artykułach, recenzjach, filmach i na lekcjach, z nazwą i niezmienionym znakiem. Nie trzeba pytać.</p>
@@ -577,7 +643,7 @@
           <p data-i18n="bk.use4.d">Licencje pozwalają zmieniać kod. Opublikuj swoją wersję pod własną nazwą i znakiem. Możesz powiedzieć, że opiera się na TotalDrop, ale nie sugerować, że TotalDrop ją aprobuje.</p>
         </li>
       </ul>
-      <ul class="reasons bk-use-no">
+      <ul class="reasons bk-use-no" role="list">
         <li>
           <p class="bk-no" data-i18n="bk.no.label">Nie należy</p>
           <p data-i18n="bk.use.no1">Przedstawiać cokolwiek jako oficjalne wydanie, partnera lub produkt popierany przez TotalDrop.</p>
@@ -600,48 +666,96 @@
         <li><a href="https://www.instagram.com/totaldropapp/" rel="me" dir="ltr">instagram.com/totaldropapp</a></li>
         <li><a href="https://www.threads.com/@totaldropapp" rel="me" dir="ltr">threads.com/@totaldropapp</a></li>
       </ul>
-      <p class="actions"><a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/blob/main/docs/marka.md" hreflang="tr" data-i18n="bk.use.rules">Pełne zasady w repozytorium (po turecku)</a></p>
+      <p class="actions"><a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/blob/main/docs/marka.md" hreflang="en" data-i18n="bk.use.rules">Pełne zasady w repozytorium</a></p>
     </section>
 
     <section class="block" id="files" aria-labelledby="files-title">
       <h2 id="files-title" data-i18n="bk.files.title">Do pobrania</h2>
       <p data-i18n="bk.files.lede">Pliki wektorowe (SVG) do druku i na ekrany oraz pliki PNG z przezroczystym tłem. Używaj ich bez zmian.</p>
-      <ul class="platforms bk-files">
+      <ul class="platforms bk-files" role="list">
         <li class="platform">
-          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-mark.svg" alt="" width="96" height="96"></div>
+          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-mark.svg" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
           <h3 id="f-mark" data-i18n="bk.f.mark">Znak na jasne tło</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-mark" href="/brand/files/totaldrop-mark.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-mark" href="/brand/files/totaldrop-mark.png" download>PNG · 1024</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-mark-dark.svg" alt="" width="96" height="96"></div>
+          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-mark-dark.svg" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
           <h3 id="f-markdark" data-i18n="bk.f.markdark">Znak na ciemne tło</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-markdark" href="/brand/files/totaldrop-mark-dark.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-markdark" href="/brand/files/totaldrop-mark-dark.png" download>PNG · 1024</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-logo.svg" alt="" width="226" height="48"></div>
+          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-logo.svg" alt="" width="226" height="48" loading="lazy" decoding="async"></div>
           <h3 id="f-logo" data-i18n="bk.f.logo">Logo na jasne tło</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-logo" href="/brand/files/totaldrop-logo.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-logo" href="/brand/files/totaldrop-logo.png" download>PNG · 2400</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-logo-dark.svg" alt="" width="226" height="48"></div>
+          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-logo-dark.svg" alt="" width="226" height="48" loading="lazy" decoding="async"></div>
           <h3 id="f-logodark" data-i18n="bk.f.logodark">Logo na ciemne tło</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-logodark" href="/brand/files/totaldrop-logo-dark.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-logodark" href="/brand/files/totaldrop-logo-dark.png" download>PNG · 2400</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-file-prev"><img src="/brand/files/totaldrop-icon.svg" alt="" width="96" height="96"></div>
+          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-icon.svg" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
           <h3 id="f-icon" data-i18n="bk.f.icon">Ikona aplikacji</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-icon" href="/brand/files/totaldrop-icon.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-icon" href="/brand/files/totaldrop-icon.png" download>PNG · 1024</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-mono bk-file-prev"><img src="/brand/files/totaldrop-mark-black.svg" alt="" width="48" height="48"><img class="bk-on-black" src="/brand/files/totaldrop-mark-white.svg" alt="" width="48" height="48"></div>
+          <div class="bk-stage bk-mono bk-file-prev"><img src="/brand/files/totaldrop-mark-black.svg" alt="" width="48" height="48" loading="lazy" decoding="async"><img class="bk-on-black" src="/brand/files/totaldrop-mark-white.svg" alt="" width="48" height="48" loading="lazy" decoding="async"></div>
           <h3 id="f-mono" data-i18n="bk.f.mono">Jeden kolor, czarny lub biały</h3>
-          <p data-i18n="bk.f.mono.d">Tylko tam, gdzie nie da się drukować w kolorze, np. pieczątki lub grawerunek.</p>
+          <p data-i18n="bk.f.mono.d">Czyste wektory #000000 i #FFFFFF do druku jednokolorowego, pieczątek lub grawerowania.</p>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-mono" href="/brand/files/totaldrop-mark-black.svg" download data-i18n="bk.f.black">Czarny SVG</a><a class="btn btn-quiet" aria-describedby="f-mono" href="/brand/files/totaldrop-mark-white.svg" download data-i18n="bk.f.white">Biały SVG</a></p>
         </li>
       </ul>
       <dl class="facts">
-        <div><dt data-i18n="bk.f.fonts">Czcionki</dt><dd data-i18n="bk.f.fonts.d">Bricolage Grotesque i Atkinson Hyperlegible są bezpłatne na licencji SIL Open Font License; pobierz je od twórców lub z Google Fonts.</dd></div>
+        <div>
+          <dt data-i18n="bk.f.fonts">Czcionki</dt>
+          <dd data-i18n="bk.f.fonts.d">Bricolage Grotesque, Atkinson Hyperlegible i IBM Plex Mono są bezpłatne na licencji SIL Open Font License (OFL-1.1); ta strona udostępnia własne kopie WOFF2 bez żadnych żądań zewnętrznych.</dd>
+        </div>
+        <div>
+          <dt data-i18n="bk.f.licenses">Licencje czcionek</dt>
+          <dd class="bk-font-links">
+            <a href="/fonts/LICENSE-bricolage-grotesque.txt">Bricolage Grotesque (OFL-1.1)</a>
+            <a href="/fonts/LICENSE-atkinson-hyperlegible.txt">Atkinson Hyperlegible (OFL-1.1)</a>
+            <a href="/fonts/LICENSE-ibm-plex-mono.txt">IBM Plex Mono (OFL-1.1)</a>
+          </dd>
+        </div>
       </dl>
+    </section>
+
+    <section class="block" id="social-kit" aria-labelledby="social-kit-title">
+      <h2 id="social-kit-title" data-i18n="bk.social.title">Zestaw prasowy i do mediów społecznościowych</h2>
+      <p data-i18n="bk.social.lede">Gotowe do publikacji materiały Monochrome Ink dla oficjalnych kanałów, prasy i społeczności w najpopularniejszych formatach społecznościowych (w tym wymiarach Instagram, Threads, X, Facebook i TikTok). Każdy plik PNG powstaje z kanonicznego wektora Beam Drop z własnymi fontami.</p>
+      <ul class="platforms bk-files" role="list">
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-avatar-dark.png" alt="" width="144" height="144" loading="lazy" decoding="async"></div>
+          <h3 id="f-avatar" data-i18n="bk.f.avatar">Awatary profilowe</h3>
+          <p data-i18n="bk.f.avatar.d">Kwadratowe awatary 1080 × 1080 przystosowane do okrągłego kadrowania na Instagramie, Threads, X, Facebooku i TikToku.</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-avatar" href="/brand/files/totaldrop-avatar-dark.png" download><span><span data-i18n="bk.col.dark">Ciemny</span> · 1080</span></a><a class="btn btn-quiet" aria-describedby="f-avatar" href="/brand/files/totaldrop-avatar-light.png" download><span><span data-i18n="bk.col.light">Jasny</span> · 1080</span></a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-banner-x-dark.png" alt="" width="300" height="100" loading="lazy" decoding="async"></div>
+          <h3 id="f-bannerx" data-i18n="bk.f.bannerx">Banery nagłówkowe X</h3>
+          <p data-i18n="bk.f.bannerx.d">Nagłówki profilu 1500 × 500 z bezpiecznym marginesem na awatary mobilne i desktopowe.</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-bannerx" href="/brand/files/totaldrop-banner-x-dark.png" download><span><span data-i18n="bk.col.dark">Ciemny</span> · 1500</span></a><a class="btn btn-quiet" aria-describedby="f-bannerx" href="/brand/files/totaldrop-banner-x-light.png" download><span><span data-i18n="bk.col.light">Jasny</span> · 1500</span></a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-banner-facebook-dark.png" alt="" width="284" height="108" loading="lazy" decoding="async"></div>
+          <h3 id="f-bannerfb" data-i18n="bk.f.bannerfb">Zdjęcia w tle Facebooka</h3>
+          <p data-i18n="bk.f.bannerfb.d">Zdjęcia w tle 1640 × 624 dopasowane do wspólnej bezpiecznej strefy na komputerze i telefonie.</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-bannerfb" href="/brand/files/totaldrop-banner-facebook-dark.png" download><span><span data-i18n="bk.col.dark">Ciemny</span> · 1640</span></a><a class="btn btn-quiet" aria-describedby="f-bannerfb" href="/brand/files/totaldrop-banner-facebook-light.png" download><span><span data-i18n="bk.col.light">Jasny</span> · 1640</span></a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-social-square-dark.png" alt="" width="144" height="144" loading="lazy" decoding="async"></div>
+          <h3 id="f-posts" data-i18n="bk.f.posts">Szablony wpisów, karuzel i Reels</h3>
+          <p data-i18n="bk.f.posts.d">Ciemne karty kwadratowe (1080 × 1080), pionowe 4:5 (1080 × 1350) i 9:16 (1080 × 1920) na Instagram, Threads, X i TikToka.</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-posts" href="/brand/files/totaldrop-social-square-dark.png" download>1:1 · 1080</a><a class="btn btn-quiet" aria-describedby="f-posts" href="/brand/files/totaldrop-social-portrait-dark.png" download>4:5 · 1350</a><a class="btn btn-quiet" aria-describedby="f-posts" href="/brand/files/totaldrop-social-vertical-dark.png" download>9:16 · 1920</a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-press-card-dark.png" alt="" width="256" height="144" loading="lazy" decoding="async"></div>
+          <h3 id="f-press" data-i18n="bk.f.press">Karty prasowe i podglądy linków</h3>
+          <p data-i18n="bk.f.press.d">Karty prasowe 16:9 (1600 × 900) do artykułów i filmów oraz karta podglądu OpenGraph 1280 × 640.</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-press" href="/brand/files/totaldrop-press-card-dark.png" download><span><span data-i18n="bk.col.dark">Ciemny</span> · 1600</span></a><a class="btn btn-quiet" aria-describedby="f-press" href="/brand/files/totaldrop-press-card-light.png" download><span><span data-i18n="bk.col.light">Jasny</span> · 1600</span></a><a class="btn btn-quiet" aria-describedby="f-press" href="/social-preview.png" download>OG · 1280</a></p>
+        </li>
+      </ul>
     </section>
   </main>
 
@@ -663,7 +777,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TotalDrop yol haritası</title>
   <meta name="description" content="TotalDrop'ta neyin bittiği, sırada ne olduğu ve sonra neyin geleceği; platform platform, 1.0 sürümüne giden yol.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/tr/roadmap/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/roadmap/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/roadmap/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="TotalDrop'ta neyin bittiği, sırada ne olduğu ve sonra neyin geleceği; platform platform, 1.0 sürümüne giden yol.">
   <meta property="og:url" content="https://totaldrop.app/tr/roadmap/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="roadmap">
   <a class="skip" href="#main" data-i18n="skip">İçeriğe geç</a>
 
   <header class="top">
     <a class="brand" href="/tr/" aria-label="TotalDrop ana sayfası" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Ana menü" data-i18n-label="nav.label">
       <a href="/tr/#why" data-i18n="nav.why">Neden TotalDrop</a>
       <a href="/tr/#how" data-i18n="nav.how">Nasıl çalışır</a>
       <a href="/tr/#security" data-i18n="nav.security">Güvenlik</a>
-      <a href="/tr/download/" data-i18n="nav.download">İndir</a>
+      <a class="nav-dl" href="/tr/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">İndir</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Koyu temaya geç</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Açık temaya geç</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Dil</a>
       <select class="lang" id="lang-select" aria-label="Dil" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,174 +85,349 @@
   <main id="main">
     <p class="lang-note" role="note" hidden></p>
     <section class="dl-hero" aria-labelledby="rm-title">
-      <p class="eyebrow" data-i18n="rm.eyebrow">Yol haritası · güncelleme: 30 Ekim 2026</p>
+      <p class="eyebrow" data-i18n="rm.eyebrow">Yol haritası · güncelleme: Aralık 2026</p>
       <h1 id="rm-title" data-i18n="rm.title">TotalDrop'a neler geliyor</h1>
       <p class="lede" data-i18n="rm.lede">Tarihler hedeftir, söz değildir: bir özellik ancak güvenli olduğunda çıkar. Her adım açık depoda izlenebilir.</p>
+    </section>
+
+    <section class="block" aria-labelledby="rm-order">
+      <h2 id="rm-order" data-i18n="rm.o.title">Çalışma sıramız</h2>
+      <ol class="rm-order" role="list">
+        <li>
+          <h3 data-i18n="rm.o1.t">Kararlılık</h3>
+          <p data-i18n="rm.o1.d">Her aktarım her ağda ve kopan bir bağlantıdan sonra da yerine ulaşır.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o2.t">İsteğe bağlı hesap</h3>
+          <p data-i18n="rm.o2.d">Kendi cihazlarınız ve kayıtlı kişileriniz; kodsuz ve sunucularımızda hesap tutulmadan.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o3.t">Yeni platformlar</h3>
+          <p data-i18n="rm.o3.d">Windows, iPhone, iPad ve Mac.</p>
+        </li>
+      </ol>
+      <p class="note" data-i18n="rm.o.note">Yeni bir fikir bu sıraya katılır, sırayı atlamaz.</p>
     </section>
 
     <section class="block rm-phase is-done" aria-labelledby="rm-done">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.done.state">Bitti</span>
-        <h2 id="rm-done" data-i18n="rm.done.when">Ekim 2026</h2>
+        <h2 id="rm-done" data-i18n="rm.done.when">Ekim ve Kasım 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.d1.t">Açık bir protokol</h3>
-            <p data-i18n="rm.d1.d">TotalDrop Protokolü v0: CPace ile aktarım kodları, kuantum sonrası ML-KEM-768 ile Noise XXpsk3, tek kullanımlık anahtarlarla QUIC. Herkes uyumlu bir uygulama yazabilsin diye yazılı.</p>
-            <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d2.t">Komut satırı istemcisi</h3>
-            <p data-i18n="rm.d2.d">Linux, macOS ve Windows'ta terminalden gönderme ve alma.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d3.t">Android betası</h3>
-            <p data-i18n="rm.d3.d">Kodla gönderme ve alma; kendi dilinizde, telefonun renklerini izler. Google Play'de davetle.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.d1.t">Açık bir protokol</h3>
+          <p data-i18n="rm.d1.d">TotalDrop Protokolü v0: CPace ile aktarım kodları, kuantum sonrası ML-KEM-768 ile Noise XXpsk3, tek kullanımlık anahtarlarla QUIC. Herkes uyumlu bir uygulama yazabilsin diye yazılı.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d2.t">Komut satırı istemcisi</h3>
+          <p data-i18n="rm.d2.d">Linux uçbiriminden gönderme ve alma ya da Cargo ile kaynaktan derleme (macOS ve Windows hazır ikilileri planlanıyor).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d3.t">Android betası</h3>
+          <p data-i18n="rm.d3.d">Kodla gönderme ve alma; kendi dilinizde, telefonun renklerini izler. Google Play'de davetle.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d4.t">Linux uygulaması</h3>
-            <p data-i18n="rm.d4.d">Qt 6 ve yerel Wayland. KDE Plasma, Hyprland ve Omarchy temalarını canlı izler. Arch, Debian, Ubuntu ve Fedora paketleri.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d4.t">Linux uygulaması</h3>
+          <p data-i18n="rm.d4.d">Qt 6 ve yerel Wayland. KDE Plasma, Hyprland ve Omarchy temalarını canlı izler. Arch, Debian, Ubuntu ve Fedora paketleri.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d5.t">Güvenlik duvarlarından geçiş</h3>
-            <p data-i18n="rm.d5.d">İki cihaz da dinler ve arar; bir taraftaki güvenlik duvarı artık aktarımı durdurmaz.</p>
-            <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n1.t">İnternet üzerinden</h3>
-            <p data-i18n="rm.n1.d">Cihazlar açık adreslerini STUN ile bulur ve çoğu ev modeminin arkasından doğrudan bağlanır. Bu mümkün değilse şifreli trafik Cloudflare'deki aktarma sunucumuzdan geçer; sunucu içeriğini göremez.</p>
-            <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n2.t">Komut satırında gizlilik modu</h3>
-            <p data-i18n="rm.n2.d">Yalnızca aktarma sunucusu: karşı taraf IP adresinizi hiç öğrenmez.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x7.t">Uygulamalarda gizlilik modu</h3>
-            <p data-i18n="rm.x7.d">Ayarlarda tek bir anahtar: her şey aktarma sunucusundan geçer, böylece karşı cihaz IP adresinizi hiç öğrenmez.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d5.t">Güvenlik duvarlarından geçiş</h3>
+          <p data-i18n="rm.d5.d">İki cihaz da dinler ve arar; bir taraftaki güvenlik duvarı artık aktarımı durdurmaz.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n1.t">İnternet üzerinden</h3>
+          <p data-i18n="rm.n1.d">Cihazlar açık adreslerini STUN ile bulur ve çoğu ev modeminin arkasından doğrudan bağlanır. Bu mümkün değilse şifreli trafik Cloudflare'deki aktarma sunucumuzdan geçer; sunucu içeriğini göremez.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n2.t">Komut satırında gizlilik modu</h3>
+          <p data-i18n="rm.n2.d">Yalnızca aktarma sunucusu: karşı taraf IP adresinizi hiç öğrenmez.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/68"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #68</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x7.t">Uygulamalarda gizlilik modu</h3>
+          <p data-i18n="rm.x7.d">Ayarlarda tek bir anahtar: her şey aktarma sunucusundan geçer, böylece karşı cihaz IP adresinizi hiç öğrenmez.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android · Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x8.t">ARM üzerinde Linux</h3>
-            <p data-i18n="rm.x8.d">Snapdragon X ve NVIDIA RTX Spark gibi ARM64 bilgisayarlar için .deb ve .rpm paketleri.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/124"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #124</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x8.t">ARM üzerinde Linux</h3>
+          <p data-i18n="rm.x8.d">Snapdragon X ve NVIDIA RTX Spark gibi ARM64 bilgisayarlar için .deb ve .rpm paketleri.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x9.t">Kendi dilinizde</h3>
-            <p data-i18n="rm.x9.d">Uygulamalar ve bu site 35 dilde, bölgenizin sayı biçimleriyle. Taslakları ana dili konuşanlar kontrol ediyor.</p>
-            <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/86"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #86</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x9.t">Kendi dilinizde</h3>
+          <p data-i18n="rm.x9.d">Uygulamalar ve bu site 35 dilde, bölgenizin sayı biçimleriyle. Taslakları ana dili konuşanlar kontrol ediyor.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/52"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #52</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/127"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #127</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d6.t">Metin ve pano gönderme</h3>
+          <p data-i18n="rm.d6.d">Bir not, bir bağlantı ya da kopyaladığınız şeyi gönderin. Karşı tarafa dosya olarak değil, kopyalanabilir metin olarak gelir.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/313"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #313</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/326"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #326</a>
+          </p>
+        </li>
       </ul>
     </section>
     <section class="block rm-phase is-now" aria-labelledby="rm-now">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.now.state">Şimdi</span>
-        <h2 id="rm-now" data-i18n="rm.now.when">Kasım 2026</h2>
+        <h2 id="rm-now" data-i18n="rm.now.when">Aralık 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x1.t">QR kodu kamerayla okutma</h3>
-            <p data-i18n="rm.x1.d">Kodu yazmak yerine telefonu gönderenin ekranına tutun.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.s1.t">Daha kararlı aktarımlar</h3>
+          <p data-i18n="rm.s1.d">Telefon ekrandan çıktığında, dizüstü uyumak istediğinde ya da yalnızca aktarma sunucusu geçebildiğinde de aktarım sürmeli.</p>
+          <p class="rm-status" data-i18n="rm.s1.s">Bitti: kısa bir ağ kesintisi artık aktarımı bitirmiyor ve Linux aktarım sırasında bilgisayarı uyanık tutuyor (0.3.0-beta.7). Sonraki Android sürümünde: pil kısıtlaması olmadan çalışmak için bir kez izin istiyor. Sırada: diğer platformlarda arka plan ve uyku, aktarma sunucusu üzerinden daha kararlı ve hızlı aktarım.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/340"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #340</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/185"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #185</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d8.t">Daha sık doğrudan bağlantı</h3>
+          <p data-i18n="rm.d8.d">IPv6 yolları ve Linux'ta ev modeminizde yalnızca aktarım için açılıp ardından kapanan bir port; böylece daha az aktarım aktarma sunucusuna ihtiyaç duyar.</p>
+          <p class="rm-status" data-i18n="rm.d8.s">Linux'ta bitti (0.3.0-beta.7): doğrudan IPv6 yolları ve geçici modem portu yönlendirmesi. Sonraki Android sürümünde: IPv6 yolları.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/403"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #403</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/406"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #406</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f1.t">Bulunduğunuz yerden gönderin</h3>
+          <p data-i18n="rm.f1.d">Önce TotalDrop'u açmadan gönderin: paylaş menüsünden, seçili metinden ya da dosya yöneticisinden.</p>
+          <p class="rm-status" data-i18n="rm.f1.s">Bitti: Android'de paylaş menüsü, metin seçimi, pano ve simge kısayolları; Linux'ta alma bağlantıları, başlatıcıdaki pano eylemi ve Dolphin, Nautilus ve Nemo'da sağ tık. Sonraki sürümlerde: Android'de uygulamayı açan alma bağlantıları. Sırada: Android'de Hızlı Ayarlar kutucuğu ve Linux'ta KDE'nin Paylaş menüsü.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/53"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #53</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/54"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #54</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x1.t">QR kodu kamerayla okutma</h3>
+          <p data-i18n="rm.x1.d">Kodu yazmak yerine telefonu gönderenin ekranına tutun.</p>
+          <p class="rm-status" data-i18n="rm.x1.s">Sonraki Android sürümünde: kamerayla QR kod gösterme ve okutma.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x2.t">Tarayıcıda alma</h3>
-            <p data-i18n="rm.x2.d">Bir bağlantı açın, kodu yazın, dosyaları kaydedin. Kurulum yok, yine uçtan uca şifreli.</p>
-            <span class="rm-plat">Web</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/29"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #29</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-next">
+    <section class="block rm-phase" aria-labelledby="rm-next">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.next.state">Sırada</span>
         <h2 id="rm-next" data-i18n="rm.next.when">Kış 2026–27</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x3.t">Yarıda kalan aktarımı sürdürme</h3>
-            <p data-i18n="rm.x3.d">Kopan bir bağlantı, gelenleri yeniden göndermeden kaldığı yerden devam eder.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.x3.t">Yarıda kalan aktarımı sürdürme</h3>
+          <p data-i18n="rm.x3.d">Kopan bir bağlantı, gelenleri yeniden göndermeden kaldığı yerden devam eder.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x4.t">Aktarmadan doğrudan yola geçiş</h3>
-            <p data-i18n="rm.x4.d">Aktarma sunucusundan başlayan bir aktarım, doğrudan yol açılır açılmaz ona geçer.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/31"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #31</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x4.t">Aktarmadan doğrudan yola geçiş</h3>
+          <p data-i18n="rm.x4.d">Aktarma sunucusundan başlayan bir aktarım, doğrudan yol açılır açılmaz ona geçer; ağ değişince sessizliği beklemeden hemen tepki verir.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x5.t">Windows uygulaması</h3>
-            <p data-i18n="rm.x5.d">Windows 11 için yerel uygulama. Sertifikayı bağışlar karşılayınca imzalı.</p>
-            <span class="rm-plat">Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x6.t">Arch User Repository</h3>
-            <p data-i18n="rm.x6.d">AUR yardımcınızla kurun ve güncelleyin.</p>
-            <span class="rm-plat">Linux</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/32"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #32</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c1.t">Dev klasörler, az bellek</h3>
+          <p data-i18n="rm.c1.d">Dosya listesi parça parça okunur; çok uzun listeli bir klasör bile alan tarafta az bellek ister.</p>
+          <p class="rm-status" data-i18n="rm.c1.s">Sonraki sürümlerde: çekirdekte akış tabanlı dosya listesi ve protokol çözümleme.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/47"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #47</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f2.t">Flathub ve Steam Deck</h3>
+          <p data-i18n="rm.f2.d">TotalDrop Flathub'da; Steam Deck'te Masaüstü Modu'nda ve Oyun Modu'nda denenmiş. Ayrı bir uygulama değil, aynı Linux uygulaması.</p>
+          <p class="rm-status" data-i18n="rm.f2.s">Bitti: Flatpak CI'ımızda derleniyor. Sırada: Flathub başvurusu.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · Steam Deck</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/295"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #295</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x6.t">Paket yöneticileri</h3>
+          <p data-i18n="rm.x6.d">CI'ımızda derlenmiş hazır komut satırı programları, ardından Homebrew, Scoop, AUR ve winget.</p>
+          <p class="rm-status" data-i18n="rm.x6.s">Tasarlandı (karar 0015); Arch PKGBUILD ve AUR hazırlığı eklendi. Sırada: hazır CLI ikili dosyaları, Homebrew, Scoop ve winget.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · macOS · Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/34"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #34</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/344"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #344</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-later">
+    <section class="block rm-phase" aria-labelledby="rm-later">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.later.state">Sonra</span>
         <h2 id="rm-later" data-i18n="rm.later.when">2027</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.l1.t">iPhone, iPad ve Mac</h3>
-            <p data-i18n="rm.l1.d">Bağışlar Apple geliştirici hesabını karşılayınca yerel uygulamalar.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.l3.t">Sunucunun hiç tutmadığı bir hesap</h3>
+          <p data-i18n="rm.l3.d">İsteğe bağlı: e-posta, telefon, parola ya da yazılacak numara yok. Hesabı cihazlarınız taşır; kendi cihazlarınız birbirine, kayıtlı kişileriniz de size kodsuz gönderir.</p>
+          <p class="rm-status" data-i18n="rm.l3.s">Tasarlandı (karar 0013); altı biçimsel modeli Tamarin ispatlayıcısıyla denetleniyor. Sırada: kalan modeller ve bir kriptoloğun bağımsız incelemesi, sonra sunucu ve uygulamalar.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/37"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #37</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/251"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #251</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l4.t">Kayıtlı kişiler</h3>
+          <p data-i18n="rm.l4.d">Bir kez eşleşin, dört kelimeyi doğrulayın; o kişiye bir daha kodsuz gönderin.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/38"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #38</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x5.t">Windows uygulaması</h3>
+          <p data-i18n="rm.x5.d">Microsoft Store'dan yerel bir Windows 11 uygulaması.</p>
+          <p class="rm-status" data-i18n="rm.x5.s">Tasarlandı (karar 0016).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/33"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #33</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l1.t">iPhone, iPad ve Mac</h3>
+          <p data-i18n="rm.l1.d">Bağışlar Apple geliştirici hesabını karşılayınca yerel uygulamalar.</p>
+          <p class="rm-meta">
             <span class="rm-plat">iOS · macOS</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l2.t">Bağlantılar ve çevrimdışı teslim</h3>
-            <p data-i18n="rm.l2.d">Çevrimiçi olmayan birine gönderin: şifreli bir kopya en çok 7 gün bekler, yalnızca bağlantı açar.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/35"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #35</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l2.t">Bağlantılar ve çevrimdışı teslim</h3>
+          <p data-i18n="rm.l2.d">Çevrimiçi olmayan birine gönderin: şifreli bir kopya en çok 7 gün bekler, yalnızca bağlantı açar.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l3.t">Sunucunun hiç tutmadığı bir hesap</h3>
-            <p data-i18n="rm.l3.d">İsteğe bağlı: e-posta, telefon, parola ya da yazılacak numara yok. Hesabı cihazlarınız taşır; kendi cihazlarınız birbirine, kayıtlı kişileriniz de size kodsuz gönderir.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/36"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #36</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c2.t">Daha da çok doğrudan yol</h3>
+          <p data-i18n="rm.c2.d">Aynı ağdaki cihazı internet olmadan da bulmak, katı modemlerden daha sık geçmek ve daha hızlı olabilecek ikinci bir aktarma sunucusunu ölçmek.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l4.t">Kayıtlı kişiler</h3>
-            <p data-i18n="rm.l4.d">Bir kez eşleşin, dört kelimeyi doğrulayın; o kişiye bir daha kodsuz gönderin.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/401"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #401</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l5.t">Tor üzerinden gizlilik modu</h3>
+          <p data-i18n="rm.l5.d">Aktarma sunucusuna Tor üzerinden, boyutlar gizlenerek ulaşılır; sunucularımız bile IP adresinizi görmez.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l5.t">Tor üzerinden gizlilik modu</h3>
-            <p data-i18n="rm.l5.d">Aktarma sunucusuna Tor üzerinden, boyutlar gizlenerek ulaşılır; sunucularımız bile IP adresinizi görmez.</p>
-            <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/39"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #39</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-v1">
+    <section class="block rm-phase" aria-labelledby="rm-v1">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.v1.state">Sürüm 1.0</span>
         <h2 id="rm-v1" data-i18n="rm.v1.when">Denetimden sonra</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.v1.t">Bağımsız güvenlik denetimi</h3>
-            <p data-i18n="rm.v1.d">Dışarıdan bir firma protokolü, kriptografiyi ve dışarıdan gelen veriyi işleyen kodu inceler. Raporun tamamı yayımlanır.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.v1.t">Bağımsız güvenlik denetimi</h3>
+          <p data-i18n="rm.v1.d">Dışarıdan bir firma protokolü, kriptografiyi ve dışarıdan gelen veriyi işleyen kodu inceler. Raporun tamamı yayımlanır.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v2.t">El sıkışmanın biçimsel modeli</h3>
-            <p data-i18n="rm.v2.d">Hibrit el sıkışmanın sözünü tuttuğunu gösteren ProVerif ya da Tamarin modeli.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/40"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #40</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v2.t">El sıkışmanın biçimsel modeli</h3>
+          <p data-i18n="rm.v2.d">Hibrit el sıkışmanın sözünü tuttuğunu gösteren Tamarin modeli.</p>
+          <p class="rm-status" data-i18n="rm.v2.s">Depoda bitti: v0 hibrit el sıkışmasının Tamarin modeli.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v3.t">Kuantum sonrası imzalar</h3>
-            <p data-i18n="rm.v3.d">Cihaz anahtarlarına Ed25519'un yanında ML-DSA-65 eklenir; gelecekteki bir kuantum bilgisayar bile sizi taklit edemez.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/41"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #41</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v3.t">Kuantum sonrası imzalar</h3>
+          <p data-i18n="rm.v3.d">Cihaz anahtarlarına Ed25519'un yanında ML-DSA-65 eklenir; gelecekteki bir kuantum bilgisayar bile sizi taklit edemez.</p>
+          <p class="rm-status" data-i18n="rm.v3.s">Sürüyor: çekirdeğe hibrit Ed25519 + ML-DSA-65 cihaz sertifikaları eklendi.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v4.t">Topluluk aktarma sunucuları</h3>
-            <p data-i18n="rm.v4.d">İsteyenler, imzalı bir listeden başkalarının işlettiği aktarma sunucularını kullanabilir.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/42"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #42</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v4.t">Topluluk aktarma sunucuları</h3>
+          <p data-i18n="rm.v4.d">İsteyenler, imzalı bir listeden başkalarının işlettiği aktarma sunucularını kullanabilir.</p>
+          <p class="rm-status" data-i18n="rm.v4.s">Sürüyor: imzalı topluluk aktarma sunucusu dizini ve açık CLI seçimi birleştirildi.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Bütün platformlar</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/43"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #43</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="block rm-phase is-no" aria-labelledby="rm-no">
+      <header class="rm-head">
+        <span class="road-state" data-i18n="rm.no.state">Planda yok</span>
+        <h2 id="rm-no" data-i18n="rm.no.when">Yapmamaya karar verdiklerimiz</h2>
+      </header>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.no1.t">Tarayıcıdan gönderme ya da alma</h3>
+          <p data-i18n="rm.no1.d">İkisi de her zaman bir TotalDrop uygulamasında olur. Bir web sayfasının kodu her açılışta sunucumuzdan gelir; siteyi kim kontrol ederse dosyaları okuyabilir. Uygulama ise imzalıdır ve bir kez doğrulanır.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/221"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #221</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/30"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #30</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no2.t">Telefonları dokundurma (NFC)</h3>
+          <p data-i18n="rm.no2.d">Yalnızca iki telefon arasında işe yarardı. QR kodu okutmak aynı işi her cihazda görecek.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/505"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #505</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no3.t">BitTorrent gibi sürüler</h3>
+          <p data-i18n="rm.no3.d">Çok kişinin tek bir dosyayı paylaşmasına yarar, iki cihaz arasındaki özel bir aktarıma değil; üstelik neyin hangi IP adresinden paylaşıldığını yabancılara gösterir.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/506"><span class="visually-hidden" data-i18n="rm.issue">Kayıt</span> #506</a>
+          </p>
+        </li>
       </ul>
     </section>
 
@@ -272,7 +458,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

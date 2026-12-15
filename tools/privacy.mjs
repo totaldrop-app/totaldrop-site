@@ -2,16 +2,16 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //
 // Builds the privacy policy pages, one per site language (#207):
-//   node site/tools/privacy.mjs           check (CI): pages up to date, translations in shape
-//   node site/tools/privacy.mjs --write   rewrite site/public/privacy.html and privacy/<tag>.html
+//   node tools/privacy.mjs           check (CI): pages up to date, translations in shape
+//   node tools/privacy.mjs --write   rewrite site/public/privacy.html and privacy/<tag>.html
 //
 // The text of each language is site/privacy/<tag>.html, the inside of its
 // <article>. English is the authoritative text and is served at /privacy;
 // every other language at /privacy/<tag>, saying that the English version
 // applies (and, until a native speaker has reviewed it, that it is a
 // draft). The header, footer and those notes come from i18n/<tag>.json.
-// The site has no build step: the pages this writes are committed, and
-// the check fails when they are out of date.
+// The pages this writes are committed, and the check fails when they are
+// out of date (the build, build.mjs, copies them as they are).
 //
 // Each translation must have the same shape as English: the same headings,
 // paragraphs and list items in the same order, the same links, the same
@@ -52,6 +52,7 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 
 const en = JSON.parse(readFileSync(join(pub, "i18n", "en.json"), "utf8"));
 const KEYS = ["skip", "nav.home", "nav.label", "nav.why", "nav.security", "nav.download", "lang.label", "lang.draft",
+  "theme.toDark", "theme.toLight",
   "foot.line", "meta.privacy.title", "meta.privacy.desc", "privacy.langs", "privacy.official", "privacy.english"];
 for (const k of KEYS) if (typeof en[k] !== "string" || !en[k]) errors.push(`en.json: \`${k}\` is missing`);
 
@@ -124,8 +125,10 @@ function page(tag, body, d) {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${esc(s("meta.privacy.title"))}</title>
   <meta name="description" content="${esc(s("meta.privacy.desc"))}">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="${url}">
 ${alternates}
   <link rel="alternate" hreflang="x-default" href="${SITE}/privacy">
@@ -136,20 +139,24 @@ ${alternates}
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
   <link rel="stylesheet" href="${assetRef("styles.css")}">
+  <script src="${assetRef("lang.js")}"></script>
 </head>
 <body>
   <a class="skip" href="#main">${text("skip")}</a>
 
   <header class="top">
     <a class="brand" href="${SITE}/" aria-label="${esc(s("nav.home"))}">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav top-nav-links" aria-label="${esc(s("nav.label"))}">
       <a href="${SITE}/#why">${text("nav.why")}</a>
       <a href="${SITE}/#security">${text("nav.security")}</a>
-      <a href="https://download.totaldrop.app/">${text("nav.download")}</a>
+      <a class="nav-dl" href="https://download.totaldrop.app/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span>${text("nav.download")}</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden">${text("theme.toDark")}</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden">${text("theme.toLight")}</span></span></button>
     </nav>
     <nav class="top-nav top-nav-keep" aria-label="${esc(s("lang.label"))}">
       <a href="#languages">${text("lang.label")}</a>
@@ -221,7 +228,7 @@ for (const tag of tags) {
 if (existsSync(join(pub, "privacy"))) {
   for (const f of readdirSync(join(pub, "privacy"))) if (!tags.includes(f.replace(/\.html$/, ""))) errors.push(`site/public/privacy/${f}: no such language`);
 }
-if (stale.length) errors.push(`out of date, run node site/tools/privacy.mjs --write: ${stale.join(" ")}`);
+if (stale.length) errors.push(`out of date, run node tools/privacy.mjs --write: ${stale.join(" ")}`);
 // Every page is in the sitemap.
 const sitemap = readFileSync(join(pub, "sitemap.xml"), "utf8");
 for (const tag of tags) if (!sitemap.includes(`<loc>${SITE + path(tag)}</loc>`)) errors.push(`sitemap.xml: ${SITE + path(tag)} missing`);

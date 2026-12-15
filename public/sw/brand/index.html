@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Chapa ya TotalDrop</title>
   <meta name="description" content="Alama ya TotalDrop, mwendo wake, rangi, herufi, vitufe na aikoni zake, jinsi ya kuzitumia, na faili za nembo za kupakua.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/sw/brand/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/brand/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/brand/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="Alama ya TotalDrop, mwendo wake, rangi, herufi, vitufe na aikoni zake, jinsi ya kuzitumia, na faili za nembo za kupakua.">
   <meta property="og:url" content="https://totaldrop.app/sw/brand/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="brand">
   <a class="skip" href="#main" data-i18n="skip">Ruka hadi maudhui</a>
 
   <header class="top">
     <a class="brand" href="/sw/" aria-label="Ukurasa wa mwanzo wa TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Kuu" data-i18n-label="nav.label">
       <a href="/sw/#why" data-i18n="nav.why">Kwa nini TotalDrop</a>
       <a href="/sw/#how" data-i18n="nav.how">Jinsi inavyofanya kazi</a>
       <a href="/sw/#security" data-i18n="nav.security">Usalama</a>
-      <a href="/sw/download/" data-i18n="nav.download">Pakua</a>
+      <a class="nav-dl" href="/sw/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Pakua</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Badili hadi mandhari meusi</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Badili hadi mandhari angavu</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Lugha</a>
       <select class="lang" id="lang-select" aria-label="Lugha" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -76,7 +87,7 @@
     <section class="dl-hero bk-hero" aria-labelledby="bk-title">
       <p class="eyebrow" data-i18n="bk.eyebrow">Mwongozo wa chapa</p>
       <h1 id="bk-title" data-i18n="bk.title">Chapa ya TotalDrop</h1>
-      <p class="lede" data-i18n="bk.lede">Alama moja, rangi moja ya msisitizo, aina mbili za herufi. Kila kitu kingine kinatoka kwenye mfumo ambao TotalDrop inaendeshwa juu yake. Ukurasa huu unaonyesha sehemu, jinsi ya kuzitumia na mahali pa kuzipakua.</p>
+      <p class="lede" data-i18n="bk.lede">Alama moja, nyuso tulivu zisizoegemea upande, rangi moja ya msisitizo wa mwingiliano, aina tatu za herufi. Kila kitu kingine kinatoka kwenye mfumo ambao TotalDrop inaendeshwa juu yake. Ukurasa huu unaonyesha sehemu, jinsi ya kuzitumia na mahali pa kuzipakua.</p>
       <div class="actions">
         <a class="btn btn-primary" href="#files" data-i18n="bk.cta">Pakua nembo</a>
         <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/blob/main/docs/tasarim.md" data-i18n="bk.source">Kanuni za muundo kwenye hazina</a>
@@ -97,6 +108,7 @@
           <li><a href="#voice" data-i18n="bk.vo.title">Mtindo wa lugha</a></li>
           <li><a href="#use" data-i18n="bk.use.title">Kutumia jina na alama</a></li>
           <li><a href="#files" data-i18n="bk.files.title">Vipakuliwa</a></li>
+          <li><a href="#social-kit" data-i18n="bk.social.title">Vifaa vya mitandao ya kijamii na habari</a></li>
         </ul>
       </nav>
     </section>
@@ -104,14 +116,14 @@
     <section class="block" id="principles" aria-labelledby="principles-title">
       <h2 id="principles-title" data-i18n="bk.p.title">Kidogo, lakini bora zaidi</h2>
       <p data-i18n="bk.p.lede">TotalDrop inafuata Dieter Rams: kila kipengele kina kazi, na kisicho na kazi kinaachwa.</p>
-      <ul class="reasons">
+      <ul class="reasons" role="list">
         <li>
           <h3 data-i18n="bk.p1.t">Sehemu ya mfumo</h3>
           <p data-i18n="bk.p1.d">Programu zinachukua rangi, mandhari angavu au meusi, aikoni na madirisha kutoka kwenye mfumo, na kwenye Linux fonti pia. Alama na rangi zake pekee ndizo zinabaki sawa kila mahali.</p>
         </li>
         <li>
           <h3 data-i18n="bk.p2.t">Msisitizo mmoja kwa kila skrini</h3>
-          <p data-i18n="bk.p2.d">Zambarau inaonyesha hatua moja inayofuata, viungo na pete ya umakini. Kila kitu kingine ni wino kwenye karatasi.</p>
+          <p data-i18n="bk.p2.d">Alama ya Beam Drop hubaki Monochrome Ink halisi (#14161D mwangavu, #F2F4F8 giza). Kwenye wavuti, kobalti huonyesha kitendo kikuu, viungo na mduara wa umakini huku nyuso za Mineral zikiweka maandishi wazi.</p>
         </li>
         <li>
           <h3 data-i18n="bk.p3.t">Bila madoido</h3>
@@ -126,62 +138,63 @@
 
     <section class="block" id="mark" aria-labelledby="mark-title">
       <h2 id="mark-title" data-i18n="bk.mark.title">Alama</h2>
-      <p data-i18n="bk.mark.lede">Alama inaitwa Köşe, kwa Kituruki «pembe»: duara lenye pembe moja ya mraba. Duara ni kitu kizima (Total); pembe inaligeuza kuwa tone (Drop) na kuelekeza faili inapokwenda. Pia ni pembe ya faili na ya skrini ya kifaa.</p>
+      <p data-i18n="bk.mark.lede">Alama inaitwa Beam Drop: tone la kijiometri lililosimama wima likigawanywa kwa usafi na miale ya uhamisho ya mlalo wa 45°. Umbo kamili linawakilisha uhamisho (Total); mfereji mkali wa nafasi tupu unaonyesha data ikipita moja kwa moja kutoka kifaa kimoja hadi kingine (Drop).</p>
       <div class="bk-grid bk-grid-3">
         <figure class="bk-fig">
           <div class="bk-stage bk-on-light">
-            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-violet" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-ink" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.light">Kwenye mandharinyuma angavu</span>
-            <code>#6D4AE0</code>
+            <code>#14161D</code>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-on-dark">
-            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-glow" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-chalk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.dark">Kwenye mandharinyuma meusi</span>
-            <code>#A68BFF</code>
+            <code>#F2F4F8</code>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage">
             <svg viewBox="0 0 112 112" aria-hidden="true">
               <rect class="bk-guide" x="0.5" y="0.5" width="111" height="111"/>
-              <circle class="bk-guide bk-dash" cx="55" cy="57" r="42"/>
-              <path class="bk-ghost" d="M55 15H97V57A42 42 0 1 1 55 15Z"/>
-              <path class="bk-line" d="M55 15H97V57"/>
-              <circle class="bk-dot" cx="55" cy="57" r="2.5"/>
-              <circle class="bk-dot" cx="97" cy="15" r="2.5"/>
+              <line class="bk-guide bk-dash" x1="56" y1="6" x2="56" y2="106"/>
+              <circle class="bk-guide bk-dash" cx="56" cy="62.5" r="35"/>
+              <path class="bk-ghost" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/>
+              <line class="bk-line" x1="20" y1="98.5" x2="92" y2="26.5"/>
+              <circle class="bk-dot" cx="56" cy="62.5" r="2.5"/>
+              <circle class="bk-dot" cx="56" cy="13" r="2.5"/>
             </svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.build">Ujenzi</span>
-            <span data-i18n="bk.mark.build.d">Kwenye mraba wa vipimo 112: duara lenye nusu kipenyo 42 na kitovu 55, 57, ambalo robo yake ya juu kulia imejazwa hadi pembe ya mraba kwenye 97, 15. Duara limesogea kipimo kimoja kushoto na chini ya kitovu, ili upande mzito wenye pembe uonekane katikati.</span>
+            <span data-i18n="bk.mark.build.d">Kwenye mraba wa vipimo 112: duara la msingi lenye nusu kipenyo 35 na kitovu 56, 62.5 linapanda kando ya mistari ya 90° hadi kilele cha 56, 13 (upana 70, urefu 84.5). Miale ya nafasi tupu ya 45° yenye upana wa vipimo 9.5 inagawanya tone kuwa nusu ya mtumaji na mpokeaji.</span>
           </figcaption>
         </figure>
       </div>
       <div class="bk-grid bk-grid-2">
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg viewBox="-14 -12 140 140" aria-hidden="true">
-              <rect class="bk-guide bk-dash" x="-8" y="-6" width="126" height="126"/>
-              <rect class="bk-guide" x="13" y="15" width="84" height="84"/>
-              <path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/>
+            <svg viewBox="-14 -18 140 146" aria-hidden="true">
+              <rect class="bk-guide bk-dash" x="0" y="-8" width="112" height="126.5"/>
+              <rect class="bk-guide" x="21" y="13" width="70" height="84.5"/>
+              <path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/>
             </svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.space">Nafasi tupu</span>
-            <span data-i18n="bk.mark.space.d">Acha angalau nusu ya nusu kipenyo (vipimo 21, robo ya upana wa alama) wazi kila upande. Hakuna kitu kingine kinachoingia eneo hili: wala maandishi, wala ukingo, wala nembo nyingine.</span>
+            <span data-i18n="bk.mark.space.d">Acha angalau vipimo 21 vya nafasi wazi kila upande wa alama. Hakuna maandishi, ukingo au nembo nyingine inayoingia hapa.</span>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-sizes">
-            <svg class="bk-s64" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
-            <svg class="bk-s32" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
-            <svg class="bk-s16" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg class="bk-s64" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
+            <svg class="bk-s32" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
+            <svg class="bk-s16" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.min">Ukubwa mdogo zaidi</span>
@@ -189,43 +202,87 @@
           </figcaption>
         </figure>
       </div>
-      <p class="note" data-i18n="bk.mark.rtl">Katika lugha zinazoandikwa kutoka kulia kwenda kushoto mpangilio unageuzwa, lakini alama haigeuzwi: ikiwa imetulia pembe yake huwa juu kulia kila wakati.</p>
+      <p class="note" data-i18n="bk.mark.rtl">Katika lugha za kulia kwenda kushoto mpangilio hugeuzwa, lakini alama haigeuzwi: kilele chake huelekea juu moja kwa moja kila wakati na miale yake ya mlalo hupanda kutoka chini-kushoto hadi juu-kulia.</p>
     </section>
 
     <section class="block" id="motion" aria-labelledby="motion-title">
       <h2 id="motion-title" data-i18n="bk.mo.title">Mwendo</h2>
-      <p data-i18n="bk.mo.lede">Wakati uhamisho unaendelea, alama inazunguka kwa mwelekeo wa saa robo mzunguko kila mara kuzunguka kitovu cha duara lake, na pembe yake inaelekeza kila upande kwa zamu: kutoka kila kifaa kwenda kila kifaa. Tovuti, programu ya Android na programu ya Linux zinatumia thamani zilezile.</p>
+      <p data-i18n="bk.mo.lede">Wakati wa kupakia, tone moja la kimiminika hutokea kwenye ukingo wa simu, huanguka moja kwa moja kwenye skrini ya kompyuta kwa nguvu ya uvutano, taji la mrusho na mawimbi madogo, kisha hutulia kama alama ya Beam Drop skrini inapofifia. Hakuna mpatanishi wala maandishi katika lugha 35.</p>
       <div class="bk-grid bk-grid-2 bk-motion">
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg class="bk-turning" viewBox="-34 -32 178 178" aria-hidden="true">
-              <path class="mk mk-turn" d="M55 15H97V57A42 42 0 1 1 55 15Z"/>
-              <g class="dv dv-ne" transform="translate(118 -30)"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></g>
-              <g class="dv dv-se" transform="translate(118 120)"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></g>
-              <g class="dv dv-sw" transform="translate(-32 120)"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></g>
-              <g class="dv dv-nw" transform="translate(-32 -30)"><rect x="3.5" y="2" width="17" height="20" rx="2.5"/><path d="M11 18h2"/></g>
-            </svg>
+            <button class="hero-stage-btn" type="button" data-drop-replay disabled aria-label="Rudia uhuishaji wa uhamisho" data-i18n-label="hero.replay">
+              <svg class="hero-mark" data-drop-sim viewBox="120 0 280 226" aria-hidden="true">
+                <defs>
+                  <clipPath id="td-clip-glass-brand">
+                    <rect x="-48" y="-31" width="96" height="58" rx="4"/>
+                  </clipPath>
+                </defs>
+                <g data-part="phone" transform="translate(260 36)" opacity="0">
+                  <rect data-part="phone-body" class="hw-body" x="-17" y="-27" width="34" height="54" rx="8"/>
+                  <rect class="hw-screen" x="-13.5" y="-23" width="27" height="46" rx="5"/>
+                  <rect data-part="phone-liquid" class="hw-tint" x="-13.5" y="-2" width="27" height="25" rx="4" opacity="0"/>
+                  <line class="hw-detail" x1="-3.5" y1="-19.5" x2="3.5" y2="-19.5"/>
+                  <line class="hw-detail" x1="-4.5" y1="19.5" x2="4.5" y2="19.5"/>
+                </g>
+                <g data-part="pc-rig" transform="translate(260 113) scale(1.54)">
+                  <g data-part="pc-shell" opacity="0">
+                    <path data-part="pc-neck" class="hw-stand" d="M-8 32L-12 43H12L8 32Z"/>
+                    <line data-part="pc-base" class="hw-body" x1="-22" y1="43.5" x2="22" y2="43.5"/>
+                    <rect data-part="pc-body" class="hw-body" x="-52" y="-36" width="104" height="68" rx="8"/>
+                    <rect class="hw-screen" x="-48" y="-31" width="96" height="58" rx="4"/>
+                    <rect data-part="pc-tint" class="hw-tint" x="-48" y="-31" width="96" height="58" rx="4" opacity="0"/>
+                    <circle class="hw-dot" cx="-41" cy="-25.5" r="1.4"/>
+                    <circle class="hw-dot" cx="-36" cy="-25.5" r="1.4"/>
+                    <circle class="hw-dot" cx="-31" cy="-25.5" r="1.4"/>
+                  </g>
+                  <g clip-path="url(#td-clip-glass-brand)">
+                    <ellipse data-part="rip-0" class="td-ripple" cx="0" cy="17" rx="0" ry="0" opacity="0"/>
+                    <ellipse data-part="rip-1" class="td-ripple" cx="0" cy="17" rx="0" ry="0" opacity="0"/>
+                    <ellipse data-part="rip-2" class="td-ripple" cx="0" cy="17" rx="0" ry="0" opacity="0"/>
+                    <path data-part="crown" class="td-drop" d="" opacity="0"/>
+                    <path data-part="jet" class="td-drop" d="" opacity="0"/>
+                    <circle data-part="ej-0" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-1" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-2" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-3" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-4" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-5" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                  </g>
+                  <circle data-part="halo" class="td-halo" cx="0" cy="2" r="34" opacity="0"/>
+                  <g data-part="logo-rig" transform="translate(0 0) scale(0.68)">
+                    <g transform="translate(-56 -56)">
+                      <path class="td-drop" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/>
+                    </g>
+                  </g>
+                </g>
+                <g>
+                  <path data-part="pendant" class="td-drop" d="" opacity="0"/>
+                  <path data-part="stub" class="td-drop" d="" opacity="0"/>
+                  <path data-part="falling" class="td-drop" d="" opacity="0"/>
+                  <path data-part="sat" class="td-drop" d="" opacity="0"/>
+                </g>
+              </svg>
+              <span class="hero-replay-cue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></span>
+            </button>
           </div>
           <figcaption>
-            <span class="bk-cap-t" data-i18n="bk.mo.devices">Vifaa vilivyo karibu</span>
-            <span data-i18n="bk.mo.devices.d">Kwenye ukurasa wa mwanzo, kompyuta ya mezani, simu, kompyuta mpakato na kishikwambi vimesimama nje ya nafasi tupu, kila kimoja mahali ambapo pembe inaelekeza baada ya kila robo; kile kinachofikiwa kinawaka. Havimo kwenye alama na programu hazivionyeshi.</span>
+            <span class="bk-cap-t" data-i18n="bk.mo.devices">Moja kwa moja kutoka simu hadi kompyuta</span>
+            <span data-i18n="bk.mo.devices.d">Washa jukwaa kurudia uhamisho wa sekunde 3.55. Mistari ya vifaa huzunguka tone na kutoweka kabisa alama ya Beam Drop inapotulia; si sehemu ya nembo tulivu.</span>
           </figcaption>
         </figure>
         <div class="bk-spec">
           <dl class="bk-dl">
-            <div><dt data-i18n="bk.mo.cycle">Mzunguko</dt><dd data-i18n="bk.mo.cycle.d">Sekunde 3.2, unajirudia: robo nne, kisha kurudi ulipoanzia.</dd></div>
-            <div><dt data-i18n="bk.mo.quarter">Kila robo</dt><dd data-i18n="bk.mo.quarter.d">Sekunde 0.8: mzunguko wa 90° kwa sekunde 0.6, kisha pumziko la sekunde 0.2.</dd></div>
-            <div><dt data-i18n="bk.mo.ease">Mkunjo wa mwendo</dt><dd><code>cubic-bezier(0.65, 0, 0.35, 1)</code></dd></div>
-            <div><dt data-i18n="bk.mo.reduce">Mwendo uliopunguzwa</dt><dd data-i18n="bk.mo.reduce.d">Mfumo ukiomba mwendo mdogo, alama hubaki imetulia na maendeleo yanaonyeshwa kwa upau na asilimia.</dd></div>
+            <div><dt data-i18n="bk.mo.cycle">Muda</dt><dd data-i18n="bk.mo.cycle.d">Sekunde 3.55 mara moja ukurasa ukipakia, kisha utulivu wa kudumu (0% CPU ikiwa tulivu). Bonyeza jukwaa kurudia.</dd></div>
+            <div><dt data-i18n="bk.mo.quarter">Hatua</dt><dd data-i18n="bk.mo.quarter.d">Kuvimba na kubana kwa Plateau–Rayleigh (0–0.86 s), kuanguka huru na mtikisiko (0.86–1.24 s), taji la mrusho na kurudi kwa Worthington (1.24–1.72 s), kukuza skrini (1.72–2.44 s), kufifia hadi alama pekee (2.44–3.55 s).</dd></div>
+            <div><dt data-i18n="bk.mo.ease">Fizikia</dt><dd><code>y = y₀ + v₀t + ½gt² · r ∝ t^0.72</code></dd></div>
+            <div><dt data-i18n="bk.mo.reduce">Mwendo uliopunguzwa</dt><dd data-i18n="bk.mo.reduce.d">Mfumo unapoomba mwendo mdogo au hati zikizimwa, jukwaa huonyesha mara moja alama tulivu ya Beam Drop katikati.</dd></div>
           </dl>
           <div class="bk-timeline" aria-hidden="true">
-            <span class="bk-turn"></span><span class="bk-rest"></span>
-            <span class="bk-turn"></span><span class="bk-rest"></span>
-            <span class="bk-turn"></span><span class="bk-rest"></span>
-            <span class="bk-turn"></span><span class="bk-rest"></span>
+            <span class="bk-turn"></span><span class="bk-turn"></span><span class="bk-turn"></span><span class="bk-rest"></span><span class="bk-rest"></span>
           </div>
-          <p class="bk-legend"><span class="bk-key bk-key-turn"></span><span data-i18n="bk.mo.turn">Mzunguko</span> <span class="bk-key bk-key-rest"></span><span data-i18n="bk.mo.rest">Pumziko</span></p>
-          <p class="note" data-i18n="bk.mo.only">Huu ndio uhuishaji pekee wa chapa. Skrini zinahama kwa mabadiliko ya jukwaa lenyewe: bila kuruka, kumeta wala vipande vya karatasi.</p>
+          <p class="bk-legend"><span class="bk-key bk-key-turn"></span><span data-i18n="bk.mo.turn">Tone la kimiminika</span> <span class="bk-key bk-key-rest"></span><span data-i18n="bk.mo.rest">Kutulia na kupumzika</span></p>
+          <p class="note" data-i18n="bk.mo.only">Uhamisho huu wa mara moja ndio uhuishaji maalum wa tovuti. Skrini hutumia mabadiliko ya jukwaa lenyewe: hakuna mzunguko usioisha wala mapambo ya ziada.</p>
         </div>
       </div>
     </section>
@@ -235,7 +292,7 @@
       <div class="bk-grid bk-grid-2">
         <figure class="bk-fig">
           <div class="bk-stage bk-on-light bk-wide">
-            <img src="/brand/files/totaldrop-logo.svg" alt="TotalDrop" width="456" height="97">
+            <img src="/brand/files/totaldrop-logo.svg" alt="TotalDrop" width="456" height="99" loading="lazy" decoding="async">
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.logo.word">Nembo</span>
@@ -244,37 +301,37 @@
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-on-dark bk-wide">
-            <img src="/brand/files/totaldrop-logo-dark.svg" alt="TotalDrop" width="456" height="97">
+            <img src="/brand/files/totaldrop-logo-dark.svg" alt="TotalDrop" width="456" height="99" loading="lazy" decoding="async">
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.logo.dark">Nembo kwenye mandharinyuma meusi</span>
-            <span data-i18n="bk.logo.dark.d">Alama inakuwa zambarau angavu na jina jeupe kama karatasi.</span>
+            <span data-i18n="bk.logo.dark.d">Alama ya Beam Drop na nembo ya jina zote hubadilika wazi kuwa nyeupe ya chaki (#F2F4F8) juu ya obsidiani (#0F1116).</span>
           </figcaption>
         </figure>
       </div>
       <div class="bk-grid bk-grid-3">
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg class="bk-icon" viewBox="0 0 128 128" aria-hidden="true"><rect class="bk-violet" x="8" y="8" width="112" height="112" rx="28"/><g transform="translate(25.92 25.92) scale(0.68)"><path class="bk-paper" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></g></svg>
+            <svg class="bk-icon" viewBox="0 0 128 128" aria-hidden="true"><rect class="bk-ink" x="8" y="8" width="112" height="112" rx="28"/><g transform="translate(25.92 25.92) scale(0.68)"><path class="bk-chalk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></g></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.icon">Aikoni ya programu</span>
-            <span data-i18n="bk.icon.d">Alama nyeupe kama karatasi juu ya zambarau, nusu ya upana wa kigae. Kwenye aikoni inayojirekebisha ya Android ni ndogo zaidi, ili pembe yake ikae mbali na ukingo wa kila umbo la kizinduzi; tabaka la rangi moja ni jeupe.</span>
+            <span data-i18n="bk.icon.d">Alama ya Beam Drop ya nyeupe ya chaki (#F2F4F8) juu ya kigae cha wino wa obsidiani (#14161D), ikiwa na nafasi nzuri ndani ya kila sura ya aikoni.</span>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/><path class="bk-check" d="M37 58L50 71L74 45"/></svg>
+            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L80.75 37.75A35.00 35.00 0 1 1 31.25 37.75Z"/><path class="bk-check" d="M41 63L52 74L72 52"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.done">Imekamilika</span>
-            <span data-i18n="bk.done.d">Faili zikifika, alama hutulia ikiwa na alama ya vema ndani ya duara: nyeupe kama karatasi kwenye mandhari angavu, rangi ya wino kwenye meusi.</span>
+            <span data-i18n="bk.done.d">Faili zinapofika, nusu mbili huungana kuwa tone moja lenye alama ya tiki ndani yake: nyeupe kwenye mandharinyuma angavu, wino wa obsidian kwenye giza.</span>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-sizes">
-            <svg class="bk-s32 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
-            <svg class="bk-s16 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg class="bk-s32 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
+            <svg class="bk-s16 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.symbolic">Aikoni ya kiishara</span>
@@ -287,44 +344,44 @@
     <section class="block" id="misuse" aria-labelledby="misuse-title">
       <h2 id="misuse-title" data-i18n="bk.no.title">Usichopaswa kufanya</h2>
       <p data-i18n="bk.no.lede">Alama ni rangi moja bapa na hutumiwa kama ilivyo. Haya ndiyo makosa ya kawaida.</p>
-      <ul class="bk-grid bk-grid-4 bk-donts">
+      <ul class="bk-grid bk-grid-4 bk-donts" role="list">
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H83A14 14 0 0 1 97 29V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L80.75 37.75A35.00 35.00 0 1 1 31.25 37.75Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">Usifanye</p>
-          <p data-i18n="bk.no1">Kuifanya pembe iwe mviringo.</p>
+          <p data-i18n="bk.no1">Usijaze wala kufuta miale ya uhamisho ya mlalo.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(55 57) scale(1.22 0.78) translate(-55 -57)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(56 56) scale(1.24 0.78) translate(-56 -56)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">Usifanye</p>
-          <p data-i18n="bk.no2">Kuvuta duara liwe duaradufu.</p>
+          <p data-i18n="bk.no2">Usivute wala kubinya tone nje ya uwiano wake.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><circle class="bk-ring" cx="56" cy="56" r="52"/><path class="mk" transform="translate(56 56) scale(0.72) translate(-55 -57)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><circle class="bk-ring" cx="56" cy="56" r="52"/><path class="mk" transform="translate(56 56) scale(0.72) translate(-56 -56)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">Usifanye</p>
           <p data-i18n="bk.no3">Kuiweka ndani ya fremu, pete au kisanduku.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-wrong" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-wrong" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">Usifanye</p>
           <p data-i18n="bk.no4">Kuipaka rangi nyingine.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><defs><linearGradient id="bk-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7AC6"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs><path fill="url(#bk-grad)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><defs><linearGradient id="bk-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7AC6"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs><path fill="url(#bk-grad)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">Usifanye</p>
           <p data-i18n="bk.no5">Kuongeza mchanganyiko wa rangi, kivuli au mstari wa ukingo.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="rotate(90 55 57)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="rotate(90 56 56)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">Usifanye</p>
-          <p data-i18n="bk.no6">Kuizungusha ikiwa imetulia: pembe hubaki juu kulia.</p>
+          <p data-i18n="bk.no6">Usiinamishe wala kuzungusha likiwa limetulia: ncha huelekea juu daima.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(110 0) scale(-1 1)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(112 0) scale(-1 1)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">Usifanye</p>
           <p data-i18n="bk.no7">Kuigeuza kama kioo, hata kwa lugha za kulia kwenda kushoto.</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage bk-busy"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage bk-busy"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">Usifanye</p>
           <p data-i18n="bk.no8">Kuiweka juu ya picha yenye vitu vingi au mandharinyuma yenye utofauti mdogo mno.</p>
         </li>
@@ -334,45 +391,48 @@
 
     <section class="block" id="colour" aria-labelledby="colour-title">
       <h2 id="colour-title" data-i18n="bk.col.title">Rangi</h2>
-      <p data-i18n="bk.col.lede">Programu zinatumia rangi za mfumo zinamoendeshwa: Material You kwenye Android, mandhari ya eneo-kazi kwenye Linux. Paleti ya Aurora hapa chini hutumika mfumo usipotoa rangi, na kwenye tovuti hii. Maandishi kwenye mandharinyuma ya ukurasa yanazidi 4.5:1 katika mandhari zote mbili.</p>
+      <p data-i18n="bk.col.lede">Programu hutumia rangi za mfumo wake: Material You kwenye Android na mandhari ya kompyuta kwenye Linux. Kwenye tovuti hii, paleti ya Mineral inaunganisha nyuso zisizoegemea upande wowote na vidhibiti vya kobalti huku alama ya Beam Drop ikibaki Monochrome Ink halisi (#14161D mwangavu, #F2F4F8 giza). Kila maandishi na kidhibiti kinafaulu WCAG AA, na alama inafaulu WCAG AAA katika mandhari zote mbili.</p>
       <div class="bk-swatches bk-brand">
-        <div class="bk-sw"><span class="bk-chip bk-c-violet"></span><span class="bk-sw-name">Violet</span><code>#6D4AE0</code><span class="bk-sw-use" data-i18n="bk.col.violet">Alama na msisitizo kwenye mandharinyuma angavu.</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-glow"></span><span class="bk-sw-name">Glow</span><code>#A68BFF</code><span class="bk-sw-use" data-i18n="bk.col.glow">Alama na msisitizo kwenye mandharinyuma meusi.</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-paper"></span><span class="bk-sw-name">Paper</span><code>#F4F2FB</code><span class="bk-sw-use" data-i18n="bk.col.paper">Mandharinyuma angavu; alama kwenye aikoni ya programu.</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-ink"></span><span class="bk-sw-name">Ink</span><code>#22184F</code><span class="bk-sw-use" data-i18n="bk.col.ink">Maandishi kwenye mandharinyuma angavu.</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-night"></span><span class="bk-sw-name">Night</span><code>#140E33</code><span class="bk-sw-use" data-i18n="bk.col.night">Mandharinyuma meusi.</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-mist"></span><span class="bk-sw-name">Mist</span><code>#E2DCF6</code><span class="bk-sw-use" data-i18n="bk.col.mist">Uso ulioinuliwa tulivu kwenye mandharinyuma angavu.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-carbon"></span><span class="bk-sw-name">Obsidian Ink</span><code>#14161D</code><span class="bk-sw-use" data-i18n="bk.col.ink">Alama ya Beam Drop kwenye msingi mwangavu, wino mkuu na kigae cha aikoni ya programu.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-chalk"></span><span class="bk-sw-name">Chalk White</span><code>#F2F4F8</code><span class="bk-sw-use" data-i18n="bk.col.chalk">Alama ya Beam Drop kwenye msingi mweusi na wino mkuu wa mandhari nyeusi.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-cobalt"></span><span class="bk-sw-name">Cobalt</span><code>#1E47B8</code><span class="bk-sw-use" data-i18n="bk.col.cobalt">Vitendo vikuu, viungo na pete ya umakini kwenye mandharinyuma angavu.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-ice"></span><span class="bk-sw-name">Ice Cobalt</span><code>#7DB4FF</code><span class="bk-sw-use" data-i18n="bk.col.ice">Vitendo vikuu, viungo na pete ya umakini kwenye mandharinyuma meusi.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-alabaster"></span><span class="bk-sw-name">Alabaster</span><code>#F7F7F5</code><span class="bk-sw-use" data-i18n="bk.col.paper">Mandharinyuma angavu ya ukurasa, pamoja na kadi nyeupe safi.</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-obsidian"></span><span class="bk-sw-name">Obsidian</span><code>#0F1116</code><span class="bk-sw-use" data-i18n="bk.col.night">Mandharinyuma meusi ya ukurasa, pamoja na kadi za grafiti.</span></div>
       </div>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="bk-col-tokens">
         <table class="req bk-tokens">
-          <caption data-i18n="bk.col.tokens">Majukumu ya rangi, mandhari angavu na meusi</caption>
+          <caption id="bk-col-tokens" data-i18n="bk.col.tokens">Majukumu ya rangi, mandhari angavu na meusi</caption>
           <thead>
             <tr><th scope="col" data-i18n="bk.col.role">Jukumu</th><th scope="col" data-i18n="bk.col.light">Angavu</th><th scope="col" data-i18n="bk.col.dark">Meusi</th><th scope="col" data-i18n="bk.col.use">Matumizi</th></tr>
           </thead>
           <tbody>
-            <tr><th scope="row"><code>bg</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-paper"></span><code>#F4F2FB</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-night"></span><code>#140E33</code></td><td data-i18n="bk.col.bg">Mandharinyuma ya ukurasa na skrini.</td></tr>
-            <tr><th scope="row"><code>bg-raised</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-mist"></span><code>#E2DCF6</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-night2"></span><code>#1E1648</code></td><td data-i18n="bk.col.raised">Uso wa pili tulivu, kama kadi ya Pokea.</td></tr>
-            <tr><th scope="row"><code>rule</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-mist"></span><code>#E2DCF6</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-rule"></span><code>#2E2566</code></td><td data-i18n="bk.col.rule">Mistari ya kutenganisha; mapambo tu.</td></tr>
-            <tr><th scope="row"><code>outline</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-muted"></span><code>#463D72</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-glowmuted"></span><code>#B9B1E0</code></td><td data-i18n="bk.col.outline">Kingo za sehemu za kuandika na vitufe vyenye mstari.</td></tr>
-            <tr><th scope="row"><code>ink</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-ink"></span><code>#22184F</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-paper"></span><code>#F4F2FB</code></td><td data-i18n="bk.col.text">Maandishi na vichwa.</td></tr>
-            <tr><th scope="row"><code>ink-muted</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-muted"></span><code>#463D72</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-glowmuted"></span><code>#B9B1E0</code></td><td data-i18n="bk.col.muted">Maandishi ya pili: maelezo, madokezo, vipimo.</td></tr>
-            <tr><th scope="row"><code>accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-violet"></span><code>#6D4AE0</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-glow"></span><code>#A68BFF</code></td><td data-i18n="bk.col.accent">Kitendo kikuu kimoja, viungo, pete ya umakini. Mara moja kwa kila skrini.</td></tr>
-            <tr><th scope="row"><code>on-accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-white"></span><code>#FFFFFF</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-night"></span><code>#140E33</code></td><td data-i18n="bk.col.onaccent">Maandishi juu ya rangi ya msisitizo; meusi kwenye mandhari meusi, kwa sababu huko msisitizo ni angavu zaidi.</td></tr>
-            <tr><th scope="row"><code>success</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-success"></span><code>#0A7357</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-success-d"></span><code>#7ED9B5</code></td><td data-i18n="bk.col.success">Imekamilika. Daima pamoja na aikoni au neno, kamwe si rangi peke yake.</td></tr>
-            <tr><th scope="row"><code>error</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-error"></span><code>#BA1A1A</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-error-d"></span><code>#FFB4AB</code></td><td data-i18n="bk.col.error">Kuna tatizo. Daima pamoja na aikoni au neno.</td></tr>
+            <tr><th scope="row"><code>mark</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-carbon"></span><code>#14161D</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-chalk"></span><code>#F2F4F8</code></td><td data-i18n="bk.col.mark">Alama ya Beam Drop katika wino safi wa rangi moja (16.8:1 mwangavu, 17.2:1 giza).</td></tr>
+            <tr><th scope="row"><code>bg</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-alabaster"></span><code>#F7F7F5</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-obsidian"></span><code>#0F1116</code></td><td data-i18n="bk.col.bg">Mandharinyuma ya ukurasa na skrini.</td></tr>
+            <tr><th scope="row"><code>surface</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-surface"></span><code>#FFFFFF</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-graphite"></span><code>#161922</code></td><td data-i18n="bk.col.surface">Kadi, vielelezo vya uhamishaji, fremu za programu na majedwali.</td></tr>
+            <tr><th scope="row"><code>bg-raised</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-stone"></span><code>#EEEEEC</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-elevated"></span><code>#1E222E</code></td><td data-i18n="bk.col.raised">Uso tulivu ulioingia ndani kwa vizuizi vya msimbo na lebo.</td></tr>
+            <tr><th scope="row"><code>rule</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-rule-l"></span><code>#DFDFE2</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-rule-d"></span><code>#282E3D</code></td><td data-i18n="bk.col.rule">Mistari ya kutenganisha; mapambo tu.</td></tr>
+            <tr><th scope="row"><code>outline</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-outline-l"></span><code>#646A78</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-outline-d"></span><code>#8790A1</code></td><td data-i18n="bk.col.outline">Kingo za sehemu za kuandika na vitufe vyenye mstari.</td></tr>
+            <tr><th scope="row"><code>text</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-carbon"></span><code>#14161D</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-chalk"></span><code>#F2F4F8</code></td><td data-i18n="bk.col.text">Maandishi na vichwa.</td></tr>
+            <tr><th scope="row"><code>text-2</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-slate"></span><code>#4A4F5C</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-silver"></span><code>#A3ABB9</code></td><td data-i18n="bk.col.muted">Maandishi ya pili: maelezo, madokezo, vipimo.</td></tr>
+            <tr><th scope="row"><code>accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-cobalt"></span><code>#1E47B8</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-ice"></span><code>#7DB4FF</code></td><td data-i18n="bk.col.accent">Kitendo kikuu kimoja, viungo, pete ya umakini. Mara moja kwa kila skrini.</td></tr>
+            <tr><th scope="row"><code>on-accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-white"></span><code>#FFFFFF</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-navy"></span><code>#0B1220</code></td><td data-i18n="bk.col.onaccent">Maandishi juu ya rangi ya msisitizo; meusi kwenye mandhari meusi, kwa sababu huko msisitizo ni angavu zaidi.</td></tr>
+            <tr><th scope="row"><code>success</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-success"></span><code>#0B6E4F</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-success-d"></span><code>#6EE7B7</code></td><td data-i18n="bk.col.success">Imekamilika. Daima pamoja na aikoni au neno, kamwe si rangi peke yake.</td></tr>
+            <tr><th scope="row"><code>error</code></th><td><span class="bk-mode" data-i18n="bk.col.light">Angavu</span><span class="bk-dot-sw bk-c-error"></span><code>#B81D24</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">Meusi</span><span class="bk-dot-sw bk-c-error-d"></span><code>#FCA5A5</code></td><td data-i18n="bk.col.error">Kuna tatizo. Daima pamoja na aikoni au neno.</td></tr>
           </tbody>
         </table>
       </div>
       <dl class="facts bk-contrast">
-        <div><dt data-i18n="bk.col.c1">Maandishi kwenye mandharinyuma</dt><dd data-i18n="bk.col.c1.d">Wino kwenye karatasi 14.4:1, karatasi kwenye usiku 16.6:1.</dd></div>
-        <div><dt data-i18n="bk.col.c2">Msisitizo kama maandishi</dt><dd data-i18n="bk.col.c2.d">Zambarau kwenye karatasi 5.1:1, mng'ao kwenye usiku 6.8:1. Kwenye uso ulioinuliwa rangi za msisitizo na za mafanikio ni kwa maandishi makubwa na aikoni pekee.</dd></div>
+        <div><dt data-i18n="bk.col.c1">Maandishi kwenye mandharinyuma</dt><dd data-i18n="bk.col.c1.d">Wino wa obsidiani juu ya alabasta 16.8:1; nyeupe ya chaki juu ya obsidiani 17.2:1.</dd></div>
+        <div><dt data-i18n="bk.col.c2">Msisitizo kama maandishi na ujazo</dt><dd data-i18n="bk.col.c2.d">Kobalti kwenye alabasta 7.4:1 (nyeupe kwenye kobalti 7.9:1); kobalti ya barafu kwenye obsidiani 8.9:1 (buluu nzito kwenye kobalti ya barafu 8.8:1).</dd></div>
       </dl>
+      <p class="note" data-i18n="bk.col.theme">Kwa chaguo-msingi tovuti hufuata mandhari ya mfumo kati ya Alabasta angavu na Obsidiani meusi kupitia metadata ya color-scheme. Kitufe cha kichwa hubadilisha mandhari ndani ya kivinjari hiki pekee bila vidakuzi wala maombi ya seva; kurudi kwenye mandhari inayolingana na mfumo hufuta chaguo lililohifadhiwa.</p>
     </section>
 
     <section class="block" id="type" aria-labelledby="type-title">
       <h2 id="type-title" data-i18n="bk.type.title">Herufi</h2>
-      <p data-i18n="bk.type.lede">Aina mbili za herufi huria chini ya SIL Open Font License, zinazotolewa kutoka tovuti hii. Pale hati fulani isipoangaziwa, fonti ya mfumo yenyewe huchukua nafasi.</p>
-      <div class="bk-grid bk-grid-2">
+      <p data-i18n="bk.type.lede">Aina tatu za herufi huria chini ya SIL Open Font License, zinazotolewa kutoka tovuti hii. Pale hati fulani isipoangaziwa, fonti ya mfumo yenyewe huchukua nafasi.</p>
+      <div class="bk-grid bk-grid-3">
         <div class="bk-face">
           <p class="bk-face-sample bk-display" aria-hidden="true">Aa</p>
           <h3>Bricolage Grotesque</h3>
@@ -383,13 +443,19 @@
           <h3>Atkinson Hyperlegible</h3>
           <p data-i18n="bk.type.body">Kila kitu kingine: maandishi ya kawaida, vitufe na sehemu za kuandika. Imeundwa na Braille Institute ili herufi zinazofanana kama I, l na 1 zitofautiane.</p>
         </div>
+        <div class="bk-face">
+          <p class="bk-face-sample bk-mono-face" aria-hidden="true">01</p>
+          <h3>IBM Plex Mono</h3>
+          <p data-i18n="bk.type.mono">Misimbo ya uhamishaji, maneno ya uthibitishaji, amri za CLI, maelezo ya kiufundi na vitambulisho vya kriptografia, katika uzito wa kawaida (400) na nusu-nene (600) Latin WOFF2 chini ya SIL OFL-1.1.</p>
+        </div>
       </div>
-      <ol class="bk-scale">
-        <li><span class="bk-scale-meta"><code>h1</code> <span>Bricolage 800 · clamp(2.6rem, 6.4vw, 4.75rem) · −0.035em</span></span><span class="bk-t-hero" data-i18n="bk.type.s1">Kutoka kila kifaa kwenda kila kifaa</span></li>
-        <li><span class="bk-scale-meta"><code>h2</code> <span>Bricolage 800 · clamp(1.75rem, 3.6vw, 2.5rem) · −0.025em</span></span><span class="bk-t-section" data-i18n="nav.how">Jinsi inavyofanya kazi</span></li>
-        <li><span class="bk-scale-meta"><code>h3</code> <span>Bricolage 700 · 1.25rem</span></span><span class="bk-t-title" data-i18n="how.s2.t">Shiriki msimbo</span></li>
+      <ol class="bk-scale" role="list">
+        <li><span class="bk-scale-meta"><code>h1</code> <span>Bricolage 800 · clamp(2.15rem, 1.1rem + 4.4vw, 4.4rem) · −0.035em</span></span><span class="bk-t-hero" data-i18n="bk.type.s1">Kutoka kila kifaa kwenda kila kifaa</span></li>
+        <li><span class="bk-scale-meta"><code>h2</code> <span>Bricolage 800 · clamp(1.65rem, 1.1rem + 2vw, 2.45rem) · −0.025em</span></span><span class="bk-t-section" data-i18n="nav.how">Jinsi inavyofanya kazi</span></li>
+        <li><span class="bk-scale-meta"><code>h3</code> <span>Bricolage 700 · 1.225rem</span></span><span class="bk-t-title" data-i18n="how.s2.t">Shiriki msimbo</span></li>
         <li><span class="bk-scale-meta"><code>body</code> <span>Atkinson 400 · 1.0625rem · 1.6</span></span><span class="bk-t-body" data-i18n="why.r1.d">Faili husafiri kutoka kifaa chako hadi kifaa chao. Hakuna nakala inayosubiri kwenye seva ya kampuni, na hakuna kiungo kinachoisha muda baada ya wiki.</span></li>
-        <li><span class="bk-scale-meta"><code>small</code> <span>Atkinson 700 · 0.875rem · +0.06em</span></span><span class="eyebrow" data-i18n="hero.eyebrow">Bure · Chanzo huria · Beta</span></li>
+        <li><span class="bk-scale-meta"><code>small</code> <span>Atkinson 700 · 0.8125rem · +0.06em</span></span><span class="eyebrow" data-i18n="hero.eyebrow">Bure · Chanzo huria · Beta</span></li>
+        <li><span class="bk-scale-meta"><code>mono</code> <span>IBM Plex Mono 400 / 600 · 0.875rem · tabular-nums</span></span><span class="bk-t-mono" lang="en">7-harbor-rocket · Noise_XXpsk3 + ML-KEM-768</span></li>
       </ol>
       <p class="note" data-i18n="bk.type.rules">Mistari ya maandishi ya kawaida hubaki chini ya 44rem. Namba zinazopangwa chini ya nyingine, kama ukubwa na asilimia, hutumia tarakimu za jedwali. Nafasi kati ya herufi huondolewa katika lugha zenye hati ya Kiarabu, kwa sababu ingevunja miunganiko.</p>
     </section>
@@ -400,7 +466,7 @@
       <h3 data-i18n="bk.btn.kinds">Aina tatu za vitufe</h3>
       <div class="bk-grid bk-grid-3">
         <figure class="bk-fig">
-          <div class="bk-stage bk-stage-ui"><span class="btn btn-primary" aria-hidden="true" data-i18n="how.s1.t">Chagua faili</span></div>
+          <div class="bk-stage bk-stage-ui"><span class="btn btn-primary" aria-hidden="true" data-i18n="bk.cmp.choose">Chagua faili</span></div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.btn.main">Kitendo kikuu</span>
             <span data-i18n="bk.btn.main.d">Kimejazwa rangi ya msisitizo, lebo kwa rangi ya maandishi juu ya msisitizo. Kimoja kwa kila skrini, kwa kile ambacho watu wengi hufanya baadaye.</span>
@@ -494,7 +560,7 @@
       <div class="bk-grid bk-grid-2">
         <div class="bk-col">
           <h3 data-i18n="bk.sp.scale">Nafasi</h3>
-          <ul class="bk-bars">
+          <ul class="bk-bars" role="list">
             <li><span class="bk-bar bk-w8"></span><code>8</code><span data-i18n="bk.sp.8">Aikoni hadi lebo, kichwa hadi maandishi</span></li>
             <li><span class="bk-bar bk-w16"></span><code>16</code><span data-i18n="bk.sp.16">Kati ya kadi, ndani ya kizuizi</span></li>
             <li><span class="bk-bar bk-w24"></span><code>24</code><span data-i18n="bk.sp.24">Ndani ya kadi, ukingo wa skrini (16 kwenye simu)</span></li>
@@ -504,7 +570,7 @@
         </div>
         <div class="bk-col">
           <h3 data-i18n="bk.sp.radius">Pembe</h3>
-          <ul class="bk-radii">
+          <ul class="bk-radii" role="list">
             <li><span class="bk-rad bk-r8"></span><code>8</code><span data-i18n="bk.sp.r8">Upau wa maendeleo</span></li>
             <li><span class="bk-rad bk-r16"></span><code>16</code><span data-i18n="bk.sp.r16">Sehemu ya maandishi, kisanduku cha msimbo</span></li>
             <li><span class="bk-rad bk-r28"></span><code>28</code><span data-i18n="bk.sp.r28">Kadi</span></li>
@@ -536,7 +602,7 @@
 
     <section class="block" id="voice" aria-labelledby="voice-title">
       <h2 id="voice-title" data-i18n="bk.vo.title">Mtindo wa lugha</h2>
-      <ul class="reasons">
+      <ul class="reasons" role="list">
         <li>
           <h3 data-i18n="bk.vo1.t">Sema kinachotokea</h3>
           <p data-i18n="bk.vo1.d">Kitufe kinataja kitendo chake: «Chagua faili», «Kubali». Hitilafu inasema nini kimeharibika na nini cha kufanya baadaye, bila kuomba radhi.</p>
@@ -559,7 +625,7 @@
     <section class="block" id="use" aria-labelledby="use-title">
       <h2 id="use-title" data-i18n="bk.use.title">Kutumia jina na alama</h2>
       <p data-i18n="bk.use.lede">TotalDrop ni chanzo huria, lakini leseni zake zinahusu msimbo, si jina na alama ya TotalDrop. Kanuni hizi zipo ili programu iitwayo TotalDrop kweli itoke kwenye mradi huu.</p>
-      <ul class="reasons bk-use-yes">
+      <ul class="reasons bk-use-yes" role="list">
         <li>
           <h3 data-i18n="bk.use1.t">Andika kuihusu</h3>
           <p data-i18n="bk.use1.d">Weka kiungo cha totaldrop.app na utaje TotalDrop katika makala, hakiki, video na masomo, kwa jina na alama isiyobadilishwa. Huhitaji kuomba ruhusa.</p>
@@ -577,7 +643,7 @@
           <p data-i18n="bk.use4.d">Leseni zinakuruhusu kubadilisha msimbo. Chapisha toleo lako kwa jina na alama yake. Unaweza kusema limetokana na TotalDrop, lakini usidokeze kwamba TotalDrop imeliidhinisha.</p>
         </li>
       </ul>
-      <ul class="reasons bk-use-no">
+      <ul class="reasons bk-use-no" role="list">
         <li>
           <p class="bk-no" data-i18n="bk.no.label">Usifanye</p>
           <p data-i18n="bk.use.no1">Kuonyesha kitu chochote kama toleo rasmi, mshirika au bidhaa inayoungwa mkono na TotalDrop.</p>
@@ -600,48 +666,96 @@
         <li><a href="https://www.instagram.com/totaldropapp/" rel="me" dir="ltr">instagram.com/totaldropapp</a></li>
         <li><a href="https://www.threads.com/@totaldropapp" rel="me" dir="ltr">threads.com/@totaldropapp</a></li>
       </ul>
-      <p class="actions"><a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/blob/main/docs/marka.md" hreflang="tr" data-i18n="bk.use.rules">Kanuni kamili kwenye hazina (kwa Kituruki)</a></p>
+      <p class="actions"><a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/blob/main/docs/marka.md" hreflang="en" data-i18n="bk.use.rules">Kanuni kamili kwenye hazina</a></p>
     </section>
 
     <section class="block" id="files" aria-labelledby="files-title">
       <h2 id="files-title" data-i18n="bk.files.title">Vipakuliwa</h2>
       <p data-i18n="bk.files.lede">Faili za vekta (SVG) kwa uchapishaji na skrini, na faili za PNG zenye mandharinyuma yanayopenyeza mwanga. Zitumie kama zilivyo.</p>
-      <ul class="platforms bk-files">
+      <ul class="platforms bk-files" role="list">
         <li class="platform">
-          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-mark.svg" alt="" width="96" height="96"></div>
+          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-mark.svg" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
           <h3 id="f-mark" data-i18n="bk.f.mark">Alama kwa mandharinyuma angavu</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-mark" href="/brand/files/totaldrop-mark.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-mark" href="/brand/files/totaldrop-mark.png" download>PNG · 1024</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-mark-dark.svg" alt="" width="96" height="96"></div>
+          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-mark-dark.svg" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
           <h3 id="f-markdark" data-i18n="bk.f.markdark">Alama kwa mandharinyuma meusi</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-markdark" href="/brand/files/totaldrop-mark-dark.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-markdark" href="/brand/files/totaldrop-mark-dark.png" download>PNG · 1024</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-logo.svg" alt="" width="226" height="48"></div>
+          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-logo.svg" alt="" width="226" height="48" loading="lazy" decoding="async"></div>
           <h3 id="f-logo" data-i18n="bk.f.logo">Nembo kwa mandharinyuma angavu</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-logo" href="/brand/files/totaldrop-logo.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-logo" href="/brand/files/totaldrop-logo.png" download>PNG · 2400</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-logo-dark.svg" alt="" width="226" height="48"></div>
+          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-logo-dark.svg" alt="" width="226" height="48" loading="lazy" decoding="async"></div>
           <h3 id="f-logodark" data-i18n="bk.f.logodark">Nembo kwa mandharinyuma meusi</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-logodark" href="/brand/files/totaldrop-logo-dark.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-logodark" href="/brand/files/totaldrop-logo-dark.png" download>PNG · 2400</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-file-prev"><img src="/brand/files/totaldrop-icon.svg" alt="" width="96" height="96"></div>
+          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-icon.svg" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
           <h3 id="f-icon" data-i18n="bk.f.icon">Aikoni ya programu</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-icon" href="/brand/files/totaldrop-icon.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-icon" href="/brand/files/totaldrop-icon.png" download>PNG · 1024</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-mono bk-file-prev"><img src="/brand/files/totaldrop-mark-black.svg" alt="" width="48" height="48"><img class="bk-on-black" src="/brand/files/totaldrop-mark-white.svg" alt="" width="48" height="48"></div>
+          <div class="bk-stage bk-mono bk-file-prev"><img src="/brand/files/totaldrop-mark-black.svg" alt="" width="48" height="48" loading="lazy" decoding="async"><img class="bk-on-black" src="/brand/files/totaldrop-mark-white.svg" alt="" width="48" height="48" loading="lazy" decoding="async"></div>
           <h3 id="f-mono" data-i18n="bk.f.mono">Rangi moja, nyeusi au nyeupe</h3>
-          <p data-i18n="bk.f.mono.d">Pale tu ambapo rangi haiwezi kuchapishwa, kama mihuri au michongo.</p>
+          <p data-i18n="bk.f.mono.d">Vekta halisi za #000000 na #FFFFFF kwa uchapishaji wa rangi moja, mihuri au uchongaji.</p>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-mono" href="/brand/files/totaldrop-mark-black.svg" download data-i18n="bk.f.black">SVG nyeusi</a><a class="btn btn-quiet" aria-describedby="f-mono" href="/brand/files/totaldrop-mark-white.svg" download data-i18n="bk.f.white">SVG nyeupe</a></p>
         </li>
       </ul>
       <dl class="facts">
-        <div><dt data-i18n="bk.f.fonts">Fonti</dt><dd data-i18n="bk.f.fonts.d">Bricolage Grotesque na Atkinson Hyperlegible ni bure chini ya SIL Open Font License; zipate kutoka kwa waundaji wake au Google Fonts.</dd></div>
+        <div>
+          <dt data-i18n="bk.f.fonts">Fonti</dt>
+          <dd data-i18n="bk.f.fonts.d">Bricolage Grotesque, Atkinson Hyperlegible na IBM Plex Mono ni bure chini ya SIL Open Font License (OFL-1.1); tovuti hii hutoa nakala zake za WOFF2 bila maombi yoyote ya nje.</dd>
+        </div>
+        <div>
+          <dt data-i18n="bk.f.licenses">Leseni za fonti</dt>
+          <dd class="bk-font-links">
+            <a href="/fonts/LICENSE-bricolage-grotesque.txt">Bricolage Grotesque (OFL-1.1)</a>
+            <a href="/fonts/LICENSE-atkinson-hyperlegible.txt">Atkinson Hyperlegible (OFL-1.1)</a>
+            <a href="/fonts/LICENSE-ibm-plex-mono.txt">IBM Plex Mono (OFL-1.1)</a>
+          </dd>
+        </div>
       </dl>
+    </section>
+
+    <section class="block" id="social-kit" aria-labelledby="social-kit-title">
+      <h2 id="social-kit-title" data-i18n="bk.social.title">Vifaa vya mitandao ya kijamii na habari</h2>
+      <p data-i18n="bk.social.lede">Faili za Monochrome Ink zilizo tayari kupakiwa kwa njia rasmi, waandishi wa habari na ushiriki wa jamii katika vipimo vikuu vya mitandao ya kijamii (ikiwa ni pamoja na Instagram, Threads, X, Facebook na TikTok). Kila PNG hutolewa kutoka vekta rasmi ya Beam Drop ikiwa na fonti za ndani.</p>
+      <ul class="platforms bk-files" role="list">
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-avatar-dark.png" alt="" width="144" height="144" loading="lazy" decoding="async"></div>
+          <h3 id="f-avatar" data-i18n="bk.f.avatar">Picha za wasifu</h3>
+          <p data-i18n="bk.f.avatar.d">Picha za mraba 1080 × 1080 zilizopimwa kwa mduara kwenye Instagram, Threads, X, Facebook na TikTok.</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-avatar" href="/brand/files/totaldrop-avatar-dark.png" download><span><span data-i18n="bk.col.dark">Meusi</span> · 1080</span></a><a class="btn btn-quiet" aria-describedby="f-avatar" href="/brand/files/totaldrop-avatar-light.png" download><span><span data-i18n="bk.col.light">Angavu</span> · 1080</span></a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-banner-x-dark.png" alt="" width="300" height="100" loading="lazy" decoding="async"></div>
+          <h3 id="f-bannerx" data-i18n="bk.f.bannerx">Bango la kichwa la X</h3>
+          <p data-i18n="bk.f.bannerx.d">Vichwa vya wasifu 1500 × 500 vyenye nafasi salama kwa picha za wasifu za simu na kompyuta.</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-bannerx" href="/brand/files/totaldrop-banner-x-dark.png" download><span><span data-i18n="bk.col.dark">Meusi</span> · 1500</span></a><a class="btn btn-quiet" aria-describedby="f-bannerx" href="/brand/files/totaldrop-banner-x-light.png" download><span><span data-i18n="bk.col.light">Angavu</span> · 1500</span></a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-banner-facebook-dark.png" alt="" width="284" height="108" loading="lazy" decoding="async"></div>
+          <h3 id="f-bannerfb" data-i18n="bk.f.bannerfb">Jalada la ukurasa wa Facebook</h3>
+          <p data-i18n="bk.f.bannerfb.d">Picha za jalada 1640 × 624 zilizolingana na eneo salama la kompyuta na simu.</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-bannerfb" href="/brand/files/totaldrop-banner-facebook-dark.png" download><span><span data-i18n="bk.col.dark">Meusi</span> · 1640</span></a><a class="btn btn-quiet" aria-describedby="f-bannerfb" href="/brand/files/totaldrop-banner-facebook-light.png" download><span><span data-i18n="bk.col.light">Angavu</span> · 1640</span></a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-social-square-dark.png" alt="" width="144" height="144" loading="lazy" decoding="async"></div>
+          <h3 id="f-posts" data-i18n="bk.f.posts">Violezo vya machapisho na Reels</h3>
+          <p data-i18n="bk.f.posts.d">Kadi nyeusi za mraba (1080 × 1080), 4:5 (1080 × 1350) na wima 9:16 (1080 × 1920) za Instagram, Threads, X na TikTok.</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-posts" href="/brand/files/totaldrop-social-square-dark.png" download>1:1 · 1080</a><a class="btn btn-quiet" aria-describedby="f-posts" href="/brand/files/totaldrop-social-portrait-dark.png" download>4:5 · 1350</a><a class="btn btn-quiet" aria-describedby="f-posts" href="/brand/files/totaldrop-social-vertical-dark.png" download>9:16 · 1920</a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-press-card-dark.png" alt="" width="256" height="144" loading="lazy" decoding="async"></div>
+          <h3 id="f-press" data-i18n="bk.f.press">Kadi za habari na viungo</h3>
+          <p data-i18n="bk.f.press.d">Kadi za habari 16:9 (1600 × 900) za makala na video, pamoja na kadi ya muhtasari ya OpenGraph 1280 × 640.</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-press" href="/brand/files/totaldrop-press-card-dark.png" download><span><span data-i18n="bk.col.dark">Meusi</span> · 1600</span></a><a class="btn btn-quiet" aria-describedby="f-press" href="/brand/files/totaldrop-press-card-light.png" download><span><span data-i18n="bk.col.light">Angavu</span> · 1600</span></a><a class="btn btn-quiet" aria-describedby="f-press" href="/social-preview.png" download>OG · 1280</a></p>
+        </li>
+      </ul>
     </section>
   </main>
 
@@ -663,7 +777,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

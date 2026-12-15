@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Roadmap van TotalDrop</title>
   <meta name="description" content="Wat er klaar is, wat er hierna komt en wat later volgt in TotalDrop, platform voor platform, op weg naar versie 1.0.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/nl/roadmap/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/roadmap/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/roadmap/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="Wat er klaar is, wat er hierna komt en wat later volgt in TotalDrop, platform voor platform, op weg naar versie 1.0.">
   <meta property="og:url" content="https://totaldrop.app/nl/roadmap/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="roadmap">
   <a class="skip" href="#main" data-i18n="skip">Naar de inhoud</a>
 
   <header class="top">
     <a class="brand" href="/nl/" aria-label="Startpagina van TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Hoofdmenu" data-i18n-label="nav.label">
       <a href="/nl/#why" data-i18n="nav.why">Waarom TotalDrop</a>
       <a href="/nl/#how" data-i18n="nav.how">Hoe het werkt</a>
       <a href="/nl/#security" data-i18n="nav.security">Beveiliging</a>
-      <a href="/nl/download/" data-i18n="nav.download">Downloaden</a>
+      <a class="nav-dl" href="/nl/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Downloaden</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Overschakelen naar donker thema</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Overschakelen naar licht thema</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Taal</a>
       <select class="lang" id="lang-select" aria-label="Taal" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,174 +85,349 @@
   <main id="main">
     <p class="lang-note" role="note">Deze vertaling is een concept en wordt nagekeken.</p>
     <section class="dl-hero" aria-labelledby="rm-title">
-      <p class="eyebrow" data-i18n="rm.eyebrow">Roadmap · bijgewerkt op 30 oktober 2026</p>
+      <p class="eyebrow" data-i18n="rm.eyebrow">Roadmap · bijgewerkt december 2026</p>
       <h1 id="rm-title" data-i18n="rm.title">Wat er naar TotalDrop komt</h1>
       <p class="lede" data-i18n="rm.lede">Datums zijn doelen, geen beloftes: een functie verschijnt pas als ze veilig is. Elke stap is te volgen in de openbare repository.</p>
+    </section>
+
+    <section class="block" aria-labelledby="rm-order">
+      <h2 id="rm-order" data-i18n="rm.o.title">De volgorde waarin we werken</h2>
+      <ol class="rm-order" role="list">
+        <li>
+          <h3 data-i18n="rm.o1.t">Stabiliteit</h3>
+          <p data-i18n="rm.o1.d">Elke overdracht komt aan, op elk netwerk en ook na een verbroken verbinding.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o2.t">Het optionele account</h3>
+          <p data-i18n="rm.o2.d">Je eigen apparaten en opgeslagen contacten, zonder codes en zonder accounts op onze servers.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o3.t">Meer platforms</h3>
+          <p data-i18n="rm.o3.d">Windows, iPhone, iPad en Mac.</p>
+        </li>
+      </ol>
+      <p class="note" data-i18n="rm.o.note">Een nieuw idee sluit aan in deze volgorde; het slaat niemand over.</p>
     </section>
 
     <section class="block rm-phase is-done" aria-labelledby="rm-done">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.done.state">Klaar</span>
-        <h2 id="rm-done" data-i18n="rm.done.when">Oktober 2026</h2>
+        <h2 id="rm-done" data-i18n="rm.done.when">Oktober en november 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.d1.t">Een open protocol</h3>
-            <p data-i18n="rm.d1.d">TotalDrop Protocol v0: overdrachtscodes met CPace, Noise XXpsk3 met post-kwantum ML-KEM-768, QUIC met sleutels voor eenmalig gebruik. Op papier gezet zodat iedereen een compatibele app kan bouwen.</p>
-            <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d2.t">Opdrachtregelclient</h3>
-            <p data-i18n="rm.d2.d">Versturen en ontvangen vanuit een terminal op Linux, macOS en Windows.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d3.t">Android-bèta</h3>
-            <p data-i18n="rm.d3.d">Versturen en ontvangen met een code, in jouw taal, in de kleuren van de telefoon. Op Google Play op uitnodiging.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.d1.t">Een open protocol</h3>
+          <p data-i18n="rm.d1.d">TotalDrop Protocol v0: overdrachtscodes met CPace, Noise XXpsk3 met post-kwantum ML-KEM-768, QUIC met sleutels voor eenmalig gebruik. Op papier gezet zodat iedereen een compatibele app kan bouwen.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d2.t">Opdrachtregelclient</h3>
+          <p data-i18n="rm.d2.d">Versturen en ontvangen vanuit een Linux-terminal, of vanuit broncode bouwen met Cargo (voorgebouwde macOS- en Windows-binaries gepland).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d3.t">Android-bèta</h3>
+          <p data-i18n="rm.d3.d">Versturen en ontvangen met een code, in jouw taal, in de kleuren van de telefoon. Op Google Play op uitnodiging.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d4.t">Linux-app</h3>
-            <p data-i18n="rm.d4.d">Qt 6 en native Wayland. Volgt live het thema van KDE Plasma, Hyprland en Omarchy. Pakketten voor Arch, Debian, Ubuntu en Fedora.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d4.t">Linux-app</h3>
+          <p data-i18n="rm.d4.d">Qt 6 en native Wayland. Volgt live het thema van KDE Plasma, Hyprland en Omarchy. Pakketten voor Arch, Debian, Ubuntu en Fedora.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d5.t">Door firewalls heen</h3>
-            <p data-i18n="rm.d5.d">Beide apparaten luisteren en bellen aan, zodat een firewall aan één kant een overdracht niet meer tegenhoudt.</p>
-            <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n1.t">Via het internet</h3>
-            <p data-i18n="rm.n1.d">Apparaten vinden hun openbare adres met STUN en verbinden rechtstreeks door de meeste thuisrouters heen. Als dat onmogelijk is, gaat het versleutelde verkeer via onze relayserver bij Cloudflare, die het niet kan lezen.</p>
-            <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n2.t">Privacymodus in de opdrachtregel</h3>
-            <p data-i18n="rm.n2.d">Alleen via de relayserver: de andere kant komt je IP-adres nooit te weten.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x7.t">Privacymodus in de apps</h3>
-            <p data-i18n="rm.x7.d">Eén schakelaar in Instellingen: alles gaat via de relayserver, zodat het andere apparaat je IP-adres nooit te weten komt.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d5.t">Door firewalls heen</h3>
+          <p data-i18n="rm.d5.d">Beide apparaten luisteren en bellen aan, zodat een firewall aan één kant een overdracht niet meer tegenhoudt.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n1.t">Via het internet</h3>
+          <p data-i18n="rm.n1.d">Apparaten vinden hun openbare adres met STUN en verbinden rechtstreeks door de meeste thuisrouters heen. Als dat onmogelijk is, gaat het versleutelde verkeer via onze relayserver bij Cloudflare, die het niet kan lezen.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n2.t">Privacymodus in de opdrachtregel</h3>
+          <p data-i18n="rm.n2.d">Alleen via de relayserver: de andere kant komt je IP-adres nooit te weten.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/68"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #68</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x7.t">Privacymodus in de apps</h3>
+          <p data-i18n="rm.x7.d">Eén schakelaar in Instellingen: alles gaat via de relayserver, zodat het andere apparaat je IP-adres nooit te weten komt.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android · Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x8.t">Linux op ARM</h3>
-            <p data-i18n="rm.x8.d">.deb- en .rpm-pakketten voor ARM64-computers zoals Snapdragon X en NVIDIA RTX Spark.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/124"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #124</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x8.t">Linux op ARM</h3>
+          <p data-i18n="rm.x8.d">.deb- en .rpm-pakketten voor ARM64-computers zoals Snapdragon X en NVIDIA RTX Spark.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x9.t">In jouw taal</h3>
-            <p data-i18n="rm.x9.d">De apps en deze site in 35 talen, met de getalnotatie van je regio. Moedertaalsprekers controleren de concepten.</p>
-            <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/86"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #86</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x9.t">In jouw taal</h3>
+          <p data-i18n="rm.x9.d">De apps en deze site in 35 talen, met de getalnotatie van je regio. Moedertaalsprekers controleren de concepten.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/52"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #52</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/127"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #127</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d6.t">Tekst en klembord versturen</h3>
+          <p data-i18n="rm.d6.d">Verstuur een notitie, een link of wat je hebt gekopieerd. Het komt aan als tekst die je kunt kopiëren, niet als bestand.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/313"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #313</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/326"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #326</a>
+          </p>
+        </li>
       </ul>
     </section>
     <section class="block rm-phase is-now" aria-labelledby="rm-now">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.now.state">Nu</span>
-        <h2 id="rm-now" data-i18n="rm.now.when">November 2026</h2>
+        <h2 id="rm-now" data-i18n="rm.now.when">December 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x1.t">Scan de QR-code met de camera</h3>
-            <p data-i18n="rm.x1.d">Richt de telefoon op het scherm van de afzender in plaats van de code te typen.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.s1.t">Stabielere overdrachten</h3>
+          <p data-i18n="rm.s1.d">Een overdracht moet doorgaan als de telefoon het scherm verlaat, de laptop wil slapen of alleen de relayserver erdoor komt.</p>
+          <p class="rm-status" data-i18n="rm.s1.s">Klaar: een korte netwerkonderbreking beëindigt een overdracht niet meer, en Linux houdt de computer wakker tijdens een overdracht (0.3.0-beta.7). In de volgende Android-versie: vraagt eenmalig om zonder accubeperkingen te draaien. Hierna: achtergrond en slaapstand op de andere platforms, en stabielere, snellere relay-overdrachten.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/340"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #340</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/185"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #185</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d8.t">Vaker een rechtstreekse verbinding</h3>
+          <p data-i18n="rm.d8.d">IPv6-paden en op Linux een poort op je router thuis, alleen voor de overdracht geopend en daarna gesloten, zodat minder overdrachten de relayserver nodig hebben.</p>
+          <p class="rm-status" data-i18n="rm.d8.s">Klaar op Linux (0.3.0-beta.7): directe IPv6-paden en tijdelijke poortkoppeling op de router. In de volgende Android-versie: IPv6-paden.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/403"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #403</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/406"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #406</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f1.t">Verstuur vanwaar je bent</h3>
+          <p data-i18n="rm.f1.d">Verstuur zonder eerst TotalDrop te openen: vanuit het deelmenu, een tekstselectie of de bestandsbeheerder.</p>
+          <p class="rm-status" data-i18n="rm.f1.s">Klaar: deelmenu, tekstselectie, klembord en snelkoppelingen op het pictogram op Android; ontvangstlinks, klembordactie in het startmenu en rechtsklikken in Dolphin, Nautilus en Nemo op Linux. In de volgende versies: ontvangstlinks die de app openen op Android. Volgende: een tegel in Snelle instellingen op Android en het Delen-menu van KDE op Linux.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/53"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #53</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/54"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #54</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x1.t">Scan de QR-code met de camera</h3>
+          <p data-i18n="rm.x1.d">Richt de telefoon op het scherm van de afzender in plaats van de code te typen.</p>
+          <p class="rm-status" data-i18n="rm.x1.s">In de volgende Android-versie: QR-codes tonen en scannen met de camera.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x2.t">Ontvangen in de browser</h3>
-            <p data-i18n="rm.x2.d">Open een link, typ de code, sla de bestanden op. Niets te installeren, nog steeds end-to-end versleuteld.</p>
-            <span class="rm-plat">Web</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/29"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #29</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-next">
+    <section class="block rm-phase" aria-labelledby="rm-next">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.next.state">Hierna</span>
         <h2 id="rm-next" data-i18n="rm.next.when">Winter 2026–27</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x3.t">Onderbroken overdrachten hervatten</h3>
-            <p data-i18n="rm.x3.d">Een verbroken verbinding gaat verder waar ze stopte, zonder te versturen wat al is aangekomen.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.x3.t">Onderbroken overdrachten hervatten</h3>
+          <p data-i18n="rm.x3.d">Een verbroken verbinding gaat verder waar ze stopte, zonder te versturen wat al is aangekomen.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x4.t">Van relay naar rechtstreeks overschakelen</h3>
-            <p data-i18n="rm.x4.d">Een overdracht die via de relayserver begon, schakelt over naar een rechtstreeks pad zodra er een openkomt.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/31"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #31</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x4.t">Van relay naar rechtstreeks overschakelen</h3>
+          <p data-i18n="rm.x4.d">Een overdracht die via de relayserver begon, schakelt over naar een rechtstreeks pad zodra er een openkomt, en reageert meteen als het netwerk verandert in plaats van op stilte te wachten.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x5.t">Windows-app</h3>
-            <p data-i18n="rm.x5.d">Een native app voor Windows 11. Ondertekend zodra donaties het certificaat dekken.</p>
-            <span class="rm-plat">Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x6.t">Arch User Repository</h3>
-            <p data-i18n="rm.x6.d">Installeer en werk bij met je AUR-helper.</p>
-            <span class="rm-plat">Linux</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/32"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #32</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c1.t">Enorme mappen, weinig geheugen</h3>
+          <p data-i18n="rm.c1.d">De bestandslijst wordt stukje voor stukje gelezen, dus zelfs een map met een heel lange lijst vraagt weinig geheugen bij de ontvanger.</p>
+          <p class="rm-status" data-i18n="rm.c1.s">In de volgende versies: streaming-decodering van manifest en protocolberichten in de kern.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/47"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #47</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f2.t">Flathub en Steam Deck</h3>
+          <p data-i18n="rm.f2.d">TotalDrop op Flathub, en getest op de Steam Deck in bureaubladmodus en spelmodus. Dezelfde Linux-app, geen aparte.</p>
+          <p class="rm-status" data-i18n="rm.f2.s">Klaar: de Flatpak wordt in onze CI gebouwd. Volgende: de aanmelding bij Flathub.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · Steam Deck</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/295"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #295</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x6.t">Pakketbeheerders</h3>
+          <p data-i18n="rm.x6.d">Kant-en-klare opdrachtregelprogramma's uit onze CI, daarna Homebrew, Scoop, de AUR en winget.</p>
+          <p class="rm-status" data-i18n="rm.x6.s">Ontworpen (besluit 0015); Arch PKGBUILD en AUR-voorbereiding toegevoegd. Hierna: voorgebouwde CLI-programma's, Homebrew, Scoop en winget.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · macOS · Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/34"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #34</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/344"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #344</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-later">
+    <section class="block rm-phase" aria-labelledby="rm-later">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.later.state">Later</span>
         <h2 id="rm-later" data-i18n="rm.later.when">2027</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.l1.t">iPhone, iPad en Mac</h3>
-            <p data-i18n="rm.l1.d">Native apps, zodra donaties het Apple-ontwikkelaarsaccount dekken.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.l3.t">Een account dat de server nooit bewaart</h3>
+          <p data-i18n="rm.l3.d">Optioneel: geen e-mail, telefoon, wachtwoord of nummer om te typen. Je apparaten bewaren het account zelf; je eigen apparaten sturen elkaar bestanden, en opgeslagen contacten sturen ze naar jou, zonder code.</p>
+          <p class="rm-status" data-i18n="rm.l3.s">Ontworpen (besluit 0013); zes formele modellen ervan worden gecontroleerd met de bewijzer Tamarin. Volgende: de overige modellen en een onafhankelijke beoordeling door een cryptograaf, daarna de server en de apps.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/37"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #37</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/251"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #251</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l4.t">Opgeslagen contacten</h3>
+          <p data-i18n="rm.l4.d">Koppel één keer, controleer vier woorden en verstuur daarna zonder code naar die persoon.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/38"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #38</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x5.t">Windows-app</h3>
+          <p data-i18n="rm.x5.d">Een native Windows 11-app uit de Microsoft Store.</p>
+          <p class="rm-status" data-i18n="rm.x5.s">Ontworpen (besluit 0016).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/33"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #33</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l1.t">iPhone, iPad en Mac</h3>
+          <p data-i18n="rm.l1.d">Native apps, zodra donaties het Apple-ontwikkelaarsaccount dekken.</p>
+          <p class="rm-meta">
             <span class="rm-plat">iOS · macOS</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l2.t">Links en offline bezorging</h3>
-            <p data-i18n="rm.l2.d">Verstuur naar iemand die niet online is: een versleutelde kopie wacht tot 7 dagen, en alleen de link opent haar.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/35"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #35</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l2.t">Links en offline bezorging</h3>
+          <p data-i18n="rm.l2.d">Verstuur naar iemand die niet online is: een versleutelde kopie wacht tot 7 dagen, en alleen de link opent haar.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l3.t">Een account dat de server nooit bewaart</h3>
-            <p data-i18n="rm.l3.d">Optioneel: geen e-mail, telefoon, wachtwoord of nummer om te typen. Je apparaten bewaren het account zelf; je eigen apparaten sturen elkaar bestanden, en opgeslagen contacten sturen ze naar jou, zonder code.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/36"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #36</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c2.t">Nog meer rechtstreekse paden</h3>
+          <p data-i18n="rm.c2.d">Een apparaat op hetzelfde netwerk vinden, ook zonder internet, vaker door strenge routers komen en een tweede relayserver meten die sneller kan zijn.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l4.t">Opgeslagen contacten</h3>
-            <p data-i18n="rm.l4.d">Koppel één keer, controleer vier woorden en verstuur daarna zonder code naar die persoon.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/401"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #401</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l5.t">Privacymodus via Tor</h3>
+          <p data-i18n="rm.l5.d">De relayserver bereikt via Tor, met opgevulde groottes, zodat zelfs onze servers je IP-adres niet zien.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l5.t">Privacymodus via Tor</h3>
-            <p data-i18n="rm.l5.d">De relayserver bereikt via Tor, met opgevulde groottes, zodat zelfs onze servers je IP-adres niet zien.</p>
-            <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/39"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #39</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-v1">
+    <section class="block rm-phase" aria-labelledby="rm-v1">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.v1.state">Versie 1.0</span>
         <h2 id="rm-v1" data-i18n="rm.v1.when">Na de audit</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.v1.t">Onafhankelijke beveiligingsaudit</h3>
-            <p data-i18n="rm.v1.d">Een extern bedrijf onderzoekt het protocol, de cryptografie en de code die onbetrouwbare invoer verwerkt. Het volledige rapport wordt gepubliceerd.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.v1.t">Onafhankelijke beveiligingsaudit</h3>
+          <p data-i18n="rm.v1.d">Een extern bedrijf onderzoekt het protocol, de cryptografie en de code die onbetrouwbare invoer verwerkt. Het volledige rapport wordt gepubliceerd.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v2.t">Een formeel model van de handshake</h3>
-            <p data-i18n="rm.v2.d">Een bewijs met ProVerif of Tamarin dat de hybride handshake zijn beloftes nakomt.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/40"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #40</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v2.t">Een formeel model van de handshake</h3>
+          <p data-i18n="rm.v2.d">Een bewijs met Tamarin dat de hybride handshake zijn beloftes nakomt.</p>
+          <p class="rm-status" data-i18n="rm.v2.s">Klaar in de repository: Tamarin-model van de hybride v0-handshake.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v3.t">Post-kwantumhandtekeningen</h3>
-            <p data-i18n="rm.v3.d">Apparaatsleutels krijgen ML-DSA-65 naast Ed25519, zodat zelfs een toekomstige kwantumcomputer zich niet als jou kan voordoen.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/41"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #41</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v3.t">Post-kwantumhandtekeningen</h3>
+          <p data-i18n="rm.v3.d">Apparaatsleutels krijgen ML-DSA-65 naast Ed25519, zodat zelfs een toekomstige kwantumcomputer zich niet als jou kan voordoen.</p>
+          <p class="rm-status" data-i18n="rm.v3.s">In uitvoering: hybride Ed25519 + ML-DSA-65-apparaatcertificaten toegevoegd aan de kern.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v4.t">Relayservers van de community</h3>
-            <p data-i18n="rm.v4.d">Wie ervoor kiest, kan relayservers van anderen gebruiken, uit een ondertekende lijst.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/42"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #42</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v4.t">Relayservers van de community</h3>
+          <p data-i18n="rm.v4.d">Wie ervoor kiest, kan relayservers van anderen gebruiken, uit een ondertekende lijst.</p>
+          <p class="rm-status" data-i18n="rm.v4.s">In uitvoering: ondertekende lijst met community-relays en expliciete CLI-keuze samengevoegd.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforms</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/43"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #43</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="block rm-phase is-no" aria-labelledby="rm-no">
+      <header class="rm-head">
+        <span class="road-state" data-i18n="rm.no.state">Niet gepland</span>
+        <h2 id="rm-no" data-i18n="rm.no.when">Wat we besloten niet te doen</h2>
+      </header>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.no1.t">Verzenden of ontvangen in een browser</h3>
+          <p data-i18n="rm.no1.d">Beide gebeuren altijd in een TotalDrop-app. De code van een webpagina komt bij elke keer openen van onze server, dus wie de site beheert, zou de bestanden kunnen lezen. Een app is ondertekend en wordt één keer gecontroleerd.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/221"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #221</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/30"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #30</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no2.t">Telefoons tegen elkaar houden (NFC)</h3>
+          <p data-i18n="rm.no2.d">Dat helpt alleen tussen twee telefoons. De QR-code scannen zal hetzelfde doen op elk apparaat.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/505"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #505</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no3.t">Zwermen zoals BitTorrent</h3>
+          <p data-i18n="rm.no3.d">Die helpen veel mensen één bestand te delen, niet een privéoverdracht tussen twee apparaten, en ze tonen vreemden wat er gedeeld wordt en vanaf welk IP-adres.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/506"><span class="visually-hidden" data-i18n="rm.issue">Melding</span> #506</a>
+          </p>
+        </li>
       </ul>
     </section>
 
@@ -272,7 +458,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

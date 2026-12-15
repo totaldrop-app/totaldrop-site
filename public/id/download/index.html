@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Unduh TotalDrop</title>
-  <meta name="description" content="Unduh TotalDrop untuk Linux, Android, dan baris perintah. Windows, macOS, iOS, dan browser segera hadir.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Unduh TotalDrop untuk Linux, Android, dan baris perintah. Windows, macOS, dan iOS segera hadir.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/id/download/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/download/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/download/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/download/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/download/">
   <meta property="og:title" content="Unduh TotalDrop">
-  <meta property="og:description" content="Unduh TotalDrop untuk Linux, Android, dan baris perintah. Windows, macOS, iOS, dan browser segera hadir.">
+  <meta property="og:description" content="Unduh TotalDrop untuk Linux, Android, dan baris perintah. Windows, macOS, dan iOS segera hadir.">
   <meta property="og:url" content="https://totaldrop.app/id/download/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="download">
   <a class="skip" href="#main" data-i18n="skip">Lewati ke konten</a>
 
   <header class="top">
     <a class="brand" href="/id/" aria-label="Beranda TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Utama" data-i18n-label="nav.label">
       <a href="/id/#why" data-i18n="nav.why">Mengapa TotalDrop</a>
       <a href="/id/#how" data-i18n="nav.how">Cara kerja</a>
       <a href="/id/#security" data-i18n="nav.security">Keamanan</a>
-      <a href="/id/download/" data-i18n="nav.download" aria-current="page">Unduh</a>
+      <a class="nav-dl" href="/id/download/" aria-current="page"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Unduh</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Beralih ke tema gelap</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Beralih ke tema terang</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Bahasa</a>
       <select class="lang" id="lang-select" aria-label="Bahasa" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,18 +85,18 @@
   <main id="main">
     <p class="lang-note" role="note">Terjemahan ini masih draf dan sedang ditinjau.</p>
     <section class="dl-hero" aria-labelledby="dl-title">
-      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.6</span> · <time datetime="2026-11-07" data-i18n="dl.date">7 November 2026</time></p>
+      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.7</span> · <time datetime="2026-11-28" data-i18n="dl.date">28 November 2026</time></p>
       <h1 id="dl-title" data-i18n="dl.title">Unduh TotalDrop</h1>
       <p class="lede" data-i18n="dl.lede">Gratis, open source, tanpa akun. Pilih perangkat Anda; perangkat yang sedang Anda gunakan sudah ditandai.</p>
     </section>
 
     <section class="block" aria-labelledby="dl-platforms">
       <h2 id="dl-platforms" class="visually-hidden" data-i18n="dl.platforms">Platform</h2>
-      <ul class="platforms">
+      <ul class="platforms" role="list">
         <li class="platform" data-platform="android">
           <span class="yours" data-i18n="dl.yours">Untuk perangkat ini</span>
           <header><h3 data-i18n="dl.android">Android</h3><span class="pill is-beta" data-i18n="dl.beta">Beta</span></header>
-          <p data-i18n="dl.android.d">Aplikasi lengkap, dalam bahasa Anda, mengikuti warna ponsel Anda.</p>
+          <p data-i18n="dl.android.d">Aplikasi lengkap, dalam bahasa Anda, mengikuti warna ponsel Anda, dengan pengiriman lewat menu bagikan dan papan klip.</p>
           <ul>
             <li data-i18n="dl.android.r1">Android 15 atau lebih baru, 64-bit</li>
             <li data-i18n="dl.android.r2">Pengujian di Google Play, dengan undangan selama beta masih tertutup</li>
@@ -95,13 +106,24 @@
         <li class="platform" data-platform="cli">
           <span class="yours" data-i18n="dl.yours">Untuk perangkat ini</span>
           <header><h3 data-i18n="dl.cli">Baris perintah</h3><span class="pill is-ready" data-i18n="dl.ready">Tersedia</span></header>
-          <p data-i18n="dl.cli.d">Untuk terminal Linux, macOS, dan Windows. Mengirim file dan seluruh folder.</p>
-          <pre class="cmd" tabindex="0" role="group" aria-label="Perintah instalasi" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
+          <p data-i18n="dl.cli.d">Sudah terkompilasi dalam paket Linux saat ini, atau dibangun dari kode sumber dengan Cargo. Mengirim file, seluruh folder, dan teks dari argumen atau masukan standar.</p>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">cargo</span>
+              <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">Salin perintah</button>
+            </div>
+            <pre tabindex="0" role="group" aria-label="Perintah instalasi" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
   --git https://github.com/totaldrop-app/totaldrop \
   totaldrop-cli</code></pre>
-          <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">Salin perintah</button>
-          <pre class="cmd" tabindex="0" role="group" aria-label="Contoh penggunaan" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+          </div>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">shell</span>
+            </div>
+            <pre tabindex="0" role="group" aria-label="Contoh penggunaan" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+totaldrop send --text "hello"
 totaldrop receive 7-harbor-rocket</code></pre>
+          </div>
         </li>
         <li class="platform" data-platform="linux">
           <span class="yours" data-i18n="dl.yours">Untuk perangkat ini</span>
@@ -109,15 +131,15 @@ totaldrop receive 7-harbor-rocket</code></pre>
           <p data-i18n="dl.linux.d">Dibuat dengan Qt 6 untuk Wayland. Mengambil warna, font, dan ikon dari desktop Anda: Plasma, Hyprland, Omarchy, GNOME.</p>
           <ul>
             <li data-i18n="dl.linux.r1">Paket terpisah untuk setiap keluarga distribusi: semuanya untuk x86-64; Debian, Ubuntu, dan Fedora juga untuk ARM64</li>
-            <li data-i18n="dl.linux.r2">Paket .pkg, .deb, dan .rpm juga memasang perintah totaldrop</li>
+            <li data-i18n="dl.linux.r2">Paket .pkg, .deb, dan .rpm juga memasang perintah totaldrop dan menu klik kanan untuk Dolphin, Files, dan Nemo</li>
             <li data-i18n="dl.linux.r3">Gunakan satu paket Linux dalam satu waktu. Flatpak dan paket .pkg, .deb, atau .rpm memakai nama yang sama, jadi saat salah satunya terbuka, menjalankan yang lain akan memunculkan jendela yang terbuka alih-alih membuka jendela kedua.</li>
           </ul>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0_beta.6-1-x86_64.pkg.tar.zst" aria-label="Arch, Omarchy, Manjaro, x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch, Omarchy, Manjaro</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_amd64.deb" aria-label="Debian, Ubuntu (.deb), x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian, Ubuntu (.deb)</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.x86_64.rpm" aria-label="Fedora (.rpm), x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora (.rpm)</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-x86_64.flatpak" aria-label="Flatpak, x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
-            <p class="arch-alt"><span data-i18n="dl.linux.arm">Tombol di atas untuk x86-64. Untuk ARM64:</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian, Ubuntu (.deb, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora (.rpm, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak (ARM64)</a></p>
+            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0_beta.7-1-x86_64.pkg.tar.zst" aria-label="Arch, Omarchy, Manjaro, x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch, Omarchy, Manjaro</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_amd64.deb" aria-label="Debian, Ubuntu (.deb), x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian, Ubuntu (.deb)</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.x86_64.rpm" aria-label="Fedora (.rpm), x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora (.rpm)</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-x86_64.flatpak" aria-label="Flatpak, x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
+            <p class="arch-alt"><span data-i18n="dl.linux.arm">Tombol di atas untuk x86-64. Untuk ARM64:</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian, Ubuntu (.deb, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora (.rpm, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak (ARM64)</a></p>
           </div>
         </li>
       </ul>
@@ -125,16 +147,11 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-soon">
       <h2 id="dl-soon" data-i18n="dl.soon">Segera hadir</h2>
-      <ul class="platforms soon">
-        <li class="platform" data-platform="web">
-          <span class="yours" data-i18n="dl.yours">Untuk perangkat ini</span>
-          <header><h3 data-i18n="dl.web">Di browser</h3><span class="pill" data-i18n="rm.now.when">November 2026</span></header>
-          <p data-i18n="dl.web.d">Terima tanpa menginstal apa pun: buka tautan, ketik kode, simpan file.</p>
-        </li>
+      <ul class="platforms soon" role="list">
         <li class="platform" data-platform="windows">
           <span class="yours" data-i18n="dl.yours">Untuk perangkat ini</span>
-          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.next.when">Akhir 2026 – awal 2027</span></header>
-          <p data-i18n="dl.windows.d">Untuk Windows 11. Build pertama belum ditandatangani, jadi Windows akan memberi peringatan sebelum dijalankan pertama kali sampai penandatanganan kode terdanai.</p>
+          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.later.when">2027</span></header>
+          <p data-i18n="dl.windows.d">Untuk Windows 11, dari Microsoft Store.</p>
         </li>
         <li class="platform" data-platform="macos">
           <span class="yours" data-i18n="dl.yours">Untuk perangkat ini</span>
@@ -161,13 +178,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
         </ul>
       </div>
       <div class="notes-group">
-        <h3>Linux 0.3.0-beta.6</h3>
+        <h3>Linux 0.3.0-beta.7</h3>
         <ul class="notes">
-          <li data-i18n="dl.new.ltext">Kirim teks: "Kirim teks" di layar kirim, atau "Kirim papan klip" di menu peluncur aplikasi, yang membuka layar kirim dengan teks dari papan klip. Teks yang masuk ditampilkan, tidak disimpan; karakter tersembunyi ditampilkan dengan namanya, dan "Salin teks" menyalinnya persis seperti saat datang. Di baris perintah: totaldrop send --text "…", atau totaldrop send - untuk teks dari masukan standar.</li>
-          <li data-i18n="dl.new.lfiles">Kirim dari pengelola file: "Kirim dengan TotalDrop" di menu klik kanan Dolphin, Nemo, dan Files (dengan nautilus-python). Klik kanan TotalDrop di bilah tugas atau peluncur memberi "Kirim file", "Terima file", dan "Kirim papan klip". Menu ini tidak ada di Flatpak.</li>
-          <li data-i18n="dl.new.flatpak">Flatpak: untuk x86-64 dan ARM64; terpasang tanpa mengubah sistem, juga di sistem hanya-baca, dan hanya menjangkau jaringan, ~/Downloads/TotalDrop, file yang Anda pilih, dan beberapa layanan desktop.</li>
-          <li data-i18n="dl.new.lang">Bahasa Anda di mana-mana: pusat perangkat lunak menjelaskan TotalDrop dalam ke-35 bahasa aplikasi. Dengan Qt 6.11 atau lebih baru, menu klik kanan kolom teks memakai bahasa aplikasi. Pengaturan menyebutkan bahwa kode dan kata verifikasi tetap berbahasa Inggris.</li>
-          <li data-i18n="dl.new.security">Keamanan: perangkat pengirim tidak lagi terhubung ke relay-nya bila perangkat penerima memakai relay lain atau tidak sama sekali; relay itu tidak lagi melihat alamat IP pengirim. Baris perintah menampilkan karakter kontrol dalam detail galat dengan namanya alih-alih meneruskannya ke terminal (GHSA-c6jh-7p7q-8gg4).</li>
+          <li data-i18n="dl.new.lipv6">Koneksi langsung. Jika kedua perangkat memiliki IPv6, transfer juga mencoba jalur IPv6 langsung tanpa mengekspos alamat yang dibuat dari alamat perangkat keras kartu jaringan. Selama transfer, TotalDrop meminta port sementara dua menit kepada router yang mendukung PCP, NAT-PMP atau UPnP, memperpanjangnya saat berjalan dan menutupnya saat selesai atau keluar (tidak pernah dalam mode privasi).</li>
+          <li data-i18n="dl.new.lawake">Tetap terjaga selama transfer. Saat pengiriman atau penerimaan berlangsung, TotalDrop meminta sistem agar tidak masuk mode tidur saat diam, sementara layar tetap dapat meredup dan terkunci. Menggunakan systemd-logind di paket sistem dan portal desktop di Flatpak.</li>
+          <li data-i18n="dl.new.lstop">Berhenti dan pulih lebih cepat. Menghentikan transfer atau menutup jendela segera memberi tahu perangkat lain dan melepaskan port router dalam sekejap; ketika koneksi langsung kembali setelah beralih ke relai, transfer langsung melaju kembali tanpa tersendat.</li>
+          <li data-i18n="dl.new.lfixes">Linux, Flatpak dan Fedora 44. Paket Fedora kini menargetkan Fedora 44. CLI Flatpak menyimpan berkas yang diterima ke ~/Downloads/TotalDrop alih-alih folder sandbox sementara. Pembaca layar seperti Orca membacakan setiap langkah, Enter membuka kartu yang difokuskan di KDE Plasma, Buka folder menangani #, ? dan % pada jalur, serta ruang disk kosong diperiksa sebelum menerima.</li>
+          <li data-i18n="dl.new.lsec">Keamanan. Perangkat tidak lagi menghubungi alamat broadcast atau multicast milik lawan, server relai dan pertemuan menolak WebSocket peramban dan membatasi koneksi berlebihan, serta dependensi transitif url diperbarui ke 2.5.9 (RUSTSEC-2026-0592).</li>
         </ul>
       </div>
       <p class="note"><a href="https://github.com/totaldrop-app/totaldrop/releases" data-i18n="dl.all">Semua versi dan catatan rilis</a></p>
@@ -175,13 +192,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-req">
       <h2 id="dl-req" data-i18n="dl.req.title">Persyaratan</h2>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="dl-req">
         <table class="req">
           <thead><tr><th scope="col" data-i18n="dl.req.platform">Platform</th><th scope="col" data-i18n="dl.req.min">Minimum</th><th scope="col" data-i18n="dl.req.notes">Catatan</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15, ARM 64-bit</td><td data-i18n="dl.req.android.n">Hanya izin internet</td></tr>
-            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8: Debian 13, Ubuntu 25.04, Fedora 43, Arch</td><td data-i18n="dl.req.linux.n">Wayland atau X11; x86-64 dan ARM64 (.deb, .rpm, Flatpak; Arch hanya x86-64)</td></tr>
-            <tr><th scope="row" data-i18n="dl.cli">Baris perintah</th><td data-i18n="dl.req.cli">Rust 1.99 untuk build</td><td data-i18n="dl.req.cli.n">Linux, macOS, Windows</td></tr>
+            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15, ARM 64-bit</td><td data-i18n="dl.req.android.n">Izin jaringan, transfer latar belakang, dan notifikasi; pustaka native selaras halaman 16 KB</td></tr>
+            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8: Debian 13, Ubuntu 25.04, Fedora 44, Arch</td><td data-i18n="dl.req.linux.n">Wayland atau X11; x86-64 dan ARM64 (.deb, .rpm, Flatpak; Arch hanya x86-64)</td></tr>
+            <tr><th scope="row" data-i18n="dl.cli">Baris perintah</th><td data-i18n="dl.req.cli">Rust 1.99 untuk build</td><td data-i18n="dl.req.cli.n">Sudah terkompilasi di Linux; dibangun dari kode sumber dengan Cargo di sistem lain (biner siap pakai untuk macOS dan Windows direncanakan)</td></tr>
             <tr><th scope="row" data-i18n="dl.req.net">Jaringan</th><td data-i18n="dl.req.net.m">Internet, atau jaringan yang sama</td><td data-i18n="dl.req.net.n">Langsung jika memungkinkan, jika tidak melalui server relai</td></tr>
           </tbody>
         </table>
@@ -218,7 +235,6 @@ totaldrop receive 7-harbor-rocket</code></pre>
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

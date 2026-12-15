@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TotalDrop에 후원이 필요한 이유</title>
-  <meta name="description" content="TotalDrop은 무료이며 광고나 투자자가 없습니다. 지금과 버전 1.0까지 운영에 드는 모든 비용과 후원금의 쓰임새를 소개합니다.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="TotalDrop은 무료이며 광고나 투자자가 없습니다. 모금 목표는 두지 않고 모든 후원을 공개하며, 모인 금액만큼만 여기에 적힌 비용에 사용합니다.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/ko/donate/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/donate/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/donate/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/donate/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/donate/">
   <meta property="og:title" content="TotalDrop에 후원이 필요한 이유">
-  <meta property="og:description" content="TotalDrop은 무료이며 광고나 투자자가 없습니다. 지금과 버전 1.0까지 운영에 드는 모든 비용과 후원금의 쓰임새를 소개합니다.">
+  <meta property="og:description" content="TotalDrop은 무료이며 광고나 투자자가 없습니다. 모금 목표는 두지 않고 모든 후원을 공개하며, 모인 금액만큼만 여기에 적힌 비용에 사용합니다.">
   <meta property="og:url" content="https://totaldrop.app/ko/donate/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="donate">
   <a class="skip" href="#main" data-i18n="skip">본문으로 건너뛰기</a>
 
   <header class="top">
     <a class="brand" href="/ko/" aria-label="TotalDrop 홈" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="주 메뉴" data-i18n-label="nav.label">
       <a href="/ko/#why" data-i18n="nav.why">TotalDrop을 쓰는 이유</a>
       <a href="/ko/#how" data-i18n="nav.how">작동 방식</a>
       <a href="/ko/#security" data-i18n="nav.security">보안</a>
-      <a href="/ko/download/" data-i18n="nav.download">다운로드</a>
+      <a class="nav-dl" href="/ko/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">다운로드</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">어두운 테마로 전환</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">밝은 테마로 전환</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">언어</a>
       <select class="lang" id="lang-select" aria-label="언어" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,9 +85,9 @@
   <main id="main">
     <p class="lang-note" role="note">이 번역은 초안이며 검토 중입니다.</p>
     <section class="dl-hero" aria-labelledby="don-title">
-      <p class="eyebrow" data-i18n="don.eyebrow">후원 · 2026년 10월 28일 기준 가격</p>
+      <p class="eyebrow" data-i18n="don.eyebrow">후원 · 2026년 12월 업데이트</p>
       <h1 id="don-title" data-i18n="don.title">TotalDrop에 후원이 필요한 이유</h1>
-      <p class="lede" data-i18n="don.lede">TotalDrop은 누구에게나 무료이며 앞으로도 그렇습니다. 광고도, 유료 등급도, 투자자도, 팔 데이터도 없습니다. 그래도 돈이 드는 것들이 있습니다. 이 페이지에는 그 모두가 나와 있으므로, 후원금이 정확히 어디에 쓰이는지 확인할 수 있습니다.</p>
+      <p class="lede" data-i18n="don.lede">TotalDrop은 모두에게 무료이며 앞으로도 그렇습니다. 광고, 유료 플랜, 투자자, 판매할 데이터가 없습니다. 모금 목표를 두지 않고, 모인 만큼만 아래 순서대로 지출합니다.</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://github.com/sponsors/ozdil" data-i18n="don.cta">GitHub에서 후원하기</a>
       </div>
@@ -84,39 +95,38 @@
 
     <section class="block" aria-labelledby="don-raised">
       <h2 id="don-raised" data-i18n="don.raised.title">지금까지 모인 금액</h2>
-      <dl class="costs">
+      <dl class="costs costs-2">
         <div><dt data-i18n="don.raised.t1">0 USD 모금</dt><dd data-i18n="don.raised.d1">프로젝트 시작 이후 받은 후원금</dd></div>
-        <div><dt data-i18n="don.raised.t2">39.20 USD 지출</dt><dd data-i18n="don.raised.d2">도메인과 Google Play 계정, 지금까지는 관리자가 지불했습니다. Claude 좌석은 후원금으로 지불하게 되면 여기에 포함됩니다</dd></div>
-        <div><dt data-i18n="don.raised.t3">목표 2,575 USD</dt><dd data-i18n="don.raised.d3">이 페이지에 있는 모든 비용의 1년 합계</dd></div>
+        <div><dt data-i18n="don.raised.t2">39.20 USD 지출</dt><dd data-i18n="don.raised.d2">도메인과 Google Play 계정 비용으로, 지금까지는 프로젝트 리드가 부담했습니다. 다른 항목은 후원금으로 지불할 때만 여기에 포함됩니다.</dd></div>
       </dl>
-      <progress class="goal" value="0" max="2575" aria-labelledby="don-goal-label">0%</progress>
-      <p class="note" id="don-goal-label" data-i18n="don.raised.goal">첫해 목표 2,575 USD 중 0 USD: 0%. 2026년 11월 11일 업데이트.</p>
-      <div class="compare-wrap">
+      <p class="note" data-i18n="don.raised.note">모금 목표 없음: 모인 만큼만 지출합니다. 내역 업데이트: 2026년 12월.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-ledger-caption">
         <table class="req narrow">
-          <caption data-i18n="don.ledger.caption">매월, 항목별로</caption>
+          <caption id="don-ledger-caption" data-i18n="don.ledger.caption">매월, 항목별로</caption>
           <thead><tr><th scope="col" data-i18n="don.ledger.month">월</th><th scope="col" data-i18n="don.ledger.in">수입</th><th scope="col" data-i18n="don.ledger.out">지출</th><th scope="col" data-i18n="don.ledger.what">용도</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.ledger.m1">2026년 10월</th><td>0 USD</td><td data-i18n="don.m.3920">39.20 USD</td><td data-i18n="don.ledger.m1.w">totaldrop.app 도메인 14.20 USD, Google Play 개발자 계정 25 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m2">2026년 11월</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.free">0 USD</td><td data-i18n="don.ledger.m2.w">접수된 후원과 청구된 공동 인프라 비용은 없으며, 메인테이너들이 최상위 요금제의 Google AI Ultra (Gemini) 및 Claude 구독을 개인적으로 부담했습니다</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m1">2026년 10월</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.m.3920">39.20 USD</td><td data-i18n="don.ledger.m1.w">totaldrop.app 도메인 14.20 USD, Google Play 개발자 계정 25 USD</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
     <section class="block" aria-labelledby="don-budget">
-      <h2 id="don-budget" data-i18n="don.budget.title">모든 비용, 항목별로</h2>
-      <div class="compare-wrap">
+      <h2 id="don-budget" data-i18n="don.budget.title">후원금 사용 우선순위</h2>
+      <p data-i18n="don.budget.d">프로젝트에서 지출 가능한 비용과 참고 가격을 후원금이 충당하는 순서대로 적었습니다. 연간 합계나 모금 목표는 없으며, 모인 만큼만 위에서부터 지출합니다. 이미 무료인 항목은 계속 무료입니다.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-budget">
         <table class="req stack">
-          <thead><tr><th scope="col" data-i18n="don.col.item">항목</th><th scope="col" data-i18n="don.col.for">용도</th><th scope="col" data-i18n="don.col.when">시기</th><th scope="col" data-i18n="don.col.year">연간</th></tr></thead>
+          <thead><tr><th scope="col" data-i18n="don.col.item">항목</th><th scope="col" data-i18n="don.col.for">용도</th><th scope="col" data-i18n="don.col.when">시기</th><th scope="col" data-i18n="don.col.cost">참고 비용</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.b1">totaldrop.app 도메인</th><td data-i18n="don.b1.f">사이트와 모든 서버의 주소로, Cloudflare에서 원가로 등록</td><td class="when" data-i18n="don.b1.w">현재</td><td class="cost" data-i18n="don.m.1420">14.20 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">사이트, 중개 서버, 릴레이. 릴레이 트래픽이 하루 무료 한도를 넘기 전까지는 무료이며, 이후에는 월 5 USD로 요청 100만 건과 40만 GB-초가 포함됩니다</td><td class="when" data-i18n="don.b2.w">릴레이 사용량이 늘면</td><td class="cost">60 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple은 iPhone, iPad, Mac에서 서명 및 공증된 앱만 경고 없이 실행되도록 합니다</td><td class="when" data-i18n="don.b3.w">iOS와 macOS 출시 전</td><td class="cost">99 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.b1">totaldrop.app 도메인</th><td data-i18n="don.b1.f">사이트와 모든 서버의 주소로, Cloudflare에서 원가로 등록</td><td class="when" data-i18n="don.b1.w">현재</td><td class="cost" data-i18n="don.m.1420y">14.20 USD / 년</td></tr>
+            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">사이트, 중개 서버, 릴레이. 릴레이 트래픽이 하루 무료 한도를 넘기 전까지는 무료이며, 이후에는 월 5 USD로 요청 100만 건과 40만 GB-초가 포함됩니다</td><td class="when" data-i18n="don.b2.w">릴레이 사용량이 늘면</td><td class="cost" data-i18n="don.m.5m">5 USD / 월</td></tr>
+            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple은 iPhone, iPad, Mac에서 서명 및 공증된 앱만 경고 없이 실행되도록 합니다</td><td class="when" data-i18n="don.b3.w">iOS와 macOS 출시 전</td><td class="cost" data-i18n="don.m.99y">99 USD / 년</td></tr>
+            <tr><th scope="row" data-i18n="don.b9">AI 개발 도구</th><td data-i18n="don.b9.f">관리자들이 코드와 사이트를 작성·검토·번역하는 데 사용하는 AI 도우미(Claude, Antigravity / Gemini 및 유사 도구)입니다. 후원금이 허용하는 범위에서만 충당하며, 그 외에는 관리자가 개인적으로 부담합니다.</td><td class="when" data-i18n="don.b9.w">후원금이 허용하는 범위에서</td><td class="cost" data-i18n="don.flex">고정 금액 없음</td></tr>
             <tr><th scope="row" data-i18n="don.b5">Cloudflare STUN</th><td data-i18n="don.b5.f">각 기기에 공개 주소를 알려 주어 두 기기가 직접 연결할 수 있게 합니다</td><td class="when" data-i18n="don.b5.w">현재</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b6">GitHub</th><td data-i18n="don.b6.f">코드, 자동 빌드, 릴리스 다운로드. 오픈 소스는 무료</td><td class="when" data-i18n="don.b5.w">현재</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b7">Google Play 개발자 계정</th><td data-i18n="don.b7.f">Android 앱 게시. 일회성 비용이며 이미 지불함</td><td class="when" data-i18n="don.b7.w">한 번 지불함</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b9">Claude Team, 프리미엄 좌석 2개</th><td data-i18n="don.b9.f">두 관리자가 코드와 사이트를 작성하고 검토하고 번역하는 데 쓰는 AI 어시스턴트. Anthropic Team 요금제의 프리미엄 좌석은 연간 결제 시 좌석당 월 100 USD, 월간 결제 시 125 USD입니다. 지금은 관리자가 직접 비용을 내고 있습니다. 출처: claude.com/pricing (2026년 11월 11일)</td><td class="when" data-i18n="don.b5.w">현재</td><td class="cost" data-i18n="don.m.2400">2,400 USD</td></tr>
           </tbody>
-          <tfoot><tr><th scope="row" colspan="3" data-i18n="don.total">합계</th><td class="cost" data-i18n="don.total.c">약 2,575 USD</td></tr></tfoot>
         </table>
       </div>
     </section>
@@ -124,7 +134,7 @@
     <section class="block" aria-labelledby="don-relay">
       <h2 id="don-relay" data-i18n="don.relay.title">릴레이 사용량이 늘어나면</h2>
       <p data-i18n="don.relay.d">대부분의 전송은 직접 연결되어 비용이 들지 않습니다. 직접 연결할 수 없는 전송은 릴레이를 거칩니다. 더 빠른 속도가 필요하면 Cloudflare Realtime TURN이 각 사용자와 가까운 곳에서 UDP로 전달합니다. 매월 처음 1,000 GB는 무료이고, 그 이후에는 GB당 0.05 USD입니다. 트래픽이 늘어나면 이 비용을 후원금으로 충당합니다.</p>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-relay">
         <table class="req narrow">
           <thead><tr><th scope="col" data-i18n="don.relay.c1">월간 릴레이 트래픽</th><th scope="col" data-i18n="don.relay.c2">월간</th><th scope="col" data-i18n="don.relay.c3">연간</th></tr></thead>
           <tbody>
@@ -148,6 +158,7 @@
       <ul class="notes">
         <li data-i18n="don.how.h1">후원은 프로젝트 책임자의 개인 GitHub Sponsors 페이지(한 번 또는 매달) 또는 Buy Me a Coffee 페이지를 통해 할 수 있습니다. 프로젝트가 커지면 TotalDrop 명의의 계정으로 옮깁니다.</li>
         <li data-i18n="don.how.h2">후원금은 이 페이지에 있는 비용에만 쓰입니다. 비용이 추가되거나 바뀌면 이 페이지부터 먼저 바뀝니다.</li>
+        <li data-i18n="don.how.h5">모금 목표는 없습니다. 모인 만큼만 위 순서대로 지출하며, 남는 금액은 향후 비용과 독립 보안 감사를 위해 모아 둡니다.</li>
         <li data-i18n="don.how.h3">매월 들어온 금액과 쓰인 곳을 이곳과 프로젝트 저장소에 공개합니다.</li>
         <li data-i18n="don.how.h4">후원으로 기능, 우선순위, 앱에 대한 영향력을 살 수는 없습니다. 모두가 같은 TotalDrop을 사용합니다.</li>
       </ul>
@@ -176,7 +187,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Những người đứng sau TotalDrop</title>
   <meta name="description" content="Ai xây dựng TotalDrop và mỗi người làm phần việc nào, với mọi con số lấy từ lịch sử công khai của dự án trên GitHub.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/vi/team/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/team/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/team/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="Ai xây dựng TotalDrop và mỗi người làm phần việc nào, với mọi con số lấy từ lịch sử công khai của dự án trên GitHub.">
   <meta property="og:url" content="https://totaldrop.app/vi/team/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="team">
   <a class="skip" href="#main" data-i18n="skip">Chuyển đến nội dung</a>
 
   <header class="top">
     <a class="brand" href="/vi/" aria-label="Trang chủ TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Chính" data-i18n-label="nav.label">
       <a href="/vi/#why" data-i18n="nav.why">Vì sao chọn TotalDrop</a>
       <a href="/vi/#how" data-i18n="nav.how">Cách hoạt động</a>
       <a href="/vi/#security" data-i18n="nav.security">Bảo mật</a>
-      <a href="/vi/download/" data-i18n="nav.download">Tải xuống</a>
+      <a class="nav-dl" href="/vi/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Tải xuống</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Chuyển sang giao diện tối</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Chuyển sang giao diện sáng</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Ngôn ngữ</a>
       <select class="lang" id="lang-select" aria-label="Ngôn ngữ" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -76,11 +87,11 @@
     <section class="dl-hero tm-hero" aria-labelledby="tm-title">
       <p class="eyebrow" data-i18n="tm.eyebrow">Đội ngũ</p>
       <h1 id="tm-title" data-i18n="tm.title">Những người đứng sau TotalDrop</h1>
-      <p class="lede" data-i18n="tm.lede">TotalDrop được phát triển công khai bởi trưởng dự án và nhóm của dự án, với một trợ lý AI viết phần lớn mã. Mọi thay đổi đều công khai trên GitHub, và mọi con số trên trang này đều lấy từ đó.</p>
+      <p class="lede" data-i18n="tm.lede">TotalDrop được phát triển công khai. Người đóng góp được sắp xếp động theo đóng góp công khai trên GitHub trên các kho lưu trữ TotalDrop—người đóng góp nhiều nhất ở trên cùng, không chức danh—cùng với trợ lý AI và tự động hóa.</p>
       <!-- team:stats -->
       <dl class="tm-stats">
-        <div><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>364</dd></div>
-        <div><dt data-i18n="tm.s.people">Con người</dt><dd>4</dd></div>
+        <div><dt data-i18n="tm.col.changes">Thay đổi</dt><dd data-tm-stat="changes">1076</dd></div>
+        <div><dt data-i18n="tm.s.people">Con người</dt><dd data-tm-stat="people">2</dd></div>
         <div><dt data-i18n="tm.s.areas">Lĩnh vực</dt><dd>9</dd></div>
         <div><dt data-i18n="tm.s.langs">Ngôn ngữ</dt><dd>35</dd></div>
       </dl>
@@ -90,82 +101,81 @@
     <section class="block" aria-labelledby="tm-people">
       <h2 id="tm-people" data-i18n="tm.people.title">Ai đang làm</h2>
       <!-- team:people -->
-      <ul class="people">
-        <li class="person">
+      <ol class="people" role="list">
+        <li class="person is-top" data-login="ozdil" data-contributions="448">
           <img class="avatar" src="/team/avatars/ozdil.jpg" alt="" width="88" height="88" decoding="async">
           <div class="person-body">
-            <h3 dir="auto">Ozan Özdil</h3>
-            <p class="role" data-i18n="tm.role.maintainer">Nhà sáng lập và trưởng dự án</p>
+            <div class="person-head">
+              <h3 dir="auto">Ozan Özdil</h3>
+              <span class="rank-badge">#1</span>
+            </div>
             <p class="bio" data-i18n="tm.bio.ozdil">Dẫn dắt sản phẩm, thiết kế và các bản phát hành.</p>
+            <div class="contrib-meter">
+              <svg class="contrib-bar" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-rank-1" x="0" width="90.87" height="6"/></svg>
+              <span class="person-pct">91%</span>
+            </div>
             <div class="person-foot">
-              <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>158</dd></dl>
-              <ul class="links"><li><a class="icon-link" href="https://github.com/ozdil"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg><span class="visually-hidden">GitHub: <bdi>ozdil</bdi></span></a></li><li><a class="icon-link" href="https://ozanozdil.com/" rel="nofollow ugc"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.75 5.6 3.75 9S14.5 18.4 12 21M12 3C9.5 5.6 8.25 8.6 8.25 12S9.5 18.4 12 21"/></svg><span class="visually-hidden"><span data-i18n="tm.web">Trang web</span>: <bdi>ozanozdil.com</bdi></span></a></li></ul>
+              <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>448</dd></dl>
+              <ul class="links"><li><a class="icon-link" href="https://github.com/ozdil"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg><span class="visually-hidden">GitHub: <bdi>ozdil</bdi></span></a></li><li><a class="icon-link" href="https://ozanozdil.com/" rel="nofollow ugc"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.75 5.6 3.75 9S14.5 18.4 12 21M12 3C9.5 5.6 8.25 8.6 8.25 12S9.5 18.4 12 21"/></svg><span class="visually-hidden"><span data-i18n="tm.web">Trang web</span>: <bdi>ozanozdil.com</bdi></span></a></li><li><a class="icon-link" href="https://buymeacoffee.com/ozdil" rel="nofollow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h14v4.5a6.5 6.5 0 0 1-6.5 6.5h-1A6.5 6.5 0 0 1 3 13.5V9Z"/><path d="M17 10.5h1.25a3 3 0 0 1 0 6H16.6"/><path d="M7.5 2.5c-1 1.1-1 2.4 0 3.5M12.5 2.5c-1 1.1-1 2.4 0 3.5"/></svg><span class="visually-hidden" lang="en">Buy Me a Coffee: <bdi>ozdil</bdi></span></a></li></ul>
             </div>
           </div>
         </li>
-        <li class="person">
+        <li class="person" data-login="sadikkuzu" data-contributions="45">
           <img class="avatar" src="/team/avatars/sadikkuzu.jpg" alt="" width="88" height="88" decoding="async">
           <div class="person-body">
-            <h3 dir="auto">Sadık Kuzu</h3>
-            <p class="role" data-i18n="tm.role.principal">Kỹ sư chính</p>
+            <div class="person-head">
+              <h3 dir="auto">Sadık Kuzu</h3>
+              <span class="rank-badge">#2</span>
+            </div>
             <ul class="tags"><li data-i18n="tm.a.core">Lõi và mật mã</li><li data-i18n="tm.a.cli">Dòng lệnh</li></ul>
+            <div class="contrib-meter">
+              <svg class="contrib-bar" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-contributor" x="0" width="9.13" height="6"/></svg>
+              <span class="person-pct">9%</span>
+            </div>
             <div class="person-foot">
+              <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>45</dd></dl>
               <ul class="links"><li><a class="icon-link" href="https://github.com/sadikkuzu"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg><span class="visually-hidden">GitHub: <bdi>sadikkuzu</bdi></span></a></li><li><a class="icon-link" href="https://sadikkuzu.com/linktree/" rel="nofollow ugc"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.75 5.6 3.75 9S14.5 18.4 12 21M12 3C9.5 5.6 8.25 8.6 8.25 12S9.5 18.4 12 21"/></svg><span class="visually-hidden"><span data-i18n="tm.web">Trang web</span>: <bdi>sadikkuzu.com/linktree</bdi></span></a></li></ul>
             </div>
           </div>
         </li>
-        <li class="person">
-          <img class="avatar" src="/team/avatars/mstfyrdmc.jpg" alt="" width="88" height="88" decoding="async">
-          <div class="person-body">
-            <h3 dir="auto">Mustafa Yardımcı</h3>
-            <p class="role" data-i18n="tm.role.tester">Chuyên viên đảm bảo chất lượng</p>
-            <p class="bio" dir="auto">Software Quality Assurance Specialist</p>
-            <ul class="tags"><li data-i18n="tm.a.ios">iOS</li><li data-i18n="tm.a.macos">macOS</li></ul>
-            <div class="person-foot">
-              <ul class="links"><li><a class="icon-link" href="https://github.com/mstfyrdmc"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg><span class="visually-hidden">GitHub: <bdi>mstfyrdmc</bdi></span></a></li></ul>
-            </div>
-          </div>
-        </li>
-        <li class="person">
-          <img class="avatar" src="/team/avatars/zaforcan.jpg" alt="" width="88" height="88" decoding="async">
-          <div class="person-body">
-            <h3 dir="auto">Zafer Can</h3>
-            <p class="role" data-i18n="tm.role.contributor">Nhà phát triển</p>
-            <div class="person-foot">
-              <ul class="links"><li><a class="icon-link" href="https://github.com/zaforcan"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg><span class="visually-hidden">GitHub: <bdi>zaforcan</bdi></span></a></li></ul>
-            </div>
-          </div>
-        </li>
-      </ul>
+      </ol>
       <!-- /team:people -->
     </section>
 
     <section class="block" aria-labelledby="tm-tools">
       <h2 id="tm-tools" data-i18n="tm.tools.title">AI và tự động hóa</h2>
-      <p class="block-lede" data-i18n="tm.tools.lede">Ở đây phần mềm cũng viết thay đổi. Công việc của nó qua cùng các bước kiểm tra và đánh giá như của bất kỳ ai, và chỉ trưởng dự án mới có thể hợp nhất.</p>
+      <p class="block-lede" data-i18n="tm.tools.lede">Ở đây phần mềm cũng viết thay đổi. Công việc của nó qua cùng các bước kiểm tra và đánh giá như của bất kỳ ai, và một người bảo trì phê duyệt hoặc hợp nhất mọi thay đổi.</p>
       <!-- team:helpers -->
       <ul class="helpers">
-        <li class="helper">
+        <li class="helper" data-login="claude">
           <span class="avatar avatar-sign" aria-hidden="true">AI</span>
           <div class="person-body">
             <h3>Claude</h3>
             <p class="role" data-i18n="tm.role.ai">Trợ lý phát triển AI</p>
             <p data-i18n="tm.ai.d">Viết phần lớn mã và thực hiện việc đánh giá độc lập cho mỗi pull request. Nó không giữ vai trò nào trong dự án: mọi lần hợp nhất đều do một người bảo trì thực hiện hoặc phê duyệt, còn trưởng dự án phê duyệt mọi lần phát hành và triển khai.</p>
             <div class="person-foot">
-              <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>195</dd></dl>
+              <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>497</dd></dl>
             </div>
           </div>
         </li>
-        <li class="helper">
+        <li class="helper" data-login="dependabot[bot]">
           <span class="avatar avatar-sign" aria-hidden="true">BOT</span>
           <div class="person-body">
             <h3>Dependabot</h3>
             <p class="role" data-i18n="tm.role.bot">Tự động hóa</p>
             <p data-i18n="tm.bot.d">Mở pull request khi một thư viện phụ thuộc có phiên bản mới. Mỗi pull request được đánh giá như mọi thay đổi khác.</p>
             <div class="person-foot">
-              <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>9</dd></dl>
+              <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>83</dd></dl>
               <ul class="links"><li><a class="icon-link" href="https://github.com/apps/dependabot"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg><span class="visually-hidden">GitHub: <bdi>dependabot</bdi></span></a></li></ul>
             </div>
+          </div>
+        </li>
+        <li class="helper" data-login="antigravity">
+          <span class="avatar avatar-sign" aria-hidden="true">AI</span>
+          <div class="person-body">
+            <h3>Antigravity (Gemini)</h3>
+            <p class="role" data-i18n="tm.role.ai">Trợ lý phát triển AI</p>
+            <p data-i18n="tm.ai.antigravity.d">Antigravity của Google DeepMind (vận hành bởi Gemini) làm việc cùng trưởng dự án về mã nguồn, tài liệu, bản dịch và cập nhật pull request. Các commit của nó xuất hiện dưới tài khoản GitHub của trưởng dự án, và nó không giữ vai trò nào trong dự án: mọi lần hợp nhất đều do một người bảo trì thực hiện hoặc phê duyệt, còn trưởng dự án phê duyệt mọi lần phát hành và triển khai.</p>
           </div>
         </li>
       </ul>
@@ -180,78 +190,83 @@
         <li class="area" id="core">
           <div class="area-head">
             <h3 id="core-title" data-i18n="tm.a.core">Lõi và mật mã</h3>
-            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>54</dd></dl>
+            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>127</dd></dl>
           </div>
           <p data-i18n="tm.a.core.d">Thư viện Rust mà mọi ứng dụng dùng chung: giao thức truyền, mã hóa và phần mã đọc dữ liệu đầu vào không tin cậy, cùng các bài kiểm thử fuzz.</p>
-          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-ai" x="0" width="57.41" height="8"/><rect class="s-maintainer" x="57.41" width="40.74" height="8"/><rect class="s-other" x="98.15" width="1.85" height="8"/></svg>
+          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-ai" x="0" width="56.69" height="8"/><rect class="s-rank-1" x="56.69" width="41.73" height="8"/><rect class="s-other" x="98.43" width="0.79" height="8"/><rect class="s-contributor" x="99.21" width="0.79" height="8"/></svg>
           <table class="area-table" aria-labelledby="core-title">
             <thead><tr><th scope="col"><span class="visually-hidden" data-i18n="tm.col.who">Ai</span></th><th scope="col"><span class="visually-hidden" data-i18n="tm.col.changes">Thay đổi</span></th></tr></thead>
             <tbody>
-              <tr class="s-ai"><th scope="row">Claude</th><td>31</td></tr>
-              <tr class="s-maintainer"><th scope="row"><bdi>Ozan Özdil</bdi></th><td>22</td></tr>
+              <tr class="s-ai"><th scope="row">Claude</th><td>72</td></tr>
+              <tr class="s-rank-1"><th scope="row"><bdi>Ozan Özdil</bdi></th><td>53</td></tr>
               <tr class="s-other"><th scope="row"><span data-i18n="tm.others">Người khác không liên kết tài khoản GitHub</span></th><td>1</td></tr>
+              <tr class="s-contributor"><th scope="row"><bdi>Sadık Kuzu</bdi></th><td>1</td></tr>
             </tbody>
           </table>
         </li>
         <li class="area" id="formal">
           <div class="area-head">
             <h3 id="formal-title" data-i18n="tm.a.formal">Kiểm chứng hình thức</h3>
-            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>14</dd></dl>
+            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>25</dd></dl>
           </div>
           <p data-i18n="tm.a.formal.d">Các mô hình Tamarin kiểm tra độ an toàn của thiết kế tài khoản trước khi xây dựng.</p>
-          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-ai" x="0" width="100" height="8"/></svg>
+          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-ai" x="0" width="84" height="8"/><rect class="s-rank-1" x="84" width="16" height="8"/></svg>
           <table class="area-table" aria-labelledby="formal-title">
             <thead><tr><th scope="col"><span class="visually-hidden" data-i18n="tm.col.who">Ai</span></th><th scope="col"><span class="visually-hidden" data-i18n="tm.col.changes">Thay đổi</span></th></tr></thead>
             <tbody>
-              <tr class="s-ai"><th scope="row">Claude</th><td>14</td></tr>
+              <tr class="s-ai"><th scope="row">Claude</th><td>21</td></tr>
+              <tr class="s-rank-1"><th scope="row"><bdi>Ozan Özdil</bdi></th><td>4</td></tr>
             </tbody>
           </table>
         </li>
         <li class="area" id="android">
           <div class="area-head">
             <h3 id="android-title" data-i18n="tm.a.android">Android</h3>
-            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>80</dd></dl>
+            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>205</dd></dl>
           </div>
           <p data-i18n="tm.a.android.d">Ứng dụng Flutter cho điện thoại và máy tính bảng, theo Material 3 và mang màu của hệ thống.</p>
-          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-ai" x="0" width="50" height="8"/><rect class="s-maintainer" x="50" width="47.5" height="8"/><rect class="s-other" x="97.5" width="1.25" height="8"/><rect class="s-bot" x="98.75" width="1.25" height="8"/></svg>
+          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-ai" x="0" width="53.17" height="8"/><rect class="s-rank-1" x="53.17" width="35.61" height="8"/><rect class="s-bot" x="88.78" width="8.78" height="8"/><rect class="s-contributor" x="97.56" width="1.95" height="8"/><rect class="s-other" x="99.51" width="0.49" height="8"/></svg>
           <table class="area-table" aria-labelledby="android-title">
             <thead><tr><th scope="col"><span class="visually-hidden" data-i18n="tm.col.who">Ai</span></th><th scope="col"><span class="visually-hidden" data-i18n="tm.col.changes">Thay đổi</span></th></tr></thead>
             <tbody>
-              <tr class="s-ai"><th scope="row">Claude</th><td>40</td></tr>
-              <tr class="s-maintainer"><th scope="row"><bdi>Ozan Özdil</bdi></th><td>38</td></tr>
+              <tr class="s-ai"><th scope="row">Claude</th><td>109</td></tr>
+              <tr class="s-rank-1"><th scope="row"><bdi>Ozan Özdil</bdi></th><td>73</td></tr>
+              <tr class="s-bot"><th scope="row">Dependabot</th><td>18</td></tr>
+              <tr class="s-contributor"><th scope="row"><bdi>Sadık Kuzu</bdi></th><td>4</td></tr>
               <tr class="s-other"><th scope="row"><span data-i18n="tm.others">Người khác không liên kết tài khoản GitHub</span></th><td>1</td></tr>
-              <tr class="s-bot"><th scope="row">Dependabot</th><td>1</td></tr>
             </tbody>
           </table>
         </li>
         <li class="area" id="linux">
           <div class="area-head">
             <h3 id="linux-title" data-i18n="tm.a.linux">Máy tính để bàn Linux</h3>
-            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>90</dd></dl>
+            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>171</dd></dl>
           </div>
           <p data-i18n="tm.a.linux.d">Ứng dụng Qt 6 cho KDE, GNOME, Hyprland và Omarchy, cùng các gói deb, rpm và Arch.</p>
-          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-ai" x="0" width="65.56" height="8"/><rect class="s-maintainer" x="65.56" width="33.33" height="8"/><rect class="s-bot" x="98.89" width="1.11" height="8"/></svg>
+          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-ai" x="0" width="56.14" height="8"/><rect class="s-rank-1" x="56.14" width="29.24" height="8"/><rect class="s-contributor" x="85.38" width="9.36" height="8"/><rect class="s-bot" x="94.74" width="5.26" height="8"/></svg>
           <table class="area-table" aria-labelledby="linux-title">
             <thead><tr><th scope="col"><span class="visually-hidden" data-i18n="tm.col.who">Ai</span></th><th scope="col"><span class="visually-hidden" data-i18n="tm.col.changes">Thay đổi</span></th></tr></thead>
             <tbody>
-              <tr class="s-ai"><th scope="row">Claude</th><td>59</td></tr>
-              <tr class="s-maintainer"><th scope="row"><bdi>Ozan Özdil</bdi></th><td>30</td></tr>
-              <tr class="s-bot"><th scope="row">Dependabot</th><td>1</td></tr>
+              <tr class="s-ai"><th scope="row">Claude</th><td>96</td></tr>
+              <tr class="s-rank-1"><th scope="row"><bdi>Ozan Özdil</bdi></th><td>50</td></tr>
+              <tr class="s-contributor"><th scope="row"><bdi>Sadık Kuzu</bdi></th><td>16</td></tr>
+              <tr class="s-bot"><th scope="row">Dependabot</th><td>9</td></tr>
             </tbody>
           </table>
         </li>
         <li class="area" id="cli">
           <div class="area-head">
             <h3 id="cli-title" data-i18n="tm.a.cli">Dòng lệnh</h3>
-            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>52</dd></dl>
+            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>86</dd></dl>
           </div>
           <p data-i18n="tm.a.cli.d">Lệnh totaldrop, dành cho terminal và script.</p>
-          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-ai" x="0" width="50" height="8"/><rect class="s-maintainer" x="50" width="48.08" height="8"/><rect class="s-other" x="98.08" width="1.92" height="8"/></svg>
+          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-ai" x="0" width="53.49" height="8"/><rect class="s-rank-1" x="53.49" width="40.7" height="8"/><rect class="s-contributor" x="94.19" width="4.65" height="8"/><rect class="s-other" x="98.84" width="1.16" height="8"/></svg>
           <table class="area-table" aria-labelledby="cli-title">
             <thead><tr><th scope="col"><span class="visually-hidden" data-i18n="tm.col.who">Ai</span></th><th scope="col"><span class="visually-hidden" data-i18n="tm.col.changes">Thay đổi</span></th></tr></thead>
             <tbody>
-              <tr class="s-ai"><th scope="row">Claude</th><td>26</td></tr>
-              <tr class="s-maintainer"><th scope="row"><bdi>Ozan Özdil</bdi></th><td>25</td></tr>
+              <tr class="s-ai"><th scope="row">Claude</th><td>46</td></tr>
+              <tr class="s-rank-1"><th scope="row"><bdi>Ozan Özdil</bdi></th><td>35</td></tr>
+              <tr class="s-contributor"><th scope="row"><bdi>Sadık Kuzu</bdi></th><td>4</td></tr>
               <tr class="s-other"><th scope="row"><span data-i18n="tm.others">Người khác không liên kết tài khoản GitHub</span></th><td>1</td></tr>
             </tbody>
           </table>
@@ -259,31 +274,33 @@
         <li class="area" id="site">
           <div class="area-head">
             <h3 id="site-title" data-i18n="tm.a.site">Trang web</h3>
-            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>68</dd></dl>
+            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>163</dd></dl>
           </div>
           <p data-i18n="tm.a.site.d">totaldrop.app bằng 35 ngôn ngữ, không có trình theo dõi hay yêu cầu tới bên thứ ba.</p>
-          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-ai" x="0" width="54.41" height="8"/><rect class="s-maintainer" x="54.41" width="45.59" height="8"/></svg>
+          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-ai" x="0" width="58.28" height="8"/><rect class="s-rank-1" x="58.28" width="38.65" height="8"/><rect class="s-contributor" x="96.93" width="3.07" height="8"/></svg>
           <table class="area-table" aria-labelledby="site-title">
             <thead><tr><th scope="col"><span class="visually-hidden" data-i18n="tm.col.who">Ai</span></th><th scope="col"><span class="visually-hidden" data-i18n="tm.col.changes">Thay đổi</span></th></tr></thead>
             <tbody>
-              <tr class="s-ai"><th scope="row">Claude</th><td>37</td></tr>
-              <tr class="s-maintainer"><th scope="row"><bdi>Ozan Özdil</bdi></th><td>31</td></tr>
+              <tr class="s-ai"><th scope="row">Claude</th><td>95</td></tr>
+              <tr class="s-rank-1"><th scope="row"><bdi>Ozan Özdil</bdi></th><td>63</td></tr>
+              <tr class="s-contributor"><th scope="row"><bdi>Sadık Kuzu</bdi></th><td>5</td></tr>
             </tbody>
           </table>
         </li>
         <li class="area" id="servers">
           <div class="area-head">
             <h3 id="servers-title" data-i18n="tm.a.servers">Máy chủ và hạ tầng</h3>
-            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>102</dd></dl>
+            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>264</dd></dl>
           </div>
           <p data-i18n="tm.a.servers.d">Các máy chủ hẹn gặp và chuyển tiếp trên Cloudflare, cùng việc build, kiểm tra và triển khai tự động.</p>
-          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-maintainer" x="0" width="53.92" height="8"/><rect class="s-ai" x="53.92" width="37.25" height="8"/><rect class="s-bot" x="91.18" width="6.86" height="8"/><rect class="s-other" x="98.04" width="1.96" height="8"/></svg>
+          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-rank-1" x="0" width="38.64" height="8"/><rect class="s-ai" x="38.64" width="36.74" height="8"/><rect class="s-bot" x="75.38" width="19.32" height="8"/><rect class="s-contributor" x="94.7" width="4.55" height="8"/><rect class="s-other" x="99.24" width="0.76" height="8"/></svg>
           <table class="area-table" aria-labelledby="servers-title">
             <thead><tr><th scope="col"><span class="visually-hidden" data-i18n="tm.col.who">Ai</span></th><th scope="col"><span class="visually-hidden" data-i18n="tm.col.changes">Thay đổi</span></th></tr></thead>
             <tbody>
-              <tr class="s-maintainer"><th scope="row"><bdi>Ozan Özdil</bdi></th><td>55</td></tr>
-              <tr class="s-ai"><th scope="row">Claude</th><td>38</td></tr>
-              <tr class="s-bot"><th scope="row">Dependabot</th><td>7</td></tr>
+              <tr class="s-rank-1"><th scope="row"><bdi>Ozan Özdil</bdi></th><td>102</td></tr>
+              <tr class="s-ai"><th scope="row">Claude</th><td>97</td></tr>
+              <tr class="s-bot"><th scope="row">Dependabot</th><td>51</td></tr>
+              <tr class="s-contributor"><th scope="row"><bdi>Sadık Kuzu</bdi></th><td>12</td></tr>
               <tr class="s-other"><th scope="row"><span data-i18n="tm.others">Người khác không liên kết tài khoản GitHub</span></th><td>2</td></tr>
             </tbody>
           </table>
@@ -291,45 +308,47 @@
         <li class="area" id="l10n">
           <div class="area-head">
             <h3 id="l10n-title" data-i18n="tm.a.l10n">Bản dịch</h3>
-            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>44</dd></dl>
+            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>83</dd></dl>
           </div>
           <p data-i18n="tm.a.l10n.d">Văn bản giao diện bằng 35 ngôn ngữ và các quy tắc viết chúng.</p>
-          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-maintainer" x="0" width="59.09" height="8"/><rect class="s-ai" x="59.09" width="40.91" height="8"/></svg>
+          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-ai" x="0" width="59.04" height="8"/><rect class="s-rank-1" x="59.04" width="39.76" height="8"/><rect class="s-contributor" x="98.8" width="1.2" height="8"/></svg>
           <table class="area-table" aria-labelledby="l10n-title">
             <thead><tr><th scope="col"><span class="visually-hidden" data-i18n="tm.col.who">Ai</span></th><th scope="col"><span class="visually-hidden" data-i18n="tm.col.changes">Thay đổi</span></th></tr></thead>
             <tbody>
-              <tr class="s-maintainer"><th scope="row"><bdi>Ozan Özdil</bdi></th><td>26</td></tr>
-              <tr class="s-ai"><th scope="row">Claude</th><td>18</td></tr>
+              <tr class="s-ai"><th scope="row">Claude</th><td>49</td></tr>
+              <tr class="s-rank-1"><th scope="row"><bdi>Ozan Özdil</bdi></th><td>33</td></tr>
+              <tr class="s-contributor"><th scope="row"><bdi>Sadık Kuzu</bdi></th><td>1</td></tr>
             </tbody>
           </table>
         </li>
         <li class="area" id="docs">
           <div class="area-head">
             <h3 id="docs-title" data-i18n="tm.a.docs">Tài liệu và bảo mật</h3>
-            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>147</dd></dl>
+            <dl class="stat"><dt data-i18n="tm.col.changes">Thay đổi</dt><dd>376</dd></dl>
           </div>
           <p data-i18n="tm.a.docs.d">Hồ sơ quyết định, ghi chú giao thức, mô hình mối đe dọa và chính sách bảo mật.</p>
-          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-ai" x="0" width="56.46" height="8"/><rect class="s-maintainer" x="56.46" width="42.18" height="8"/><rect class="s-other" x="98.64" width="1.36" height="8"/></svg>
+          <svg class="share" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="s-ai" x="0" width="56.91" height="8"/><rect class="s-rank-1" x="56.91" width="38.03" height="8"/><rect class="s-contributor" x="94.95" width="4.52" height="8"/><rect class="s-other" x="99.47" width="0.53" height="8"/></svg>
           <table class="area-table" aria-labelledby="docs-title">
             <thead><tr><th scope="col"><span class="visually-hidden" data-i18n="tm.col.who">Ai</span></th><th scope="col"><span class="visually-hidden" data-i18n="tm.col.changes">Thay đổi</span></th></tr></thead>
             <tbody>
-              <tr class="s-ai"><th scope="row">Claude</th><td>83</td></tr>
-              <tr class="s-maintainer"><th scope="row"><bdi>Ozan Özdil</bdi></th><td>62</td></tr>
+              <tr class="s-ai"><th scope="row">Claude</th><td>214</td></tr>
+              <tr class="s-rank-1"><th scope="row"><bdi>Ozan Özdil</bdi></th><td>143</td></tr>
+              <tr class="s-contributor"><th scope="row"><bdi>Sadık Kuzu</bdi></th><td>17</td></tr>
               <tr class="s-other"><th scope="row"><span data-i18n="tm.others">Người khác không liên kết tài khoản GitHub</span></th><td>2</td></tr>
             </tbody>
           </table>
         </li>
       </ul>
       <!-- /team:areas -->
-      <p class="note"><span data-i18n="tm.data">Số liệu từ GitHub. Cập nhật lần cuối:</span> <!-- team:date --><time datetime="2026-11-06">2026-11-06</time><!-- /team:date --></p>
+      <p class="note"><span data-i18n="tm.data">Số liệu từ GitHub. Cập nhật lần cuối:</span> <!-- team:date --><time datetime="2026-12-15">2026-12-15</time><!-- /team:date --></p>
     </section>
 
     <section class="block" aria-labelledby="tm-how">
       <h2 id="tm-how" data-i18n="tm.how.title">Công việc được kiểm tra thế nào</h2>
-      <ol class="steps tm-steps">
+      <ol class="steps tm-steps" role="list">
         <li><p data-i18n="tm.how.h1">Các thay đổi thường ngày bắt đầu bằng một issue công khai và chỉ vào ứng dụng qua một pull request.</p></li>
         <li><p data-i18n="tm.how.h2">Mỗi pull request phải qua các bước kiểm tra tự động và được đánh giá bởi một người hoặc một tác tử AI không viết ra nó.</p></li>
-        <li><p data-i18n="tm.how.h3">Chỉ trưởng dự án mới hợp nhất, phát hành và triển khai. Các bản phát hành được build bởi GitHub Actions, không bao giờ trên máy tính cá nhân.</p></li>
+        <li><p data-i18n="tm.how.h3">Những người bảo trì hợp nhất các thay đổi đã được đánh giá, và chỉ trưởng dự án mới phê duyệt việc phát hành và triển khai. Các bản phát hành được build bởi GitHub Actions, không bao giờ trên máy tính cá nhân.</p></li>
       </ol>
       <div class="actions">
         <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/blob/main/CONTRIBUTING.md" data-i18n="tm.join">Tham gia</a>
@@ -356,7 +375,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

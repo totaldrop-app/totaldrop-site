@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ramani ya maendeleo ya TotalDrop</title>
   <meta name="description" content="Kilichokamilika, kinachofuata na kitakachokuja baadaye katika TotalDrop, mfumo kwa mfumo, kuelekea toleo 1.0.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/sw/roadmap/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/roadmap/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/roadmap/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="Kilichokamilika, kinachofuata na kitakachokuja baadaye katika TotalDrop, mfumo kwa mfumo, kuelekea toleo 1.0.">
   <meta property="og:url" content="https://totaldrop.app/sw/roadmap/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="roadmap">
   <a class="skip" href="#main" data-i18n="skip">Ruka hadi maudhui</a>
 
   <header class="top">
     <a class="brand" href="/sw/" aria-label="Ukurasa wa mwanzo wa TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Kuu" data-i18n-label="nav.label">
       <a href="/sw/#why" data-i18n="nav.why">Kwa nini TotalDrop</a>
       <a href="/sw/#how" data-i18n="nav.how">Jinsi inavyofanya kazi</a>
       <a href="/sw/#security" data-i18n="nav.security">Usalama</a>
-      <a href="/sw/download/" data-i18n="nav.download">Pakua</a>
+      <a class="nav-dl" href="/sw/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Pakua</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Badili hadi mandhari meusi</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Badili hadi mandhari angavu</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Lugha</a>
       <select class="lang" id="lang-select" aria-label="Lugha" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,174 +85,349 @@
   <main id="main">
     <p class="lang-note" role="note">Tafsiri hii ni rasimu na inakaguliwa.</p>
     <section class="dl-hero" aria-labelledby="rm-title">
-      <p class="eyebrow" data-i18n="rm.eyebrow">Ramani ya maendeleo · imesasishwa 30 Oktoba 2026</p>
+      <p class="eyebrow" data-i18n="rm.eyebrow">Ramani ya maendeleo · imesasishwa Desemba 2026</p>
       <h1 id="rm-title" data-i18n="rm.title">Kinachokuja kwenye TotalDrop</h1>
       <p class="lede" data-i18n="rm.lede">Tarehe ni malengo, si ahadi: kipengele hutolewa tu kikiwa salama. Kila hatua inaweza kufuatiliwa kwenye hazina huria.</p>
+    </section>
+
+    <section class="block" aria-labelledby="rm-order">
+      <h2 id="rm-order" data-i18n="rm.o.title">Mpangilio tunaofanyia kazi</h2>
+      <ol class="rm-order" role="list">
+        <li>
+          <h3 data-i18n="rm.o1.t">Uthabiti</h3>
+          <p data-i18n="rm.o1.d">Kila uhamishaji unafika, kwenye mtandao wowote na hata baada ya muunganisho kukatika.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o2.t">Akaunti ya hiari</h3>
+          <p data-i18n="rm.o2.d">Vifaa vyako mwenyewe na watu uliowahifadhi, bila misimbo na bila akaunti kwenye seva zetu.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o3.t">Mifumo zaidi</h3>
+          <p data-i18n="rm.o3.d">Windows, iPhone, iPad na Mac.</p>
+        </li>
+      </ol>
+      <p class="note" data-i18n="rm.o.note">Wazo jipya linajiunga na mpangilio huu; halirukii mbele.</p>
     </section>
 
     <section class="block rm-phase is-done" aria-labelledby="rm-done">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.done.state">Imekamilika</span>
-        <h2 id="rm-done" data-i18n="rm.done.when">Oktoba 2026</h2>
+        <h2 id="rm-done" data-i18n="rm.done.when">Oktoba na Novemba 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.d1.t">Itifaki huria</h3>
-            <p data-i18n="rm.d1.d">TotalDrop Protocol v0: misimbo ya uhamishaji kwa CPace, Noise XXpsk3 pamoja na ML-KEM-768 ya baada ya kwanta, QUIC yenye funguo za matumizi moja. Imeandikwa ili mtu yeyote aweze kujenga programu inayooana.</p>
-            <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d2.t">Programu ya mstari wa amri</h3>
-            <p data-i18n="rm.d2.d">Tuma na upokee kutoka kwenye terminali kwenye Linux, macOS na Windows.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d3.t">Beta ya Android</h3>
-            <p data-i18n="rm.d3.d">Tuma na upokee kwa msimbo, kwa lugha yako, ikifuata rangi za simu. Kwenye Google Play kwa mwaliko.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.d1.t">Itifaki huria</h3>
+          <p data-i18n="rm.d1.d">TotalDrop Protocol v0: misimbo ya uhamishaji kwa CPace, Noise XXpsk3 pamoja na ML-KEM-768 ya baada ya kwanta, QUIC yenye funguo za matumizi moja. Imeandikwa ili mtu yeyote aweze kujenga programu inayooana.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d2.t">Programu ya mstari wa amri</h3>
+          <p data-i18n="rm.d2.d">Tuma na upokee kutoka kwenye terminali ya Linux, au jenga kutoka kwa msimbo chanzo kwa Cargo (programu zilizoundwa tayari za macOS na Windows zimepangwa).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d3.t">Beta ya Android</h3>
+          <p data-i18n="rm.d3.d">Tuma na upokee kwa msimbo, kwa lugha yako, ikifuata rangi za simu. Kwenye Google Play kwa mwaliko.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d4.t">Programu ya Linux</h3>
-            <p data-i18n="rm.d4.d">Qt 6 na Wayland asilia. Hufuata mandhari ya KDE Plasma, Hyprland na Omarchy papo hapo. Vifurushi vya Arch, Debian, Ubuntu na Fedora.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d4.t">Programu ya Linux</h3>
+          <p data-i18n="rm.d4.d">Qt 6 na Wayland asilia. Hufuata mandhari ya KDE Plasma, Hyprland na Omarchy papo hapo. Vifurushi vya Arch, Debian, Ubuntu na Fedora.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d5.t">Kupitia ngome</h3>
-            <p data-i18n="rm.d5.d">Vifaa vyote viwili husikiliza na kupiga, kwa hiyo ngome ya upande mmoja haisimamishi tena uhamishaji.</p>
-            <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n1.t">Kupitia intaneti</h3>
-            <p data-i18n="rm.n1.d">Vifaa hupata anwani zao za umma kwa STUN na huunganishwa moja kwa moja kupitia ruta nyingi za nyumbani. Isipowezekana, trafiki iliyosimbwa fiche hupita kupitia seva yetu ya kati kwenye Cloudflare, ambayo haiwezi kuisoma.</p>
-            <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n2.t">Hali ya faragha kwenye mstari wa amri</h3>
-            <p data-i18n="rm.n2.d">Seva ya kati pekee: upande mwingine haujui kamwe anwani yako ya IP.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x7.t">Hali ya faragha kwenye programu</h3>
-            <p data-i18n="rm.x7.d">Swichi moja kwenye Mipangilio: kila kitu hupita kupitia seva ya kati, kwa hiyo kifaa kingine hakijui kamwe anwani yako ya IP.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d5.t">Kupitia ngome</h3>
+          <p data-i18n="rm.d5.d">Vifaa vyote viwili husikiliza na kupiga, kwa hiyo ngome ya upande mmoja haisimamishi tena uhamishaji.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n1.t">Kupitia intaneti</h3>
+          <p data-i18n="rm.n1.d">Vifaa hupata anwani zao za umma kwa STUN na huunganishwa moja kwa moja kupitia ruta nyingi za nyumbani. Isipowezekana, trafiki iliyosimbwa fiche hupita kupitia seva yetu ya kati kwenye Cloudflare, ambayo haiwezi kuisoma.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n2.t">Hali ya faragha kwenye mstari wa amri</h3>
+          <p data-i18n="rm.n2.d">Seva ya kati pekee: upande mwingine haujui kamwe anwani yako ya IP.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/68"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #68</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x7.t">Hali ya faragha kwenye programu</h3>
+          <p data-i18n="rm.x7.d">Swichi moja kwenye Mipangilio: kila kitu hupita kupitia seva ya kati, kwa hiyo kifaa kingine hakijui kamwe anwani yako ya IP.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android · Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x8.t">Linux kwenye ARM</h3>
-            <p data-i18n="rm.x8.d">Vifurushi vya .deb na .rpm kwa kompyuta za ARM64 kama Snapdragon X na NVIDIA RTX Spark.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/124"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #124</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x8.t">Linux kwenye ARM</h3>
+          <p data-i18n="rm.x8.d">Vifurushi vya .deb na .rpm kwa kompyuta za ARM64 kama Snapdragon X na NVIDIA RTX Spark.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x9.t">Katika lugha yako</h3>
-            <p data-i18n="rm.x9.d">Programu na tovuti hii katika lugha 35, kwa miundo ya nambari ya eneo lako. Wazungumzaji asilia wanakagua rasimu.</p>
-            <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/86"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #86</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x9.t">Katika lugha yako</h3>
+          <p data-i18n="rm.x9.d">Programu na tovuti hii katika lugha 35, kwa miundo ya nambari ya eneo lako. Wazungumzaji asilia wanakagua rasimu.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/52"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #52</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/127"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #127</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d6.t">Tuma maandishi na ubao wa kunakili</h3>
+          <p data-i18n="rm.d6.d">Tuma dokezo, kiungo au ulichonakili. Kinafika kama maandishi unayoweza kunakili, si kama faili.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/313"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #313</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/326"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #326</a>
+          </p>
+        </li>
       </ul>
     </section>
     <section class="block rm-phase is-now" aria-labelledby="rm-now">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.now.state">Sasa</span>
-        <h2 id="rm-now" data-i18n="rm.now.when">Novemba 2026</h2>
+        <h2 id="rm-now" data-i18n="rm.now.when">Desemba 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x1.t">Changanua msimbo wa QR kwa kamera</h3>
-            <p data-i18n="rm.x1.d">Elekeza simu kwenye skrini ya mtumaji badala ya kuandika msimbo.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.s1.t">Uhamishaji thabiti zaidi</h3>
+          <p data-i18n="rm.s1.d">Uhamishaji unapaswa kuendelea simu inapotoka kwenye skrini, kompyuta mpakato inapotaka kulala au seva ya kati pekee ndiyo inapita.</p>
+          <p class="rm-status" data-i18n="rm.s1.s">Imekamilika: kukatika kwa mtandao kwa muda mfupi hakumalizi tena uhamisho, na Linux huweka kompyuta macho wakati wa uhamisho (0.3.0-beta.7). Katika toleo lijalo la Android: huomba mara moja kuendeshwa bila vikwazo vya betri. Kinachofuata: uendeshaji wa chinichini na usingizi kwenye majukwaa mengine, na uhamisho thabiti na wa kasi zaidi kupitia relay.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/340"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #340</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/185"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #185</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d8.t">Muunganisho wa moja kwa moja mara nyingi zaidi</h3>
+          <p data-i18n="rm.d8.d">Njia za IPv6, na kwenye Linux mlango kwenye ruta ya nyumbani unaofunguliwa kwa ajili ya uhamishaji tu na kufungwa baadaye, ili uhamishaji mchache uhitaji seva ya kati.</p>
+          <p class="rm-status" data-i18n="rm.d8.s">Imekamilika kwenye Linux (0.3.0-beta.7): njia za moja kwa moja za IPv6 na ufunguaji wa muda wa mlango wa ruta. Katika toleo lijalo la Android: njia za IPv6.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/403"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #403</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/406"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #406</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f1.t">Tuma ukiwa ulipo</h3>
+          <p data-i18n="rm.f1.d">Tuma bila kufungua TotalDrop kwanza: kutoka kwenye menyu ya kushiriki, maandishi uliyochagua au kidhibiti faili.</p>
+          <p class="rm-status" data-i18n="rm.f1.s">Imekamilika: menyu ya kushiriki, kuchagua maandishi, ubao wa kunakili na njia za mkato za aikoni kwenye Android; viungo vya kupokea, kitendo cha ubao wa kunakili kwenye kizindua, na kubofya kulia kwenye Dolphin, Nautilus na Nemo kwenye Linux. Katika matoleo yajayo: viungo vya kupokea vinavyofungua programu kwenye Android. Kinachofuata: kigae kwenye Mipangilio ya Haraka kwenye Android na menyu ya Kushiriki ya KDE kwenye Linux.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/53"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #53</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/54"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #54</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x1.t">Changanua msimbo wa QR kwa kamera</h3>
+          <p data-i18n="rm.x1.d">Elekeza simu kwenye skrini ya mtumaji badala ya kuandika msimbo.</p>
+          <p class="rm-status" data-i18n="rm.x1.s">Katika toleo lijalo la Android: kuonyesha na kuchanganua misimbo ya QR kwa kamera.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x2.t">Pokea kwenye kivinjari</h3>
-            <p data-i18n="rm.x2.d">Fungua kiungo, andika msimbo, hifadhi faili. Hakuna cha kusakinisha, bado imesimbwa fiche kutoka mwanzo hadi mwisho.</p>
-            <span class="rm-plat">Web</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/29"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #29</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-next">
+    <section class="block rm-phase" aria-labelledby="rm-next">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.next.state">Kinachofuata</span>
         <h2 id="rm-next" data-i18n="rm.next.when">Mwisho wa 2026 – mwanzo wa 2027</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x3.t">Endeleza uhamishaji uliokatizwa</h3>
-            <p data-i18n="rm.x3.d">Muunganisho uliokatika huendelea pale ulipoishia, bila kutuma tena kilichokwisha kufika.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.x3.t">Endeleza uhamishaji uliokatizwa</h3>
+          <p data-i18n="rm.x3.d">Muunganisho uliokatika huendelea pale ulipoishia, bila kutuma tena kilichokwisha kufika.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x4.t">Hamia kutoka seva ya kati kwenda moja kwa moja</h3>
-            <p data-i18n="rm.x4.d">Uhamishaji ulioanza kupitia seva ya kati huhamia njia ya moja kwa moja mara inapofunguka.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/31"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #31</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x4.t">Hamia kutoka seva ya kati kwenda moja kwa moja</h3>
+          <p data-i18n="rm.x4.d">Uhamishaji ulioanza kupitia seva ya kati huhamia njia ya moja kwa moja mara inapofunguka, na hujibu mara moja mtandao unapobadilika badala ya kusubiri ukimya.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x5.t">Programu ya Windows</h3>
-            <p data-i18n="rm.x5.d">Programu asilia ya Windows 11. Itatiwa sahihi michango ikishagharamia cheti.</p>
-            <span class="rm-plat">Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x6.t">Arch User Repository</h3>
-            <p data-i18n="rm.x6.d">Sakinisha na usasishe kwa msaidizi wako wa AUR.</p>
-            <span class="rm-plat">Linux</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/32"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #32</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c1.t">Folda kubwa mno, kumbukumbu kidogo</h3>
+          <p data-i18n="rm.c1.d">Orodha ya faili husomwa kipande kwa kipande, kwa hivyo hata folda yenye orodha ndefu sana inahitaji kumbukumbu kidogo upande wa mpokeaji.</p>
+          <p class="rm-status" data-i18n="rm.c1.s">Katika matoleo yajayo: usomaji wa mtiririko wa orodha ya faili na ujumbe wa itifaki katika kiini.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/47"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #47</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f2.t">Flathub na Steam Deck</h3>
+          <p data-i18n="rm.f2.d">TotalDrop kwenye Flathub, na imejaribiwa kwenye Steam Deck katika Hali ya Eneo-kazi na Hali ya Mchezo. Ni programu ileile ya Linux, si tofauti.</p>
+          <p class="rm-status" data-i18n="rm.f2.s">Imekamilika: Flatpak inajengwa kwenye CI yetu. Kinachofuata: kuwasilisha kwa Flathub.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · Steam Deck</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/295"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #295</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x6.t">Vidhibiti vya vifurushi</h3>
+          <p data-i18n="rm.x6.d">Programu za mstari wa amri zilizojengwa tayari kwenye CI yetu, kisha Homebrew, Scoop, AUR na winget.</p>
+          <p class="rm-status" data-i18n="rm.x6.s">Imesanifiwa (uamuzi 0015); Arch PKGBUILD na maandalizi ya AUR vimeongezwa. Kinachofuata: programu za CLI zilizojengwa tayari, Homebrew, Scoop na winget.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · macOS · Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/34"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #34</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/344"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #344</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-later">
+    <section class="block rm-phase" aria-labelledby="rm-later">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.later.state">Baadaye</span>
         <h2 id="rm-later" data-i18n="rm.later.when">2027</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.l1.t">iPhone, iPad na Mac</h3>
-            <p data-i18n="rm.l1.d">Programu asilia, michango ikishagharamia akaunti ya msanidi programu ya Apple.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.l3.t">Akaunti ambayo seva haiihifadhi kamwe</h3>
+          <p data-i18n="rm.l3.d">Hiari: hakuna barua pepe, simu, nenosiri wala nambari ya kuandika. Vifaa vyako ndivyo vinavyoshikilia akaunti; vifaa vyako hutumiana, na waasiliani uliohifadhi hukutumia, bila msimbo.</p>
+          <p class="rm-status" data-i18n="rm.l3.s">Imesanifiwa (uamuzi 0013); miundo yake sita rasmi inakaguliwa kwa kithibitishi Tamarin. Kinachofuata: miundo iliyobaki na ukaguzi huru wa mtaalamu wa usimbaji fiche, kisha seva na programu.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/37"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #37</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/251"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #251</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l4.t">Anwani zilizohifadhiwa</h3>
+          <p data-i18n="rm.l4.d">Unganisha mara moja, linganisha maneno manne, na umtumie mtu huyo tena bila msimbo.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/38"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #38</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x5.t">Programu ya Windows</h3>
+          <p data-i18n="rm.x5.d">Programu asili ya Windows 11 kutoka Microsoft Store.</p>
+          <p class="rm-status" data-i18n="rm.x5.s">Imeundwa (uamuzi 0016).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/33"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #33</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l1.t">iPhone, iPad na Mac</h3>
+          <p data-i18n="rm.l1.d">Programu asilia, michango ikishagharamia akaunti ya msanidi programu ya Apple.</p>
+          <p class="rm-meta">
             <span class="rm-plat">iOS · macOS</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l2.t">Viungo na uwasilishaji nje ya mtandao</h3>
-            <p data-i18n="rm.l2.d">Tuma kwa mtu ambaye hayuko mtandaoni: nakala iliyosimbwa fiche husubiri hadi siku 7, na kiungo pekee ndicho kinachoifungua.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/35"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #35</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l2.t">Viungo na uwasilishaji nje ya mtandao</h3>
+          <p data-i18n="rm.l2.d">Tuma kwa mtu ambaye hayuko mtandaoni: nakala iliyosimbwa fiche husubiri hadi siku 7, na kiungo pekee ndicho kinachoifungua.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l3.t">Akaunti ambayo seva haiihifadhi kamwe</h3>
-            <p data-i18n="rm.l3.d">Hiari: hakuna barua pepe, simu, nenosiri wala nambari ya kuandika. Vifaa vyako ndivyo vinavyoshikilia akaunti; vifaa vyako hutumiana, na waasiliani uliohifadhi hukutumia, bila msimbo.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/36"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #36</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c2.t">Njia za moja kwa moja zaidi</h3>
+          <p data-i18n="rm.c2.d">Kupata kifaa kwenye mtandao uleule hata bila intaneti, kupita mara nyingi zaidi kwenye ruta kali, na kupima seva ya kati ya pili ambayo huenda ikawa na kasi zaidi.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l4.t">Anwani zilizohifadhiwa</h3>
-            <p data-i18n="rm.l4.d">Unganisha mara moja, linganisha maneno manne, na umtumie mtu huyo tena bila msimbo.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/401"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #401</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l5.t">Hali ya faragha kupitia Tor</h3>
+          <p data-i18n="rm.l5.d">Seva ya kati hufikiwa kupitia Tor, ukubwa ukiwa umefichwa, ili hata seva zetu zisione anwani yako ya IP.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l5.t">Hali ya faragha kupitia Tor</h3>
-            <p data-i18n="rm.l5.d">Seva ya kati hufikiwa kupitia Tor, ukubwa ukiwa umefichwa, ili hata seva zetu zisione anwani yako ya IP.</p>
-            <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/39"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #39</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-v1">
+    <section class="block rm-phase" aria-labelledby="rm-v1">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.v1.state">Toleo 1.0</span>
         <h2 id="rm-v1" data-i18n="rm.v1.when">Baada ya ukaguzi</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.v1.t">Ukaguzi huru wa usalama</h3>
-            <p data-i18n="rm.v1.d">Kampuni ya nje hukagua itifaki, usimbaji fiche na msimbo unaoshughulikia data isiyoaminika. Ripoti kamili huchapishwa.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.v1.t">Ukaguzi huru wa usalama</h3>
+          <p data-i18n="rm.v1.d">Kampuni ya nje hukagua itifaki, usimbaji fiche na msimbo unaoshughulikia data isiyoaminika. Ripoti kamili huchapishwa.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v2.t">Mfano rasmi wa makubaliano ya muunganisho</h3>
-            <p data-i18n="rm.v2.d">Uthibitisho wa ProVerif au Tamarin kwamba makubaliano ya mseto yanatimiza ahadi zake.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/40"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #40</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v2.t">Mfano rasmi wa makubaliano ya muunganisho</h3>
+          <p data-i18n="rm.v2.d">Uthibitisho wa Tamarin kwamba makubaliano ya mseto yanatimiza ahadi zake.</p>
+          <p class="rm-status" data-i18n="rm.v2.s">Imekamilika kwenye hazina: kielelezo cha Tamarin cha handshake mseto ya v0.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v3.t">Sahihi za baada ya kwanta</h3>
-            <p data-i18n="rm.v3.d">Funguo za kifaa huongeza ML-DSA-65 kando ya Ed25519, ili hata kompyuta ya kwanta ya baadaye isiweze kujifanya wewe.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/41"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #41</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v3.t">Sahihi za baada ya kwanta</h3>
+          <p data-i18n="rm.v3.d">Funguo za kifaa huongeza ML-DSA-65 kando ya Ed25519, ili hata kompyuta ya kwanta ya baadaye isiweze kujifanya wewe.</p>
+          <p class="rm-status" data-i18n="rm.v3.s">Inaendelea: vyeti mseto vya kifaa vya Ed25519 + ML-DSA-65 vimeongezwa kwenye kiini.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v4.t">Seva za kati za jamii</h3>
-            <p data-i18n="rm.v4.d">Wanaochagua kushiriki wanaweza kutumia seva za kati zinazoendeshwa na wengine, kutoka kwenye orodha iliyotiwa sahihi.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/42"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #42</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v4.t">Seva za kati za jamii</h3>
+          <p data-i18n="rm.v4.d">Wanaochagua kushiriki wanaweza kutumia seva za kati zinazoendeshwa na wengine, kutoka kwenye orodha iliyotiwa sahihi.</p>
+          <p class="rm-status" data-i18n="rm.v4.s">Inaendelea: orodha iliyotiwa saini ya relay za jamii na chaguo wazi la CLI vimeunganishwa.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Mifumo yote</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/43"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #43</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="block rm-phase is-no" aria-labelledby="rm-no">
+      <header class="rm-head">
+        <span class="road-state" data-i18n="rm.no.state">Haijapangwa</span>
+        <h2 id="rm-no" data-i18n="rm.no.when">Tulichoamua kutofanya</h2>
+      </header>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.no1.t">Kutuma au kupokea kwenye kivinjari</h3>
+          <p data-i18n="rm.no1.d">Vyote viwili hufanyika daima ndani ya programu ya TotalDrop. Msimbo wa ukurasa wa wavuti hutoka kwenye seva yetu kila unapofunguliwa, kwa hiyo yeyote anayedhibiti tovuti angeweza kusoma faili. Programu imetiwa sahihi na hukaguliwa mara moja.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/221"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #221</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/30"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #30</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no2.t">Kugusanisha simu (NFC)</h3>
+          <p data-i18n="rm.no2.d">Ingesaidia tu kati ya simu mbili. Kuchanganua msimbo wa QR kutafanya vivyo hivyo kwenye kila kifaa.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/505"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #505</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no3.t">Makundi kama BitTorrent</h3>
+          <p data-i18n="rm.no3.d">Yanasaidia watu wengi kushiriki faili moja, si uhamishaji wa faragha kati ya vifaa viwili, na yanaonyesha wageni kinachoshirikiwa na kutoka anwani gani ya IP.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/506"><span class="visually-hidden" data-i18n="rm.issue">Suala</span> #506</a>
+          </p>
+        </li>
       </ul>
     </section>
 
@@ -272,7 +458,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

@@ -1,0 +1,63 @@
+# SPDX-FileCopyrightText: 2026 The TotalDrop Contributors
+# SPDX-License-Identifier: GPL-3.0-or-later
+#
+# Daily synchronization of public GitHub contribution counts, avatars, and
+# 35-language static /team/ HTML across all active totaldrop-app repositories.
+name: Sync Team Contributions
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: team-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    name: Refresh /team/ snapshot and open PR if changed
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: true
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: "24"
+      - name: Fetch org-wide contributions and regenerate 35-locale /team/ pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node tools/team.mjs --fetch
+          node tools/static-locales.mjs --write
+          node --test tools/test-team.mjs
+          node tools/team.mjs
+          node tools/static-locales.mjs --check
+      - name: Open or update pull request when contributions change
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if git diff --quiet -- team/github.json public/; then
+            echo "No contributor changes detected."
+            exit 0
+          fi
+          branch="chore/team-sync"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add team/github.json public/
+          git commit -m "chore(site): refresh dynamic team contribution ranking"
+          git push --force-with-lease origin "$branch"
+          if ! gh pr view "$branch" >/dev/null 2>&1; then
+            gh pr create \
+              --head "$branch" \
+              --base main \
+              --title "chore(site): refresh dynamic team contribution ranking" \
+              --body "Automated daily refresh of public GitHub contribution totals, avatars, and 35-language contribution-ranked /team/ pages."
+          fi

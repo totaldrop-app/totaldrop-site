@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>למה TotalDrop צריך תרומות</title>
-  <meta name="description" content="TotalDrop חינמי, בלי פרסומות ובלי משקיעים. כאן כל עלות של הפעלתו, היום ובדרך לגרסה 1.0, ועל מה התרומות משלמות.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="TotalDrop חינמי וללא פרסומות או משקיעים. אין יעד גיוס: אנו מפרסמים כל תרומה ומוציאים רק את מה שנכנס על העלויות המפורטות כאן.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/he/donate/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/donate/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/donate/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/donate/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/donate/">
   <meta property="og:title" content="למה TotalDrop צריך תרומות">
-  <meta property="og:description" content="TotalDrop חינמי, בלי פרסומות ובלי משקיעים. כאן כל עלות של הפעלתו, היום ובדרך לגרסה 1.0, ועל מה התרומות משלמות.">
+  <meta property="og:description" content="TotalDrop חינמי וללא פרסומות או משקיעים. אין יעד גיוס: אנו מפרסמים כל תרומה ומוציאים רק את מה שנכנס על העלויות המפורטות כאן.">
   <meta property="og:url" content="https://totaldrop.app/he/donate/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="donate">
   <a class="skip" href="#main" data-i18n="skip">דילוג לתוכן</a>
 
   <header class="top">
     <a class="brand" href="/he/" aria-label="דף הבית של TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="ראשי" data-i18n-label="nav.label">
       <a href="/he/#why" data-i18n="nav.why">למה TotalDrop</a>
       <a href="/he/#how" data-i18n="nav.how">איך זה עובד</a>
       <a href="/he/#security" data-i18n="nav.security">אבטחה</a>
-      <a href="/he/download/" data-i18n="nav.download">הורדה</a>
+      <a class="nav-dl" href="/he/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">הורדה</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">מעבר לערכת נושא כהה</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">מעבר לערכת נושא בהירה</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">שפה</a>
       <select class="lang" id="lang-select" aria-label="שפה" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,9 +85,9 @@
   <main id="main">
     <p class="lang-note" role="note">תרגום זה הוא טיוטה ונמצא בבדיקה.</p>
     <section class="dl-hero" aria-labelledby="don-title">
-      <p class="eyebrow" data-i18n="don.eyebrow">תרומות · מחירים נכון ל־28 באוקטובר 2026</p>
+      <p class="eyebrow" data-i18n="don.eyebrow">תרומות · עודכן בדצמבר 2026</p>
       <h1 id="don-title" data-i18n="don.title">למה TotalDrop צריך תרומות</h1>
-      <p class="lede" data-i18n="don.lede">TotalDrop חינמי לכולם ויישאר כך: בלי פרסומות, בלי מסלול פרימיום, בלי משקיעים, בלי נתונים למכירה. ובכל זאת, יש דברים שעולים כסף. הדף הזה מפרט כל אחד מהם, כדי שאפשר יהיה לראות בדיוק על מה תרומה משלמת.</p>
+      <p class="lede" data-i18n="don.lede">TotalDrop חינמי לכולם וכך יישאר: בלי פרסומות, בלי גרסה בתשלום, בלי משקיעים ובלי מידע למכירה. איננו מציבים יעד גיוס ומוציאים רק את מה שנכנס, לפי הסדר שלהלן.</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://github.com/sponsors/ozdil" data-i18n="don.cta">תמיכה דרך GitHub</a>
       </div>
@@ -84,39 +95,38 @@
 
     <section class="block" aria-labelledby="don-raised">
       <h2 id="don-raised" data-i18n="don.raised.title">מה גויס עד כה</h2>
-      <dl class="costs">
+      <dl class="costs costs-2">
         <div><dt data-i18n="don.raised.t1">גויסו 0 USD</dt><dd data-i18n="don.raised.d1">תרומות שהתקבלו מאז תחילת הפרויקט</dd></div>
-        <div><dt data-i18n="don.raised.t2">הוצאו 39.20 USD</dt><dd data-i18n="don.raised.d2">הדומיין וחשבון Google Play, ששולמו עד כה על ידי המתחזק. מושבי Claude ייספרו כאן כשהתרומות ישלמו עליהם</dd></div>
-        <div><dt data-i18n="don.raised.t3">יעד: 2,575 USD</dt><dd data-i18n="don.raised.d3">הסכום של כל העלויות בעמוד הזה לשנה אחת</dd></div>
+        <div><dt data-i18n="don.raised.t2">הוצאו 39.20 USD</dt><dd data-i18n="don.raised.d2">הדומיין וחשבון Google Play, ששולמו עד כה על ידי מוביל הפרויקט. עלויות אחרות נספרות כאן רק כאשר תרומות מממנות אותן.</dd></div>
       </dl>
-      <progress class="goal" value="0" max="2575" aria-labelledby="don-goal-label">0%</progress>
-      <p class="note" id="don-goal-label" data-i18n="don.raised.goal">0 מתוך 2,575 USD לשנה הראשונה: 0%. עודכן ב־11 בנובמבר 2026.</p>
-      <div class="compare-wrap">
+      <p class="note" data-i18n="don.raised.note">אין יעד גיוס: אנו מוציאים רק את מה שנכנס. פירוט עודכן בדצמבר 2026.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-ledger-caption">
         <table class="req narrow">
-          <caption data-i18n="don.ledger.caption">כל חודש, שורה אחר שורה</caption>
+          <caption id="don-ledger-caption" data-i18n="don.ledger.caption">כל חודש, שורה אחר שורה</caption>
           <thead><tr><th scope="col" data-i18n="don.ledger.month">חודש</th><th scope="col" data-i18n="don.ledger.in">הכנסות</th><th scope="col" data-i18n="don.ledger.out">הוצאות</th><th scope="col" data-i18n="don.ledger.what">עבור מה</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.ledger.m1">אוקטובר 2026</th><td>0 USD</td><td data-i18n="don.m.3920">39.20 USD</td><td data-i18n="don.ledger.m1.w">הדומיין totaldrop.app, 14.20 USD; חשבון מפתח ב־Google Play, 25 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m2">נובמבר 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.free">0 USD</td><td data-i18n="don.ledger.m2.w">לא התקבלו תרומות ולא חויבו עלויות תשתית משותפות; המתוחזקים כיסו אישית מינויים ברמה הגבוהה ביותר של Google AI Ultra (Gemini) ו־Claude</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m1">אוקטובר 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.m.3920">39.20 USD</td><td data-i18n="don.ledger.m1.w">הדומיין totaldrop.app, 14.20 USD; חשבון מפתח ב־Google Play, 25 USD</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
     <section class="block" aria-labelledby="don-budget">
-      <h2 id="don-budget" data-i18n="don.budget.title">כל עלות, שורה אחר שורה</h2>
-      <div class="compare-wrap">
+      <h2 id="don-budget" data-i18n="don.budget.title">לאן הולכות התרומות, לפי סדר</h2>
+      <p data-i18n="don.budget.d">העלויות הזכאיות של הפרויקט ומחירי הייחוס שלהן, בסדר שבו התרומות מכסות אותן. אין סכום שנתי כולל או יעד גיוס: אנו מוציאים רק את מה שנכנס, מלמעלה למטה. מה שכבר חינמי נשאר חינמי.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-budget">
         <table class="req stack">
-          <thead><tr><th scope="col" data-i18n="don.col.item">פריט</th><th scope="col" data-i18n="don.col.for">למה זה משמש</th><th scope="col" data-i18n="don.col.when">מתי</th><th scope="col" data-i18n="don.col.year">לשנה</th></tr></thead>
+          <thead><tr><th scope="col" data-i18n="don.col.item">פריט</th><th scope="col" data-i18n="don.col.for">למה זה משמש</th><th scope="col" data-i18n="don.col.when">מתי</th><th scope="col" data-i18n="don.col.cost">עלות ייחוס</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.b1">הדומיין totaldrop.app</th><td data-i18n="don.b1.f">הכתובת של האתר ושל כל השרתים, רשומה במחיר עלות אצל Cloudflare</td><td class="when" data-i18n="don.b1.w">עכשיו</td><td class="cost" data-i18n="don.m.1420">14.20 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">האתר, שרת המפגש ושרת הממסר. חינם עד שתעבורת הממסר תעבור את המכסות היומיות החינמיות; אחר כך 5 USD לחודש, כולל מיליון בקשות ו־400,000 GB-שניות</td><td class="when" data-i18n="don.b2.w">כששרת הממסר יהיה עמוס</td><td class="cost">60 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple מאפשרת רק לאפליקציות חתומות ומאושרות לפעול בלי אזהרות ב־iPhone, ב־iPad וב־Mac</td><td class="when" data-i18n="don.b3.w">לפני iOS ו־macOS</td><td class="cost">99 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.b1">הדומיין totaldrop.app</th><td data-i18n="don.b1.f">הכתובת של האתר ושל כל השרתים, רשומה במחיר עלות אצל Cloudflare</td><td class="when" data-i18n="don.b1.w">עכשיו</td><td class="cost" data-i18n="don.m.1420y">14.20 USD / שנה</td></tr>
+            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">האתר, שרת המפגש ושרת הממסר. חינם עד שתעבורת הממסר תעבור את המכסות היומיות החינמיות; אחר כך 5 USD לחודש, כולל מיליון בקשות ו־400,000 GB-שניות</td><td class="when" data-i18n="don.b2.w">כששרת הממסר יהיה עמוס</td><td class="cost" data-i18n="don.m.5m">5 USD / חודש</td></tr>
+            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple מאפשרת רק לאפליקציות חתומות ומאושרות לפעול בלי אזהרות ב־iPhone, ב־iPad וב־Mac</td><td class="when" data-i18n="don.b3.w">לפני iOS ו־macOS</td><td class="cost" data-i18n="don.m.99y">99 USD / שנה</td></tr>
+            <tr><th scope="row" data-i18n="don.b9">כלי פיתוח מבוססי AI</th><td data-i18n="don.b9.f">עוזרי AI (Claude, Antigravity / Gemini וכלים דומים) שהמתחזקים משתמשים בהם לכתיבה, סקירה ותרגום של הקוד והאתר. ממומנים רק ככל שהתרומות מאפשרות; אחרת המתחזקים משלמים עליהם בעצמם.</td><td class="when" data-i18n="don.b9.w">ככל שהתרומות מאפשרות</td><td class="cost" data-i18n="don.flex">ללא סכום קבוע</td></tr>
             <tr><th scope="row" data-i18n="don.b5">Cloudflare STUN</th><td data-i18n="don.b5.f">מודיע לכל מכשיר מה הכתובת הציבורית שלו, כדי ששני מכשירים יוכלו להתחבר ישירות</td><td class="when" data-i18n="don.b5.w">עכשיו</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b6">GitHub</th><td data-i18n="don.b6.f">הקוד, הבנייה האוטומטית והורדות הגרסאות, בחינם לקוד פתוח</td><td class="when" data-i18n="don.b5.w">עכשיו</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b7">חשבון מפתח ב־Google Play</th><td data-i18n="don.b7.f">פרסום אפליקציית Android; תשלום חד־פעמי, שכבר שולם</td><td class="when" data-i18n="don.b7.w">שולם פעם אחת</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b9">Claude Team, שני מושבי פרימיום</th><td data-i18n="don.b9.f">עוזר הבינה המלאכותית ששני המתחזקים משתמשים בו כדי לכתוב, לבדוק ולתרגם את הקוד ואת האתר. מושב פרימיום בתוכנית Team של Anthropic עולה 100 USD לחודש בחיוב שנתי, או 125 USD בחיוב חודשי. בינתיים המתחזקים משלמים על כך בעצמם. מקור (11 בנובמבר 2026): claude.com/pricing</td><td class="when" data-i18n="don.b5.w">עכשיו</td><td class="cost" data-i18n="don.m.2400">2,400 USD</td></tr>
           </tbody>
-          <tfoot><tr><th scope="row" colspan="3" data-i18n="don.total">סך הכול</th><td class="cost" data-i18n="don.total.c">כ־2,575 USD</td></tr></tfoot>
         </table>
       </div>
     </section>
@@ -124,7 +134,7 @@
     <section class="block" aria-labelledby="don-relay">
       <h2 id="don-relay" data-i18n="don.relay.title">אם הממסר יגדל</h2>
       <p data-i18n="don.relay.d">רוב ההעברות מתחברות ישירות ולא עולות כלום. אלה שלא יכולות עוברות דרך שרת הממסר. אם יידרש יותר מהירות, Cloudflare Realtime TURN מעביר אותן ב־UDP קרוב לכל משתמש: 1,000 ה־GB הראשונים בחודש בחינם, ואחר כך 0.05 USD ל־GB. התרומות יממנו את זה ככל שהתעבורה תגדל.</p>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-relay">
         <table class="req narrow">
           <thead><tr><th scope="col" data-i18n="don.relay.c1">תעבורת ממסר לחודש</th><th scope="col" data-i18n="don.relay.c2">לחודש</th><th scope="col" data-i18n="don.relay.c3">לשנה</th></tr></thead>
           <tbody>
@@ -148,6 +158,7 @@
       <ul class="notes">
         <li data-i18n="don.how.h1">התרומות עוברות דרך דף ה-GitHub Sponsors האישי של מוביל הפרויקט (פעם אחת או בכל חודש) או דרך דף ה-Buy Me a Coffee. כשהפרויקט יגדל, הן יעברו לחשבון על שם TotalDrop.</li>
         <li data-i18n="don.how.h2">הן משמשות רק לעלויות שבדף הזה. כשעלות נוספת או משתנה, הדף הזה משתנה קודם.</li>
+        <li data-i18n="don.how.h5">אין יעד גיוס. אנו מוציאים רק את מה שנכנס, בסדר המפורט למעלה; כל מה שנשאר נשמר להוצאות עתידיות ולמבדק האבטחה.</li>
         <li data-i18n="don.how.h3">מדי חודש אנחנו מפרסמים מה נכנס ולאן זה הלך, כאן ובמאגר של הפרויקט.</li>
         <li data-i18n="don.how.h4">תרומה לא קונה תכונות, עדיפות או השפעה על האפליקציה. כולם מקבלים את אותו TotalDrop.</li>
       </ul>
@@ -176,7 +187,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

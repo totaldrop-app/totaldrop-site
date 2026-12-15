@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kwa nini TotalDrop inahitaji michango</title>
-  <meta name="description" content="TotalDrop ni bure na haina matangazo wala wawekezaji. Hapa kuna kila gharama ya kuiendesha, leo na kuelekea toleo 1.0, na kile michango inachogharamia.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="TotalDrop ni bure na haina matangazo wala wawekezaji. Hakuna lengo la kukusanya fedha: tunachapisha kila mchango na kutumia tu kile kinachoingia kwa gharama zilizoorodheshwa hapa.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/sw/donate/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/donate/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/donate/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/donate/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/donate/">
   <meta property="og:title" content="Kwa nini TotalDrop inahitaji michango">
-  <meta property="og:description" content="TotalDrop ni bure na haina matangazo wala wawekezaji. Hapa kuna kila gharama ya kuiendesha, leo na kuelekea toleo 1.0, na kile michango inachogharamia.">
+  <meta property="og:description" content="TotalDrop ni bure na haina matangazo wala wawekezaji. Hakuna lengo la kukusanya fedha: tunachapisha kila mchango na kutumia tu kile kinachoingia kwa gharama zilizoorodheshwa hapa.">
   <meta property="og:url" content="https://totaldrop.app/sw/donate/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="donate">
   <a class="skip" href="#main" data-i18n="skip">Ruka hadi maudhui</a>
 
   <header class="top">
     <a class="brand" href="/sw/" aria-label="Ukurasa wa mwanzo wa TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Kuu" data-i18n-label="nav.label">
       <a href="/sw/#why" data-i18n="nav.why">Kwa nini TotalDrop</a>
       <a href="/sw/#how" data-i18n="nav.how">Jinsi inavyofanya kazi</a>
       <a href="/sw/#security" data-i18n="nav.security">Usalama</a>
-      <a href="/sw/download/" data-i18n="nav.download">Pakua</a>
+      <a class="nav-dl" href="/sw/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Pakua</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Badili hadi mandhari meusi</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Badili hadi mandhari angavu</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Lugha</a>
       <select class="lang" id="lang-select" aria-label="Lugha" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,9 +85,9 @@
   <main id="main">
     <p class="lang-note" role="note">Tafsiri hii ni rasimu na inakaguliwa.</p>
     <section class="dl-hero" aria-labelledby="don-title">
-      <p class="eyebrow" data-i18n="don.eyebrow">Michango · bei kufikia 28 Oktoba 2026</p>
+      <p class="eyebrow" data-i18n="don.eyebrow">Michango · imesasishwa Desemba 2026</p>
       <h1 id="don-title" data-i18n="don.title">Kwa nini TotalDrop inahitaji michango</h1>
-      <p class="lede" data-i18n="don.lede">TotalDrop ni bure kwa kila mtu na itabaki hivyo: hakuna matangazo, hakuna kifurushi cha malipo, hakuna wawekezaji, hakuna data ya kuuza. Hata hivyo, baadhi ya mambo yanagharimu pesa. Ukurasa huu unaorodhesha kila moja, ili uone hasa mchango unagharamia nini.</p>
+      <p class="lede" data-i18n="don.lede">TotalDrop ni bure kwa kila mtu na itabaki hivyo: hakuna matangazo, hakuna toleo la kulipia, hakuna wawekezaji, hakuna data ya kuuza. Hatuweki lengo la fedha na tunatumia tu kile kinachoingia, kwa mpangilio ulio hapa chini.</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://github.com/sponsors/ozdil" data-i18n="don.cta">Dhamini kwenye GitHub</a>
       </div>
@@ -84,39 +95,38 @@
 
     <section class="block" aria-labelledby="don-raised">
       <h2 id="don-raised" data-i18n="don.raised.title">Kilichochangwa hadi sasa</h2>
-      <dl class="costs">
+      <dl class="costs costs-2">
         <div><dt data-i18n="don.raised.t1">USD 0 zimechangwa</dt><dd data-i18n="don.raised.d1">Michango iliyopokelewa tangu mradi uanze</dd></div>
-        <div><dt data-i18n="don.raised.t2">USD 39.20 zimetumika</dt><dd data-i18n="don.raised.d2">Kikoa na akaunti ya Google Play, zimelipwa na msimamizi hadi sasa. Viti vya Claude vitahesabiwa hapa michango itakapoanza kuvilipia</dd></div>
-        <div><dt data-i18n="don.raised.t3">Lengo USD 2,575</dt><dd data-i18n="don.raised.d3">Jumla ya gharama zote za ukurasa huu kwa mwaka mmoja</dd></div>
+        <div><dt data-i18n="don.raised.t2">USD 39.20 zimetumika</dt><dd data-i18n="don.raised.d2">Kikoa na akaunti ya Google Play, zimelipwa na kiongozi wa mradi hadi sasa. Gharama nyingine huhesabiwa hapa tu michango inapozilipia.</dd></div>
       </dl>
-      <progress class="goal" value="0" max="2575" aria-labelledby="don-goal-label">0%</progress>
-      <p class="note" id="don-goal-label" data-i18n="don.raised.goal">0 kati ya USD 2,575 kwa mwaka wa kwanza: 0%. Imesasishwa 11 Novemba 2026.</p>
-      <div class="compare-wrap">
+      <p class="note" data-i18n="don.raised.note">Hakuna lengo la fedha: tunatumia tu kile kinachoingia. Leja imesasishwa Desemba 2026.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-ledger-caption">
         <table class="req narrow">
-          <caption data-i18n="don.ledger.caption">Kila mwezi, moja baada ya nyingine</caption>
+          <caption id="don-ledger-caption" data-i18n="don.ledger.caption">Kila mwezi, moja baada ya nyingine</caption>
           <thead><tr><th scope="col" data-i18n="don.ledger.month">Mwezi</th><th scope="col" data-i18n="don.ledger.in">Mapato</th><th scope="col" data-i18n="don.ledger.out">Matumizi</th><th scope="col" data-i18n="don.ledger.what">Ni kwa ajili ya nini</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.ledger.m1">Oktoba 2026</th><td>0 USD</td><td data-i18n="don.m.3920">USD 39.20</td><td data-i18n="don.ledger.m1.w">Kikoa cha totaldrop.app, USD 14.20; akaunti ya msanidi programu ya Google Play, USD 25</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m2">Novemba 2026</th><td data-i18n="don.free">USD 0</td><td data-i18n="don.free">USD 0</td><td data-i18n="don.ledger.m2.w">Hakuna michango iliyopokelewa na hakuna gharama za miundombinu ya pamoja; watunzaji walilipia binafsi usajili wa daraja la juu wa Google AI Ultra (Gemini) na Claude</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m1">Oktoba 2026</th><td data-i18n="don.free">USD 0</td><td data-i18n="don.m.3920">USD 39.20</td><td data-i18n="don.ledger.m1.w">Kikoa cha totaldrop.app, USD 14.20; akaunti ya msanidi programu ya Google Play, USD 25</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
     <section class="block" aria-labelledby="don-budget">
-      <h2 id="don-budget" data-i18n="don.budget.title">Kila gharama, moja baada ya nyingine</h2>
-      <div class="compare-wrap">
+      <h2 id="don-budget" data-i18n="don.budget.title">Mahali michango inakwenda, kwa mpangilio</h2>
+      <p data-i18n="don.budget.d">Gharama zinazostahiki za mradi na bei zake za rejeleo, zikiwa katika mpangilio ambao michango inazilipia. Hakuna jumla ya mwaka wala lengo la fedha: tunatumia tu kile kinachoingia kuanzia juu. Kilicho bure tayari hubaki bure.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-budget">
         <table class="req stack">
-          <thead><tr><th scope="col" data-i18n="don.col.item">Kipengele</th><th scope="col" data-i18n="don.col.for">Ni kwa ajili ya nini</th><th scope="col" data-i18n="don.col.when">Lini</th><th scope="col" data-i18n="don.col.year">Kwa mwaka</th></tr></thead>
+          <thead><tr><th scope="col" data-i18n="don.col.item">Kipengele</th><th scope="col" data-i18n="don.col.for">Ni kwa ajili ya nini</th><th scope="col" data-i18n="don.col.when">Lini</th><th scope="col" data-i18n="don.col.cost">Bei ya rejeleo</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.b1">Kikoa cha totaldrop.app</th><td data-i18n="don.b1.f">Anwani ya tovuti na ya kila seva, iliyosajiliwa kwa bei ya gharama na Cloudflare</td><td class="when" data-i18n="don.b1.w">Sasa</td><td class="cost" data-i18n="don.m.1420">USD 14.20</td></tr>
-            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Tovuti, seva ya kukutanisha na seva ya kati. Bure hadi trafiki ya seva ya kati ipite viwango vya bure vya kila siku; kisha USD 5 kwa mwezi pamoja na maombi milioni 1 na GB-sekunde 400,000</td><td class="when" data-i18n="don.b2.w">Seva ya kati ikiwa na shughuli nyingi</td><td class="cost">60 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple huruhusu tu programu zilizotiwa sahihi na kuthibitishwa kufanya kazi bila onyo kwenye iPhone, iPad na Mac</td><td class="when" data-i18n="don.b3.w">Kabla ya iOS na macOS</td><td class="cost">99 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.b1">Kikoa cha totaldrop.app</th><td data-i18n="don.b1.f">Anwani ya tovuti na ya kila seva, iliyosajiliwa kwa bei ya gharama na Cloudflare</td><td class="when" data-i18n="don.b1.w">Sasa</td><td class="cost" data-i18n="don.m.1420y">USD 14.20 / mwaka</td></tr>
+            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Tovuti, seva ya kukutanisha na seva ya kati. Bure hadi trafiki ya seva ya kati ipite viwango vya bure vya kila siku; kisha USD 5 kwa mwezi pamoja na maombi milioni 1 na GB-sekunde 400,000</td><td class="when" data-i18n="don.b2.w">Seva ya kati ikiwa na shughuli nyingi</td><td class="cost" data-i18n="don.m.5m">USD 5 / mwezi</td></tr>
+            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple huruhusu tu programu zilizotiwa sahihi na kuthibitishwa kufanya kazi bila onyo kwenye iPhone, iPad na Mac</td><td class="when" data-i18n="don.b3.w">Kabla ya iOS na macOS</td><td class="cost" data-i18n="don.m.99y">USD 99 / mwaka</td></tr>
+            <tr><th scope="row" data-i18n="don.b9">Zana za uundaji za AI</th><td data-i18n="don.b9.f">Wasaidizi wa AI (Claude, Antigravity / Gemini na zana zinazofanana) ambao wasimamizi hutumia kuandika, kukagua na kutafsiri msimbo na tovuti. Hulipiwa tu michango inaporuhusu; vinginevyo wasimamizi hujilipia wenyewe.</td><td class="when" data-i18n="don.b9.w">Michango inaporuhusu</td><td class="cost" data-i18n="don.flex">Hakuna kiasi maalum</td></tr>
             <tr><th scope="row" data-i18n="don.b5">Cloudflare STUN</th><td data-i18n="don.b5.f">Huambia kila kifaa anwani yake ya umma, ili vifaa viwili viweze kuunganishwa moja kwa moja</td><td class="when" data-i18n="don.b5.w">Sasa</td><td class="cost" data-i18n="don.free">USD 0</td></tr>
             <tr><th scope="row" data-i18n="don.b6">GitHub</th><td data-i18n="don.b6.f">Msimbo, ujenzi wa kiotomatiki na upakuaji wa matoleo, bure kwa chanzo huria</td><td class="when" data-i18n="don.b5.w">Sasa</td><td class="cost" data-i18n="don.free">USD 0</td></tr>
             <tr><th scope="row" data-i18n="don.b7">Akaunti ya msanidi programu ya Google Play</th><td data-i18n="don.b7.f">Kuchapisha programu ya Android; ada ya mara moja, imeshalipwa</td><td class="when" data-i18n="don.b7.w">Imelipwa mara moja</td><td class="cost" data-i18n="don.free">USD 0</td></tr>
-            <tr><th scope="row" data-i18n="don.b9">Claude Team, viti viwili vya premium</th><td data-i18n="don.b9.f">Msaidizi wa AI ambao wasimamizi wote wawili hutumia kuandika, kukagua na kutafsiri msimbo na tovuti. Kiti kimoja cha premium kwenye mpango wa Team wa Anthropic ni USD 100 kwa mwezi kwa malipo ya mwaka, au USD 125 kwa malipo ya kila mwezi. Kwa sasa wasimamizi hulipa wenyewe. Chanzo: claude.com/pricing (11 Novemba 2026)</td><td class="when" data-i18n="don.b5.w">Sasa</td><td class="cost" data-i18n="don.m.2400">USD 2,400</td></tr>
           </tbody>
-          <tfoot><tr><th scope="row" colspan="3" data-i18n="don.total">Jumla</th><td class="cost" data-i18n="don.total.c">Takriban USD 2,575</td></tr></tfoot>
         </table>
       </div>
     </section>
@@ -124,7 +134,7 @@
     <section class="block" aria-labelledby="don-relay">
       <h2 id="don-relay" data-i18n="don.relay.title">Seva ya kati ikikua</h2>
       <p data-i18n="don.relay.d">Uhamishaji mwingi huunganishwa moja kwa moja na haugharimu chochote. Ule usioweza hupita kupitia seva ya kati. Ikihitaji kasi zaidi, Cloudflare Realtime TURN huubeba kupitia UDP karibu na kila mtumiaji: GB 1,000 za kwanza kila mwezi ni bure, kisha USD 0.05 kwa kila GB. Michango itagharamia hili trafiki ikiongezeka.</p>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-relay">
         <table class="req narrow">
           <thead><tr><th scope="col" data-i18n="don.relay.c1">Trafiki ya seva ya kati kwa mwezi</th><th scope="col" data-i18n="don.relay.c2">Kwa mwezi</th><th scope="col" data-i18n="don.relay.c3">Kwa mwaka</th></tr></thead>
           <tbody>
@@ -148,6 +158,7 @@
       <ul class="notes">
         <li data-i18n="don.how.h1">Michango hupitia ukurasa binafsi wa GitHub Sponsors wa kiongozi wa mradi (mara moja au kila mwezi) au ukurasa wa Buy Me a Coffee. Mradi ukikua, itahamia akaunti kwa jina la TotalDrop.</li>
         <li data-i18n="don.how.h2">Hugharamia tu gharama zilizo kwenye ukurasa huu. Gharama ikiongezwa au ikibadilika, ukurasa huu hubadilika kwanza.</li>
+        <li data-i18n="don.how.h5">Hakuna lengo la fedha. Tunatumia tu kile kinachoingia kwa mpangilio ulio hapo juu; kiasi kinachobaki huhifadhiwa kwa gharama zijazo na ukaguzi wa usalama.</li>
         <li data-i18n="don.how.h3">Kila mwezi tunachapisha kilichoingia na kilikoenda, hapa na kwenye hazina ya mradi.</li>
         <li data-i18n="don.how.h4">Mchango haununui vipengele, kipaumbele wala ushawishi juu ya programu. Kila mtu anapata TotalDrop ile ile.</li>
       </ul>
@@ -176,7 +187,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

@@ -1,9 +1,10 @@
 // SPDX-FileCopyrightText: 2026 The TotalDrop Contributors
 // SPDX-License-Identifier: GPL-3.0-or-later
 //
-// Tests for the team page's handling of GitHub profile text (#288), which
-// comes from people outside the project and ends up in the page's HTML:
-//   node --test tools/test-team.mjs
+// Tests for the dynamic, title-free team page (#288), including input
+// sanitization, contribution-ranked ordering, zero-commit filtering,
+// and helper card rendering:
+//   node --test site/tools/test-team.mjs
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync } from "node:fs";
@@ -13,7 +14,7 @@ import { fileURLToPath } from "node:url";
 import { clean, website, esc, LOGIN } from "./team.mjs";
 
 test("clean removes control, direction and invisible characters", () => {
-  assert.equal(clean("A‮B⁦C​D\u0000E F", 80), "A B C D E F");
+  assert.equal(clean("A\u202EB\u2066C\u200BD\u0000E\u2028F", 80), "A B C D E F");
   assert.equal(clean("a\u2060b\u{e0041}c", 80), "a b c");
   assert.equal(clean("  many   spaces\n\tand lines ", 80), "many spaces and lines");
   assert.equal(clean(null, 80), "");
@@ -27,7 +28,7 @@ test("clean cuts long text by characters, not bytes", () => {
 });
 
 test("clean is idempotent", () => {
-  const once = clean("x‮y  z".repeat(50), 80);
+  const once = clean("x\u202Ey  z".repeat(50), 80);
   assert.equal(clean(once, 80), once);
 });
 
@@ -52,24 +53,75 @@ test("login rule matches GitHub's", () => {
   for (const bad of ["", "-a", "a-", "a--b", "a b", "a/b", "../x", "x".repeat(40), "<x>"]) assert.ok(!LOGIN.test(bad), bad);
 });
 
-test("bar colours follow the role, not the order in team.json", async () => {
+test("rankedPeople orders dynamically by contributions descending and drops zero-commit users", async () => {
+  const { rankedPeople } = await import("./team.mjs");
+  const c = {
+    overrides: { bob: { name: "Bob Display" } },
+    helpers: [{ login: "claude", kind: "ai" }, { login: "dependabot[bot]", kind: "bot" }],
+  };
+  const s = {
+    profiles: {
+      alice: { name: "Alice", bio: "", website: null, avatar: "alice.jpg" },
+      bob: { name: "bob", bio: "", website: null, avatar: "bob.jpg" },
+      zero: { name: "Zero User", bio: "", website: null, avatar: "zero.jpg" },
+      tieB: { name: "Tie B", bio: "", website: null, avatar: "tieB.jpg" },
+      tieA: { name: "Tie A", bio: "", website: null, avatar: "tieA.jpg" },
+    },
+    totals: {
+      alice: 45,
+      bob: 320,
+      tieB: 45,
+      tieA: 45,
+      claude: 500,
+      "dependabot[bot]": 80,
+    },
+  };
+  const ranked = rankedPeople(c, s);
+  assert.deepEqual(ranked.map((p) => p.login), ["bob", "alice", "tieA", "tieB"]);
+  assert.equal(ranked[0].name, "Bob Display");
+  assert.equal(ranked[0].contributions, 320);
+  assert.ok(!ranked.some((p) => p.login === "zero"));
+});
+
+test("personCard omits titles and renders rank badge, contribution share bar, and links", async () => {
+  const { personCard } = await import("./team.mjs");
+  const s = {
+    profiles: {
+      ozdil: { name: "Ozan Özdil", bio: "", website: "https://ozanozdil.com/", avatar: "ozdil.jpg" },
+    },
+    totals: { ozdil: 400 },
+  };
+  const html = personCard({}, s, { login: "ozdil", contributions: 400, profile: s.profiles.ozdil, coffee: "ozdil" }, 1, 500);
+  assert.doesNotMatch(html, /class="role"/, "human contributor cards must not render role titles");
+  assert.doesNotMatch(html, /tm\.role\./, "human contributor cards must not reference tm.role.* keys");
+  assert.match(html, /class="person is-top" data-login="ozdil" data-contributions="400"/);
+  assert.match(html, /<span class="rank-badge">#1<\/span>/);
+  assert.match(html, /<span class="person-pct">80%<\/span>/);
+  assert.match(html, /<svg class="contrib-bar"[^>]*><rect class="s-rank-1" x="0" width="80" height="6"\/><\/svg>/);
+});
+
+test("bar colours follow dynamic contribution rank and helper kind, not static titles", async () => {
   const { series } = await import("./team.mjs");
-  const c = { people: [
-    { login: "b", kind: "person", role: "contributor" },
-    { login: "a", kind: "person", role: "maintainer" },
-    { login: "t", kind: "person", role: "tester" },
-    { login: "s", kind: "person", role: "principal" },
-    { login: "claude", kind: "ai" },
-    { login: "dependabot[bot]", kind: "bot" },
-  ] };
-  assert.equal(series(c, "a"), "s-maintainer");
-  assert.equal(series(c, "b"), "s-contributor");
-  assert.equal(series(c, "t"), "s-contributor");
-  assert.equal(series(c, "s"), "s-contributor");
-  assert.equal(series(c, "claude"), "s-ai");
-  assert.equal(series(c, "dependabot[bot]"), "s-bot");
-  assert.equal(series(c, ""), "s-other");
-  assert.equal(series(c, "someone"), "s-other");
+  const c = {
+    overrides: {},
+    helpers: [
+      { login: "claude", kind: "ai" },
+      { login: "dependabot[bot]", kind: "bot" },
+    ],
+  };
+  const s = {
+    profiles: {
+      a: { name: "A" },
+      b: { name: "B" },
+    },
+    totals: { a: 250, b: 40, claude: 490, "dependabot[bot]": 70 },
+  };
+  assert.equal(series(c, s, "a"), "s-rank-1");
+  assert.equal(series(c, s, "b"), "s-contributor");
+  assert.equal(series(c, s, "claude"), "s-ai");
+  assert.equal(series(c, s, "dependabot[bot]"), "s-bot");
+  assert.equal(series(c, s, ""), "s-other");
+  assert.equal(series(c, s, "someone"), "s-other");
 });
 
 test("a team.json bio replaces the GitHub bio, escaped, under its tm.bio key (#408)", async () => {
@@ -86,7 +138,7 @@ test("a bio in team.json must be clean, one line and not empty (#408)", async ()
   assert.equal(badBio(undefined), false);
   assert.equal(badBio("Leads product, design and releases."), false);
   assert.equal(badBio("x".repeat(240)), false);
-  for (const bad of ["", " padded ", "two  spaces", "a‮b", "x".repeat(241), 42, null]) assert.ok(badBio(bad), JSON.stringify(bad));
+  for (const bad of ["", " padded ", "two  spaces", "a\u202Eb", "x".repeat(241), 42, null]) assert.ok(badBio(bad), JSON.stringify(bad));
 });
 
 const scratch = (t, files) => {
@@ -100,7 +152,6 @@ test("a team.json bio needs a translation in every language file (#408)", async 
   const { readLangs, missingBio, collectErrors } = await import("./team.mjs");
   const dir = scratch(t, { "en.json": JSON.stringify({ "tm.bio.x": "Leads." }), "tr.json": JSON.stringify({ "tm.bio.x": " " }), "pt-BR.json": "{}", "notes.txt": "" });
   assert.deepEqual(collectErrors(() => assert.deepEqual(missingBio(readLangs(dir), "x"), ["pt-BR", "tr"])), []);
-  // The real files: every language has the project lead's line.
   const real = fileURLToPath(new URL("../public/i18n/", import.meta.url));
   assert.deepEqual(collectErrors(() => assert.deepEqual(missingBio(readLangs(real), "ozdil"), [])), []);
 });
@@ -108,7 +159,7 @@ test("a team.json bio needs a translation in every language file (#408)", async 
 test("a broken language file is reported by kind, not thrown or called untranslated (#410)", async (t) => {
   const { readLangs, collectErrors } = await import("./team.mjs");
   const dir = scratch(t, { "en.json": "{}", "de.json": "{ not json", "fr.json": "null", "it.json": "[]" });
-  mkdirSync(join(dir, "es.json")); // a folder cannot be read as a file
+  mkdirSync(join(dir, "es.json"));
   let langs;
   const errs = collectErrors(() => { langs = readLangs(dir); });
   assert.deepEqual(Object.keys(langs), ["en"]);
@@ -124,20 +175,93 @@ test("a broken language file is reported once however many people have a bio (#4
   const orig = JSON.parse(readFileSync(new URL("../team/team.json", import.meta.url), "utf8"));
   const dir = scratch(t, { "en.json": JSON.stringify({ "tm.bio.ozdil": "A.", "tm.bio.sadikkuzu": "B." }), "de.json": "{ not json" });
   const c = structuredClone(orig);
-  c.people.find((p) => p.login === "sadikkuzu").bio = "B.";
+  c.overrides.sadikkuzu.bio = "B.";
   const errs = configErrors(c, dir);
   assert.equal(errs.filter((e) => /not valid JSON/.test(e)).length, 1);
   assert.deepEqual(errs.filter((e) => /not translated/.test(e)), []);
 });
 
-test("team.json rejects a bio that is bad, untranslated or on a non-person (#408)", async () => {
+test("team.json rejects roles, bad bios, unknown helpers, and removed contributors", async () => {
   const { configErrors } = await import("./team.mjs");
   const orig = JSON.parse(readFileSync(new URL("../team/team.json", import.meta.url), "utf8"));
   const errs = (edit) => { const c = structuredClone(orig); edit(c); return configErrors(c).join("\n"); };
-  const person = (c, login) => c.people.find((p) => p.login === login);
   assert.equal(errs(() => {}), "");
-  assert.match(errs((c) => { person(c, "ozdil").bio = " padded"; }), /ozdil: bad bio/);
-  assert.match(errs((c) => { person(c, "sadikkuzu").bio = "Untranslated."; }), /sadikkuzu: tm\.bio\.sadikkuzu is not translated in [a-z]{2,3}(-[A-Za-z0-9]+)*\.json/);
-  assert.match(errs((c) => { person(c, "claude").bio = "x"; }), /claude: only people have a bio/);
-  assert.match(errs((c) => { c.disciplines[0].paths.push("nonexistent/path"); }), /nonexistent\/path does not exist/);
+  assert.ok(!("zaforcan" in (orig.overrides || {})), "zaforcan must not be in team.json");
+  assert.match(errs((c) => { c.overrides.ozdil.role = "maintainer"; }), /ozdil: roles are not used/);
+  assert.match(errs((c) => { c.overrides.ozdil.bio = " padded"; }), /ozdil: bad bio/);
+  assert.match(errs((c) => { c.overrides.sadikkuzu.bio = "Untranslated."; }), /sadikkuzu: tm\.bio\.sadikkuzu is not translated in [a-z]{2,3}(-[A-Za-z0-9]+)*\.json/);
+  assert.match(errs((c) => { c.helpers[0].bio = "x"; }), /claude: only people have a bio/);
+  assert.match(errs((c) => { c.helpers.push({ login: "unknown-ai", kind: "ai" }); }), /unknown-ai: unknown ai/);
+  assert.match(errs((c) => { c.helpers.push({ login: "gemini", kind: "ai" }); }), /gemini: unknown ai/);
+  assert.match(errs((c) => { c.helpers[0].kind = "bot"; }), /claude: unknown bot/);
+});
+
+test("team.json rejects a helper whose English text is missing from en.json (#598)", async (t) => {
+  const { configErrors } = await import("./team.mjs");
+  const orig = JSON.parse(readFileSync(new URL("../team/team.json", import.meta.url), "utf8"));
+  const dir = scratch(t, {
+    "en.json": JSON.stringify({
+      "tm.bio.ozdil": "Leads.",
+      "tm.ai.d": "Claude text.",
+      "tm.bot.d": "Bot text.",
+    }),
+  });
+  const errs = configErrors(structuredClone(orig), dir);
+  assert.ok(errs.some((e) => /antigravity: tm\.ai\.antigravity\.d is missing from en\.json/.test(e)), errs.join("\n"));
+  assert.ok(!errs.some((e) => /claude: tm\.ai\.d/.test(e)), errs.join("\n"));
+  assert.ok(!errs.some((e) => /dependabot\[bot\]: tm\.bot\.d/.test(e)), errs.join("\n"));
+});
+
+test("each AI and automation helper renders its own name, i18n text and optional footer (#598)", async () => {
+  const { helperCard } = await import("./team.mjs");
+  const c = { helpers: [{ login: "claude", kind: "ai" }, { login: "antigravity", kind: "ai" }, { login: "dependabot[bot]", kind: "bot" }] };
+  const s = { totals: { claude: 195, "dependabot[bot]": 9 } };
+
+  const claude = helperCard(c, s, c.helpers[0]);
+  assert.match(claude, /<h3>Claude<\/h3>/);
+  assert.match(claude, /data-i18n="tm\.ai\.d"/);
+  assert.match(claude, /<dd>195<\/dd>/);
+
+  const agy = helperCard(c, s, c.helpers[1]);
+  assert.match(agy, /<h3>Antigravity \(Gemini\)<\/h3>/);
+  assert.match(agy, /data-i18n="tm\.ai\.antigravity\.d"/);
+  assert.doesNotMatch(agy, /person-foot/);
+
+  const bot = helperCard(c, s, c.helpers[2]);
+  assert.match(bot, /<h3>Dependabot<\/h3>/);
+  assert.match(bot, /data-i18n="tm\.bot\.d"/);
+  assert.match(bot, /person-foot/);
+  assert.match(bot, /<dd>9<\/dd>/);
+  assert.match(bot, /https:\/\/github\.com\/apps\/dependabot/);
+
+  const custom = helperCard(c, s, c.helpers[0], { "tm.ai.d": `A <b> & "c"` });
+  assert.match(custom, /<p data-i18n="tm\.ai\.d">A &lt;b&gt; &amp; &quot;c&quot;<\/p>/);
+});
+
+test("team.json coffee is a page name, and only on a person (#486)", async () => {
+  const { configErrors } = await import("./team.mjs");
+  const orig = JSON.parse(readFileSync(new URL("../team/team.json", import.meta.url), "utf8"));
+  const errs = (edit) => { const c = structuredClone(orig); edit(c); return configErrors(c).join("\n"); };
+  assert.equal(errs((c) => { c.overrides.sadikkuzu.coffee = "sadik_kuzu-1"; }), "");
+  for (const bad of ["", "a/b", "x?y", "https://buymeacoffee.com/ozdil", "a".repeat(65), true, null, 7, " ozdil", "a\"b", "../x"])
+    assert.match(errs((c) => { c.overrides.ozdil.coffee = bad; }), /ozdil: bad coffee page/, JSON.stringify(bad));
+  assert.match(errs((c) => { c.helpers[0].coffee = "x"; }), /claude: only people have a coffee page/);
+  assert.match(errs((c) => { c.overrides.ozdil.donate = true; }), /ozdil: "donate" is gone/);
+});
+
+test("the coffee link is a round icon link to the person's Buy Me a Coffee page, named like the GitHub link (#486)", async () => {
+  const { coffeeLink } = await import("./team.mjs");
+  const html = coffeeLink("ozdil");
+  assert.match(html, /^<li><a class="icon-link" href="https:\/\/buymeacoffee\.com\/ozdil" rel="nofollow">/);
+  assert.match(html, /<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"/);
+  assert.match(html, /<span class="visually-hidden" lang="en">Buy Me a Coffee: <bdi>ozdil<\/bdi><\/span><\/a><\/li>$/);
+});
+
+test("only a person with a coffee page gets the coffee button on their card, last (#486)", async () => {
+  const { cardLinks, coffeeLink } = await import("./team.mjs");
+  const pr = { website: null };
+  assert.ok(cardLinks({ login: "a", coffee: "a" }, pr).includes(coffeeLink("a")));
+  assert.ok(!cardLinks({ login: "b" }, pr).some((l) => l.includes("buymeacoffee")));
+  assert.equal(cardLinks({ login: "a", coffee: "a" }, pr).at(-1), coffeeLink("a"));
+  assert.equal(cardLinks({ login: "c", coffee: "c" }, { website: "https://example.com" }).length, 3);
 });

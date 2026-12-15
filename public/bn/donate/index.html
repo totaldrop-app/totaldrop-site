@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TotalDrop-এর কেন অনুদান দরকার</title>
-  <meta name="description" content="TotalDrop বিনামূল্যে এবং এতে কোনো বিজ্ঞাপন বা বিনিয়োগকারী নেই। এখানে এটি চালানোর প্রতিটি খরচ আছে, আজকের এবং সংস্করণ 1.0 পর্যন্ত, আর অনুদান কিসে খরচ হয়।">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="TotalDrop বিনামূল্যে এবং এতে কোনো বিজ্ঞাপন বা বিনিয়োগকারী নেই। কোনো তহবিল লক্ষ্যমাত্রা নেই: আমরা প্রতিটি অনুদান প্রকাশ করি এবং এখানে তালিকাভুক্ত খরচে কেবল যা আসে তা-ই ব্যয় করি।">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/bn/donate/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/donate/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/donate/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/donate/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/donate/">
   <meta property="og:title" content="TotalDrop-এর কেন অনুদান দরকার">
-  <meta property="og:description" content="TotalDrop বিনামূল্যে এবং এতে কোনো বিজ্ঞাপন বা বিনিয়োগকারী নেই। এখানে এটি চালানোর প্রতিটি খরচ আছে, আজকের এবং সংস্করণ 1.0 পর্যন্ত, আর অনুদান কিসে খরচ হয়।">
+  <meta property="og:description" content="TotalDrop বিনামূল্যে এবং এতে কোনো বিজ্ঞাপন বা বিনিয়োগকারী নেই। কোনো তহবিল লক্ষ্যমাত্রা নেই: আমরা প্রতিটি অনুদান প্রকাশ করি এবং এখানে তালিকাভুক্ত খরচে কেবল যা আসে তা-ই ব্যয় করি।">
   <meta property="og:url" content="https://totaldrop.app/bn/donate/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="donate">
   <a class="skip" href="#main" data-i18n="skip">মূল বিষয়বস্তুতে যান</a>
 
   <header class="top">
     <a class="brand" href="/bn/" aria-label="TotalDrop হোম" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="প্রধান" data-i18n-label="nav.label">
       <a href="/bn/#why" data-i18n="nav.why">কেন TotalDrop</a>
       <a href="/bn/#how" data-i18n="nav.how">কীভাবে কাজ করে</a>
       <a href="/bn/#security" data-i18n="nav.security">নিরাপত্তা</a>
-      <a href="/bn/download/" data-i18n="nav.download">ডাউনলোড</a>
+      <a class="nav-dl" href="/bn/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">ডাউনলোড</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">গাঢ় থিমে যান</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">হালকা থিমে যান</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">ভাষা</a>
       <select class="lang" id="lang-select" aria-label="ভাষা" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,9 +85,9 @@
   <main id="main">
     <p class="lang-note" role="note">এই অনুবাদটি একটি খসড়া এবং পর্যালোচনা করা হচ্ছে।</p>
     <section class="dl-hero" aria-labelledby="don-title">
-      <p class="eyebrow" data-i18n="don.eyebrow">অনুদান · দাম 28 অক্টোবর 2026 অনুযায়ী</p>
+      <p class="eyebrow" data-i18n="don.eyebrow">অনুদান · হালনাগাদ ডিসেম্বর 2026</p>
       <h1 id="don-title" data-i18n="don.title">TotalDrop-এর কেন অনুদান দরকার</h1>
-      <p class="lede" data-i18n="don.lede">TotalDrop সবার জন্য বিনামূল্যে এবং তা-ই থাকবে: কোনো বিজ্ঞাপন নেই, প্রিমিয়াম স্তর নেই, বিনিয়োগকারী নেই, বিক্রির জন্য কোনো ডেটা নেই। তবু কিছু জিনিসে খরচ হয়। এই পেজে তার প্রতিটি তালিকাভুক্ত, যাতে আপনি ঠিক দেখতে পান অনুদান কিসে খরচ হয়।</p>
+      <p class="lede" data-i18n="don.lede">TotalDrop সবার জন্য বিনামূল্যে এবং তা-ই থাকবে: কোনো বিজ্ঞাপন নেই, প্রিমিয়াম স্তর নেই, বিনিয়োগকারী নেই, বিক্রি করার মতো ডেটা নেই। আমরা কোনো তহবিল লক্ষ্য রাখি না এবং নিচের ক্রম অনুযায়ী কেবল যা আসে তা-ই খরচ করি।</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://github.com/sponsors/ozdil" data-i18n="don.cta">GitHub-এ স্পনসর করুন</a>
       </div>
@@ -84,39 +95,38 @@
 
     <section class="block" aria-labelledby="don-raised">
       <h2 id="don-raised" data-i18n="don.raised.title">এখন পর্যন্ত সংগৃহীত</h2>
-      <dl class="costs">
+      <dl class="costs costs-2">
         <div><dt data-i18n="don.raised.t1">0 USD সংগৃহীত</dt><dd data-i18n="don.raised.d1">প্রজেক্ট শুরু হওয়ার পর থেকে পাওয়া অনুদান</dd></div>
-        <div><dt data-i18n="don.raised.t2">39.20 USD খরচ হয়েছে</dt><dd data-i18n="don.raised.d2">ডোমেইন ও Google Play অ্যাকাউন্ট, এখন পর্যন্ত রক্ষণাবেক্ষণকারী দিয়েছেন। দান থেকে খরচ দেওয়া শুরু হলে Claude আসনগুলোও এখানে গোনা হবে</dd></div>
-        <div><dt data-i18n="don.raised.t3">লক্ষ্য 2,575 USD</dt><dd data-i18n="don.raised.d3">এই পাতার সব খরচ মিলিয়ে এক বছরের মোট</dd></div>
+        <div><dt data-i18n="don.raised.t2">39.20 USD খরচ হয়েছে</dt><dd data-i18n="don.raised.d2">ডোমেইন এবং Google Play অ্যাকাউন্ট, এখন পর্যন্ত প্রকল্প প্রধান পরিশোধ করেছেন। অন্যান্য খরচ কেবল অনুদান থেকে পরিশোধ করা হলেই এখানে গণনা করা হয়।</dd></div>
       </dl>
-      <progress class="goal" value="0" max="2575" aria-labelledby="don-goal-label">0%</progress>
-      <p class="note" id="don-goal-label" data-i18n="don.raised.goal">প্রথম বছরের জন্য 2,575 USD-এর মধ্যে 0: 0%। হালনাগাদ 11 নভেম্বর 2026।</p>
-      <div class="compare-wrap">
+      <p class="note" data-i18n="don.raised.note">কোনো তহবিল লক্ষ্যমাত্রা নেই: আমরা কেবল যা আসে তা-ই খরচ করি। খাতা হালনাগাদ ডিসেম্বর 2026।</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-ledger-caption">
         <table class="req narrow">
-          <caption data-i18n="don.ledger.caption">প্রতি মাস, এক এক করে</caption>
+          <caption id="don-ledger-caption" data-i18n="don.ledger.caption">প্রতি মাস, এক এক করে</caption>
           <thead><tr><th scope="col" data-i18n="don.ledger.month">মাস</th><th scope="col" data-i18n="don.ledger.in">আয়</th><th scope="col" data-i18n="don.ledger.out">ব্যয়</th><th scope="col" data-i18n="don.ledger.what">কিসের জন্য</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.ledger.m1">অক্টোবর 2026</th><td>0 USD</td><td data-i18n="don.m.3920">39.20 USD</td><td data-i18n="don.ledger.m1.w">totaldrop.app ডোমেইন, 14.20 USD; Google Play ডেভেলপার অ্যাকাউন্ট, 25 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m2">নভেম্বর 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.free">0 USD</td><td data-i18n="don.ledger.m2.w">কোনো অনুদান আসেনি এবং কোনো যৌথ অবকাঠামো খরচ হয়নি; রক্ষণাবেক্ষণকারীরা ব্যক্তিগতভাবে শীর্ষ স্তরের Google AI Ultra (Gemini) এবং Claude সাবস্ক্রিপশন বহন করেছেন</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m1">অক্টোবর 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.m.3920">39.20 USD</td><td data-i18n="don.ledger.m1.w">totaldrop.app ডোমেইন, 14.20 USD; Google Play ডেভেলপার অ্যাকাউন্ট, 25 USD</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
     <section class="block" aria-labelledby="don-budget">
-      <h2 id="don-budget" data-i18n="don.budget.title">প্রতিটি খরচ, এক এক করে</h2>
-      <div class="compare-wrap">
+      <h2 id="don-budget" data-i18n="don.budget.title">অনুদান কোন ক্রমে ব্যয় হয়</h2>
+      <p data-i18n="don.budget.d">প্রকল্পের যোগ্য খরচ এবং সেগুলোর রেফারেন্স মূল্য, অনুদান যে ক্রমে সেগুলো মেটাবে সেই অনুযায়ী তালিকাভুক্ত। কোনো বার্ষিক মোট বা তহবিল লক্ষ্য নেই: ওপর থেকে শুরু করে যা আসে আমরা কেবল তা-ই খরচ করি। যা ইতিমধ্যে বিনামূল্যে আছে তা বিনামূল্যেই থাকে।</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-budget">
         <table class="req stack">
-          <thead><tr><th scope="col" data-i18n="don.col.item">খাত</th><th scope="col" data-i18n="don.col.for">কিসের জন্য</th><th scope="col" data-i18n="don.col.when">কখন</th><th scope="col" data-i18n="don.col.year">বছরে</th></tr></thead>
+          <thead><tr><th scope="col" data-i18n="don.col.item">খাত</th><th scope="col" data-i18n="don.col.for">কিসের জন্য</th><th scope="col" data-i18n="don.col.when">কখন</th><th scope="col" data-i18n="don.col.cost">রেফারেন্স খরচ</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.b1">totaldrop.app ডোমেইন</th><td data-i18n="don.b1.f">সাইট ও প্রতিটি সার্ভারের ঠিকানা, Cloudflare-এ খরচের দামে নিবন্ধিত</td><td class="when" data-i18n="don.b1.w">এখন</td><td class="cost" data-i18n="don.m.1420">14.20 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">সাইট, সংযোগকারী সার্ভার ও রিলে সার্ভার। রিলে ট্র্যাফিক বিনামূল্যের দৈনিক সীমা পার না হওয়া পর্যন্ত বিনামূল্যে; তারপর মাসে 5 USD, যার মধ্যে 10 লাখ অনুরোধ ও 4,00,000 GB-সেকেন্ড অন্তর্ভুক্ত</td><td class="when" data-i18n="don.b2.w">যখন রিলে ব্যস্ত হবে</td><td class="cost">60 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple শুধু সাইন ও নোটারাইজ করা অ্যাপকে iPhone, iPad ও Mac-এ সতর্কবার্তা ছাড়া চলতে দেয়</td><td class="when" data-i18n="don.b3.w">iOS ও macOS-এর আগে</td><td class="cost">99 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.b1">totaldrop.app ডোমেইন</th><td data-i18n="don.b1.f">সাইট ও প্রতিটি সার্ভারের ঠিকানা, Cloudflare-এ খরচের দামে নিবন্ধিত</td><td class="when" data-i18n="don.b1.w">এখন</td><td class="cost" data-i18n="don.m.1420y">14.20 USD / বছর</td></tr>
+            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">সাইট, সংযোগকারী সার্ভার ও রিলে সার্ভার। রিলে ট্র্যাফিক বিনামূল্যের দৈনিক সীমা পার না হওয়া পর্যন্ত বিনামূল্যে; তারপর মাসে 5 USD, যার মধ্যে 10 লাখ অনুরোধ ও 4,00,000 GB-সেকেন্ড অন্তর্ভুক্ত</td><td class="when" data-i18n="don.b2.w">যখন রিলে ব্যস্ত হবে</td><td class="cost" data-i18n="don.m.5m">5 USD / মাস</td></tr>
+            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple শুধু সাইন ও নোটারাইজ করা অ্যাপকে iPhone, iPad ও Mac-এ সতর্কবার্তা ছাড়া চলতে দেয়</td><td class="when" data-i18n="don.b3.w">iOS ও macOS-এর আগে</td><td class="cost" data-i18n="don.m.99y">99 USD / বছর</td></tr>
+            <tr><th scope="row" data-i18n="don.b9">AI ডেভেলপমেন্ট টুলস</th><td data-i18n="don.b9.f">কোড ও সাইট লিখতে, পর্যালোচনা করতে এবং অনুবাদ করতে রক্ষণাবেক্ষণকারীরা যে AI সহকারী (Claude, Antigravity / Gemini এবং অনুরূপ টুল) ব্যবহার করেন। কেবল অনুদান যথেষ্ট হলেই এখান থেকে পরিশোধ করা হয়; অন্যথায় রক্ষণাবেক্ষণকারীরা নিজেরাই খরচ বহন করেন।</td><td class="when" data-i18n="don.b9.w">অনুদান যতটা সুযোগ দেয়</td><td class="cost" data-i18n="don.flex">নির্দিষ্ট অঙ্ক নেই</td></tr>
             <tr><th scope="row" data-i18n="don.b5">Cloudflare STUN</th><td data-i18n="don.b5.f">প্রতিটি ডিভাইসকে তার সর্বজনীন ঠিকানা জানায়, যাতে দুটি ডিভাইস সরাসরি সংযুক্ত হতে পারে</td><td class="when" data-i18n="don.b5.w">এখন</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b6">GitHub</th><td data-i18n="don.b6.f">কোড, স্বয়ংক্রিয় বিল্ড ও রিলিজ ডাউনলোড, ওপেন সোর্সের জন্য বিনামূল্যে</td><td class="when" data-i18n="don.b5.w">এখন</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b7">Google Play ডেভেলপার অ্যাকাউন্ট</th><td data-i18n="don.b7.f">Android অ্যাপ প্রকাশ করা; এককালীন ফি, ইতিমধ্যে দেওয়া হয়েছে</td><td class="when" data-i18n="don.b7.w">একবার দেওয়া হয়েছে</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b9">Claude Team, দুটি প্রিমিয়াম আসন</th><td data-i18n="don.b9.f">দুই রক্ষণাবেক্ষণকারী কোড ও সাইট লেখা, পর্যালোচনা ও অনুবাদের জন্য যে এআই সহকারী ব্যবহার করেন। Anthropic-এর Team প্ল্যানে একটি প্রিমিয়াম আসন বার্ষিক বিলে মাসে 100 USD, মাসিক বিলে 125 USD। আপাতত রক্ষণাবেক্ষণকারীরা নিজেরাই এর খরচ দেন। উৎস: claude.com/pricing (11 নভেম্বর 2026)</td><td class="when" data-i18n="don.b5.w">এখন</td><td class="cost" data-i18n="don.m.2400">2,400 USD</td></tr>
           </tbody>
-          <tfoot><tr><th scope="row" colspan="3" data-i18n="don.total">মোট</th><td class="cost" data-i18n="don.total.c">প্রায় 2,575 USD</td></tr></tfoot>
         </table>
       </div>
     </section>
@@ -124,7 +134,7 @@
     <section class="block" aria-labelledby="don-relay">
       <h2 id="don-relay" data-i18n="don.relay.title">রিলে বড় হলে</h2>
       <p data-i18n="don.relay.d">বেশিরভাগ ট্রান্সফার সরাসরি সংযুক্ত হয় এবং কোনো খরচ হয় না। যেগুলো পারে না, সেগুলো রিলে সার্ভারের মধ্য দিয়ে যায়। আরও গতি দরকার হলে Cloudflare Realtime TURN সেগুলো প্রতিটি ব্যবহারকারীর কাছাকাছি থেকে UDP-তে বহন করে: মাসে প্রথম 1,000 GB বিনামূল্যে, তারপর প্রতি GB 0.05 USD। ট্র্যাফিক বাড়লে অনুদান থেকে এর খরচ মেটানো হবে।</p>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-relay">
         <table class="req narrow">
           <thead><tr><th scope="col" data-i18n="don.relay.c1">মাসে রিলে হওয়া ট্র্যাফিক</th><th scope="col" data-i18n="don.relay.c2">মাসে</th><th scope="col" data-i18n="don.relay.c3">বছরে</th></tr></thead>
           <tbody>
@@ -148,6 +158,7 @@
       <ul class="notes">
         <li data-i18n="don.how.h1">অনুদান প্রকল্প প্রধানের ব্যক্তিগত GitHub Sponsors পেজের (একবার বা প্রতি মাসে) বা Buy Me a Coffee পেজের মাধ্যমে দেওয়া হয়। প্রকল্প বড় হলে এগুলো TotalDrop-এর নামে একটি অ্যাকাউন্টে সরে যাবে।</li>
         <li data-i18n="don.how.h2">এগুলো শুধু এই পেজের খরচ মেটায়। কোনো খরচ যোগ হলে বা বদলালে আগে এই পেজ বদলায়।</li>
+        <li data-i18n="don.how.h5">কোনো তহবিল লক্ষ্যমাত্রা নেই। আমরা কেবল যা আসে তা-ই ওপরের ক্রম অনুযায়ী খরচ করি; যা অবশিষ্ট থাকে তা ভবিষ্যতের খরচ এবং নিরাপত্তা নিরীক্ষার জন্য সঞ্চয় করা হয়।</li>
         <li data-i18n="don.how.h3">প্রতি মাসে আমরা এখানে ও প্রজেক্টের রিপোজিটরিতে প্রকাশ করি কত এসেছে আর কোথায় গেছে।</li>
         <li data-i18n="don.how.h4">অনুদান দিয়ে কোনো ফিচার, অগ্রাধিকার বা অ্যাপের ওপর প্রভাব কেনা যায় না। সবাই একই TotalDrop পান।</li>
       </ul>
@@ -176,7 +187,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

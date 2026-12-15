@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Γιατί το TotalDrop χρειάζεται δωρεές</title>
-  <meta name="description" content="Το TotalDrop είναι δωρεάν και δεν έχει διαφημίσεις ή επενδυτές. Εδώ είναι κάθε κόστος λειτουργίας του, σήμερα και στον δρόμο προς την έκδοση 1.0, και τι πληρώνουν οι δωρεές.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Το TotalDrop είναι δωρεάν, χωρίς διαφημίσεις και επενδυτές. Δεν υπάρχει στόχος χρηματοδότησης: δημοσιεύουμε κάθε δωρεά και δαπανούμε μόνο όσα έρχονται στα κόστη που αναφέρονται εδώ.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/el/donate/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/donate/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/donate/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/donate/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/donate/">
   <meta property="og:title" content="Γιατί το TotalDrop χρειάζεται δωρεές">
-  <meta property="og:description" content="Το TotalDrop είναι δωρεάν και δεν έχει διαφημίσεις ή επενδυτές. Εδώ είναι κάθε κόστος λειτουργίας του, σήμερα και στον δρόμο προς την έκδοση 1.0, και τι πληρώνουν οι δωρεές.">
+  <meta property="og:description" content="Το TotalDrop είναι δωρεάν, χωρίς διαφημίσεις και επενδυτές. Δεν υπάρχει στόχος χρηματοδότησης: δημοσιεύουμε κάθε δωρεά και δαπανούμε μόνο όσα έρχονται στα κόστη που αναφέρονται εδώ.">
   <meta property="og:url" content="https://totaldrop.app/el/donate/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="donate">
   <a class="skip" href="#main" data-i18n="skip">Μετάβαση στο περιεχόμενο</a>
 
   <header class="top">
     <a class="brand" href="/el/" aria-label="Αρχική σελίδα TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Κύριο μενού" data-i18n-label="nav.label">
       <a href="/el/#why" data-i18n="nav.why">Γιατί TotalDrop</a>
       <a href="/el/#how" data-i18n="nav.how">Πώς λειτουργεί</a>
       <a href="/el/#security" data-i18n="nav.security">Ασφάλεια</a>
-      <a href="/el/download/" data-i18n="nav.download">Λήψη</a>
+      <a class="nav-dl" href="/el/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Λήψη</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Εναλλαγή σε σκούρο θέμα</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Εναλλαγή σε ανοιχτό θέμα</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Γλώσσα</a>
       <select class="lang" id="lang-select" aria-label="Γλώσσα" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,9 +85,9 @@
   <main id="main">
     <p class="lang-note" role="note">Αυτή η μετάφραση είναι πρόχειρη και ελέγχεται.</p>
     <section class="dl-hero" aria-labelledby="don-title">
-      <p class="eyebrow" data-i18n="don.eyebrow">Δωρεές · τιμές στις 28 Οκτωβρίου 2026</p>
+      <p class="eyebrow" data-i18n="don.eyebrow">Δωρεές · ενημέρωση Δεκέμβριος 2026</p>
       <h1 id="don-title" data-i18n="don.title">Γιατί το TotalDrop χρειάζεται δωρεές</h1>
-      <p class="lede" data-i18n="don.lede">Το TotalDrop είναι δωρεάν για όλους και θα παραμείνει έτσι: χωρίς διαφημίσεις, χωρίς premium έκδοση, χωρίς επενδυτές, χωρίς δεδομένα προς πώληση. Ορισμένα πράγματα όμως κοστίζουν. Αυτή η σελίδα τα παραθέτει όλα, για να βλέπετε ακριβώς τι πληρώνει μια δωρεά.</p>
+      <p class="lede" data-i18n="don.lede">Το TotalDrop είναι δωρεάν για όλους και έτσι θα παραμείνει: χωρίς διαφημίσεις, χωρίς επί πληρωμή έκδοση, χωρίς επενδυτές, χωρίς δεδομένα προς πώληση. Δεν θέτουμε στόχο χρηματοδότησης και δαπανούμε μόνο όσα έρχονται, με τη σειρά που ακολουθεί.</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://github.com/sponsors/ozdil" data-i18n="don.cta">Υποστήριξη στο GitHub</a>
       </div>
@@ -84,39 +95,38 @@
 
     <section class="block" aria-labelledby="don-raised">
       <h2 id="don-raised" data-i18n="don.raised.title">Συγκεντρώθηκαν ως τώρα</h2>
-      <dl class="costs">
+      <dl class="costs costs-2">
         <div><dt data-i18n="don.raised.t1">0 USD συγκεντρώθηκαν</dt><dd data-i18n="don.raised.d1">Δωρεές από την αρχή του έργου</dd></div>
-        <div><dt data-i18n="don.raised.t2">39,20 USD δαπανήθηκαν</dt><dd data-i18n="don.raised.d2">Ο τομέας και ο λογαριασμός Google Play, πληρωμένα μέχρι τώρα από τον συντηρητή. Οι θέσεις Claude θα μετρηθούν εδώ όταν θα τις πληρώνουν οι δωρεές</dd></div>
-        <div><dt data-i18n="don.raised.t3">Στόχος 2.575 USD</dt><dd data-i18n="don.raised.d3">Πόσο κάνουν σε ένα έτος όλα τα κόστη αυτής της σελίδας</dd></div>
+        <div><dt data-i18n="don.raised.t2">39,20 USD δαπανήθηκαν</dt><dd data-i18n="don.raised.d2">Ο τομέας και ο λογαριασμός Google Play, πληρωμένα μέχρι τώρα από τον επικεφαλής του έργου. Άλλα κόστη μετρώνται εδώ μόνο όταν τα καλύπτουν οι δωρεές.</dd></div>
       </dl>
-      <progress class="goal" value="0" max="2575" aria-labelledby="don-goal-label">0%</progress>
-      <p class="note" id="don-goal-label" data-i18n="don.raised.goal">0 από 2.575 USD για τον πρώτο χρόνο: 0%. Ενημέρωση 11 Νοεμβρίου 2026.</p>
-      <div class="compare-wrap">
+      <p class="note" data-i18n="don.raised.note">Χωρίς στόχο χρηματοδότησης: δαπανούμε μόνο όσα έρχονται. Ενημέρωση καταγραφής: Δεκέμβριος 2026.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-ledger-caption">
         <table class="req narrow">
-          <caption data-i18n="don.ledger.caption">Κάθε μήνας, ένα προς ένα</caption>
+          <caption id="don-ledger-caption" data-i18n="don.ledger.caption">Κάθε μήνας, ένα προς ένα</caption>
           <thead><tr><th scope="col" data-i18n="don.ledger.month">Μήνας</th><th scope="col" data-i18n="don.ledger.in">Έσοδα</th><th scope="col" data-i18n="don.ledger.out">Έξοδα</th><th scope="col" data-i18n="don.ledger.what">Για τι</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.ledger.m1">Οκτώβριος 2026</th><td>0 USD</td><td data-i18n="don.m.3920">39,20 USD</td><td data-i18n="don.ledger.m1.w">Τομέας totaldrop.app, 14,20 USD· λογαριασμός προγραμματιστή Google Play, 25 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m2">Νοέμβριος 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.free">0 USD</td><td data-i18n="don.ledger.m2.w">Δεν ελήφθησαν δωρεές και δεν υπήρξαν κοινές χρεώσεις υποδομής· οι συντηρητές κάλυψαν προσωπικά τις κορυφαίες συνδρομές Google AI Ultra (Gemini) και Claude</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m1">Οκτώβριος 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.m.3920">39,20 USD</td><td data-i18n="don.ledger.m1.w">Τομέας totaldrop.app, 14,20 USD· λογαριασμός προγραμματιστή Google Play, 25 USD</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
     <section class="block" aria-labelledby="don-budget">
-      <h2 id="don-budget" data-i18n="don.budget.title">Κάθε κόστος, ένα προς ένα</h2>
-      <div class="compare-wrap">
+      <h2 id="don-budget" data-i18n="don.budget.title">Πού πηγαίνουν οι δωρεές, με σειρά προτεραιότητας</h2>
+      <p data-i18n="don.budget.d">Τα επιλέξιμα κόστη του έργου και οι ενδεικτικές τους τιμές, στη σειρά με την οποία τα καλύπτουν οι δωρεές. Δεν υπάρχει ετήσιο σύνολο ούτε στόχος: δαπανούμε μόνο όσα έρχονται, ξεκινώντας από την κορυφή. Ό,τι είναι ήδη δωρεάν παραμένει δωρεάν.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-budget">
         <table class="req stack">
-          <thead><tr><th scope="col" data-i18n="don.col.item">Κονδύλι</th><th scope="col" data-i18n="don.col.for">Σε τι χρησιμεύει</th><th scope="col" data-i18n="don.col.when">Πότε</th><th scope="col" data-i18n="don.col.year">Ανά έτος</th></tr></thead>
+          <thead><tr><th scope="col" data-i18n="don.col.item">Κονδύλι</th><th scope="col" data-i18n="don.col.for">Σε τι χρησιμεύει</th><th scope="col" data-i18n="don.col.when">Πότε</th><th scope="col" data-i18n="don.col.cost">Ενδεικτικό κόστος</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.b1">Τομέας totaldrop.app</th><td data-i18n="don.b1.f">Η διεύθυνση του ιστότοπου και όλων των διακομιστών, καταχωρισμένη σε τιμή κόστους στην Cloudflare</td><td class="when" data-i18n="don.b1.w">Τώρα</td><td class="cost" data-i18n="don.m.1420">14,20 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Ο ιστότοπος, ο διακομιστής συνάντησης και ο διακομιστής αναμετάδοσης. Δωρεάν μέχρι η κίνηση αναμετάδοσης να ξεπεράσει τα δωρεάν ημερήσια όρια· έπειτα 5 USD τον μήνα με 1 εκατομμύριο αιτήματα και 400.000 GB-δευτερόλεπτα</td><td class="when" data-i18n="don.b2.w">Όταν αυξηθεί η αναμετάδοση</td><td class="cost">60 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Η Apple επιτρέπει μόνο σε υπογεγραμμένες και επικυρωμένες εφαρμογές να εκτελούνται χωρίς προειδοποιήσεις σε iPhone, iPad και Mac</td><td class="when" data-i18n="don.b3.w">Πριν από iOS και macOS</td><td class="cost">99 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.b1">Τομέας totaldrop.app</th><td data-i18n="don.b1.f">Η διεύθυνση του ιστότοπου και όλων των διακομιστών, καταχωρισμένη σε τιμή κόστους στην Cloudflare</td><td class="when" data-i18n="don.b1.w">Τώρα</td><td class="cost" data-i18n="don.m.1420y">14,20 USD / έτος</td></tr>
+            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Ο ιστότοπος, ο διακομιστής συνάντησης και ο διακομιστής αναμετάδοσης. Δωρεάν μέχρι η κίνηση αναμετάδοσης να ξεπεράσει τα δωρεάν ημερήσια όρια· έπειτα 5 USD τον μήνα με 1 εκατομμύριο αιτήματα και 400.000 GB-δευτερόλεπτα</td><td class="when" data-i18n="don.b2.w">Όταν αυξηθεί η αναμετάδοση</td><td class="cost" data-i18n="don.m.5m">5 USD / μήνα</td></tr>
+            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Η Apple επιτρέπει μόνο σε υπογεγραμμένες και επικυρωμένες εφαρμογές να εκτελούνται χωρίς προειδοποιήσεις σε iPhone, iPad και Mac</td><td class="when" data-i18n="don.b3.w">Πριν από iOS και macOS</td><td class="cost" data-i18n="don.m.99y">99 USD / έτος</td></tr>
+            <tr><th scope="row" data-i18n="don.b9">Εργαλεία ανάπτυξης AI</th><td data-i18n="don.b9.f">Βοηθοί τεχνητής νοημοσύνης (Claude, Antigravity / Gemini και παρόμοια εργαλεία) που χρησιμοποιούν οι συντηρητές για να γράφουν, να ελέγχουν και να μεταφράζουν τον κώδικα και τον ιστότοπο. Καλύπτονται μόνο όσο το επιτρέπουν οι δωρεές· διαφορετικά τα πληρώνουν προσωπικά οι συντηρητές.</td><td class="when" data-i18n="don.b9.w">Όσο το επιτρέπουν οι δωρεές</td><td class="cost" data-i18n="don.flex">Χωρίς σταθερό ποσό</td></tr>
             <tr><th scope="row" data-i18n="don.b5">Cloudflare STUN</th><td data-i18n="don.b5.f">Λέει σε κάθε συσκευή τη δημόσια διεύθυνσή της, ώστε δύο συσκευές να συνδέονται απευθείας</td><td class="when" data-i18n="don.b5.w">Τώρα</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b6">GitHub</th><td data-i18n="don.b6.f">Ο κώδικας, οι αυτόματες μεταγλωττίσεις και οι λήψεις εκδόσεων, δωρεάν για ανοιχτό κώδικα</td><td class="when" data-i18n="don.b5.w">Τώρα</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b7">Λογαριασμός προγραμματιστή Google Play</th><td data-i18n="don.b7.f">Δημοσίευση της εφαρμογής Android· εφάπαξ τέλος, ήδη πληρωμένο</td><td class="when" data-i18n="don.b7.w">Πληρώθηκε μία φορά</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b9">Claude Team, δύο θέσεις premium</th><td data-i18n="don.b9.f">Ο βοηθός τεχνητής νοημοσύνης που χρησιμοποιούν και οι δύο συντηρητές για να γράφουν, να ελέγχουν και να μεταφράζουν τον κώδικα και τον ιστότοπο. Μια θέση premium στο πρόγραμμα Team της Anthropic κοστίζει 100 USD τον μήνα με ετήσια χρέωση ή 125 USD με μηνιαία. Προς το παρόν το πληρώνουν οι ίδιοι οι συντηρητές. Πηγή: claude.com/pricing (11 Νοεμβρίου 2026)</td><td class="when" data-i18n="don.b5.w">Τώρα</td><td class="cost" data-i18n="don.m.2400">2.400 USD</td></tr>
           </tbody>
-          <tfoot><tr><th scope="row" colspan="3" data-i18n="don.total">Σύνολο</th><td class="cost" data-i18n="don.total.c">Περίπου 2.575 USD</td></tr></tfoot>
         </table>
       </div>
     </section>
@@ -124,7 +134,7 @@
     <section class="block" aria-labelledby="don-relay">
       <h2 id="don-relay" data-i18n="don.relay.title">Αν μεγαλώσει η αναμετάδοση</h2>
       <p data-i18n="don.relay.d">Οι περισσότερες μεταφορές συνδέονται απευθείας και δεν κοστίζουν τίποτα. Όσες δεν μπορούν περνούν από τον διακομιστή αναμετάδοσης. Αν χρειαστεί περισσότερη ταχύτητα, το Cloudflare Realtime TURN τις μεταφέρει μέσω UDP κοντά σε κάθε χρήστη: τα πρώτα 1.000 GB τον μήνα είναι δωρεάν, έπειτα 0,05 USD ανά GB. Οι δωρεές θα το καλύψουν καθώς αυξάνεται η κίνηση.</p>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-relay">
         <table class="req narrow">
           <thead><tr><th scope="col" data-i18n="don.relay.c1">Κίνηση αναμετάδοσης ανά μήνα</th><th scope="col" data-i18n="don.relay.c2">Ανά μήνα</th><th scope="col" data-i18n="don.relay.c3">Ανά έτος</th></tr></thead>
           <tbody>
@@ -148,6 +158,7 @@
       <ul class="notes">
         <li data-i18n="don.how.h1">Οι δωρεές γίνονται μέσω της προσωπικής σελίδας GitHub Sponsors του υπεύθυνου του έργου (μία φορά ή κάθε μήνα) ή της σελίδας Buy Me a Coffee. Όταν το έργο μεγαλώσει, θα μεταφερθούν σε λογαριασμό στο όνομα του TotalDrop.</li>
         <li data-i18n="don.how.h2">Καλύπτουν μόνο τα κόστη αυτής της σελίδας. Όταν προστίθεται ή αλλάζει ένα κόστος, αλλάζει πρώτα αυτή η σελίδα.</li>
+        <li data-i18n="don.how.h5">Δεν υπάρχει στόχος χρηματοδότησης. Δαπανούμε μόνο όσα έρχονται, με τη σειρά που αναφέρεται παραπάνω· ό,τι περισσεύει αποταμιεύεται για μελλοντικά κόστη και τον έλεγχο ασφάλειας.</li>
         <li data-i18n="don.how.h3">Κάθε μήνα δημοσιεύουμε τι μπήκε και πού πήγε, εδώ και στο αποθετήριο του έργου.</li>
         <li data-i18n="don.how.h4">Μια δωρεά δεν αγοράζει λειτουργίες, προτεραιότητα ή επιρροή στην εφαρμογή. Όλοι παίρνουν το ίδιο TotalDrop.</li>
       </ul>
@@ -176,7 +187,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

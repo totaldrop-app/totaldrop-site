@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hoja de ruta de TotalDrop</title>
   <meta name="description" content="Lo que está hecho, lo que viene después y lo que llegará más adelante en TotalDrop, plataforma por plataforma, de camino a la versión 1.0.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/es/roadmap/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/roadmap/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/roadmap/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="Lo que está hecho, lo que viene después y lo que llegará más adelante en TotalDrop, plataforma por plataforma, de camino a la versión 1.0.">
   <meta property="og:url" content="https://totaldrop.app/es/roadmap/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="roadmap">
   <a class="skip" href="#main" data-i18n="skip">Saltar al contenido</a>
 
   <header class="top">
     <a class="brand" href="/es/" aria-label="Inicio de TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Principal" data-i18n-label="nav.label">
       <a href="/es/#why" data-i18n="nav.why">Por qué TotalDrop</a>
       <a href="/es/#how" data-i18n="nav.how">Cómo funciona</a>
       <a href="/es/#security" data-i18n="nav.security">Seguridad</a>
-      <a href="/es/download/" data-i18n="nav.download">Descargar</a>
+      <a class="nav-dl" href="/es/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Descargar</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Cambiar al tema oscuro</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Cambiar al tema claro</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Idioma</a>
       <select class="lang" id="lang-select" aria-label="Idioma" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,174 +85,349 @@
   <main id="main">
     <p class="lang-note" role="note">Esta traducción es un borrador y se está revisando.</p>
     <section class="dl-hero" aria-labelledby="rm-title">
-      <p class="eyebrow" data-i18n="rm.eyebrow">Hoja de ruta · actualizada el 30 de octubre de 2026</p>
+      <p class="eyebrow" data-i18n="rm.eyebrow">Hoja de ruta · actualizada en diciembre de 2026</p>
       <h1 id="rm-title" data-i18n="rm.title">Lo que llega a TotalDrop</h1>
       <p class="lede" data-i18n="rm.lede">Las fechas son objetivos, no promesas: una función solo se publica cuando es segura. Cada paso se puede seguir en el repositorio abierto.</p>
+    </section>
+
+    <section class="block" aria-labelledby="rm-order">
+      <h2 id="rm-order" data-i18n="rm.o.title">El orden en que trabajamos</h2>
+      <ol class="rm-order" role="list">
+        <li>
+          <h3 data-i18n="rm.o1.t">Estabilidad</h3>
+          <p data-i18n="rm.o1.d">Cada transferencia llega, en cualquier red y también tras una conexión cortada.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o2.t">La cuenta opcional</h3>
+          <p data-i18n="rm.o2.d">Tus propios dispositivos y tus contactos guardados, sin códigos y sin cuentas en nuestros servidores.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o3.t">Más plataformas</h3>
+          <p data-i18n="rm.o3.d">Windows, iPhone, iPad y Mac.</p>
+        </li>
+      </ol>
+      <p class="note" data-i18n="rm.o.note">Una idea nueva se suma a este orden; no se lo salta.</p>
     </section>
 
     <section class="block rm-phase is-done" aria-labelledby="rm-done">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.done.state">Hecho</span>
-        <h2 id="rm-done" data-i18n="rm.done.when">Octubre de 2026</h2>
+        <h2 id="rm-done" data-i18n="rm.done.when">Octubre y noviembre de 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.d1.t">Un protocolo abierto</h3>
-            <p data-i18n="rm.d1.d">TotalDrop Protocol v0: códigos de transferencia con CPace, Noise XXpsk3 con ML-KEM-768 poscuántico, QUIC con claves de un solo uso. Documentado para que cualquiera pueda crear una aplicación compatible.</p>
-            <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d2.t">Cliente de línea de comandos</h3>
-            <p data-i18n="rm.d2.d">Envía y recibe desde un terminal en Linux, macOS y Windows.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d3.t">Beta de Android</h3>
-            <p data-i18n="rm.d3.d">Envía y recibe con un código, en tu idioma, con los colores del teléfono. En Google Play por invitación.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.d1.t">Un protocolo abierto</h3>
+          <p data-i18n="rm.d1.d">TotalDrop Protocol v0: códigos de transferencia con CPace, Noise XXpsk3 con ML-KEM-768 poscuántico, QUIC con claves de un solo uso. Documentado para que cualquiera pueda crear una aplicación compatible.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d2.t">Cliente de línea de comandos</h3>
+          <p data-i18n="rm.d2.d">Envía y recibe desde un terminal en Linux, o compílalo desde el código fuente con Cargo (binarios precompilados para macOS y Windows previstos).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d3.t">Beta de Android</h3>
+          <p data-i18n="rm.d3.d">Envía y recibe con un código, en tu idioma, con los colores del teléfono. En Google Play por invitación.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d4.t">Aplicación para Linux</h3>
-            <p data-i18n="rm.d4.d">Qt 6 y Wayland nativo. Sigue en directo el tema de KDE Plasma, Hyprland y Omarchy. Paquetes para Arch, Debian, Ubuntu y Fedora.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d4.t">Aplicación para Linux</h3>
+          <p data-i18n="rm.d4.d">Qt 6 y Wayland nativo. Sigue en directo el tema de KDE Plasma, Hyprland y Omarchy. Paquetes para Arch, Debian, Ubuntu y Fedora.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d5.t">A través de cortafuegos</h3>
-            <p data-i18n="rm.d5.d">Los dos dispositivos escuchan y llaman, así que un cortafuegos en un lado ya no detiene una transferencia.</p>
-            <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n1.t">A través de internet</h3>
-            <p data-i18n="rm.n1.d">Los dispositivos averiguan su dirección pública con STUN y se conectan directamente a través de la mayoría de los routers domésticos. Cuando es imposible, el tráfico cifrado pasa por nuestro servidor de retransmisión en Cloudflare, que no puede leerlo.</p>
-            <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n2.t">Modo privacidad en la línea de comandos</h3>
-            <p data-i18n="rm.n2.d">Solo retransmisión: la otra parte nunca conoce tu dirección IP.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x7.t">Modo privacidad en las aplicaciones</h3>
-            <p data-i18n="rm.x7.d">Un interruptor en Ajustes: todo pasa por el servidor de retransmisión, así que el otro dispositivo nunca conoce tu dirección IP.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d5.t">A través de cortafuegos</h3>
+          <p data-i18n="rm.d5.d">Los dos dispositivos escuchan y llaman, así que un cortafuegos en un lado ya no detiene una transferencia.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n1.t">A través de internet</h3>
+          <p data-i18n="rm.n1.d">Los dispositivos averiguan su dirección pública con STUN y se conectan directamente a través de la mayoría de los routers domésticos. Cuando es imposible, el tráfico cifrado pasa por nuestro servidor de retransmisión en Cloudflare, que no puede leerlo.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n2.t">Modo privacidad en la línea de comandos</h3>
+          <p data-i18n="rm.n2.d">Solo retransmisión: la otra parte nunca conoce tu dirección IP.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/68"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #68</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x7.t">Modo privacidad en las aplicaciones</h3>
+          <p data-i18n="rm.x7.d">Un interruptor en Ajustes: todo pasa por el servidor de retransmisión, así que el otro dispositivo nunca conoce tu dirección IP.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android · Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x8.t">Linux en ARM</h3>
-            <p data-i18n="rm.x8.d">Paquetes .deb y .rpm para ordenadores ARM64 como Snapdragon X y NVIDIA RTX Spark.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/124"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #124</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x8.t">Linux en ARM</h3>
+          <p data-i18n="rm.x8.d">Paquetes .deb y .rpm para ordenadores ARM64 como Snapdragon X y NVIDIA RTX Spark.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x9.t">En tu idioma</h3>
-            <p data-i18n="rm.x9.d">Las aplicaciones y este sitio en 35 idiomas, con los formatos numéricos de tu región. Hablantes nativos están comprobando los borradores.</p>
-            <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/86"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #86</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x9.t">En tu idioma</h3>
+          <p data-i18n="rm.x9.d">Las aplicaciones y este sitio en 35 idiomas, con los formatos numéricos de tu región. Hablantes nativos están comprobando los borradores.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/52"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #52</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/127"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #127</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d6.t">Enviar texto y el portapapeles</h3>
+          <p data-i18n="rm.d6.d">Envía una nota, un enlace o lo que copiaste. Llega como texto que se puede copiar, no como archivo.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/313"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #313</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/326"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #326</a>
+          </p>
+        </li>
       </ul>
     </section>
     <section class="block rm-phase is-now" aria-labelledby="rm-now">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.now.state">Ahora</span>
-        <h2 id="rm-now" data-i18n="rm.now.when">Noviembre de 2026</h2>
+        <h2 id="rm-now" data-i18n="rm.now.when">Diciembre de 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x1.t">Escanear el código QR con la cámara</h3>
-            <p data-i18n="rm.x1.d">Apunta con el teléfono a la pantalla de quien envía en lugar de escribir el código.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.s1.t">Transferencias más estables</h3>
+          <p data-i18n="rm.s1.d">Una transferencia debe seguir cuando el teléfono sale de la pantalla, el portátil quiere suspenderse o solo pasa el servidor de retransmisión.</p>
+          <p class="rm-status" data-i18n="rm.s1.s">Hecho: un corte breve de red ya no termina la transferencia y Linux mantiene el equipo despierto durante una transferencia (0.3.0-beta.7). En la próxima versión de Android: pide una sola vez ejecutarse sin restricciones de batería. Siguiente: segundo plano y suspensión en las demás plataformas, y transferencias por retransmisión más estables y rápidas.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/340"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #340</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/185"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #185</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d8.t">Conexiones directas más a menudo</h3>
+          <p data-i18n="rm.d8.d">Rutas IPv6 y, en Linux, un puerto abierto en el router de casa solo para la transferencia y cerrado después, para que menos transferencias necesiten el servidor de retransmisión.</p>
+          <p class="rm-status" data-i18n="rm.d8.s">Hecho en Linux (0.3.0-beta.7): rutas IPv6 directas y apertura temporal de puerto en el router. En la próxima versión de Android: rutas IPv6.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/403"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #403</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/406"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #406</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f1.t">Envía desde donde estés</h3>
+          <p data-i18n="rm.f1.d">Envía sin abrir antes TotalDrop: desde el menú de compartir, un texto seleccionado o el gestor de archivos.</p>
+          <p class="rm-status" data-i18n="rm.f1.s">Hecho: menú de compartir, selección de texto, portapapeles y accesos directos del icono en Android; enlaces de recepción, acción de portapapeles en el lanzador y clic derecho en Dolphin, Nautilus y Nemo en Linux. En las próximas versiones: enlaces de recepción que abren la app en Android. Después: un icono en Ajustes rápidos en Android y el menú Compartir de KDE en Linux.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/53"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #53</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/54"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #54</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x1.t">Escanear el código QR con la cámara</h3>
+          <p data-i18n="rm.x1.d">Apunta con el teléfono a la pantalla de quien envía en lugar de escribir el código.</p>
+          <p class="rm-status" data-i18n="rm.x1.s">En la próxima versión de Android: mostrar y escanear códigos QR con la cámara.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x2.t">Recibir en el navegador</h3>
-            <p data-i18n="rm.x2.d">Abre un enlace, escribe el código y guarda los archivos. Nada que instalar y sigue cifrado de extremo a extremo.</p>
-            <span class="rm-plat">Web</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/29"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #29</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-next">
+    <section class="block rm-phase" aria-labelledby="rm-next">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.next.state">Lo siguiente</span>
         <h2 id="rm-next" data-i18n="rm.next.when">Invierno 2026–27</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x3.t">Reanudar transferencias interrumpidas</h3>
-            <p data-i18n="rm.x3.d">Una conexión cortada continúa donde se quedó, sin volver a enviar lo que ya llegó.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.x3.t">Reanudar transferencias interrumpidas</h3>
+          <p data-i18n="rm.x3.d">Una conexión cortada continúa donde se quedó, sin volver a enviar lo que ya llegó.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x4.t">Pasar de la retransmisión a la conexión directa</h3>
-            <p data-i18n="rm.x4.d">Una transferencia que empezó por el servidor de retransmisión pasa a una ruta directa en cuanto se abre una.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/31"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #31</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x4.t">Pasar de la retransmisión a la conexión directa</h3>
+          <p data-i18n="rm.x4.d">Una transferencia que empezó por el servidor de retransmisión pasa a una ruta directa en cuanto se abre una, y reacciona al instante cuando cambia la red en vez de esperar al silencio.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x5.t">Aplicación para Windows</h3>
-            <p data-i18n="rm.x5.d">Una aplicación nativa para Windows 11. Firmada en cuanto las donaciones cubran el certificado.</p>
-            <span class="rm-plat">Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x6.t">Arch User Repository</h3>
-            <p data-i18n="rm.x6.d">Instala y actualiza con tu asistente de AUR.</p>
-            <span class="rm-plat">Linux</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/32"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #32</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c1.t">Carpetas enormes, poca memoria</h3>
+          <p data-i18n="rm.c1.d">La lista de archivos se lee por partes, así que incluso una carpeta con una lista muy larga necesita poca memoria en el receptor.</p>
+          <p class="rm-status" data-i18n="rm.c1.s">En las próximas versiones: decodificación en flujo del manifiesto y mensajes en el núcleo.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/47"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #47</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f2.t">Flathub y Steam Deck</h3>
+          <p data-i18n="rm.f2.d">TotalDrop en Flathub y probado en Steam Deck en modo escritorio y en modo juego. La misma app de Linux, no una aparte.</p>
+          <p class="rm-status" data-i18n="rm.f2.s">Hecho: el Flatpak se compila en nuestra CI. Después: el envío a Flathub.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · Steam Deck</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/295"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #295</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x6.t">Gestores de paquetes</h3>
+          <p data-i18n="rm.x6.d">Programas de línea de comandos ya compilados en nuestra CI, luego Homebrew, Scoop, el AUR y winget.</p>
+          <p class="rm-status" data-i18n="rm.x6.s">Diseñado (decisión 0015); se añadieron Arch PKGBUILD y preparación para AUR. Siguiente: binarios CLI precompilados, Homebrew, Scoop y winget.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · macOS · Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/34"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #34</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/344"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #344</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-later">
+    <section class="block rm-phase" aria-labelledby="rm-later">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.later.state">Más adelante</span>
         <h2 id="rm-later" data-i18n="rm.later.when">2027</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.l1.t">iPhone, iPad y Mac</h3>
-            <p data-i18n="rm.l1.d">Aplicaciones nativas, en cuanto las donaciones cubran la cuenta de desarrollador de Apple.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.l3.t">Una cuenta que el servidor nunca guarda</h3>
+          <p data-i18n="rm.l3.d">Opcional: sin correo, teléfono, contraseña ni número que escribir. Tus dispositivos guardan la cuenta; tus propios dispositivos se envían archivos entre sí, y tus contactos guardados te los envían, sin código.</p>
+          <p class="rm-status" data-i18n="rm.l3.s">Diseñado (decisión 0013); seis modelos formales se comprueban con el demostrador Tamarin. Después: los modelos restantes y una revisión independiente de un criptógrafo, luego el servidor y las apps.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/37"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #37</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/251"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #251</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l4.t">Contactos guardados</h3>
+          <p data-i18n="rm.l4.d">Vincula una vez, comprueba cuatro palabras y vuelve a enviar a esa persona sin código.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/38"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #38</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x5.t">Aplicación para Windows</h3>
+          <p data-i18n="rm.x5.d">Una app nativa de Windows 11 desde Microsoft Store.</p>
+          <p class="rm-status" data-i18n="rm.x5.s">Diseñado (decisión 0016).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/33"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #33</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l1.t">iPhone, iPad y Mac</h3>
+          <p data-i18n="rm.l1.d">Aplicaciones nativas, en cuanto las donaciones cubran la cuenta de desarrollador de Apple.</p>
+          <p class="rm-meta">
             <span class="rm-plat">iOS · macOS</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l2.t">Enlaces y entrega sin conexión</h3>
-            <p data-i18n="rm.l2.d">Envía a alguien que no está en línea: una copia cifrada espera hasta 7 días y solo el enlace la abre.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/35"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #35</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l2.t">Enlaces y entrega sin conexión</h3>
+          <p data-i18n="rm.l2.d">Envía a alguien que no está en línea: una copia cifrada espera hasta 7 días y solo el enlace la abre.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l3.t">Una cuenta que el servidor nunca guarda</h3>
-            <p data-i18n="rm.l3.d">Opcional: sin correo, teléfono, contraseña ni número que escribir. Tus dispositivos guardan la cuenta; tus propios dispositivos se envían archivos entre sí, y tus contactos guardados te los envían, sin código.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/36"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #36</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c2.t">Aún más rutas directas</h3>
+          <p data-i18n="rm.c2.d">Encontrar un dispositivo en la misma red incluso sin internet, atravesar más a menudo los routers estrictos y medir un segundo servidor de retransmisión que podría ser más rápido.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l4.t">Contactos guardados</h3>
-            <p data-i18n="rm.l4.d">Vincula una vez, comprueba cuatro palabras y vuelve a enviar a esa persona sin código.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/401"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #401</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l5.t">Modo privacidad a través de Tor</h3>
+          <p data-i18n="rm.l5.d">El servidor de retransmisión, accesible a través de Tor y con tamaños rellenados, para que ni siquiera nuestros servidores vean tu dirección IP.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l5.t">Modo privacidad a través de Tor</h3>
-            <p data-i18n="rm.l5.d">El servidor de retransmisión, accesible a través de Tor y con tamaños rellenados, para que ni siquiera nuestros servidores vean tu dirección IP.</p>
-            <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/39"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #39</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-v1">
+    <section class="block rm-phase" aria-labelledby="rm-v1">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.v1.state">Versión 1.0</span>
         <h2 id="rm-v1" data-i18n="rm.v1.when">Después de la auditoría</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.v1.t">Auditoría de seguridad independiente</h3>
-            <p data-i18n="rm.v1.d">Una empresa externa revisa el protocolo, la criptografía y el código que procesa datos no fiables. Se publica el informe completo.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.v1.t">Auditoría de seguridad independiente</h3>
+          <p data-i18n="rm.v1.d">Una empresa externa revisa el protocolo, la criptografía y el código que procesa datos no fiables. Se publica el informe completo.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v2.t">Un modelo formal del protocolo de enlace</h3>
-            <p data-i18n="rm.v2.d">Una demostración con ProVerif o Tamarin de que el protocolo de enlace híbrido cumple lo que promete.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/40"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #40</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v2.t">Un modelo formal del protocolo de enlace</h3>
+          <p data-i18n="rm.v2.d">Una demostración con Tamarin de que el protocolo de enlace híbrido cumple lo que promete.</p>
+          <p class="rm-status" data-i18n="rm.v2.s">Hecho en el repositorio: modelo Tamarin del apretón de manos híbrido v0.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v3.t">Firmas poscuánticas</h3>
-            <p data-i18n="rm.v3.d">Las claves de los dispositivos añaden ML-DSA-65 junto a Ed25519, para que ni siquiera un futuro ordenador cuántico pueda suplantarte.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/41"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #41</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v3.t">Firmas poscuánticas</h3>
+          <p data-i18n="rm.v3.d">Las claves de los dispositivos añaden ML-DSA-65 junto a Ed25519, para que ni siquiera un futuro ordenador cuántico pueda suplantarte.</p>
+          <p class="rm-status" data-i18n="rm.v3.s">En curso: certificados de dispositivo híbridos Ed25519 + ML-DSA-65 añadidos en el núcleo.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v4.t">Retransmisión comunitaria</h3>
-            <p data-i18n="rm.v4.d">Quien lo elija podrá usar servidores de retransmisión gestionados por otros, a partir de una lista firmada.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/42"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #42</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v4.t">Retransmisión comunitaria</h3>
+          <p data-i18n="rm.v4.d">Quien lo elija podrá usar servidores de retransmisión gestionados por otros, a partir de una lista firmada.</p>
+          <p class="rm-status" data-i18n="rm.v4.s">En curso: directorio firmado de retransmisores comunitarios y activación explícita en CLI integrados.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Todas las plataformas</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/43"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #43</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="block rm-phase is-no" aria-labelledby="rm-no">
+      <header class="rm-head">
+        <span class="road-state" data-i18n="rm.no.state">No previsto</span>
+        <h2 id="rm-no" data-i18n="rm.no.when">Lo que decidimos no hacer</h2>
+      </header>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.no1.t">Enviar o recibir en un navegador</h3>
+          <p data-i18n="rm.no1.d">Ambas cosas ocurren siempre en una app de TotalDrop. El código de una página web llega de nuestro servidor cada vez que se abre, así que quien controle el sitio podría leer los archivos. Una app está firmada y se comprueba una vez.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/221"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #221</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/30"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #30</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no2.t">Juntar teléfonos (NFC)</h3>
+          <p data-i18n="rm.no2.d">Solo serviría entre dos teléfonos. Escanear el código QR hará lo mismo en cualquier dispositivo.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/505"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #505</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no3.t">Enjambres como BitTorrent</h3>
+          <p data-i18n="rm.no3.d">Sirven para que mucha gente comparta un archivo, no para una transferencia privada entre dos dispositivos, y muestran a desconocidos qué se comparte y desde qué dirección IP.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/506"><span class="visually-hidden" data-i18n="rm.issue">Incidencia</span> #506</a>
+          </p>
+        </li>
       </ul>
     </section>
 
@@ -272,7 +458,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

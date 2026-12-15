@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TotalDrop neden bağışa ihtiyaç duyuyor</title>
-  <meta name="description" content="TotalDrop ücretsiz; reklamı ve yatırımcısı yok. Bugün ve 1.0'a giden yolda bütün maliyetleri ve bağışların neye gittiği.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="TotalDrop ücretsiz; reklamı ve yatırımcısı yok. Bağış hedefi yok: her bağışı yayımlar, yalnız burada listelenen maliyetlere gelen kadar harcarız.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/tr/donate/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/donate/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/donate/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/donate/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/donate/">
   <meta property="og:title" content="TotalDrop neden bağışa ihtiyaç duyuyor">
-  <meta property="og:description" content="TotalDrop ücretsiz; reklamı ve yatırımcısı yok. Bugün ve 1.0'a giden yolda bütün maliyetleri ve bağışların neye gittiği.">
+  <meta property="og:description" content="TotalDrop ücretsiz; reklamı ve yatırımcısı yok. Bağış hedefi yok: her bağışı yayımlar, yalnız burada listelenen maliyetlere gelen kadar harcarız.">
   <meta property="og:url" content="https://totaldrop.app/tr/donate/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="donate">
   <a class="skip" href="#main" data-i18n="skip">İçeriğe geç</a>
 
   <header class="top">
     <a class="brand" href="/tr/" aria-label="TotalDrop ana sayfası" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Ana menü" data-i18n-label="nav.label">
       <a href="/tr/#why" data-i18n="nav.why">Neden TotalDrop</a>
       <a href="/tr/#how" data-i18n="nav.how">Nasıl çalışır</a>
       <a href="/tr/#security" data-i18n="nav.security">Güvenlik</a>
-      <a href="/tr/download/" data-i18n="nav.download">İndir</a>
+      <a class="nav-dl" href="/tr/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">İndir</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Koyu temaya geç</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Açık temaya geç</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Dil</a>
       <select class="lang" id="lang-select" aria-label="Dil" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,9 +85,9 @@
   <main id="main">
     <p class="lang-note" role="note" hidden></p>
     <section class="dl-hero" aria-labelledby="don-title">
-      <p class="eyebrow" data-i18n="don.eyebrow">Bağışlar · fiyatlar 28 Ekim 2026 itibarıyla</p>
+      <p class="eyebrow" data-i18n="don.eyebrow">Bağışlar · güncelleme: Aralık 2026</p>
       <h1 id="don-title" data-i18n="don.title">TotalDrop neden bağışa ihtiyaç duyuyor</h1>
-      <p class="lede" data-i18n="don.lede">TotalDrop herkes için ücretsiz ve öyle kalacak: reklam yok, ücretli sürüm yok, yatırımcı yok, satılacak veri yok. Yine de bazı şeyler para tutuyor. Bu sayfa hepsini tek tek listeler; bağışınızın tam olarak neye gittiğini görebilirsiniz.</p>
+      <p class="lede" data-i18n="don.lede">TotalDrop herkes için ücretsiz ve öyle kalacak: reklam yok, ücretli sürüm yok, yatırımcı yok, satılacak veri yok. Bir bağış hedefi koymuyoruz; ne kadar gelirse aşağıdaki sırayla o kadar harcıyoruz.</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://github.com/sponsors/ozdil" data-i18n="don.cta">GitHub'da destek olun</a>
       </div>
@@ -84,39 +95,38 @@
 
     <section class="block" aria-labelledby="don-raised">
       <h2 id="don-raised" data-i18n="don.raised.title">Şimdiye kadar toplanan</h2>
-      <dl class="costs">
+      <dl class="costs costs-2">
         <div><dt data-i18n="don.raised.t1">0 USD toplandı</dt><dd data-i18n="don.raised.d1">Proje başladığından beri gelen bağışlar</dd></div>
-        <div><dt data-i18n="don.raised.t2">39,20 USD harcandı</dt><dd data-i18n="don.raised.d2">Alan adı ve Google Play hesabı; şimdiye kadar projeyi yürüten kişi ödedi. Claude koltukları, bağışlar ödemeye başlayınca buraya eklenir</dd></div>
-        <div><dt data-i18n="don.raised.t3">Hedef 2.575 USD</dt><dd data-i18n="don.raised.d3">Bu sayfadaki bütün maliyetlerin bir yıllık toplamı</dd></div>
+        <div><dt data-i18n="don.raised.t2">39,20 USD harcandı</dt><dd data-i18n="don.raised.d2">Alan adı ve Google Play hesabı; şimdiye kadar proje yöneticisi ödedi. Diğer kalemler yalnız bağışlarla karşılandığında buraya eklenir.</dd></div>
       </dl>
-      <progress class="goal" value="0" max="2575" aria-labelledby="don-goal-label">0%</progress>
-      <p class="note" id="don-goal-label" data-i18n="don.raised.goal">İlk yıl için 2.575 USD'nin 0'ı: %0. Güncelleme: 11 Kasım 2026.</p>
-      <div class="compare-wrap">
+      <p class="note" data-i18n="don.raised.note">Bağış hedefi yok: yalnız gelen kadar harcarız. Döküm güncellemesi: Aralık 2026.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-ledger-caption">
         <table class="req narrow">
-          <caption data-i18n="don.ledger.caption">Her ay, kalem kalem</caption>
+          <caption id="don-ledger-caption" data-i18n="don.ledger.caption">Her ay, kalem kalem</caption>
           <thead><tr><th scope="col" data-i18n="don.ledger.month">Ay</th><th scope="col" data-i18n="don.ledger.in">Gelen</th><th scope="col" data-i18n="don.ledger.out">Giden</th><th scope="col" data-i18n="don.ledger.what">Ne için</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.ledger.m1">Ekim 2026</th><td>0 USD</td><td data-i18n="don.m.3920">39,20 USD</td><td data-i18n="don.ledger.m1.w">totaldrop.app alan adı, 14,20 USD; Google Play geliştirici hesabı, 25 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m2">Kasım 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.free">0 USD</td><td data-i18n="don.ledger.m2.w">Bağış gelmedi ve ortak altyapı ücreti oluşmadı; geliştiriciler en üst seviye Google AI Ultra (Gemini) ve Claude aboneliklerini kişisel olarak karşıladı</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m1">Ekim 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.m.3920">39,20 USD</td><td data-i18n="don.ledger.m1.w">totaldrop.app alan adı, 14,20 USD; Google Play geliştirici hesabı, 25 USD</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
     <section class="block" aria-labelledby="don-budget">
-      <h2 id="don-budget" data-i18n="don.budget.title">Bütün maliyetler, kalem kalem</h2>
-      <div class="compare-wrap">
+      <h2 id="don-budget" data-i18n="don.budget.title">Bağışlar sırasıyla nereye gider</h2>
+      <p data-i18n="don.budget.d">Projenin olası gider kalemleri ve referans fiyatları, bağışların karşılayacağı öncelik sırasıyla aşağıdadır. Yıllık toplam ya da bağış hedefi yoktur: ne kadar gelirse en üstten başlayarak o kadar harcarız. Ücretsiz olanlar ücretsiz kalır.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-budget">
         <table class="req stack">
-          <thead><tr><th scope="col" data-i18n="don.col.item">Kalem</th><th scope="col" data-i18n="don.col.for">Ne için</th><th scope="col" data-i18n="don.col.when">Ne zaman</th><th scope="col" data-i18n="don.col.year">Yıllık</th></tr></thead>
+          <thead><tr><th scope="col" data-i18n="don.col.item">Kalem</th><th scope="col" data-i18n="don.col.for">Ne için</th><th scope="col" data-i18n="don.col.when">Ne zaman</th><th scope="col" data-i18n="don.col.cost">Referans tutar</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.b1">totaldrop.app alan adı</th><td data-i18n="don.b1.f">Sitenin ve bütün sunucuların adresi; Cloudflare'de maliyet fiyatına kayıtlı</td><td class="when" data-i18n="don.b1.w">Şimdi</td><td class="cost" data-i18n="don.m.1420">14,20 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Site, buluşma sunucusu ve aktarma sunucusu. Aktarma trafiği günlük ücretsiz sınırları aşana kadar ücretsiz; sonra ayda 5 USD, içinde 1 milyon istek ve 400.000 GB-saniye</td><td class="when" data-i18n="don.b2.w">Aktarma yoğunlaşınca</td><td class="cost">60 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple, iPhone, iPad ve Mac'te yalnızca imzalı ve onaylı uygulamaların uyarısız çalışmasına izin veriyor</td><td class="when" data-i18n="don.b3.w">iOS ve macOS'tan önce</td><td class="cost">99 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.b1">totaldrop.app alan adı</th><td data-i18n="don.b1.f">Sitenin ve bütün sunucuların adresi; Cloudflare'de maliyet fiyatına kayıtlı</td><td class="when" data-i18n="don.b1.w">Şimdi</td><td class="cost" data-i18n="don.m.1420y">14,20 USD / yıl</td></tr>
+            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Site, buluşma sunucusu ve aktarma sunucusu. Aktarma trafiği günlük ücretsiz sınırları aşana kadar ücretsiz; sonra ayda 5 USD, içinde 1 milyon istek ve 400.000 GB-saniye</td><td class="when" data-i18n="don.b2.w">Aktarma yoğunlaşınca</td><td class="cost" data-i18n="don.m.5m">5 USD / ay</td></tr>
+            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple, iPhone, iPad ve Mac'te yalnızca imzalı ve onaylı uygulamaların uyarısız çalışmasına izin veriyor</td><td class="when" data-i18n="don.b3.w">iOS ve macOS'tan önce</td><td class="cost" data-i18n="don.m.99y">99 USD / yıl</td></tr>
+            <tr><th scope="row" data-i18n="don.b9">Yapay zekâ geliştirme araçları</th><td data-i18n="don.b9.f">Bakımcıların kodu ve siteyi yazmak, incelemek ve çevirmek için kullandığı yapay zekâ asistanları (Claude, Antigravity / Gemini ve benzeri araçlar). Yalnız bağışlar elverdiğince karşılanır; aksi durumda bakımcılar kendi ceplerinden öder.</td><td class="when" data-i18n="don.b9.w">Bağışlar elverdiğince</td><td class="cost" data-i18n="don.flex">Sabit tutar yok</td></tr>
             <tr><th scope="row" data-i18n="don.b5">Cloudflare STUN</th><td data-i18n="don.b5.f">Her cihaza açık adresini söyler; iki cihaz böylece doğrudan bağlanabilir</td><td class="when" data-i18n="don.b5.w">Şimdi</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b6">GitHub</th><td data-i18n="don.b6.f">Kod, otomatik derlemeler ve sürüm indirmeleri; açık kaynak için ücretsiz</td><td class="when" data-i18n="don.b5.w">Şimdi</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b7">Google Play geliştirici hesabı</th><td data-i18n="don.b7.f">Android uygulamasını yayımlamak; bir kerelik ücret, ödendi</td><td class="when" data-i18n="don.b7.w">Bir kez ödendi</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b9">Claude Team, iki premium koltuk</th><td data-i18n="don.b9.f">İki bakımcının kodu ve siteyi yazmak, incelemek ve çevirmek için kullandığı yapay zekâ asistanı. Anthropic'in Team planında premium koltuk yıllık faturada ayda 100 USD, aylık faturada 125 USD. Şimdilik bakımcılar kendi ceplerinden ödüyor. Kaynak: claude.com/pricing (11 Kasım 2026)</td><td class="when" data-i18n="don.b5.w">Şimdi</td><td class="cost" data-i18n="don.m.2400">2.400 USD</td></tr>
           </tbody>
-          <tfoot><tr><th scope="row" colspan="3" data-i18n="don.total">Toplam</th><td class="cost" data-i18n="don.total.c">Yaklaşık 2.575 USD</td></tr></tfoot>
         </table>
       </div>
     </section>
@@ -124,7 +134,7 @@
     <section class="block" aria-labelledby="don-relay">
       <h2 id="don-relay" data-i18n="don.relay.title">Aktarma büyürse</h2>
       <p data-i18n="don.relay.d">Aktarımların çoğu doğrudan bağlanır ve hiçbir şeye mal olmaz. Doğrudan bağlanamayanlar aktarma sunucusundan geçer. Daha fazla hız gerekirse Cloudflare Realtime TURN bunları her kullanıcıya yakın bir noktadan UDP ile taşır: ayda ilk 1.000 GB ücretsiz, sonrası GB başına 0,05 USD. Trafik arttıkça bunu bağışlar karşılayacak.</p>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-relay">
         <table class="req narrow">
           <thead><tr><th scope="col" data-i18n="don.relay.c1">Aylık aktarılan trafik</th><th scope="col" data-i18n="don.relay.c2">Aylık</th><th scope="col" data-i18n="don.relay.c3">Yıllık</th></tr></thead>
           <tbody>
@@ -148,6 +158,7 @@
       <ul class="notes">
         <li data-i18n="don.how.h1">Bağışlar, proje yöneticisinin kişisel GitHub Sponsors sayfası üzerinden (bir kez ya da her ay) ya da Buy Me a Coffee sayfası üzerinden yapılır. Proje büyüdüğünde TotalDrop adına bir hesaba geçilecek.</li>
         <li data-i18n="don.how.h2">Yalnızca bu sayfadaki maliyetler için kullanılır. Bir maliyet eklendiğinde ya da değiştiğinde önce bu sayfa değişir.</li>
+        <li data-i18n="don.how.h5">Bağış hedefi yoktur. Yalnız gelen kadar, yukarıdaki öncelik sırasıyla harcarız; artan tutar gelecek giderler ve güvenlik denetimi için saklanır.</li>
         <li data-i18n="don.how.h3">Her ay ne geldiğini ve nereye gittiğini burada ve projenin deposunda yayımlarız.</li>
         <li data-i18n="don.how.h4">Bağış özellik, öncelik ya da uygulama üzerinde söz hakkı satın almaz. Herkes aynı TotalDrop'u kullanır.</li>
       </ul>
@@ -176,7 +187,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

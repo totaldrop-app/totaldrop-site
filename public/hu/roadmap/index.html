@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>A TotalDrop ütemterve</title>
   <meta name="description" content="Mi készült el, mi jön ezután és mi később a TotalDropban, platformonként, az 1.0-s verzióig vezető úton.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/hu/roadmap/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/roadmap/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/roadmap/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="Mi készült el, mi jön ezután és mi később a TotalDropban, platformonként, az 1.0-s verzióig vezető úton.">
   <meta property="og:url" content="https://totaldrop.app/hu/roadmap/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="roadmap">
   <a class="skip" href="#main" data-i18n="skip">Ugrás a tartalomhoz</a>
 
   <header class="top">
     <a class="brand" href="/hu/" aria-label="A TotalDrop kezdőlapja" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Főmenü" data-i18n-label="nav.label">
       <a href="/hu/#why" data-i18n="nav.why">Miért a TotalDrop</a>
       <a href="/hu/#how" data-i18n="nav.how">Hogyan működik</a>
       <a href="/hu/#security" data-i18n="nav.security">Biztonság</a>
-      <a href="/hu/download/" data-i18n="nav.download">Letöltés</a>
+      <a class="nav-dl" href="/hu/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Letöltés</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Váltás sötét témára</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Váltás világos témára</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Nyelv</a>
       <select class="lang" id="lang-select" aria-label="Nyelv" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,174 +85,349 @@
   <main id="main">
     <p class="lang-note" role="note">Ez a fordítás vázlat, ellenőrzése folyamatban van.</p>
     <section class="dl-hero" aria-labelledby="rm-title">
-      <p class="eyebrow" data-i18n="rm.eyebrow">Ütemterv · frissítve: 2026. október 30.</p>
+      <p class="eyebrow" data-i18n="rm.eyebrow">Ütemterv · frissítve: 2026. december</p>
       <h1 id="rm-title" data-i18n="rm.title">Mi vár a TotalDropra</h1>
       <p class="lede" data-i18n="rm.lede">A dátumok célok, nem ígéretek: egy funkció csak akkor jelenik meg, ha biztonságos. Minden lépés követhető a nyilvános tárolóban.</p>
+    </section>
+
+    <section class="block" aria-labelledby="rm-order">
+      <h2 id="rm-order" data-i18n="rm.o.title">A sorrend, amelyben dolgozunk</h2>
+      <ol class="rm-order" role="list">
+        <li>
+          <h3 data-i18n="rm.o1.t">Stabilitás</h3>
+          <p data-i18n="rm.o1.d">Minden átvitel célba ér, bármilyen hálózaton, és megszakadt kapcsolat után is.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o2.t">A választható fiók</h3>
+          <p data-i18n="rm.o2.d">A saját eszközeid és mentett partnereid, kódok nélkül és a szervereinken tárolt fiókok nélkül.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o3.t">További platformok</h3>
+          <p data-i18n="rm.o3.d">Windows, iPhone, iPad és Mac.</p>
+        </li>
+      </ol>
+      <p class="note" data-i18n="rm.o.note">Egy új ötlet beáll ebbe a sorba; nem előzi meg.</p>
     </section>
 
     <section class="block rm-phase is-done" aria-labelledby="rm-done">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.done.state">Kész</span>
-        <h2 id="rm-done" data-i18n="rm.done.when">2026. október</h2>
+        <h2 id="rm-done" data-i18n="rm.done.when">2026. október és november</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.d1.t">Nyílt protokoll</h3>
-            <p data-i18n="rm.d1.d">TotalDrop Protocol v0: átviteli kódok CPace-szel, Noise XXpsk3 posztkvantum ML-KEM-768-cal, QUIC egyszer használatos kulcsokkal. Leírva, hogy bárki készíthessen vele kompatibilis alkalmazást.</p>
-            <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d2.t">Parancssori kliens</h3>
-            <p data-i18n="rm.d2.d">Küldés és fogadás terminálból Linuxon, macOS-en és Windowson.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d3.t">Android béta</h3>
-            <p data-i18n="rm.d3.d">Küldés és fogadás kóddal, a saját nyelveden, a telefon színeivel. A Google Playen meghívással.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.d1.t">Nyílt protokoll</h3>
+          <p data-i18n="rm.d1.d">TotalDrop Protocol v0: átviteli kódok CPace-szel, Noise XXpsk3 posztkvantum ML-KEM-768-cal, QUIC egyszer használatos kulcsokkal. Leírva, hogy bárki készíthessen vele kompatibilis alkalmazást.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d2.t">Parancssori kliens</h3>
+          <p data-i18n="rm.d2.d">Küldés és fogadás Linux-terminálból, vagy fordítás forrásból Cargóval (előre lefordított macOS- és Windows-binárisok tervezve).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d3.t">Android béta</h3>
+          <p data-i18n="rm.d3.d">Küldés és fogadás kóddal, a saját nyelveden, a telefon színeivel. A Google Playen meghívással.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d4.t">Linux-alkalmazás</h3>
-            <p data-i18n="rm.d4.d">Qt 6 és natív Wayland. Élőben követi a KDE Plasma, a Hyprland és az Omarchy témáját. Csomagok Archhoz, Debianhoz, Ubuntuhoz és Fedorához.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d4.t">Linux-alkalmazás</h3>
+          <p data-i18n="rm.d4.d">Qt 6 és natív Wayland. Élőben követi a KDE Plasma, a Hyprland és az Omarchy témáját. Csomagok Archhoz, Debianhoz, Ubuntuhoz és Fedorához.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d5.t">Tűzfalakon át</h3>
-            <p data-i18n="rm.d5.d">Mindkét eszköz figyel és kapcsolatot is kezdeményez, így az egyik oldali tűzfal már nem állítja meg az átvitelt.</p>
-            <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n1.t">Az interneten keresztül</h3>
-            <p data-i18n="rm.n1.d">Az eszközök STUN-nal megtudják a nyilvános címüket, és a legtöbb otthoni routeren át közvetlenül kapcsolódnak. Ha ez nem lehetséges, a titkosított forgalom a Cloudflare-en futó továbbító szerverünkön megy át, amely nem tudja elolvasni.</p>
-            <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n2.t">Adatvédelmi mód a parancssorban</h3>
-            <p data-i18n="rm.n2.d">Csak továbbító szerveren át: a másik fél sosem tudja meg az IP-címedet.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x7.t">Adatvédelmi mód az alkalmazásokban</h3>
-            <p data-i18n="rm.x7.d">Egyetlen kapcsoló a Beállításokban: minden a továbbító szerveren megy át, így a másik eszköz sosem tudja meg az IP-címedet.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d5.t">Tűzfalakon át</h3>
+          <p data-i18n="rm.d5.d">Mindkét eszköz figyel és kapcsolatot is kezdeményez, így az egyik oldali tűzfal már nem állítja meg az átvitelt.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n1.t">Az interneten keresztül</h3>
+          <p data-i18n="rm.n1.d">Az eszközök STUN-nal megtudják a nyilvános címüket, és a legtöbb otthoni routeren át közvetlenül kapcsolódnak. Ha ez nem lehetséges, a titkosított forgalom a Cloudflare-en futó továbbító szerverünkön megy át, amely nem tudja elolvasni.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n2.t">Adatvédelmi mód a parancssorban</h3>
+          <p data-i18n="rm.n2.d">Csak továbbító szerveren át: a másik fél sosem tudja meg az IP-címedet.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/68"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #68</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x7.t">Adatvédelmi mód az alkalmazásokban</h3>
+          <p data-i18n="rm.x7.d">Egyetlen kapcsoló a Beállításokban: minden a továbbító szerveren megy át, így a másik eszköz sosem tudja meg az IP-címedet.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android · Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x8.t">Linux ARM-on</h3>
-            <p data-i18n="rm.x8.d">.deb és .rpm csomagok ARM64-es számítógépekhez, például Snapdragon X és NVIDIA RTX Spark gépekhez.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/124"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #124</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x8.t">Linux ARM-on</h3>
+          <p data-i18n="rm.x8.d">.deb és .rpm csomagok ARM64-es számítógépekhez, például Snapdragon X és NVIDIA RTX Spark gépekhez.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x9.t">A saját nyelveden</h3>
-            <p data-i18n="rm.x9.d">Az alkalmazások és ez a weboldal 35 nyelven, a régiód számformátumaival. Anyanyelvi beszélők ellenőrzik a vázlatokat.</p>
-            <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/86"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #86</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x9.t">A saját nyelveden</h3>
+          <p data-i18n="rm.x9.d">Az alkalmazások és ez a weboldal 35 nyelven, a régiód számformátumaival. Anyanyelvi beszélők ellenőrzik a vázlatokat.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/52"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #52</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/127"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #127</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d6.t">Szöveg és vágólap küldése</h3>
+          <p data-i18n="rm.d6.d">Küldj jegyzetet, linket vagy amit kimásoltál. Másolható szövegként érkezik, nem fájlként.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/313"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #313</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/326"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #326</a>
+          </p>
+        </li>
       </ul>
     </section>
     <section class="block rm-phase is-now" aria-labelledby="rm-now">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.now.state">Most</span>
-        <h2 id="rm-now" data-i18n="rm.now.when">2026. november</h2>
+        <h2 id="rm-now" data-i18n="rm.now.when">2026. december</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x1.t">QR-kód beolvasása kamerával</h3>
-            <p data-i18n="rm.x1.d">A kód beírása helyett tartsd a telefont a küldő képernyője felé.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.s1.t">Stabilabb átvitelek</h3>
+          <p data-i18n="rm.s1.d">Az átvitelnek folytatódnia kell, amikor a telefon elhagyja a képernyőt, a laptop alvó módba lépne, vagy csak a továbbító szerver jut át.</p>
+          <p class="rm-status" data-i18n="rm.s1.s">Kész: egy rövid hálózati kiesés már nem szakítja meg az átvitelt, és Linuxon a gép ébren marad átvitel közben (0.3.0-beta.7). A következő Android-kiadásban: egyszer engedélyt kér az akkukorlátozás nélküli futáshoz. Következő: háttérfutás és alvás más platformokon, valamint stabilabb, gyorsabb relés átvitel.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/340"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #340</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/185"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #185</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d8.t">Gyakrabban közvetlen kapcsolat</h3>
+          <p data-i18n="rm.d8.d">IPv6-utak, Linuxon pedig egy port az otthoni routeren, amely csak az átvitelre nyílik meg, és utána bezárul, így kevesebb átvitelnek kell a továbbító szerver.</p>
+          <p class="rm-status" data-i18n="rm.d8.s">Linuxon kész (0.3.0-beta.7): közvetlen IPv6-útvonalak és ideiglenes routerport-nyitás. A következő Android-kiadásban: IPv6-útvonalak.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/403"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #403</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/406"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #406</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f1.t">Küldj onnan, ahol vagy</h3>
+          <p data-i18n="rm.f1.d">Küldj anélkül, hogy előbb megnyitnád a TotalDropot: a megosztás menüből, kijelölt szövegből vagy a fájlkezelőből.</p>
+          <p class="rm-status" data-i18n="rm.f1.s">Kész: megosztás menü, szövegkijelölés, vágólap és ikon-parancsikonok Androidon; fogadási linkek, vágólap-művelet az indítóban és jobb kattintás a Dolphinban, a Nautilusban és a Nemóban Linuxon. A következő kiadásokban: az alkalmazást megnyitó fogadási linkek Androidon. Következik: csempe a Gyorsbeállításokban Androidon és a KDE Megosztás menüje Linuxon.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/53"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #53</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/54"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #54</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x1.t">QR-kód beolvasása kamerával</h3>
+          <p data-i18n="rm.x1.d">A kód beírása helyett tartsd a telefont a küldő képernyője felé.</p>
+          <p class="rm-status" data-i18n="rm.x1.s">A következő Android-kiadásban: QR-kódok megjelenítése és beolvasása kamerával.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x2.t">Fogadás a böngészőben</h3>
-            <p data-i18n="rm.x2.d">Nyiss meg egy linket, írd be a kódot, mentsd a fájlokat. Nem kell semmit telepíteni, és továbbra is végpontok között titkosított.</p>
-            <span class="rm-plat">Web</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/29"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #29</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-next">
+    <section class="block rm-phase" aria-labelledby="rm-next">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.next.state">Következik</span>
         <h2 id="rm-next" data-i18n="rm.next.when">2026–27 tele</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x3.t">Megszakadt átvitelek folytatása</h3>
-            <p data-i18n="rm.x3.d">A megszakadt kapcsolat ott folytatódik, ahol abbamaradt, és nem küldi újra azt, ami már megérkezett.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.x3.t">Megszakadt átvitelek folytatása</h3>
+          <p data-i18n="rm.x3.d">A megszakadt kapcsolat ott folytatódik, ahol abbamaradt, és nem küldi újra azt, ami már megérkezett.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x4.t">Váltás továbbításról közvetlen kapcsolatra</h3>
-            <p data-i18n="rm.x4.d">A továbbító szerveren át indult átvitel közvetlen útra vált, amint megnyílik egy.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/31"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #31</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x4.t">Váltás továbbításról közvetlen kapcsolatra</h3>
+          <p data-i18n="rm.x4.d">A továbbító szerveren át indult átvitel közvetlen útra vált, amint megnyílik egy, és azonnal reagál, ha a hálózat megváltozik, ahelyett hogy a csendre várna.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x5.t">Windows-alkalmazás</h3>
-            <p data-i18n="rm.x5.d">Natív alkalmazás Windows 11-hez. Aláírva, amint az adományok fedezik a tanúsítványt.</p>
-            <span class="rm-plat">Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x6.t">Arch User Repository</h3>
-            <p data-i18n="rm.x6.d">Telepítés és frissítés az AUR-segédeddel.</p>
-            <span class="rm-plat">Linux</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/32"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #32</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c1.t">Óriási mappák, kevés memória</h3>
+          <p data-i18n="rm.c1.d">A fájllista darabonként olvasódik be, így még egy nagyon hosszú listájú mappa is kevés memóriát kér a fogadó oldalon.</p>
+          <p class="rm-status" data-i18n="rm.c1.s">A következő kiadásokban: folyamatos manifest- és protokoll-dekódolás a magban.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/47"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #47</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f2.t">Flathub és Steam Deck</h3>
+          <p data-i18n="rm.f2.d">A TotalDrop a Flathubon, és kipróbálva a Steam Decken asztali és játék módban is. Ugyanaz a Linux-alkalmazás, nem külön egy.</p>
+          <p class="rm-status" data-i18n="rm.f2.s">Kész: a Flatpak a CI-unkban készül. Következik: a beküldés a Flathubra.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · Steam Deck</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/295"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #295</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x6.t">Csomagkezelők</h3>
+          <p data-i18n="rm.x6.d">Kész parancssori programok a CI-unkból, aztán Homebrew, Scoop, AUR és winget.</p>
+          <p class="rm-status" data-i18n="rm.x6.s">Tervezve (0015-ös döntés); elkészült az Arch PKGBUILD és az AUR-előkészítés. Következő: előre fordított CLI-binárisok, Homebrew, Scoop és winget.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · macOS · Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/34"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #34</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/344"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #344</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-later">
+    <section class="block rm-phase" aria-labelledby="rm-later">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.later.state">Később</span>
         <h2 id="rm-later" data-i18n="rm.later.when">2027</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.l1.t">iPhone, iPad és Mac</h3>
-            <p data-i18n="rm.l1.d">Natív alkalmazások, amint az adományok fedezik az Apple fejlesztői fiókot.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.l3.t">Fiók, amelyet a szerver soha nem tárol</h3>
+          <p data-i18n="rm.l3.d">Opcionális: nincs e-mail, telefon, jelszó vagy beírandó szám. A fiókot az eszközeid őrzik; a saját eszközeid egymásnak, a mentett partnereid pedig neked küldenek, kód nélkül.</p>
+          <p class="rm-status" data-i18n="rm.l3.s">Megtervezve (0013-as döntés); hat formális modelljét a Tamarin bizonyítóval ellenőrizzük. Következik: a többi modell és egy kriptográfus független átnézése, aztán a szerver és az alkalmazások.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/37"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #37</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/251"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #251</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l4.t">Mentett névjegyek</h3>
+          <p data-i18n="rm.l4.d">Párosíts egyszer, ellenőrizz négy szót, és utána kód nélkül küldhetsz annak a személynek.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/38"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #38</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x5.t">Windows-alkalmazás</h3>
+          <p data-i18n="rm.x5.d">Natív Windows 11-alkalmazás a Microsoft Store-ból.</p>
+          <p class="rm-status" data-i18n="rm.x5.s">Megtervezve (0016-os döntés).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/33"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #33</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l1.t">iPhone, iPad és Mac</h3>
+          <p data-i18n="rm.l1.d">Natív alkalmazások, amint az adományok fedezik az Apple fejlesztői fiókot.</p>
+          <p class="rm-meta">
             <span class="rm-plat">iOS · macOS</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l2.t">Linkek és offline kézbesítés</h3>
-            <p data-i18n="rm.l2.d">Küldés olyannak, aki nincs online: egy titkosított másolat legfeljebb 7 napig vár, és csak a link nyitja meg.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/35"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #35</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l2.t">Linkek és offline kézbesítés</h3>
+          <p data-i18n="rm.l2.d">Küldés olyannak, aki nincs online: egy titkosított másolat legfeljebb 7 napig vár, és csak a link nyitja meg.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l3.t">Fiók, amelyet a szerver soha nem tárol</h3>
-            <p data-i18n="rm.l3.d">Opcionális: nincs e-mail, telefon, jelszó vagy beírandó szám. A fiókot az eszközeid őrzik; a saját eszközeid egymásnak, a mentett partnereid pedig neked küldenek, kód nélkül.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/36"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #36</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c2.t">Még több közvetlen út</h3>
+          <p data-i18n="rm.c2.d">Eszköz megtalálása ugyanazon a hálózaton internet nélkül is, gyakoribb átjutás a szigorú routereken, és egy második, talán gyorsabb közvetítőszerver mérése.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l4.t">Mentett névjegyek</h3>
-            <p data-i18n="rm.l4.d">Párosíts egyszer, ellenőrizz négy szót, és utána kód nélkül küldhetsz annak a személynek.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/401"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #401</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l5.t">Adatvédelmi mód Toron keresztül</h3>
+          <p data-i18n="rm.l5.d">A továbbító szerver Toron keresztül, kiegyenlített méretekkel, hogy még a szervereink se lássák az IP-címedet.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l5.t">Adatvédelmi mód Toron keresztül</h3>
-            <p data-i18n="rm.l5.d">A továbbító szerver Toron keresztül, kiegyenlített méretekkel, hogy még a szervereink se lássák az IP-címedet.</p>
-            <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/39"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #39</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-v1">
+    <section class="block rm-phase" aria-labelledby="rm-v1">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.v1.state">1.0-s verzió</span>
         <h2 id="rm-v1" data-i18n="rm.v1.when">Az audit után</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.v1.t">Független biztonsági audit</h3>
-            <p data-i18n="rm.v1.d">Egy külső cég átvizsgálja a protokollt, a kriptográfiát és a nem megbízható bemenetet kezelő kódot. A teljes jelentés nyilvános lesz.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.v1.t">Független biztonsági audit</h3>
+          <p data-i18n="rm.v1.d">Egy külső cég átvizsgálja a protokollt, a kriptográfiát és a nem megbízható bemenetet kezelő kódot. A teljes jelentés nyilvános lesz.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v2.t">A kézfogás formális modellje</h3>
-            <p data-i18n="rm.v2.d">ProVerif- vagy Tamarin-bizonyítás arról, hogy a hibrid kézfogás betartja az ígéreteit.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/40"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #40</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v2.t">A kézfogás formális modellje</h3>
+          <p data-i18n="rm.v2.d">Tamarin-bizonyítás arról, hogy a hibrid kézfogás betartja az ígéreteit.</p>
+          <p class="rm-status" data-i18n="rm.v2.s">Kész a tárolóban: a v0 hibrid kézfogás Tamarin-modellje.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v3.t">Posztkvantum aláírások</h3>
-            <p data-i18n="rm.v3.d">Az eszközkulcsok az Ed25519 mellé ML-DSA-65-öt is kapnak, így még egy jövőbeli kvantumszámítógép sem adhatja ki magát helyetted.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/41"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #41</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v3.t">Posztkvantum aláírások</h3>
+          <p data-i18n="rm.v3.d">Az eszközkulcsok az Ed25519 mellé ML-DSA-65-öt is kapnak, így még egy jövőbeli kvantumszámítógép sem adhatja ki magát helyetted.</p>
+          <p class="rm-status" data-i18n="rm.v3.s">Folyamatban: hibrid Ed25519 + ML-DSA-65 eszköztanúsítványok hozzáadva a maghoz.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v4.t">Közösségi továbbító szerverek</h3>
-            <p data-i18n="rm.v4.d">Akik akarják, mások által üzemeltetett továbbító szervereket is használhatnak egy aláírt listáról.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/42"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #42</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v4.t">Közösségi továbbító szerverek</h3>
+          <p data-i18n="rm.v4.d">Akik akarják, mások által üzemeltetett továbbító szervereket is használhatnak egy aláírt listáról.</p>
+          <p class="rm-status" data-i18n="rm.v4.s">Folyamatban: aláírt közösségi reléjegyzék és kifejezett CLI-engedélyezés beolvasztva.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Minden platform</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/43"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #43</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="block rm-phase is-no" aria-labelledby="rm-no">
+      <header class="rm-head">
+        <span class="road-state" data-i18n="rm.no.state">Nem tervezzük</span>
+        <h2 id="rm-no" data-i18n="rm.no.when">Amit úgy döntöttünk, hogy nem csinálunk</h2>
+      </header>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.no1.t">Küldés vagy fogadás böngészőben</h3>
+          <p data-i18n="rm.no1.d">Mindkettő mindig TotalDrop-alkalmazásban történik. Egy weboldal kódja minden megnyitáskor a szerverünkről érkezik, így aki a webhelyet irányítja, elolvashatná a fájlokat. Az alkalmazás alá van írva, és egyszer ellenőrizzük.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/221"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #221</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/30"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #30</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no2.t">Telefonok összeérintése (NFC)</h3>
+          <p data-i18n="rm.no2.d">Csak két telefon között segítene. A QR-kód beolvasása ugyanezt minden eszközön elvégzi majd.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/505"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #505</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no3.t">Rajok, mint a BitTorrent</h3>
+          <p data-i18n="rm.no3.d">Abban segítenek, hogy sokan osszanak meg egy fájlt, nem egy két eszköz közötti privát átvitelben, és idegeneknek mutatják meg, mit osztanak meg és melyik IP-címről.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/506"><span class="visually-hidden" data-i18n="rm.issue">Hibajegy</span> #506</a>
+          </p>
+        </li>
       </ul>
     </section>
 
@@ -272,7 +458,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

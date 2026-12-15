@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TotalDrop 品牌</title>
   <meta name="description" content="TotalDrop 的标志及其动效、颜色、字体、按钮和图标，使用方法，以及可下载的标志文件。">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/zh-Hans/brand/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/brand/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/brand/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="TotalDrop 的标志及其动效、颜色、字体、按钮和图标，使用方法，以及可下载的标志文件。">
   <meta property="og:url" content="https://totaldrop.app/zh-Hans/brand/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="brand">
   <a class="skip" href="#main" data-i18n="skip">跳到正文</a>
 
   <header class="top">
     <a class="brand" href="/zh-Hans/" aria-label="TotalDrop 首页" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="主菜单" data-i18n-label="nav.label">
       <a href="/zh-Hans/#why" data-i18n="nav.why">为什么选择 TotalDrop</a>
       <a href="/zh-Hans/#how" data-i18n="nav.how">工作原理</a>
       <a href="/zh-Hans/#security" data-i18n="nav.security">安全</a>
-      <a href="/zh-Hans/download/" data-i18n="nav.download">下载</a>
+      <a class="nav-dl" href="/zh-Hans/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">下载</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">切换到深色主题</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">切换到浅色主题</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">语言</a>
       <select class="lang" id="lang-select" aria-label="语言" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -76,7 +87,7 @@
     <section class="dl-hero bk-hero" aria-labelledby="bk-title">
       <p class="eyebrow" data-i18n="bk.eyebrow">品牌规范</p>
       <h1 id="bk-title" data-i18n="bk.title">TotalDrop 品牌</h1>
-      <p class="lede" data-i18n="bk.lede">一个标志，一种强调色，两款字体。其余一切都来自 TotalDrop 所运行的系统。本页介绍各个组成部分、使用方法以及下载位置。</p>
+      <p class="lede" data-i18n="bk.lede">一个标志，平静的中性表面，一种交互强调色，三款字体。其余一切都来自 TotalDrop 所运行的系统。本页展示各个组成部分、使用方法以及下载位置。</p>
       <div class="actions">
         <a class="btn btn-primary" href="#files" data-i18n="bk.cta">下载标志</a>
         <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/blob/main/docs/tasarim.md" data-i18n="bk.source">代码库中的设计规则</a>
@@ -97,6 +108,7 @@
           <li><a href="#voice" data-i18n="bk.vo.title">文案风格</a></li>
           <li><a href="#use" data-i18n="bk.use.title">名称和标志的使用</a></li>
           <li><a href="#files" data-i18n="bk.files.title">下载</a></li>
+          <li><a href="#social-kit" data-i18n="bk.social.title">社交媒体与媒体资料包</a></li>
         </ul>
       </nav>
     </section>
@@ -104,14 +116,14 @@
     <section class="block" id="principles" aria-labelledby="principles-title">
       <h2 id="principles-title" data-i18n="bk.p.title">少，但更好</h2>
       <p data-i18n="bk.p.lede">TotalDrop 遵循迪特·拉姆斯的理念：每个元素都有用途，没有用途的就去掉。</p>
-      <ul class="reasons">
+      <ul class="reasons" role="list">
         <li>
           <h3 data-i18n="bk.p1.t">融入系统</h3>
           <p data-i18n="bk.p1.d">应用的颜色、浅色或深色主题、图标和窗口都来自系统，在 Linux 上字体也来自系统。只有标志及其颜色在任何地方都保持不变。</p>
         </li>
         <li>
           <h3 data-i18n="bk.p2.t">每个界面只有一处强调</h3>
-          <p data-i18n="bk.p2.d">紫色只用于下一步唯一要做的事、链接和焦点环。其余都是纸上的墨。</p>
+          <p data-i18n="bk.p2.d">Beam Drop 标志保持纯粹的 Monochrome Ink（浅色 #14161D，深色 #F2F4F8）。在网页上，钴蓝用于主操作、链接与焦点环，中性 Mineral 表面让文字保持清晰。</p>
         </li>
         <li>
           <h3 data-i18n="bk.p3.t">不加特效</h3>
@@ -126,62 +138,63 @@
 
     <section class="block" id="mark" aria-labelledby="mark-title">
       <h2 id="mark-title" data-i18n="bk.mark.title">标志</h2>
-      <p data-i18n="bk.mark.lede">标志名为 Köşe，在土耳其语中意为“角”：一个带有一个直角的圆。圆代表整体（Total）；直角把它变成一滴水（Drop），并指向文件去往的方向。它也是文件的一角和设备屏幕的一角。</p>
+      <p data-i18n="bk.mark.lede">标志名为 Beam Drop：一枚直立的几何水滴，被一道 45° 对角传输光束利落一分为二。完整轮廓代表传输（Total），锐利的负空间通道展现数据在两台设备间直接传递（Drop）。</p>
       <div class="bk-grid bk-grid-3">
         <figure class="bk-fig">
           <div class="bk-stage bk-on-light">
-            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-violet" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-ink" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.light">浅色背景上</span>
-            <code>#6D4AE0</code>
+            <code>#14161D</code>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-on-dark">
-            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-glow" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-chalk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.dark">深色背景上</span>
-            <code>#A68BFF</code>
+            <code>#F2F4F8</code>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage">
             <svg viewBox="0 0 112 112" aria-hidden="true">
               <rect class="bk-guide" x="0.5" y="0.5" width="111" height="111"/>
-              <circle class="bk-guide bk-dash" cx="55" cy="57" r="42"/>
-              <path class="bk-ghost" d="M55 15H97V57A42 42 0 1 1 55 15Z"/>
-              <path class="bk-line" d="M55 15H97V57"/>
-              <circle class="bk-dot" cx="55" cy="57" r="2.5"/>
-              <circle class="bk-dot" cx="97" cy="15" r="2.5"/>
+              <line class="bk-guide bk-dash" x1="56" y1="6" x2="56" y2="106"/>
+              <circle class="bk-guide bk-dash" cx="56" cy="62.5" r="35"/>
+              <path class="bk-ghost" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/>
+              <line class="bk-line" x1="20" y1="98.5" x2="92" y2="26.5"/>
+              <circle class="bk-dot" cx="56" cy="62.5" r="2.5"/>
+              <circle class="bk-dot" cx="56" cy="13" r="2.5"/>
             </svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.build">结构</span>
-            <span data-i18n="bk.mark.build.d">在 112 单位的正方形上：一个圆心位于 55, 57、半径为 42 的圆，其右上四分之一补成位于 97, 15 的直角。圆向中心左下方偏移一个单位，使较重的直角一侧看起来居中。</span>
+            <span data-i18n="bk.mark.build.d">在 112 单位正方形画布上：圆心位于 56, 62.5、半径为 35 的底部圆沿 90° 切线汇至顶点 56, 13（宽 70、高 84.5）。一道宽 9.5 单位的 45° 负空间光束将水滴分为发送与接收两半。</span>
           </figcaption>
         </figure>
       </div>
       <div class="bk-grid bk-grid-2">
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg viewBox="-14 -12 140 140" aria-hidden="true">
-              <rect class="bk-guide bk-dash" x="-8" y="-6" width="126" height="126"/>
-              <rect class="bk-guide" x="13" y="15" width="84" height="84"/>
-              <path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/>
+            <svg viewBox="-14 -18 140 146" aria-hidden="true">
+              <rect class="bk-guide bk-dash" x="0" y="-8" width="112" height="126.5"/>
+              <rect class="bk-guide" x="21" y="13" width="70" height="84.5"/>
+              <path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/>
             </svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.space">安全区</span>
-            <span data-i18n="bk.mark.space.d">每一侧至少留出半径的一半（21 个单位，即标志宽度的四分之一）。这块区域内不放任何其他东西：没有文字、没有边线、没有其他标志。</span>
+            <span data-i18n="bk.mark.space.d">在标志四周至少保留 21 单位的净空区。任何文字、边框或其他标志均不得进入该区域。</span>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-sizes">
-            <svg class="bk-s64" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
-            <svg class="bk-s32" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
-            <svg class="bk-s16" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg class="bk-s64" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
+            <svg class="bk-s32" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
+            <svg class="bk-s16" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.mark.min">最小尺寸</span>
@@ -189,43 +202,87 @@
           </figcaption>
         </figure>
       </div>
-      <p class="note" data-i18n="bk.mark.rtl">在从右向左书写的语言中，版式会镜像翻转，但标志不会：静止时它的直角始终在右上方。</p>
+      <p class="note" data-i18n="bk.mark.rtl">在从右到左书写的语言中页面布局会镜像翻转，但标志不会：顶点始终笔直朝上，对角光束始终从左下斜向右上。</p>
     </section>
 
     <section class="block" id="motion" aria-labelledby="motion-title">
       <h2 id="motion-title" data-i18n="bk.mo.title">动效</h2>
-      <p data-i18n="bk.mo.lede">传输进行时，标志绕圆心顺时针每次转动四分之一圈，直角依次指向每一侧：从每台设备到每台设备。网站、Android 应用和 Linux 应用使用相同的数值。</p>
+      <p data-i18n="bk.mo.lede">加载时，一滴液体在手机边缘凝聚，伴随重力、飞溅水冠与毛细涟漪直落桌面屏幕，随后屏幕淡出并定格为静止的 Beam Drop 标志。设备之间无中间人，跨越 35 种语言也无需任何文字标注。</p>
       <div class="bk-grid bk-grid-2 bk-motion">
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg class="bk-turning" viewBox="-34 -32 178 178" aria-hidden="true">
-              <path class="mk mk-turn" d="M55 15H97V57A42 42 0 1 1 55 15Z"/>
-              <g class="dv dv-ne" transform="translate(118 -30)"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></g>
-              <g class="dv dv-se" transform="translate(118 120)"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></g>
-              <g class="dv dv-sw" transform="translate(-32 120)"><rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></g>
-              <g class="dv dv-nw" transform="translate(-32 -30)"><rect x="3.5" y="2" width="17" height="20" rx="2.5"/><path d="M11 18h2"/></g>
-            </svg>
+            <button class="hero-stage-btn" type="button" data-drop-replay disabled aria-label="重播传输动画" data-i18n-label="hero.replay">
+              <svg class="hero-mark" data-drop-sim viewBox="120 0 280 226" aria-hidden="true">
+                <defs>
+                  <clipPath id="td-clip-glass-brand">
+                    <rect x="-48" y="-31" width="96" height="58" rx="4"/>
+                  </clipPath>
+                </defs>
+                <g data-part="phone" transform="translate(260 36)" opacity="0">
+                  <rect data-part="phone-body" class="hw-body" x="-17" y="-27" width="34" height="54" rx="8"/>
+                  <rect class="hw-screen" x="-13.5" y="-23" width="27" height="46" rx="5"/>
+                  <rect data-part="phone-liquid" class="hw-tint" x="-13.5" y="-2" width="27" height="25" rx="4" opacity="0"/>
+                  <line class="hw-detail" x1="-3.5" y1="-19.5" x2="3.5" y2="-19.5"/>
+                  <line class="hw-detail" x1="-4.5" y1="19.5" x2="4.5" y2="19.5"/>
+                </g>
+                <g data-part="pc-rig" transform="translate(260 113) scale(1.54)">
+                  <g data-part="pc-shell" opacity="0">
+                    <path data-part="pc-neck" class="hw-stand" d="M-8 32L-12 43H12L8 32Z"/>
+                    <line data-part="pc-base" class="hw-body" x1="-22" y1="43.5" x2="22" y2="43.5"/>
+                    <rect data-part="pc-body" class="hw-body" x="-52" y="-36" width="104" height="68" rx="8"/>
+                    <rect class="hw-screen" x="-48" y="-31" width="96" height="58" rx="4"/>
+                    <rect data-part="pc-tint" class="hw-tint" x="-48" y="-31" width="96" height="58" rx="4" opacity="0"/>
+                    <circle class="hw-dot" cx="-41" cy="-25.5" r="1.4"/>
+                    <circle class="hw-dot" cx="-36" cy="-25.5" r="1.4"/>
+                    <circle class="hw-dot" cx="-31" cy="-25.5" r="1.4"/>
+                  </g>
+                  <g clip-path="url(#td-clip-glass-brand)">
+                    <ellipse data-part="rip-0" class="td-ripple" cx="0" cy="17" rx="0" ry="0" opacity="0"/>
+                    <ellipse data-part="rip-1" class="td-ripple" cx="0" cy="17" rx="0" ry="0" opacity="0"/>
+                    <ellipse data-part="rip-2" class="td-ripple" cx="0" cy="17" rx="0" ry="0" opacity="0"/>
+                    <path data-part="crown" class="td-drop" d="" opacity="0"/>
+                    <path data-part="jet" class="td-drop" d="" opacity="0"/>
+                    <circle data-part="ej-0" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-1" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-2" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-3" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-4" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                    <circle data-part="ej-5" class="td-drop" cx="0" cy="17" r="0" opacity="0"/>
+                  </g>
+                  <circle data-part="halo" class="td-halo" cx="0" cy="2" r="34" opacity="0"/>
+                  <g data-part="logo-rig" transform="translate(0 0) scale(0.68)">
+                    <g transform="translate(-56 -56)">
+                      <path class="td-drop" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/>
+                    </g>
+                  </g>
+                </g>
+                <g>
+                  <path data-part="pendant" class="td-drop" d="" opacity="0"/>
+                  <path data-part="stub" class="td-drop" d="" opacity="0"/>
+                  <path data-part="falling" class="td-drop" d="" opacity="0"/>
+                  <path data-part="sat" class="td-drop" d="" opacity="0"/>
+                </g>
+              </svg>
+              <span class="hero-replay-cue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg></span>
+            </button>
           </div>
           <figcaption>
-            <span class="bk-cap-t" data-i18n="bk.mo.devices">周围的设备</span>
-            <span data-i18n="bk.mo.devices.d">在首页上，台式电脑、手机、笔记本电脑和平板电脑位于安全区之外，各自处在每转四分之一圈后直角所指的位置；被指到的设备会亮起。它们不属于标志，应用中也不显示。</span>
+            <span class="bk-cap-t" data-i18n="bk.mo.devices">从手机直达电脑</span>
+            <span data-i18n="bk.mo.devices.d">激活画面可重播 3.55 秒传输过程。设备轮廓框住液滴，并在 Beam Drop 标志落定后完全隐去；它们绝不是静态标志的一部分。</span>
           </figcaption>
         </figure>
         <div class="bk-spec">
           <dl class="bk-dl">
-            <div><dt data-i18n="bk.mo.cycle">周期</dt><dd data-i18n="bk.mo.cycle.d">3.2 秒，循环：转四个四分之一圈，回到起点。</dd></div>
-            <div><dt data-i18n="bk.mo.quarter">每四分之一圈</dt><dd data-i18n="bk.mo.quarter.d">0.8 秒：用 0.6 秒转 90°，然后停顿 0.2 秒。</dd></div>
-            <div><dt data-i18n="bk.mo.ease">缓动</dt><dd><code>cubic-bezier(0.65, 0, 0.35, 1)</code></dd></div>
-            <div><dt data-i18n="bk.mo.reduce">减弱动态效果</dt><dd data-i18n="bk.mo.reduce.d">当系统要求减少动态效果时，标志保持静止，进度由进度条和百分比显示。</dd></div>
+            <div><dt data-i18n="bk.mo.cycle">时长</dt><dd data-i18n="bk.mo.cycle.d">加载时播放一次 3.55 秒，随后永久静止（空闲 CPU 占用 0%）。激活画面可重新播放。</dd></div>
+            <div><dt data-i18n="bk.mo.quarter">阶段</dt><dd data-i18n="bk.mo.quarter.d">凝聚与 Plateau–Rayleigh 颈缩（0–0.86 秒）、自由落体与振荡（0.86–1.24 秒）、飞溅水冠与 Worthington 反弹射流（1.24–1.72 秒）、屏幕拉近（1.72–2.44 秒）、淡出为纯粹标志（2.44–3.55 秒）。</dd></div>
+            <div><dt data-i18n="bk.mo.ease">物理效果</dt><dd><code>y = y₀ + v₀t + ½gt² · r ∝ t^0.72</code></dd></div>
+            <div><dt data-i18n="bk.mo.reduce">减弱动态效果</dt><dd data-i18n="bk.mo.reduce.d">当系统请求减少动态效果或禁用脚本时，画面立即仅显示居中的静止 Beam Drop 标志。</dd></div>
           </dl>
           <div class="bk-timeline" aria-hidden="true">
-            <span class="bk-turn"></span><span class="bk-rest"></span>
-            <span class="bk-turn"></span><span class="bk-rest"></span>
-            <span class="bk-turn"></span><span class="bk-rest"></span>
-            <span class="bk-turn"></span><span class="bk-rest"></span>
+            <span class="bk-turn"></span><span class="bk-turn"></span><span class="bk-turn"></span><span class="bk-rest"></span><span class="bk-rest"></span>
           </div>
-          <p class="bk-legend"><span class="bk-key bk-key-turn"></span><span data-i18n="bk.mo.turn">转动</span> <span class="bk-key bk-key-rest"></span><span data-i18n="bk.mo.rest">停顿</span></p>
-          <p class="note" data-i18n="bk.mo.only">这是品牌唯一的动画。界面切换使用平台自身的过渡效果：不弹跳、不闪烁、不撒彩纸。</p>
+          <p class="bk-legend"><span class="bk-key bk-key-turn"></span><span data-i18n="bk.mo.turn">流体液滴</span> <span class="bk-key bk-key-rest"></span><span data-i18n="bk.mo.rest">定格与静止</span></p>
+          <p class="note" data-i18n="bk.mo.only">这一一次性传输是网站的标志性动效。界面切换沿用平台原生过渡：没有无限循环、弹跳、闪烁或彩纸。</p>
         </div>
       </div>
     </section>
@@ -235,7 +292,7 @@
       <div class="bk-grid bk-grid-2">
         <figure class="bk-fig">
           <div class="bk-stage bk-on-light bk-wide">
-            <img src="/brand/files/totaldrop-logo.svg" alt="TotalDrop" width="456" height="97">
+            <img src="/brand/files/totaldrop-logo.svg" alt="TotalDrop" width="456" height="99" loading="lazy" decoding="async">
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.logo.word">标志组合</span>
@@ -244,37 +301,37 @@
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-on-dark bk-wide">
-            <img src="/brand/files/totaldrop-logo-dark.svg" alt="TotalDrop" width="456" height="97">
+            <img src="/brand/files/totaldrop-logo-dark.svg" alt="TotalDrop" width="456" height="99" loading="lazy" decoding="async">
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.logo.dark">深色背景上的标志组合</span>
-            <span data-i18n="bk.logo.dark.d">标志变为亮紫色，名称变为纸白色。</span>
+            <span data-i18n="bk.logo.dark.d">Beam Drop 标志与字标在黑曜石（#0F1116）背景上清晰切换为粉笔白（#F2F4F8）。</span>
           </figcaption>
         </figure>
       </div>
       <div class="bk-grid bk-grid-3">
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg class="bk-icon" viewBox="0 0 128 128" aria-hidden="true"><rect class="bk-violet" x="8" y="8" width="112" height="112" rx="28"/><g transform="translate(25.92 25.92) scale(0.68)"><path class="bk-paper" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></g></svg>
+            <svg class="bk-icon" viewBox="0 0 128 128" aria-hidden="true"><rect class="bk-ink" x="8" y="8" width="112" height="112" rx="28"/><g transform="translate(25.92 25.92) scale(0.68)"><path class="bk-chalk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></g></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.icon">应用图标</span>
-            <span data-i18n="bk.icon.d">紫色底上的纸白色标志，宽度为图块的一半。在 Android 自适应图标中标志更小，使其角远离任何启动器形状的边缘；单色图层为白色。</span>
+            <span data-i18n="bk.icon.d">黑曜石墨水（#14161D）底块上的粉笔白（#F2F4F8）Beam Drop 标志，在各种启动器图标遮罩内都留有充裕安全边距。</span>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage">
-            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/><path class="bk-check" d="M37 58L50 71L74 45"/></svg>
+            <svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L80.75 37.75A35.00 35.00 0 1 1 31.25 37.75Z"/><path class="bk-check" d="M41 63L52 74L72 52"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.done">已完成</span>
-            <span data-i18n="bk.done.d">文件送达后，标志静止，圆内出现一个对勾：浅色主题中为纸白色，深色主题中为墨色。</span>
+            <span data-i18n="bk.done.d">文件送达后，两半合为完整水滴并在内部呈现对勾：浅色背景为白色，深色背景为黑曜石墨水。</span>
           </figcaption>
         </figure>
         <figure class="bk-fig">
           <div class="bk-stage bk-sizes">
-            <svg class="bk-s32 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
-            <svg class="bk-s16 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+            <svg class="bk-s32 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
+            <svg class="bk-s16 bk-symbolic" viewBox="0 0 112 112" aria-hidden="true"><path d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
           </div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.symbolic">符号图标</span>
@@ -287,44 +344,44 @@
     <section class="block" id="misuse" aria-labelledby="misuse-title">
       <h2 id="misuse-title" data-i18n="bk.no.title">禁止事项</h2>
       <p data-i18n="bk.no.lede">标志是一种平涂的单色，按原样使用。以下是常见错误。</p>
-      <ul class="bk-grid bk-grid-4 bk-donts">
+      <ul class="bk-grid bk-grid-4 bk-donts" role="list">
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H83A14 14 0 0 1 97 29V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L80.75 37.75A35.00 35.00 0 1 1 31.25 37.75Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">禁止</p>
-          <p data-i18n="bk.no1">把直角改成圆角。</p>
+          <p data-i18n="bk.no1">请勿填满或删除对角传输光束。</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(55 57) scale(1.22 0.78) translate(-55 -57)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(56 56) scale(1.24 0.78) translate(-56 -56)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">禁止</p>
-          <p data-i18n="bk.no2">把圆拉伸成椭圆。</p>
+          <p data-i18n="bk.no2">请勿不成比例地拉伸或压扁水滴。</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><circle class="bk-ring" cx="56" cy="56" r="52"/><path class="mk" transform="translate(56 56) scale(0.72) translate(-55 -57)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><circle class="bk-ring" cx="56" cy="56" r="52"/><path class="mk" transform="translate(56 56) scale(0.72) translate(-56 -56)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">禁止</p>
           <p data-i18n="bk.no3">放进框、环或方块里。</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-wrong" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="bk-wrong" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">禁止</p>
           <p data-i18n="bk.no4">改成其他颜色。</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><defs><linearGradient id="bk-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7AC6"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs><path fill="url(#bk-grad)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><defs><linearGradient id="bk-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FF7AC6"/><stop offset="1" stop-color="#3B82F6"/></linearGradient></defs><path fill="url(#bk-grad)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">禁止</p>
           <p data-i18n="bk.no5">添加渐变、阴影或描边。</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="rotate(90 55 57)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="rotate(90 56 56)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">禁止</p>
-          <p data-i18n="bk.no6">静止时旋转它：直角保持在右上方。</p>
+          <p data-i18n="bk.no6">静止时请勿倾斜或旋转：顶点始终垂直向上。</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(110 0) scale(-1 1)" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" transform="translate(112 0) scale(-1 1)" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">禁止</p>
           <p data-i18n="bk.no7">镜像翻转，从右向左书写的语言也不例外。</p>
         </li>
         <li class="bk-fig">
-          <div class="bk-stage bk-busy"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg></div>
+          <div class="bk-stage bk-busy"><svg viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg></div>
           <p class="bk-no" data-i18n="bk.no.label">禁止</p>
           <p data-i18n="bk.no8">放在杂乱的图片或对比度太低的背景上。</p>
         </li>
@@ -334,45 +391,48 @@
 
     <section class="block" id="colour" aria-labelledby="colour-title">
       <h2 id="colour-title" data-i18n="bk.col.title">颜色</h2>
-      <p data-i18n="bk.col.lede">应用使用其所运行系统的颜色：Android 上是 Material You，Linux 上是桌面主题。下面的 Aurora 调色板用于系统不提供颜色的情况，以及本网站。页面背景上的文字在两种主题下都超过 4.5:1。</p>
+      <p data-i18n="bk.col.lede">应用遵循所在系统的配色：Android 采用 Material You，Linux 采用桌面主题。在本网站中，Mineral 色板将中性表面与钴蓝交互控件搭配，而 Beam Drop 标志保持纯粹的 Monochrome Ink（浅色 #14161D，深色 #F2F4F8）。所有文字与控件均达 WCAG AA，标志在两种主题下均达 WCAG AAA。</p>
       <div class="bk-swatches bk-brand">
-        <div class="bk-sw"><span class="bk-chip bk-c-violet"></span><span class="bk-sw-name">Violet</span><code>#6D4AE0</code><span class="bk-sw-use" data-i18n="bk.col.violet">浅色背景上的标志和强调色。</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-glow"></span><span class="bk-sw-name">Glow</span><code>#A68BFF</code><span class="bk-sw-use" data-i18n="bk.col.glow">深色背景上的标志和强调色。</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-paper"></span><span class="bk-sw-name">Paper</span><code>#F4F2FB</code><span class="bk-sw-use" data-i18n="bk.col.paper">浅色背景；应用图标上的标志。</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-ink"></span><span class="bk-sw-name">Ink</span><code>#22184F</code><span class="bk-sw-use" data-i18n="bk.col.ink">浅色背景上的文字。</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-night"></span><span class="bk-sw-name">Night</span><code>#140E33</code><span class="bk-sw-use" data-i18n="bk.col.night">深色背景。</span></div>
-        <div class="bk-sw"><span class="bk-chip bk-c-mist"></span><span class="bk-sw-name">Mist</span><code>#E2DCF6</code><span class="bk-sw-use" data-i18n="bk.col.mist">浅色背景上安静的凸起表面。</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-carbon"></span><span class="bk-sw-name">Obsidian Ink</span><code>#14161D</code><span class="bk-sw-use" data-i18n="bk.col.ink">浅色背景上的 Beam Drop 标志、主墨色及应用图标底块。</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-chalk"></span><span class="bk-sw-name">Chalk White</span><code>#F2F4F8</code><span class="bk-sw-use" data-i18n="bk.col.chalk">深色背景上的 Beam Drop 标志以及深色主题主墨色。</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-cobalt"></span><span class="bk-sw-name">Cobalt</span><code>#1E47B8</code><span class="bk-sw-use" data-i18n="bk.col.cobalt">浅色背景上的主要操作、链接和焦点环。</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-ice"></span><span class="bk-sw-name">Ice Cobalt</span><code>#7DB4FF</code><span class="bk-sw-use" data-i18n="bk.col.ice">深色背景上的主要操作、链接和焦点环。</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-alabaster"></span><span class="bk-sw-name">Alabaster</span><code>#F7F7F5</code><span class="bk-sw-use" data-i18n="bk.col.paper">浅色页面背景，搭配纯白卡片。</span></div>
+        <div class="bk-sw"><span class="bk-chip bk-c-obsidian"></span><span class="bk-sw-name">Obsidian</span><code>#0F1116</code><span class="bk-sw-use" data-i18n="bk.col.night">深色页面背景，搭配石墨色卡片。</span></div>
       </div>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="bk-col-tokens">
         <table class="req bk-tokens">
-          <caption data-i18n="bk.col.tokens">颜色角色，浅色和深色主题</caption>
+          <caption id="bk-col-tokens" data-i18n="bk.col.tokens">颜色角色，浅色和深色主题</caption>
           <thead>
             <tr><th scope="col" data-i18n="bk.col.role">角色</th><th scope="col" data-i18n="bk.col.light">浅色</th><th scope="col" data-i18n="bk.col.dark">深色</th><th scope="col" data-i18n="bk.col.use">用途</th></tr>
           </thead>
           <tbody>
-            <tr><th scope="row"><code>bg</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-paper"></span><code>#F4F2FB</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-night"></span><code>#140E33</code></td><td data-i18n="bk.col.bg">页面和屏幕背景。</td></tr>
-            <tr><th scope="row"><code>bg-raised</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-mist"></span><code>#E2DCF6</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-night2"></span><code>#1E1648</code></td><td data-i18n="bk.col.raised">安静的第二层表面，例如“接收”卡片。</td></tr>
-            <tr><th scope="row"><code>rule</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-mist"></span><code>#E2DCF6</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-rule"></span><code>#2E2566</code></td><td data-i18n="bk.col.rule">分隔线；仅作装饰。</td></tr>
-            <tr><th scope="row"><code>outline</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-muted"></span><code>#463D72</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-glowmuted"></span><code>#B9B1E0</code></td><td data-i18n="bk.col.outline">输入框和描边按钮的边框。</td></tr>
-            <tr><th scope="row"><code>ink</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-ink"></span><code>#22184F</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-paper"></span><code>#F4F2FB</code></td><td data-i18n="bk.col.text">正文和标题。</td></tr>
-            <tr><th scope="row"><code>ink-muted</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-muted"></span><code>#463D72</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-glowmuted"></span><code>#B9B1E0</code></td><td data-i18n="bk.col.muted">次要文字：说明、注释、单位。</td></tr>
-            <tr><th scope="row"><code>accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-violet"></span><code>#6D4AE0</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-glow"></span><code>#A68BFF</code></td><td data-i18n="bk.col.accent">唯一的主要操作、链接、焦点环。每个界面一次。</td></tr>
-            <tr><th scope="row"><code>on-accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-white"></span><code>#FFFFFF</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-night"></span><code>#140E33</code></td><td data-i18n="bk.col.onaccent">强调色填充上的文字；深色主题中为深色，因为那里的强调色更亮。</td></tr>
-            <tr><th scope="row"><code>success</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-success"></span><code>#0A7357</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-success-d"></span><code>#7ED9B5</code></td><td data-i18n="bk.col.success">已完成。始终配有图标或文字，绝不只靠颜色。</td></tr>
-            <tr><th scope="row"><code>error</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-error"></span><code>#BA1A1A</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-error-d"></span><code>#FFB4AB</code></td><td data-i18n="bk.col.error">出了问题。始终配有图标或文字。</td></tr>
+            <tr><th scope="row"><code>mark</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-carbon"></span><code>#14161D</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-chalk"></span><code>#F2F4F8</code></td><td data-i18n="bk.col.mark">纯单色墨水中的 Beam Drop 标志（浅色 16.8:1，深色 17.2:1）。</td></tr>
+            <tr><th scope="row"><code>bg</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-alabaster"></span><code>#F7F7F5</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-obsidian"></span><code>#0F1116</code></td><td data-i18n="bk.col.bg">页面和屏幕背景。</td></tr>
+            <tr><th scope="row"><code>surface</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-surface"></span><code>#FFFFFF</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-graphite"></span><code>#161922</code></td><td data-i18n="bk.col.surface">卡片、传输示例、应用边框和表格。</td></tr>
+            <tr><th scope="row"><code>bg-raised</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-stone"></span><code>#EEEEEC</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-elevated"></span><code>#1E222E</code></td><td data-i18n="bk.col.raised">用于代码块和标签的安静内凹表面。</td></tr>
+            <tr><th scope="row"><code>rule</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-rule-l"></span><code>#DFDFE2</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-rule-d"></span><code>#282E3D</code></td><td data-i18n="bk.col.rule">分隔线；仅作装饰。</td></tr>
+            <tr><th scope="row"><code>outline</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-outline-l"></span><code>#646A78</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-outline-d"></span><code>#8790A1</code></td><td data-i18n="bk.col.outline">输入框和描边按钮的边框。</td></tr>
+            <tr><th scope="row"><code>text</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-carbon"></span><code>#14161D</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-chalk"></span><code>#F2F4F8</code></td><td data-i18n="bk.col.text">正文和标题。</td></tr>
+            <tr><th scope="row"><code>text-2</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-slate"></span><code>#4A4F5C</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-silver"></span><code>#A3ABB9</code></td><td data-i18n="bk.col.muted">次要文字：说明、注释、单位。</td></tr>
+            <tr><th scope="row"><code>accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-cobalt"></span><code>#1E47B8</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-ice"></span><code>#7DB4FF</code></td><td data-i18n="bk.col.accent">唯一的主要操作、链接、焦点环。每个界面一次。</td></tr>
+            <tr><th scope="row"><code>on-accent</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-white"></span><code>#FFFFFF</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-navy"></span><code>#0B1220</code></td><td data-i18n="bk.col.onaccent">强调色填充上的文字；深色主题中为深色，因为那里的强调色更亮。</td></tr>
+            <tr><th scope="row"><code>success</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-success"></span><code>#0B6E4F</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-success-d"></span><code>#6EE7B7</code></td><td data-i18n="bk.col.success">已完成。始终配有图标或文字，绝不只靠颜色。</td></tr>
+            <tr><th scope="row"><code>error</code></th><td><span class="bk-mode" data-i18n="bk.col.light">浅色</span><span class="bk-dot-sw bk-c-error"></span><code>#B81D24</code></td><td><span class="bk-mode" data-i18n="bk.col.dark">深色</span><span class="bk-dot-sw bk-c-error-d"></span><code>#FCA5A5</code></td><td data-i18n="bk.col.error">出了问题。始终配有图标或文字。</td></tr>
           </tbody>
         </table>
       </div>
       <dl class="facts bk-contrast">
-        <div><dt data-i18n="bk.col.c1">背景上的文字</dt><dd data-i18n="bk.col.c1.d">纸上墨色 14.4:1，夜色上纸白 16.6:1。</dd></div>
-        <div><dt data-i18n="bk.col.c2">作为文字的强调色</dt><dd data-i18n="bk.col.c2.d">纸上紫色 5.1:1，夜色上辉光 6.8:1。在凸起表面上，强调色和成功色只用于大号文字和图标。</dd></div>
+        <div><dt data-i18n="bk.col.c1">背景上的文字</dt><dd data-i18n="bk.col.c1.d">雪花石膏底上的黑曜石墨水 16.8:1；黑曜石底上的粉笔白 17.2:1。</dd></div>
+        <div><dt data-i18n="bk.col.c2">作为文字与填充的强调色</dt><dd data-i18n="bk.col.c2.d">雪花石底上的钴蓝 7.4:1（钴蓝底上的白色 7.9:1）；黑曜石底上的冰钴蓝 8.9:1（冰钴蓝底上的藏青 8.8:1）。</dd></div>
       </dl>
+      <p class="note" data-i18n="bk.col.theme">默认情况下，本网站通过 color-scheme 元数据跟随系统主题，在浅色雪花石与深色黑曜石之间切换。顶栏开关仅在当前浏览器本地切换主题，不使用 Cookie，也不向服务器发请求；切回与系统一致的主题会清除已保存的偏好。</p>
     </section>
 
     <section class="block" id="type" aria-labelledby="type-title">
       <h2 id="type-title" data-i18n="bk.type.title">字体</h2>
-      <p data-i18n="bk.type.lede">两款采用 SIL Open Font License 的开源字体，由本网站提供。字体未覆盖的文字系统，由系统自带字体接替。</p>
-      <div class="bk-grid bk-grid-2">
+      <p data-i18n="bk.type.lede">三款采用 SIL Open Font License 的开源字体，由本网站提供。字体未覆盖的文字系统，由系统自带字体接替。</p>
+      <div class="bk-grid bk-grid-3">
         <div class="bk-face">
           <p class="bk-face-sample bk-display" aria-hidden="true">Aa</p>
           <h3>Bricolage Grotesque</h3>
@@ -383,13 +443,19 @@
           <h3>Atkinson Hyperlegible</h3>
           <p data-i18n="bk.type.body">其余一切：正文、按钮和输入框。由 Braille Institute 设计，让 I、l 和 1 这类相似字符易于区分。</p>
         </div>
+        <div class="bk-face">
+          <p class="bk-face-sample bk-mono-face" aria-hidden="true">01</p>
+          <h3>IBM Plex Mono</h3>
+          <p data-i18n="bk.type.mono">用于传输码、校验词、命令行指令、技术规格和密码学标识符，提供遵循 SIL OFL-1.1 的常规（400）和半粗（600）拉丁 WOFF2 字体。</p>
+        </div>
       </div>
-      <ol class="bk-scale">
-        <li><span class="bk-scale-meta"><code>h1</code> <span>Bricolage 800 · clamp(2.6rem, 6.4vw, 4.75rem) · −0.035em</span></span><span class="bk-t-hero" data-i18n="bk.type.s1">从每台设备到每台设备</span></li>
-        <li><span class="bk-scale-meta"><code>h2</code> <span>Bricolage 800 · clamp(1.75rem, 3.6vw, 2.5rem) · −0.025em</span></span><span class="bk-t-section" data-i18n="nav.how">工作原理</span></li>
-        <li><span class="bk-scale-meta"><code>h3</code> <span>Bricolage 700 · 1.25rem</span></span><span class="bk-t-title" data-i18n="how.s2.t">分享代码</span></li>
+      <ol class="bk-scale" role="list">
+        <li><span class="bk-scale-meta"><code>h1</code> <span>Bricolage 800 · clamp(2.15rem, 1.1rem + 4.4vw, 4.4rem) · −0.035em</span></span><span class="bk-t-hero" data-i18n="bk.type.s1">从每台设备到每台设备</span></li>
+        <li><span class="bk-scale-meta"><code>h2</code> <span>Bricolage 800 · clamp(1.65rem, 1.1rem + 2vw, 2.45rem) · −0.025em</span></span><span class="bk-t-section" data-i18n="nav.how">工作原理</span></li>
+        <li><span class="bk-scale-meta"><code>h3</code> <span>Bricolage 700 · 1.225rem</span></span><span class="bk-t-title" data-i18n="how.s2.t">分享代码</span></li>
         <li><span class="bk-scale-meta"><code>body</code> <span>Atkinson 400 · 1.0625rem · 1.6</span></span><span class="bk-t-body" data-i18n="why.r1.d">文件从你的设备到对方的设备。没有副本留在公司的服务器上，也没有一周后就失效的链接。</span></li>
-        <li><span class="bk-scale-meta"><code>small</code> <span>Atkinson 700 · 0.875rem · +0.06em</span></span><span class="eyebrow" data-i18n="hero.eyebrow">免费 · 开源 · 测试版</span></li>
+        <li><span class="bk-scale-meta"><code>small</code> <span>Atkinson 700 · 0.8125rem · +0.06em</span></span><span class="eyebrow" data-i18n="hero.eyebrow">免费 · 开源 · 测试版</span></li>
+        <li><span class="bk-scale-meta"><code>mono</code> <span>IBM Plex Mono 400 / 600 · 0.875rem · tabular-nums</span></span><span class="bk-t-mono" lang="en">7-harbor-rocket · Noise_XXpsk3 + ML-KEM-768</span></li>
       </ol>
       <p class="note" data-i18n="bk.type.rules">正文行宽保持在 44rem 以内。需要上下对齐的数字，例如大小和百分比，使用等宽数字。阿拉伯字母语言中去掉字距，否则会断开字母连写。</p>
     </section>
@@ -400,7 +466,7 @@
       <h3 data-i18n="bk.btn.kinds">三种按钮</h3>
       <div class="bk-grid bk-grid-3">
         <figure class="bk-fig">
-          <div class="bk-stage bk-stage-ui"><span class="btn btn-primary" aria-hidden="true" data-i18n="how.s1.t">选择文件</span></div>
+          <div class="bk-stage bk-stage-ui"><span class="btn btn-primary" aria-hidden="true" data-i18n="bk.cmp.choose">选择文件</span></div>
           <figcaption>
             <span class="bk-cap-t" data-i18n="bk.btn.main">主要操作</span>
             <span data-i18n="bk.btn.main.d">以强调色填充，标签使用强调色上的文字颜色。每个界面一个，用于大多数人接下来要做的事。</span>
@@ -494,7 +560,7 @@
       <div class="bk-grid bk-grid-2">
         <div class="bk-col">
           <h3 data-i18n="bk.sp.scale">间距</h3>
-          <ul class="bk-bars">
+          <ul class="bk-bars" role="list">
             <li><span class="bk-bar bk-w8"></span><code>8</code><span data-i18n="bk.sp.8">图标与标签、标题与正文之间</span></li>
             <li><span class="bk-bar bk-w16"></span><code>16</code><span data-i18n="bk.sp.16">卡片之间、区块内部</span></li>
             <li><span class="bk-bar bk-w24"></span><code>24</code><span data-i18n="bk.sp.24">卡片内部、屏幕边缘（手机上为 16）</span></li>
@@ -504,7 +570,7 @@
         </div>
         <div class="bk-col">
           <h3 data-i18n="bk.sp.radius">圆角</h3>
-          <ul class="bk-radii">
+          <ul class="bk-radii" role="list">
             <li><span class="bk-rad bk-r8"></span><code>8</code><span data-i18n="bk.sp.r8">进度条</span></li>
             <li><span class="bk-rad bk-r16"></span><code>16</code><span data-i18n="bk.sp.r16">文本框、代码框</span></li>
             <li><span class="bk-rad bk-r28"></span><code>28</code><span data-i18n="bk.sp.r28">卡片</span></li>
@@ -536,7 +602,7 @@
 
     <section class="block" id="voice" aria-labelledby="voice-title">
       <h2 id="voice-title" data-i18n="bk.vo.title">文案风格</h2>
-      <ul class="reasons">
+      <ul class="reasons" role="list">
         <li>
           <h3 data-i18n="bk.vo1.t">说明正在发生什么</h3>
           <p data-i18n="bk.vo1.d">按钮说出它的操作：“选择文件”“接受”。错误信息说明哪里出了问题、下一步该做什么，不道歉。</p>
@@ -559,7 +625,7 @@
     <section class="block" id="use" aria-labelledby="use-title">
       <h2 id="use-title" data-i18n="bk.use.title">名称和标志的使用</h2>
       <p data-i18n="bk.use.lede">TotalDrop 是开源的，但其许可证只涵盖代码，不涵盖 TotalDrop 的名称和标志。制定这些规则，是为了让名为 TotalDrop 的应用确实来自本项目。</p>
-      <ul class="reasons bk-use-yes">
+      <ul class="reasons bk-use-yes" role="list">
         <li>
           <h3 data-i18n="bk.use1.t">介绍它</h3>
           <p data-i18n="bk.use1.d">链接到 totaldrop.app，在文章、评测、视频和课堂中使用名称和未经修改的标志介绍 TotalDrop。无需征得同意。</p>
@@ -577,7 +643,7 @@
           <p data-i18n="bk.use4.d">许可证允许你修改代码。请用自己的名称和标志发布你的版本。你可以说它基于 TotalDrop，但不能暗示 TotalDrop 为其背书。</p>
         </li>
       </ul>
-      <ul class="reasons bk-use-no">
+      <ul class="reasons bk-use-no" role="list">
         <li>
           <p class="bk-no" data-i18n="bk.no.label">禁止</p>
           <p data-i18n="bk.use.no1">把任何东西说成 TotalDrop 的官方版本、合作伙伴或认可的产品。</p>
@@ -600,48 +666,96 @@
         <li><a href="https://www.instagram.com/totaldropapp/" rel="me" dir="ltr">instagram.com/totaldropapp</a></li>
         <li><a href="https://www.threads.com/@totaldropapp" rel="me" dir="ltr">threads.com/@totaldropapp</a></li>
       </ul>
-      <p class="actions"><a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/blob/main/docs/marka.md" hreflang="tr" data-i18n="bk.use.rules">完整规则见代码仓库（土耳其语）</a></p>
+      <p class="actions"><a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/blob/main/docs/marka.md" hreflang="en" data-i18n="bk.use.rules">完整规则见代码仓库</a></p>
     </section>
 
     <section class="block" id="files" aria-labelledby="files-title">
       <h2 id="files-title" data-i18n="bk.files.title">下载</h2>
       <p data-i18n="bk.files.lede">用于印刷和屏幕的矢量文件（SVG），以及透明背景的 PNG 文件。请按原样使用。</p>
-      <ul class="platforms bk-files">
+      <ul class="platforms bk-files" role="list">
         <li class="platform">
-          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-mark.svg" alt="" width="96" height="96"></div>
+          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-mark.svg" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
           <h3 id="f-mark" data-i18n="bk.f.mark">用于浅色背景的标志</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-mark" href="/brand/files/totaldrop-mark.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-mark" href="/brand/files/totaldrop-mark.png" download>PNG · 1024</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-mark-dark.svg" alt="" width="96" height="96"></div>
+          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-mark-dark.svg" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
           <h3 id="f-markdark" data-i18n="bk.f.markdark">用于深色背景的标志</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-markdark" href="/brand/files/totaldrop-mark-dark.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-markdark" href="/brand/files/totaldrop-mark-dark.png" download>PNG · 1024</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-logo.svg" alt="" width="226" height="48"></div>
+          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-logo.svg" alt="" width="226" height="48" loading="lazy" decoding="async"></div>
           <h3 id="f-logo" data-i18n="bk.f.logo">用于浅色背景的标志组合</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-logo" href="/brand/files/totaldrop-logo.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-logo" href="/brand/files/totaldrop-logo.png" download>PNG · 2400</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-logo-dark.svg" alt="" width="226" height="48"></div>
+          <div class="bk-stage bk-on-dark bk-file-prev"><img src="/brand/files/totaldrop-logo-dark.svg" alt="" width="226" height="48" loading="lazy" decoding="async"></div>
           <h3 id="f-logodark" data-i18n="bk.f.logodark">用于深色背景的标志组合</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-logodark" href="/brand/files/totaldrop-logo-dark.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-logodark" href="/brand/files/totaldrop-logo-dark.png" download>PNG · 2400</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-file-prev"><img src="/brand/files/totaldrop-icon.svg" alt="" width="96" height="96"></div>
+          <div class="bk-stage bk-on-light bk-file-prev"><img src="/brand/files/totaldrop-icon.svg" alt="" width="96" height="96" loading="lazy" decoding="async"></div>
           <h3 id="f-icon" data-i18n="bk.f.icon">应用图标</h3>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-icon" href="/brand/files/totaldrop-icon.svg" download>SVG</a><a class="btn btn-quiet" aria-describedby="f-icon" href="/brand/files/totaldrop-icon.png" download>PNG · 1024</a></p>
         </li>
         <li class="platform">
-          <div class="bk-stage bk-mono bk-file-prev"><img src="/brand/files/totaldrop-mark-black.svg" alt="" width="48" height="48"><img class="bk-on-black" src="/brand/files/totaldrop-mark-white.svg" alt="" width="48" height="48"></div>
+          <div class="bk-stage bk-mono bk-file-prev"><img src="/brand/files/totaldrop-mark-black.svg" alt="" width="48" height="48" loading="lazy" decoding="async"><img class="bk-on-black" src="/brand/files/totaldrop-mark-white.svg" alt="" width="48" height="48" loading="lazy" decoding="async"></div>
           <h3 id="f-mono" data-i18n="bk.f.mono">单色，黑或白</h3>
-          <p data-i18n="bk.f.mono.d">仅用于无法印刷彩色的场合，例如印章或雕刻。</p>
+          <p data-i18n="bk.f.mono.d">用于单色印刷、印章或雕刻的纯 #000000 与 #FFFFFF 矢量文件。</p>
           <p class="actions"><a class="btn btn-quiet" aria-describedby="f-mono" href="/brand/files/totaldrop-mark-black.svg" download data-i18n="bk.f.black">黑色 SVG</a><a class="btn btn-quiet" aria-describedby="f-mono" href="/brand/files/totaldrop-mark-white.svg" download data-i18n="bk.f.white">白色 SVG</a></p>
         </li>
       </ul>
       <dl class="facts">
-        <div><dt data-i18n="bk.f.fonts">字体</dt><dd data-i18n="bk.f.fonts.d">Bricolage Grotesque 和 Atkinson Hyperlegible 依 SIL Open Font License 免费使用；可从其作者或 Google Fonts 获取。</dd></div>
+        <div>
+          <dt data-i18n="bk.f.fonts">字体</dt>
+          <dd data-i18n="bk.f.fonts.d">Bricolage Grotesque、Atkinson Hyperlegible 和 IBM Plex Mono 依 SIL Open Font License（OFL-1.1）免费使用；本网站自行提供 WOFF2 副本，不发起任何外部请求。</dd>
+        </div>
+        <div>
+          <dt data-i18n="bk.f.licenses">字体许可</dt>
+          <dd class="bk-font-links">
+            <a href="/fonts/LICENSE-bricolage-grotesque.txt">Bricolage Grotesque (OFL-1.1)</a>
+            <a href="/fonts/LICENSE-atkinson-hyperlegible.txt">Atkinson Hyperlegible (OFL-1.1)</a>
+            <a href="/fonts/LICENSE-ibm-plex-mono.txt">IBM Plex Mono (OFL-1.1)</a>
+          </dd>
+        </div>
       </dl>
+    </section>
+
+    <section class="block" id="social-kit" aria-labelledby="social-kit-title">
+      <h2 id="social-kit-title" data-i18n="bk.social.title">社交媒体与媒体资料包</h2>
+      <p data-i18n="bk.social.lede">面向官方渠道、媒体报道与社区分享的即用型 Monochrome Ink 素材，涵盖主流社交平台尺寸（包括 Instagram、Threads、X、Facebook 与 TikTok）。每张 PNG 均由规范 Beam Drop 矢量与自托管字体渲染。</p>
+      <ul class="platforms bk-files" role="list">
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-avatar-dark.png" alt="" width="144" height="144" loading="lazy" decoding="async"></div>
+          <h3 id="f-avatar" data-i18n="bk.f.avatar">个人资料头像</h3>
+          <p data-i18n="bk.f.avatar.d">适配 Instagram、Threads、X、Facebook 和 TikTok 圆形裁剪的 1080 × 1080 方形头像。</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-avatar" href="/brand/files/totaldrop-avatar-dark.png" download><span><span data-i18n="bk.col.dark">深色</span> · 1080</span></a><a class="btn btn-quiet" aria-describedby="f-avatar" href="/brand/files/totaldrop-avatar-light.png" download><span><span data-i18n="bk.col.light">浅色</span> · 1080</span></a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-banner-x-dark.png" alt="" width="300" height="100" loading="lazy" decoding="async"></div>
+          <h3 id="f-bannerx" data-i18n="bk.f.bannerx">X 个人主页横幅</h3>
+          <p data-i18n="bk.f.bannerx.d">为移动端与桌面端头像预留安全边距的 1500 × 500 顶部横幅。</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-bannerx" href="/brand/files/totaldrop-banner-x-dark.png" download><span><span data-i18n="bk.col.dark">深色</span> · 1500</span></a><a class="btn btn-quiet" aria-describedby="f-bannerx" href="/brand/files/totaldrop-banner-x-light.png" download><span><span data-i18n="bk.col.light">浅色</span> · 1500</span></a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-banner-facebook-dark.png" alt="" width="284" height="108" loading="lazy" decoding="async"></div>
+          <h3 id="f-bannerfb" data-i18n="bk.f.bannerfb">Facebook 主页封面</h3>
+          <p data-i18n="bk.f.bannerfb.d">对齐桌面与移动端共享安全区域的 1640 × 624 封面图。</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-bannerfb" href="/brand/files/totaldrop-banner-facebook-dark.png" download><span><span data-i18n="bk.col.dark">深色</span> · 1640</span></a><a class="btn btn-quiet" aria-describedby="f-bannerfb" href="/brand/files/totaldrop-banner-facebook-light.png" download><span><span data-i18n="bk.col.light">浅色</span> · 1640</span></a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-social-square-dark.png" alt="" width="144" height="144" loading="lazy" decoding="async"></div>
+          <h3 id="f-posts" data-i18n="bk.f.posts">动态、轮播与 Reels 模板</h3>
+          <p data-i18n="bk.f.posts.d">适用于 Instagram、Threads、X 与 TikTok 的方形（1080 × 1080）、4:5 竖版（1080 × 1350）及 9:16 竖屏（1080 × 1920）深色卡片。</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-posts" href="/brand/files/totaldrop-social-square-dark.png" download>1:1 · 1080</a><a class="btn btn-quiet" aria-describedby="f-posts" href="/brand/files/totaldrop-social-portrait-dark.png" download>4:5 · 1350</a><a class="btn btn-quiet" aria-describedby="f-posts" href="/brand/files/totaldrop-social-vertical-dark.png" download>9:16 · 1920</a></p>
+        </li>
+        <li class="platform">
+          <div class="bk-stage bk-on-dark bk-social-prev"><img src="/brand/files/totaldrop-press-card-dark.png" alt="" width="256" height="144" loading="lazy" decoding="async"></div>
+          <h3 id="f-press" data-i18n="bk.f.press">媒体与链接预览卡</h3>
+          <p data-i18n="bk.f.press.d">用于文章和视频的 16:9 媒体卡（1600 × 900），以及 1280 × 640 OpenGraph 预览卡。</p>
+          <p class="actions"><a class="btn btn-quiet" aria-describedby="f-press" href="/brand/files/totaldrop-press-card-dark.png" download><span><span data-i18n="bk.col.dark">深色</span> · 1600</span></a><a class="btn btn-quiet" aria-describedby="f-press" href="/brand/files/totaldrop-press-card-light.png" download><span><span data-i18n="bk.col.light">浅色</span> · 1600</span></a><a class="btn btn-quiet" aria-describedby="f-press" href="/social-preview.png" download>OG · 1280</a></p>
+        </li>
+      </ul>
     </section>
   </main>
 
@@ -663,7 +777,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

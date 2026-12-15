@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Plán vývoje TotalDrop</title>
   <meta name="description" content="Co je hotovo, co přijde dál a co později v TotalDrop, platformu po platformě, na cestě k verzi 1.0.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/cs/roadmap/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/roadmap/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/roadmap/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="Co je hotovo, co přijde dál a co později v TotalDrop, platformu po platformě, na cestě k verzi 1.0.">
   <meta property="og:url" content="https://totaldrop.app/cs/roadmap/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="roadmap">
   <a class="skip" href="#main" data-i18n="skip">Přeskočit na obsah</a>
 
   <header class="top">
     <a class="brand" href="/cs/" aria-label="Domovská stránka TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Hlavní nabídka" data-i18n-label="nav.label">
       <a href="/cs/#why" data-i18n="nav.why">Proč TotalDrop</a>
       <a href="/cs/#how" data-i18n="nav.how">Jak to funguje</a>
       <a href="/cs/#security" data-i18n="nav.security">Zabezpečení</a>
-      <a href="/cs/download/" data-i18n="nav.download">Stáhnout</a>
+      <a class="nav-dl" href="/cs/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Stáhnout</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Přepnout na tmavý motiv</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Přepnout na světlý motiv</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Jazyk</a>
       <select class="lang" id="lang-select" aria-label="Jazyk" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,174 +85,349 @@
   <main id="main">
     <p class="lang-note" role="note">Tento překlad je koncept a prochází kontrolou.</p>
     <section class="dl-hero" aria-labelledby="rm-title">
-      <p class="eyebrow" data-i18n="rm.eyebrow">Plán vývoje · aktualizováno 30. října 2026</p>
+      <p class="eyebrow" data-i18n="rm.eyebrow">Plán vývoje · aktualizováno prosinec 2026</p>
       <h1 id="rm-title" data-i18n="rm.title">Co čeká TotalDrop</h1>
       <p class="lede" data-i18n="rm.lede">Termíny jsou cíle, ne sliby: funkce vyjde, až když je bezpečná. Každý krok lze sledovat v otevřeném repozitáři.</p>
+    </section>
+
+    <section class="block" aria-labelledby="rm-order">
+      <h2 id="rm-order" data-i18n="rm.o.title">Pořadí, v jakém pracujeme</h2>
+      <ol class="rm-order" role="list">
+        <li>
+          <h3 data-i18n="rm.o1.t">Stabilita</h3>
+          <p data-i18n="rm.o1.d">Každý přenos dorazí, v jakékoli síti i po přerušeném spojení.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o2.t">Volitelný účet</h3>
+          <p data-i18n="rm.o2.d">Vaše vlastní zařízení a uložené kontakty, bez kódů a bez účtů na našich serverech.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o3.t">Další platformy</h3>
+          <p data-i18n="rm.o3.d">Windows, iPhone, iPad a Mac.</p>
+        </li>
+      </ol>
+      <p class="note" data-i18n="rm.o.note">Nový nápad se zařadí do tohoto pořadí; nepředbíhá.</p>
     </section>
 
     <section class="block rm-phase is-done" aria-labelledby="rm-done">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.done.state">Hotovo</span>
-        <h2 id="rm-done" data-i18n="rm.done.when">Říjen 2026</h2>
+        <h2 id="rm-done" data-i18n="rm.done.when">Říjen a listopad 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.d1.t">Otevřený protokol</h3>
-            <p data-i18n="rm.d1.d">TotalDrop Protocol v0: kódy přenosu s CPace, Noise XXpsk3 s postkvantovým ML-KEM-768, QUIC s jednorázovými klíči. Sepsaný, aby kdokoli mohl vytvořit kompatibilní aplikaci.</p>
-            <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d2.t">Klient pro příkazový řádek</h3>
-            <p data-i18n="rm.d2.d">Odesílání a přijímání z terminálu v Linuxu, macOS a Windows.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d3.t">Beta pro Android</h3>
-            <p data-i18n="rm.d3.d">Odesílání a přijímání pomocí kódu, ve vašem jazyce, v barvách telefonu. Na Google Play na pozvání.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.d1.t">Otevřený protokol</h3>
+          <p data-i18n="rm.d1.d">TotalDrop Protocol v0: kódy přenosu s CPace, Noise XXpsk3 s postkvantovým ML-KEM-768, QUIC s jednorázovými klíči. Sepsaný, aby kdokoli mohl vytvořit kompatibilní aplikaci.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d2.t">Klient pro příkazový řádek</h3>
+          <p data-i18n="rm.d2.d">Odesílání a přijímání z terminálu v Linuxu, nebo sestavení ze zdrojového kódu pomocí Cargo (předpřipravené binární soubory pro macOS a Windows v plánu).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d3.t">Beta pro Android</h3>
+          <p data-i18n="rm.d3.d">Odesílání a přijímání pomocí kódu, ve vašem jazyce, v barvách telefonu. Na Google Play na pozvání.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d4.t">Aplikace pro Linux</h3>
-            <p data-i18n="rm.d4.d">Qt 6 a nativní Wayland. Živě sleduje motiv KDE Plasma, Hyprland a Omarchy. Balíčky pro Arch, Debian, Ubuntu a Fedoru.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d4.t">Aplikace pro Linux</h3>
+          <p data-i18n="rm.d4.d">Qt 6 a nativní Wayland. Živě sleduje motiv KDE Plasma, Hyprland a Omarchy. Balíčky pro Arch, Debian, Ubuntu a Fedoru.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d5.t">Přes firewally</h3>
-            <p data-i18n="rm.d5.d">Obě zařízení naslouchají i se sama připojují, takže firewall na jedné straně už přenos nezastaví.</p>
-            <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n1.t">Přes internet</h3>
-            <p data-i18n="rm.n1.d">Zařízení zjistí svou veřejnou adresu přes STUN a spojí se přímo přes většinu domácích routerů. Když to nejde, šifrovaný provoz jde přes náš zprostředkující server na Cloudflare, který ho nemůže přečíst.</p>
-            <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n2.t">Režim soukromí v příkazovém řádku</h3>
-            <p data-i18n="rm.n2.d">Jen přes zprostředkující server: druhá strana se vaši IP adresu nikdy nedozví.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x7.t">Režim soukromí v aplikacích</h3>
-            <p data-i18n="rm.x7.d">Jeden přepínač v Nastavení: vše jde přes zprostředkující server, takže druhé zařízení se vaši IP adresu nikdy nedozví.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d5.t">Přes firewally</h3>
+          <p data-i18n="rm.d5.d">Obě zařízení naslouchají i se sama připojují, takže firewall na jedné straně už přenos nezastaví.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n1.t">Přes internet</h3>
+          <p data-i18n="rm.n1.d">Zařízení zjistí svou veřejnou adresu přes STUN a spojí se přímo přes většinu domácích routerů. Když to nejde, šifrovaný provoz jde přes náš zprostředkující server na Cloudflare, který ho nemůže přečíst.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n2.t">Režim soukromí v příkazovém řádku</h3>
+          <p data-i18n="rm.n2.d">Jen přes zprostředkující server: druhá strana se vaši IP adresu nikdy nedozví.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/68"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #68</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x7.t">Režim soukromí v aplikacích</h3>
+          <p data-i18n="rm.x7.d">Jeden přepínač v Nastavení: vše jde přes zprostředkující server, takže druhé zařízení se vaši IP adresu nikdy nedozví.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android · Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x8.t">Linux na ARM</h3>
-            <p data-i18n="rm.x8.d">Balíčky .deb a .rpm pro počítače ARM64, například Snapdragon X a NVIDIA RTX Spark.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/124"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #124</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x8.t">Linux na ARM</h3>
+          <p data-i18n="rm.x8.d">Balíčky .deb a .rpm pro počítače ARM64, například Snapdragon X a NVIDIA RTX Spark.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x9.t">Ve vašem jazyce</h3>
-            <p data-i18n="rm.x9.d">Aplikace i tento web v 35 jazycích, s formáty čísel vašeho regionu. Koncepty kontrolují rodilí mluvčí.</p>
-            <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/86"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #86</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x9.t">Ve vašem jazyce</h3>
+          <p data-i18n="rm.x9.d">Aplikace i tento web v 35 jazycích, s formáty čísel vašeho regionu. Koncepty kontrolují rodilí mluvčí.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/52"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #52</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/127"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #127</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d6.t">Posílání textu a schránky</h3>
+          <p data-i18n="rm.d6.d">Pošlete poznámku, odkaz nebo to, co jste zkopírovali. Dorazí jako text ke zkopírování, ne jako soubor.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/313"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #313</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/326"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #326</a>
+          </p>
+        </li>
       </ul>
     </section>
     <section class="block rm-phase is-now" aria-labelledby="rm-now">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.now.state">Nyní</span>
-        <h2 id="rm-now" data-i18n="rm.now.when">Listopad 2026</h2>
+        <h2 id="rm-now" data-i18n="rm.now.when">Prosinec 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x1.t">Načtení QR kódu fotoaparátem</h3>
-            <p data-i18n="rm.x1.d">Namiřte telefon na obrazovku odesílatele místo psaní kódu.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.s1.t">Stabilnější přenosy</h3>
+          <p data-i18n="rm.s1.d">Přenos má pokračovat, i když telefon opustí obrazovku, notebook chce usnout nebo projde jen zprostředkující server.</p>
+          <p class="rm-status" data-i18n="rm.s1.s">Hotovo: krátký výpadek sítě už přenos neukončí a Linux během přenosu udržuje počítač vzhůru (0.3.0-beta.7). V příštím vydání pro Android: jednou požádá o běh bez omezení baterie. Dále: běh na pozadí a uspávání na dalších platformách a stabilnější, rychlejší přenosy přes relay.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/340"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #340</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/185"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #185</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d8.t">Častěji přímé spojení</h3>
+          <p data-i18n="rm.d8.d">Cesty přes IPv6 a v Linuxu port na domácím routeru otevřený jen pro přenos a potom zavřený, takže méně přenosů potřebuje zprostředkující server.</p>
+          <p class="rm-status" data-i18n="rm.d8.s">Hotovo na Linuxu (0.3.0-beta.7): přímé trasy IPv6 a dočasné mapování portu na routeru. V příštím vydání pro Android: trasy IPv6.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/403"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #403</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/406"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #406</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f1.t">Posílejte odkudkoli</h3>
+          <p data-i18n="rm.f1.d">Posílejte, aniž byste nejdřív otevřeli TotalDrop: z nabídky sdílení, z vybraného textu nebo ze správce souborů.</p>
+          <p class="rm-status" data-i18n="rm.f1.s">Hotovo: nabídka sdílení, výběr textu, schránka a zkratky ikony v Androidu; odkazy pro příjem, akce schránky ve spouštěči a pravé tlačítko v Dolphinu, Nautilu a Nemu v Linuxu. V příštích verzích: odkazy pro příjem, které otevřou aplikaci v Androidu. Dále: dlaždice v Rychlém nastavení v Androidu a nabídka Sdílet v KDE v Linuxu.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/53"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #53</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/54"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #54</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x1.t">Načtení QR kódu fotoaparátem</h3>
+          <p data-i18n="rm.x1.d">Namiřte telefon na obrazovku odesílatele místo psaní kódu.</p>
+          <p class="rm-status" data-i18n="rm.x1.s">V příštím vydání pro Android: zobrazování a skenování QR kódů fotoaparátem.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x2.t">Přijímání v prohlížeči</h3>
-            <p data-i18n="rm.x2.d">Otevřete odkaz, zadejte kód, uložte soubory. Nic se neinstaluje a šifrování je stále koncové.</p>
-            <span class="rm-plat">Web</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/29"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #29</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-next">
+    <section class="block rm-phase" aria-labelledby="rm-next">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.next.state">Dále</span>
         <h2 id="rm-next" data-i18n="rm.next.when">Zima 2026–27</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x3.t">Obnovení přerušených přenosů</h3>
-            <p data-i18n="rm.x3.d">Přerušené spojení naváže tam, kde skončilo, a znovu neposílá, co už dorazilo.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.x3.t">Obnovení přerušených přenosů</h3>
+          <p data-i18n="rm.x3.d">Přerušené spojení naváže tam, kde skončilo, a znovu neposílá, co už dorazilo.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x4.t">Přechod ze zprostředkujícího serveru na přímé spojení</h3>
-            <p data-i18n="rm.x4.d">Přenos, který začal přes zprostředkující server, přejde na přímou cestu, jakmile se otevře.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/31"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #31</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x4.t">Přechod ze zprostředkujícího serveru na přímé spojení</h3>
+          <p data-i18n="rm.x4.d">Přenos, který začal přes zprostředkující server, přejde na přímou cestu, jakmile se otevře, a na změnu sítě zareaguje hned, místo aby čekal na ticho.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x5.t">Aplikace pro Windows</h3>
-            <p data-i18n="rm.x5.d">Nativní aplikace pro Windows 11. Podepsaná, jakmile dary pokryjí certifikát.</p>
-            <span class="rm-plat">Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x6.t">Arch User Repository</h3>
-            <p data-i18n="rm.x6.d">Instalujte a aktualizujte pomocí svého AUR helperu.</p>
-            <span class="rm-plat">Linux</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/32"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #32</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c1.t">Obří složky, málo paměti</h3>
+          <p data-i18n="rm.c1.d">Seznam souborů se čte po částech, takže i složka s velmi dlouhým seznamem potřebuje u příjemce málo paměti.</p>
+          <p class="rm-status" data-i18n="rm.c1.s">V příštích vydáních: proudové dekódování manifestu a zpráv v jádru.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/47"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #47</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f2.t">Flathub a Steam Deck</h3>
+          <p data-i18n="rm.f2.d">TotalDrop na Flathubu a vyzkoušený na Steam Decku v režimu plochy i v herním režimu. Stejná aplikace pro Linux, ne samostatná.</p>
+          <p class="rm-status" data-i18n="rm.f2.s">Hotovo: Flatpak se sestavuje v naší CI. Dále: přihláška na Flathub.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · Steam Deck</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/295"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #295</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x6.t">Správci balíčků</h3>
+          <p data-i18n="rm.x6.d">Hotové programy pro příkazový řádek z naší CI, potom Homebrew, Scoop, AUR a winget.</p>
+          <p class="rm-status" data-i18n="rm.x6.s">Navrženo (rozhodnutí 0015); přidán Arch PKGBUILD a příprava pro AUR. Dále: předpřipravené CLI binárky, Homebrew, Scoop a winget.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · macOS · Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/34"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #34</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/344"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #344</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-later">
+    <section class="block rm-phase" aria-labelledby="rm-later">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.later.state">Později</span>
         <h2 id="rm-later" data-i18n="rm.later.when">2027</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.l1.t">iPhone, iPad a Mac</h3>
-            <p data-i18n="rm.l1.d">Nativní aplikace, jakmile dary pokryjí vývojářský účet Apple.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.l3.t">Účet, který server nikdy neuchovává</h3>
+          <p data-i18n="rm.l3.d">Volitelné: žádný e-mail, telefon, heslo ani číslo k zadání. Účet drží vaše zařízení; vaše vlastní zařízení si posílají soubory navzájem a uložené kontakty vám, bez kódu.</p>
+          <p class="rm-status" data-i18n="rm.l3.s">Navrženo (rozhodnutí 0013); šest formálních modelů se ověřuje dokazovačem Tamarin. Dále: zbývající modely a nezávislá kontrola kryptografem, potom server a aplikace.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/37"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #37</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/251"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #251</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l4.t">Uložené kontakty</h3>
+          <p data-i18n="rm.l4.d">Jednou spárujte, ověřte čtyři slova a posílejte té osobě znovu bez kódu.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/38"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #38</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x5.t">Aplikace pro Windows</h3>
+          <p data-i18n="rm.x5.d">Nativní aplikace pro Windows 11 z Microsoft Storu.</p>
+          <p class="rm-status" data-i18n="rm.x5.s">Navrženo (rozhodnutí 0016).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/33"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #33</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l1.t">iPhone, iPad a Mac</h3>
+          <p data-i18n="rm.l1.d">Nativní aplikace, jakmile dary pokryjí vývojářský účet Apple.</p>
+          <p class="rm-meta">
             <span class="rm-plat">iOS · macOS</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l2.t">Odkazy a doručení offline</h3>
-            <p data-i18n="rm.l2.d">Posílejte i tomu, kdo není online: šifrovaná kopie čeká až 7 dní a otevře ji jen odkaz.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/35"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #35</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l2.t">Odkazy a doručení offline</h3>
+          <p data-i18n="rm.l2.d">Posílejte i tomu, kdo není online: šifrovaná kopie čeká až 7 dní a otevře ji jen odkaz.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l3.t">Účet, který server nikdy neuchovává</h3>
-            <p data-i18n="rm.l3.d">Volitelné: žádný e-mail, telefon, heslo ani číslo k zadání. Účet drží vaše zařízení; vaše vlastní zařízení si posílají soubory navzájem a uložené kontakty vám, bez kódu.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/36"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #36</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c2.t">Ještě více přímých cest</h3>
+          <p data-i18n="rm.c2.d">Najít zařízení ve stejné síti i bez internetu, častěji projít přísnými routery a změřit druhý přenosový server, který může být rychlejší.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l4.t">Uložené kontakty</h3>
-            <p data-i18n="rm.l4.d">Jednou spárujte, ověřte čtyři slova a posílejte té osobě znovu bez kódu.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/401"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #401</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l5.t">Režim soukromí přes Tor</h3>
+          <p data-i18n="rm.l5.d">Zprostředkující server dostupný přes Tor, s vyrovnanými velikostmi, takže ani naše servery neuvidí vaši IP adresu.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l5.t">Režim soukromí přes Tor</h3>
-            <p data-i18n="rm.l5.d">Zprostředkující server dostupný přes Tor, s vyrovnanými velikostmi, takže ani naše servery neuvidí vaši IP adresu.</p>
-            <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/39"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #39</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-v1">
+    <section class="block rm-phase" aria-labelledby="rm-v1">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.v1.state">Verze 1.0</span>
         <h2 id="rm-v1" data-i18n="rm.v1.when">Po auditu</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.v1.t">Nezávislý bezpečnostní audit</h3>
-            <p data-i18n="rm.v1.d">Externí firma zkontroluje protokol, kryptografii a kód, který zpracovává nedůvěryhodná data. Celá zpráva bude zveřejněna.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.v1.t">Nezávislý bezpečnostní audit</h3>
+          <p data-i18n="rm.v1.d">Externí firma zkontroluje protokol, kryptografii a kód, který zpracovává nedůvěryhodná data. Celá zpráva bude zveřejněna.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v2.t">Formální model handshaku</h3>
-            <p data-i18n="rm.v2.d">Důkaz v ProVerif nebo Tamarin, že hybridní handshake plní své sliby.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/40"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #40</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v2.t">Formální model handshaku</h3>
+          <p data-i18n="rm.v2.d">Důkaz v Tamarin, že hybridní handshake plní své sliby.</p>
+          <p class="rm-status" data-i18n="rm.v2.s">Hotovo v repozitáři: model Tamarin pro hybridní handshake v0.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v3.t">Postkvantové podpisy</h3>
-            <p data-i18n="rm.v3.d">Klíče zařízení získají vedle Ed25519 i ML-DSA-65, takže se za vás nevydá ani budoucí kvantový počítač.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/41"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #41</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v3.t">Postkvantové podpisy</h3>
+          <p data-i18n="rm.v3.d">Klíče zařízení získají vedle Ed25519 i ML-DSA-65, takže se za vás nevydá ani budoucí kvantový počítač.</p>
+          <p class="rm-status" data-i18n="rm.v3.s">Rozpracováno: do jádra přidány hybridní certifikáty zařízení Ed25519 + ML-DSA-65.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v4.t">Komunitní zprostředkující servery</h3>
-            <p data-i18n="rm.v4.d">Kdo bude chtít, může používat zprostředkující servery provozované ostatními, z podepsaného seznamu.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/42"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #42</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v4.t">Komunitní zprostředkující servery</h3>
+          <p data-i18n="rm.v4.d">Kdo bude chtít, může používat zprostředkující servery provozované ostatními, z podepsaného seznamu.</p>
+          <p class="rm-status" data-i18n="rm.v4.s">Rozpracováno: sloučen podepsaný adresář komunitních relay serverů a výslovná volba v CLI.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Všechny platformy</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/43"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #43</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="block rm-phase is-no" aria-labelledby="rm-no">
+      <header class="rm-head">
+        <span class="road-state" data-i18n="rm.no.state">Neplánujeme</span>
+        <h2 id="rm-no" data-i18n="rm.no.when">Co jsme se rozhodli nedělat</h2>
+      </header>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.no1.t">Odesílání nebo příjem v prohlížeči</h3>
+          <p data-i18n="rm.no1.d">Obojí se vždy děje v aplikaci TotalDrop. Kód webové stránky přichází z našeho serveru při každém otevření, takže kdo ovládá web, mohl by soubory přečíst. Aplikace je podepsaná a ověří se jednou.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/221"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #221</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/30"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #30</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no2.t">Přiložení telefonů (NFC)</h3>
+          <p data-i18n="rm.no2.d">Pomohlo by jen mezi dvěma telefony. Naskenování QR kódu udělá totéž na každém zařízení.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/505"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #505</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no3.t">Roje jako BitTorrent</h3>
+          <p data-i18n="rm.no3.d">Pomáhají mnoha lidem sdílet jeden soubor, ne soukromému přenosu mezi dvěma zařízeními, a cizím lidem ukazují, co se sdílí a z jaké IP adresy.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/506"><span class="visually-hidden" data-i18n="rm.issue">Hlášení</span> #506</a>
+          </p>
+        </li>
       </ul>
     </section>
 
@@ -272,7 +458,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

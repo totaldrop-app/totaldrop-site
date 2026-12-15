@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Peta jalan TotalDrop</title>
   <meta name="description" content="Apa yang sudah selesai, apa berikutnya, dan apa yang datang nanti di TotalDrop, per platform, menuju versi 1.0.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/id/roadmap/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/roadmap/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/roadmap/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="Apa yang sudah selesai, apa berikutnya, dan apa yang datang nanti di TotalDrop, per platform, menuju versi 1.0.">
   <meta property="og:url" content="https://totaldrop.app/id/roadmap/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="roadmap">
   <a class="skip" href="#main" data-i18n="skip">Lewati ke konten</a>
 
   <header class="top">
     <a class="brand" href="/id/" aria-label="Beranda TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Utama" data-i18n-label="nav.label">
       <a href="/id/#why" data-i18n="nav.why">Mengapa TotalDrop</a>
       <a href="/id/#how" data-i18n="nav.how">Cara kerja</a>
       <a href="/id/#security" data-i18n="nav.security">Keamanan</a>
-      <a href="/id/download/" data-i18n="nav.download">Unduh</a>
+      <a class="nav-dl" href="/id/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Unduh</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Beralih ke tema gelap</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Beralih ke tema terang</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Bahasa</a>
       <select class="lang" id="lang-select" aria-label="Bahasa" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,174 +85,349 @@
   <main id="main">
     <p class="lang-note" role="note">Terjemahan ini masih draf dan sedang ditinjau.</p>
     <section class="dl-hero" aria-labelledby="rm-title">
-      <p class="eyebrow" data-i18n="rm.eyebrow">Peta jalan · diperbarui 30 Oktober 2026</p>
+      <p class="eyebrow" data-i18n="rm.eyebrow">Peta jalan · diperbarui Desember 2026</p>
       <h1 id="rm-title" data-i18n="rm.title">Yang akan datang di TotalDrop</h1>
       <p class="lede" data-i18n="rm.lede">Tanggal adalah target, bukan janji: fitur hanya dirilis saat sudah aman. Setiap langkah dapat diikuti di repositori terbuka.</p>
+    </section>
+
+    <section class="block" aria-labelledby="rm-order">
+      <h2 id="rm-order" data-i18n="rm.o.title">Urutan kerja kami</h2>
+      <ol class="rm-order" role="list">
+        <li>
+          <h3 data-i18n="rm.o1.t">Stabilitas</h3>
+          <p data-i18n="rm.o1.d">Setiap transfer sampai, di jaringan apa pun dan juga setelah koneksi terputus.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o2.t">Akun opsional</h3>
+          <p data-i18n="rm.o2.d">Perangkat Anda sendiri dan kontak tersimpan, tanpa kode dan tanpa akun di server kami.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o3.t">Platform lain</h3>
+          <p data-i18n="rm.o3.d">Windows, iPhone, iPad, dan Mac.</p>
+        </li>
+      </ol>
+      <p class="note" data-i18n="rm.o.note">Ide baru ikut mengantre dalam urutan ini; tidak menyalip.</p>
     </section>
 
     <section class="block rm-phase is-done" aria-labelledby="rm-done">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.done.state">Selesai</span>
-        <h2 id="rm-done" data-i18n="rm.done.when">Oktober 2026</h2>
+        <h2 id="rm-done" data-i18n="rm.done.when">Oktober dan November 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.d1.t">Protokol terbuka</h3>
-            <p data-i18n="rm.d1.d">TotalDrop Protocol v0: kode transfer dengan CPace, Noise XXpsk3 dengan ML-KEM-768 pascakuantum, QUIC dengan kunci sekali pakai. Ditulis agar siapa pun dapat membuat aplikasi yang kompatibel.</p>
-            <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d2.t">Klien baris perintah</h3>
-            <p data-i18n="rm.d2.d">Kirim dan terima dari terminal di Linux, macOS, dan Windows.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d3.t">Android beta</h3>
-            <p data-i18n="rm.d3.d">Kirim dan terima dengan kode, dalam bahasa Anda, mengikuti warna ponsel. Di Google Play dengan undangan.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.d1.t">Protokol terbuka</h3>
+          <p data-i18n="rm.d1.d">TotalDrop Protocol v0: kode transfer dengan CPace, Noise XXpsk3 dengan ML-KEM-768 pascakuantum, QUIC dengan kunci sekali pakai. Ditulis agar siapa pun dapat membuat aplikasi yang kompatibel.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d2.t">Klien baris perintah</h3>
+          <p data-i18n="rm.d2.d">Kirim dan terima dari terminal Linux, atau bangun dari kode sumber dengan Cargo (biner siap pakai untuk macOS dan Windows direncanakan).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d3.t">Android beta</h3>
+          <p data-i18n="rm.d3.d">Kirim dan terima dengan kode, dalam bahasa Anda, mengikuti warna ponsel. Di Google Play dengan undangan.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d4.t">Aplikasi Linux</h3>
-            <p data-i18n="rm.d4.d">Qt 6 dan Wayland native. Mengikuti tema KDE Plasma, Hyprland, dan Omarchy secara langsung. Paket untuk Arch, Debian, Ubuntu, dan Fedora.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d4.t">Aplikasi Linux</h3>
+          <p data-i18n="rm.d4.d">Qt 6 dan Wayland native. Mengikuti tema KDE Plasma, Hyprland, dan Omarchy secara langsung. Paket untuk Arch, Debian, Ubuntu, dan Fedora.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d5.t">Menembus firewall</h3>
-            <p data-i18n="rm.d5.d">Kedua perangkat mendengarkan dan menghubungi, jadi firewall di satu sisi tidak lagi menghentikan transfer.</p>
-            <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n1.t">Melalui internet</h3>
-            <p data-i18n="rm.n1.d">Perangkat menemukan alamat publiknya dengan STUN dan terhubung langsung melalui sebagian besar router rumah. Jika tidak memungkinkan, lalu lintas terenkripsi melewati server relai kami di Cloudflare, yang tidak dapat membacanya.</p>
-            <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n2.t">Mode privasi di baris perintah</h3>
-            <p data-i18n="rm.n2.d">Hanya relai: pihak lain tidak pernah mengetahui alamat IP Anda.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x7.t">Mode privasi di aplikasi</h3>
-            <p data-i18n="rm.x7.d">Satu sakelar di Setelan: semuanya melewati server relai, jadi perangkat lain tidak pernah mengetahui alamat IP Anda.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d5.t">Menembus firewall</h3>
+          <p data-i18n="rm.d5.d">Kedua perangkat mendengarkan dan menghubungi, jadi firewall di satu sisi tidak lagi menghentikan transfer.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n1.t">Melalui internet</h3>
+          <p data-i18n="rm.n1.d">Perangkat menemukan alamat publiknya dengan STUN dan terhubung langsung melalui sebagian besar router rumah. Jika tidak memungkinkan, lalu lintas terenkripsi melewati server relai kami di Cloudflare, yang tidak dapat membacanya.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n2.t">Mode privasi di baris perintah</h3>
+          <p data-i18n="rm.n2.d">Hanya relai: pihak lain tidak pernah mengetahui alamat IP Anda.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/68"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #68</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x7.t">Mode privasi di aplikasi</h3>
+          <p data-i18n="rm.x7.d">Satu sakelar di Setelan: semuanya melewati server relai, jadi perangkat lain tidak pernah mengetahui alamat IP Anda.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android · Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x8.t">Linux di ARM</h3>
-            <p data-i18n="rm.x8.d">Paket .deb dan .rpm untuk komputer ARM64 seperti Snapdragon X dan NVIDIA RTX Spark.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/124"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #124</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x8.t">Linux di ARM</h3>
+          <p data-i18n="rm.x8.d">Paket .deb dan .rpm untuk komputer ARM64 seperti Snapdragon X dan NVIDIA RTX Spark.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x9.t">Dalam bahasa Anda</h3>
-            <p data-i18n="rm.x9.d">Aplikasi dan situs ini dalam 35 bahasa, dengan format angka wilayah Anda. Penutur asli sedang memeriksa drafnya.</p>
-            <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/86"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #86</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x9.t">Dalam bahasa Anda</h3>
+          <p data-i18n="rm.x9.d">Aplikasi dan situs ini dalam 35 bahasa, dengan format angka wilayah Anda. Penutur asli sedang memeriksa drafnya.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/52"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #52</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/127"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #127</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d6.t">Kirim teks dan papan klip</h3>
+          <p data-i18n="rm.d6.d">Kirim catatan, tautan, atau apa yang Anda salin. Tiba sebagai teks yang bisa disalin, bukan sebagai file.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/313"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #313</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/326"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #326</a>
+          </p>
+        </li>
       </ul>
     </section>
     <section class="block rm-phase is-now" aria-labelledby="rm-now">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.now.state">Sekarang</span>
-        <h2 id="rm-now" data-i18n="rm.now.when">November 2026</h2>
+        <h2 id="rm-now" data-i18n="rm.now.when">Desember 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x1.t">Pindai kode QR dengan kamera</h3>
-            <p data-i18n="rm.x1.d">Arahkan ponsel ke layar pengirim alih-alih mengetik kode.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.s1.t">Transfer yang lebih stabil</h3>
+          <p data-i18n="rm.s1.d">Transfer harus tetap berjalan saat ponsel meninggalkan layar, laptop ingin tidur, atau hanya relai yang bisa tembus.</p>
+          <p class="rm-status" data-i18n="rm.s1.s">Selesai: putus jaringan singkat tidak lagi menghentikan transfer, dan Linux menjaga komputer tetap terjaga selama transfer (0.3.0-beta.7). Di rilis Android berikutnya: meminta izin sekali untuk berjalan tanpa batasan baterai. Berikutnya: latar belakang dan mode tidur di platform lain, serta transfer lewat relay yang lebih stabil dan cepat.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/340"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #340</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/185"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #185</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d8.t">Lebih sering terhubung langsung</h3>
+          <p data-i18n="rm.d8.d">Jalur IPv6, dan di Linux sebuah port di router rumah yang dibuka hanya untuk transfer lalu ditutup, sehingga lebih sedikit transfer yang perlu relai.</p>
+          <p class="rm-status" data-i18n="rm.d8.s">Selesai di Linux (0.3.0-beta.7): jalur IPv6 langsung dan pemetaan port router sementara. Di rilis Android berikutnya: jalur IPv6.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/403"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #403</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/406"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #406</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f1.t">Kirim dari tempat Anda berada</h3>
+          <p data-i18n="rm.f1.d">Kirim tanpa membuka TotalDrop dulu: dari menu bagikan, teks yang dipilih, atau pengelola file.</p>
+          <p class="rm-status" data-i18n="rm.f1.s">Selesai: menu bagikan, pemilihan teks, papan klip, dan pintasan ikon di Android; tautan penerimaan, tindakan papan klip di peluncur, dan klik kanan di Dolphin, Nautilus, dan Nemo di Linux. Di rilis berikutnya: tautan penerimaan yang membuka aplikasi di Android. Berikutnya: ubin Setelan Cepat di Android dan menu Bagikan KDE di Linux.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/53"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #53</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/54"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #54</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x1.t">Pindai kode QR dengan kamera</h3>
+          <p data-i18n="rm.x1.d">Arahkan ponsel ke layar pengirim alih-alih mengetik kode.</p>
+          <p class="rm-status" data-i18n="rm.x1.s">Di rilis Android berikutnya: menampilkan dan memindai kode QR dengan kamera.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x2.t">Terima di browser</h3>
-            <p data-i18n="rm.x2.d">Buka tautan, ketik kode, simpan file. Tanpa instalasi, tetap terenkripsi end-to-end.</p>
-            <span class="rm-plat">Web</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/29"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #29</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-next">
+    <section class="block rm-phase" aria-labelledby="rm-next">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.next.state">Berikutnya</span>
         <h2 id="rm-next" data-i18n="rm.next.when">Akhir 2026 – awal 2027</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x3.t">Lanjutkan transfer yang terputus</h3>
-            <p data-i18n="rm.x3.d">Koneksi yang terputus dilanjutkan dari titik terakhir, tanpa mengirim ulang yang sudah tiba.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.x3.t">Lanjutkan transfer yang terputus</h3>
+          <p data-i18n="rm.x3.d">Koneksi yang terputus dilanjutkan dari titik terakhir, tanpa mengirim ulang yang sudah tiba.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x4.t">Beralih dari relai ke langsung</h3>
-            <p data-i18n="rm.x4.d">Transfer yang dimulai melalui relai pindah ke jalur langsung begitu jalur itu terbuka.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/31"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #31</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x4.t">Beralih dari relai ke langsung</h3>
+          <p data-i18n="rm.x4.d">Transfer yang dimulai melalui relai pindah ke jalur langsung begitu jalur itu terbuka, dan langsung bereaksi saat jaringan berubah alih-alih menunggu senyap.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x5.t">Aplikasi Windows</h3>
-            <p data-i18n="rm.x5.d">Aplikasi native untuk Windows 11. Ditandatangani setelah donasi mencukupi sertifikatnya.</p>
-            <span class="rm-plat">Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x6.t">Arch User Repository</h3>
-            <p data-i18n="rm.x6.d">Instal dan perbarui dengan AUR helper Anda.</p>
-            <span class="rm-plat">Linux</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/32"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #32</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c1.t">Folder raksasa, sedikit memori</h3>
+          <p data-i18n="rm.c1.d">Daftar file dibaca sedikit demi sedikit, jadi folder dengan daftar yang sangat panjang pun hanya butuh sedikit memori di sisi penerima.</p>
+          <p class="rm-status" data-i18n="rm.c1.s">Di rilis berikutnya: dekode streaming untuk manifes dan pesan protokol di inti.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/47"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #47</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f2.t">Flathub dan Steam Deck</h3>
+          <p data-i18n="rm.f2.d">TotalDrop di Flathub, dan diuji di Steam Deck dalam Mode Desktop dan Mode Game. Aplikasi Linux yang sama, bukan aplikasi terpisah.</p>
+          <p class="rm-status" data-i18n="rm.f2.s">Selesai: Flatpak dibangun di CI kami. Berikutnya: pengajuan ke Flathub.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · Steam Deck</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/295"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #295</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x6.t">Pengelola paket</h3>
+          <p data-i18n="rm.x6.d">Program baris perintah siap pakai dari CI kami, lalu Homebrew, Scoop, AUR, dan winget.</p>
+          <p class="rm-status" data-i18n="rm.x6.s">Dirancang (keputusan 0015); Arch PKGBUILD dan persiapan AUR telah ditambahkan. Berikutnya: biner CLI siap pakai, Homebrew, Scoop, dan winget.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · macOS · Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/34"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #34</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/344"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #344</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-later">
+    <section class="block rm-phase" aria-labelledby="rm-later">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.later.state">Nanti</span>
         <h2 id="rm-later" data-i18n="rm.later.when">2027</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.l1.t">iPhone, iPad, dan Mac</h3>
-            <p data-i18n="rm.l1.d">Aplikasi native, setelah donasi mencukupi akun developer Apple.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.l3.t">Akun yang tidak pernah disimpan server</h3>
+          <p data-i18n="rm.l3.d">Opsional: tanpa email, telepon, kata sandi, atau nomor untuk diketik. Perangkat Anda yang menyimpan akun; perangkat Anda saling mengirim, dan kontak tersimpan mengirim ke Anda, tanpa kode.</p>
+          <p class="rm-status" data-i18n="rm.l3.s">Dirancang (keputusan 0013); enam model formalnya diperiksa dengan pembukti Tamarin. Berikutnya: model yang tersisa dan tinjauan independen oleh kriptografer, lalu server dan aplikasi.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/37"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #37</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/251"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #251</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l4.t">Kontak tersimpan</h3>
+          <p data-i18n="rm.l4.d">Pasangkan sekali, periksa empat kata, lalu kirim lagi ke orang itu tanpa kode.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/38"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #38</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x5.t">Aplikasi Windows</h3>
+          <p data-i18n="rm.x5.d">Aplikasi Windows 11 native dari Microsoft Store.</p>
+          <p class="rm-status" data-i18n="rm.x5.s">Dirancang (keputusan 0016).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/33"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #33</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l1.t">iPhone, iPad, dan Mac</h3>
+          <p data-i18n="rm.l1.d">Aplikasi native, setelah donasi mencukupi akun developer Apple.</p>
+          <p class="rm-meta">
             <span class="rm-plat">iOS · macOS</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l2.t">Tautan dan pengiriman offline</h3>
-            <p data-i18n="rm.l2.d">Kirim ke seseorang yang sedang offline: salinan terenkripsi menunggu hingga 7 hari, dan hanya tautannya yang dapat membukanya.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/35"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #35</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l2.t">Tautan dan pengiriman offline</h3>
+          <p data-i18n="rm.l2.d">Kirim ke seseorang yang sedang offline: salinan terenkripsi menunggu hingga 7 hari, dan hanya tautannya yang dapat membukanya.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l3.t">Akun yang tidak pernah disimpan server</h3>
-            <p data-i18n="rm.l3.d">Opsional: tanpa email, telepon, kata sandi, atau nomor untuk diketik. Perangkat Anda yang menyimpan akun; perangkat Anda saling mengirim, dan kontak tersimpan mengirim ke Anda, tanpa kode.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/36"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #36</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c2.t">Lebih banyak jalur langsung lagi</h3>
+          <p data-i18n="rm.c2.d">Menemukan perangkat di jaringan yang sama bahkan tanpa internet, lebih sering menembus router yang ketat, dan mengukur server relai kedua yang mungkin lebih cepat.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l4.t">Kontak tersimpan</h3>
-            <p data-i18n="rm.l4.d">Pasangkan sekali, periksa empat kata, lalu kirim lagi ke orang itu tanpa kode.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/401"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #401</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l5.t">Mode privasi melalui Tor</h3>
+          <p data-i18n="rm.l5.d">Server relai dijangkau melalui Tor, dengan ukuran yang disamarkan, sehingga server kami pun tidak melihat alamat IP Anda.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l5.t">Mode privasi melalui Tor</h3>
-            <p data-i18n="rm.l5.d">Server relai dijangkau melalui Tor, dengan ukuran yang disamarkan, sehingga server kami pun tidak melihat alamat IP Anda.</p>
-            <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/39"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #39</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-v1">
+    <section class="block rm-phase" aria-labelledby="rm-v1">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.v1.state">Versi 1.0</span>
         <h2 id="rm-v1" data-i18n="rm.v1.when">Setelah audit</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.v1.t">Audit keamanan independen</h3>
-            <p data-i18n="rm.v1.d">Firma luar meninjau protokol, kriptografi, dan kode yang menangani input tak tepercaya. Laporan lengkapnya dipublikasikan.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.v1.t">Audit keamanan independen</h3>
+          <p data-i18n="rm.v1.d">Firma luar meninjau protokol, kriptografi, dan kode yang menangani input tak tepercaya. Laporan lengkapnya dipublikasikan.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v2.t">Model formal handshake</h3>
-            <p data-i18n="rm.v2.d">Bukti dengan ProVerif atau Tamarin bahwa handshake hibrida menepati janjinya.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/40"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #40</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v2.t">Model formal handshake</h3>
+          <p data-i18n="rm.v2.d">Bukti dengan Tamarin bahwa handshake hibrida menepati janjinya.</p>
+          <p class="rm-status" data-i18n="rm.v2.s">Selesai di repositori: model Tamarin untuk jabat tangan hibrida v0.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v3.t">Tanda tangan pascakuantum</h3>
-            <p data-i18n="rm.v3.d">Kunci perangkat menambahkan ML-DSA-65 di samping Ed25519, sehingga komputer kuantum di masa depan pun tidak dapat menyamar sebagai Anda.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/41"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #41</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v3.t">Tanda tangan pascakuantum</h3>
+          <p data-i18n="rm.v3.d">Kunci perangkat menambahkan ML-DSA-65 di samping Ed25519, sehingga komputer kuantum di masa depan pun tidak dapat menyamar sebagai Anda.</p>
+          <p class="rm-status" data-i18n="rm.v3.s">Dalam proses: sertifikat perangkat hibrida Ed25519 + ML-DSA-65 ditambahkan di inti.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v4.t">Server relai komunitas</h3>
-            <p data-i18n="rm.v4.d">Mereka yang memilih ikut dapat menggunakan server relai yang dijalankan orang lain, dari daftar yang ditandatangani.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/42"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #42</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v4.t">Server relai komunitas</h3>
+          <p data-i18n="rm.v4.d">Mereka yang memilih ikut dapat menggunakan server relai yang dijalankan orang lain, dari daftar yang ditandatangani.</p>
+          <p class="rm-status" data-i18n="rm.v4.s">Dalam proses: direktori relay komunitas bertanda tangan dan opsi aktif eksplisit di CLI telah digabungkan.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Semua platform</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/43"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #43</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="block rm-phase is-no" aria-labelledby="rm-no">
+      <header class="rm-head">
+        <span class="road-state" data-i18n="rm.no.state">Tidak direncanakan</span>
+        <h2 id="rm-no" data-i18n="rm.no.when">Yang kami putuskan untuk tidak dilakukan</h2>
+      </header>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.no1.t">Mengirim atau menerima di browser</h3>
+          <p data-i18n="rm.no1.d">Keduanya selalu terjadi di aplikasi TotalDrop. Kode halaman web datang dari server kami setiap kali dibuka, jadi siapa pun yang menguasai situs bisa membaca file-nya. Aplikasi ditandatangani dan diperiksa sekali.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/221"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #221</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/30"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #30</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no2.t">Menempelkan ponsel (NFC)</h3>
+          <p data-i18n="rm.no2.d">Itu hanya membantu antara dua ponsel. Memindai kode QR akan melakukan hal yang sama di setiap perangkat.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/505"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #505</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no3.t">Kawanan seperti BitTorrent</h3>
+          <p data-i18n="rm.no3.d">Berguna agar banyak orang berbagi satu file, bukan untuk transfer pribadi antara dua perangkat, dan memperlihatkan kepada orang asing apa yang dibagikan dan dari alamat IP mana.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/506"><span class="visually-hidden" data-i18n="rm.issue">Isu</span> #506</a>
+          </p>
+        </li>
       </ul>
     </section>
 
@@ -272,7 +458,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

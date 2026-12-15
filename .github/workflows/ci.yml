@@ -39,7 +39,8 @@ jobs:
           node --check public/app.js &&
           node --check public/lang.js &&
           node --check public/msg.js &&
-          node --check functions/_middleware.js
+          node --check functions/_middleware.js &&
+          node --check functions/api/team.js
       - name: Check asset cache-busting versions
         run: node tools/asset-versions.mjs --check
       - name: Check 35-language privacy policy pages

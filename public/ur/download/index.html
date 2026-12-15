@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TotalDrop ڈاؤن لوڈ کریں</title>
-  <meta name="description" content="Linux، Android اور کمانڈ لائن کے لیے TotalDrop ڈاؤن لوڈ کریں۔ Windows، macOS، iOS اور براؤزر جلد آ رہے ہیں۔">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Linux، Android اور کمانڈ لائن کے لیے TotalDrop ڈاؤن لوڈ کریں۔ Windows، macOS اور iOS جلد آ رہے ہیں۔">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/ur/download/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/download/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/download/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/download/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/download/">
   <meta property="og:title" content="TotalDrop ڈاؤن لوڈ کریں">
-  <meta property="og:description" content="Linux، Android اور کمانڈ لائن کے لیے TotalDrop ڈاؤن لوڈ کریں۔ Windows، macOS، iOS اور براؤزر جلد آ رہے ہیں۔">
+  <meta property="og:description" content="Linux، Android اور کمانڈ لائن کے لیے TotalDrop ڈاؤن لوڈ کریں۔ Windows، macOS اور iOS جلد آ رہے ہیں۔">
   <meta property="og:url" content="https://totaldrop.app/ur/download/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="download">
   <a class="skip" href="#main" data-i18n="skip">مواد پر جائیں</a>
 
   <header class="top">
     <a class="brand" href="/ur/" aria-label="TotalDrop ہوم" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="مرکزی" data-i18n-label="nav.label">
       <a href="/ur/#why" data-i18n="nav.why">TotalDrop کیوں</a>
       <a href="/ur/#how" data-i18n="nav.how">یہ کیسے کام کرتا ہے</a>
       <a href="/ur/#security" data-i18n="nav.security">سیکیورٹی</a>
-      <a href="/ur/download/" data-i18n="nav.download" aria-current="page">ڈاؤن لوڈ</a>
+      <a class="nav-dl" href="/ur/download/" aria-current="page"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">ڈاؤن لوڈ</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">گہری تھیم پر جائیں</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">ہلکی تھیم پر جائیں</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">زبان</a>
       <select class="lang" id="lang-select" aria-label="زبان" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,18 +85,18 @@
   <main id="main">
     <p class="lang-note" role="note">یہ ترجمہ مسودہ ہے اور اس پر نظرثانی ہو رہی ہے۔</p>
     <section class="dl-hero" aria-labelledby="dl-title">
-      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.6</span> · <time datetime="2026-11-07" data-i18n="dl.date">7 نومبر 2026</time></p>
+      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.7</span> · <time datetime="2026-11-28" data-i18n="dl.date">28 نومبر 2026</time></p>
       <h1 id="dl-title" data-i18n="dl.title">TotalDrop ڈاؤن لوڈ کریں</h1>
       <p class="lede" data-i18n="dl.lede">مفت، اوپن سورس، کوئی اکاؤنٹ نہیں۔ اپنا آلہ منتخب کریں؛ جو آلہ آپ ابھی استعمال کر رہے ہیں اس پر نشان لگا ہے۔</p>
     </section>
 
     <section class="block" aria-labelledby="dl-platforms">
       <h2 id="dl-platforms" class="visually-hidden" data-i18n="dl.platforms">پلیٹ فارمز</h2>
-      <ul class="platforms">
+      <ul class="platforms" role="list">
         <li class="platform" data-platform="android">
           <span class="yours" data-i18n="dl.yours">اس آلے کے لیے</span>
           <header><h3 data-i18n="dl.android">Android</h3><span class="pill is-beta" data-i18n="dl.beta">بیٹا</span></header>
-          <p data-i18n="dl.android.d">مکمل ایپ، آپ کی زبان میں، آپ کے فون کے رنگوں کے مطابق۔</p>
+          <p data-i18n="dl.android.d">مکمل ایپ، آپ کی زبان میں، آپ کے فون کے رنگوں کے مطابق، شیئر شیٹ اور کلپ بورڈ سے بھیجنے کی سہولت کے ساتھ۔</p>
           <ul>
             <li data-i18n="dl.android.r1">Android 15 یا اس سے نیا، 64 بٹ</li>
             <li data-i18n="dl.android.r2">Google Play پر آزمائش جاری ہے، بیٹا بند رہنے تک صرف دعوت پر</li>
@@ -95,13 +106,24 @@
         <li class="platform" data-platform="cli">
           <span class="yours" data-i18n="dl.yours">اس آلے کے لیے</span>
           <header><h3 data-i18n="dl.cli">کمانڈ لائن</h3><span class="pill is-ready" data-i18n="dl.ready">دستیاب</span></header>
-          <p data-i18n="dl.cli.d">Linux، macOS اور Windows ٹرمینلز کے لیے۔ فائلیں اور پورے فولڈرز بھیجتا ہے۔</p>
-          <pre class="cmd" tabindex="0" role="group" aria-label="انسٹال کمانڈ" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
+          <p data-i18n="dl.cli.d">آج Linux پیکجز میں پہلے سے تیار شدہ، یا Cargo کے ذریعے سورس سے بنایا جا سکتا ہے۔ آرگیومنٹس یا معیاری ان پٹ سے فائلیں، پورے فولڈرز اور متن بھیجتا ہے۔</p>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">cargo</span>
+              <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">کمانڈ کاپی کریں</button>
+            </div>
+            <pre tabindex="0" role="group" aria-label="انسٹال کمانڈ" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
   --git https://github.com/totaldrop-app/totaldrop \
   totaldrop-cli</code></pre>
-          <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">کمانڈ کاپی کریں</button>
-          <pre class="cmd" tabindex="0" role="group" aria-label="استعمال کی مثال" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+          </div>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">shell</span>
+            </div>
+            <pre tabindex="0" role="group" aria-label="استعمال کی مثال" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+totaldrop send --text "hello"
 totaldrop receive 7-harbor-rocket</code></pre>
+          </div>
         </li>
         <li class="platform" data-platform="linux">
           <span class="yours" data-i18n="dl.yours">اس آلے کے لیے</span>
@@ -109,15 +131,15 @@ totaldrop receive 7-harbor-rocket</code></pre>
           <p data-i18n="dl.linux.d">Wayland کے لیے Qt 6 سے بنی ہے۔ اپنے رنگ، فونٹس اور آئیکنز آپ کے ڈیسک ٹاپ سے لیتی ہے: Plasma، Hyprland، Omarchy، GNOME۔</p>
           <ul>
             <li data-i18n="dl.linux.r1">ڈسٹری بیوشنز کے ہر خاندان کے لیے الگ پیکیج: سب x86-64 کے لیے؛ Debian، Ubuntu اور Fedora ARM64 کے لیے بھی</li>
-            <li data-i18n="dl.linux.r2">.pkg، .deb اور .rpm پیکیج totaldrop کمانڈ بھی انسٹال کرتے ہیں</li>
+            <li data-i18n="dl.linux.r2">.pkg، .deb اور .rpm پیکیجز totaldrop کمانڈ اور Dolphin، Files اور Nemo کے لیے رائٹ کلک مینو بھی انسٹال کرتے ہیں</li>
             <li data-i18n="dl.linux.r3">ایک وقت میں ایک ہی Linux پیکیج استعمال کریں۔ Flatpak اور .pkg، .deb یا .rpm پیکیج کا نام ایک ہی ہے، اس لیے جب ایک کھلا ہو تو دوسرا چلانے سے دوسری ونڈو نہیں کھلتی بلکہ کھلی ونڈو سامنے آ جاتی ہے۔</li>
           </ul>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0_beta.6-1-x86_64.pkg.tar.zst" aria-label="Arch, Omarchy, Manjaro, x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch, Omarchy, Manjaro</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_amd64.deb" aria-label="Debian, Ubuntu (.deb), x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian, Ubuntu (.deb)</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.x86_64.rpm" aria-label="Fedora (.rpm), x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora (.rpm)</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-x86_64.flatpak" aria-label="Flatpak, x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
-            <p class="arch-alt"><span data-i18n="dl.linux.arm">اوپر کے بٹن x86-64 کے لیے ہیں۔ ARM64 کے لیے:</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian, Ubuntu (.deb, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora (.rpm, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak (ARM64)</a></p>
+            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0_beta.7-1-x86_64.pkg.tar.zst" aria-label="Arch, Omarchy, Manjaro, x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch, Omarchy, Manjaro</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_amd64.deb" aria-label="Debian, Ubuntu (.deb), x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian, Ubuntu (.deb)</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.x86_64.rpm" aria-label="Fedora (.rpm), x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora (.rpm)</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-x86_64.flatpak" aria-label="Flatpak, x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
+            <p class="arch-alt"><span data-i18n="dl.linux.arm">اوپر کے بٹن x86-64 کے لیے ہیں۔ ARM64 کے لیے:</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian, Ubuntu (.deb, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora (.rpm, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak (ARM64)</a></p>
           </div>
         </li>
       </ul>
@@ -125,16 +147,11 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-soon">
       <h2 id="dl-soon" data-i18n="dl.soon">جلد آ رہا ہے</h2>
-      <ul class="platforms soon">
-        <li class="platform" data-platform="web">
-          <span class="yours" data-i18n="dl.yours">اس آلے کے لیے</span>
-          <header><h3 data-i18n="dl.web">براؤزر میں</h3><span class="pill" data-i18n="rm.now.when">نومبر 2026</span></header>
-          <p data-i18n="dl.web.d">کچھ انسٹال کیے بغیر وصول کریں: لنک کھولیں، کوڈ ٹائپ کریں، فائلیں محفوظ کریں۔</p>
-        </li>
+      <ul class="platforms soon" role="list">
         <li class="platform" data-platform="windows">
           <span class="yours" data-i18n="dl.yours">اس آلے کے لیے</span>
-          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.next.when">موسم سرما 2026–27</span></header>
-          <p data-i18n="dl.windows.d">Windows 11 کے لیے۔ پہلے ورژن بغیر دستخط کے ہوں گے، اس لیے جب تک کوڈ سائننگ کے لیے رقم نہ ملے، Windows پہلی بار چلانے سے پہلے انتباہ دکھائے گا۔</p>
+          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.later.when">2027</span></header>
+          <p data-i18n="dl.windows.d">Windows 11 کے لیے، Microsoft Store سے۔</p>
         </li>
         <li class="platform" data-platform="macos">
           <span class="yours" data-i18n="dl.yours">اس آلے کے لیے</span>
@@ -161,13 +178,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
         </ul>
       </div>
       <div class="notes-group">
-        <h3>Linux 0.3.0-beta.6</h3>
+        <h3>Linux 0.3.0-beta.7</h3>
         <ul class="notes">
-          <li data-i18n="dl.new.ltext">متن بھیجنا: بھیجنے کی اسکرین پر "متن بھیجیں"، یا ایپ کے لانچر مینو میں "کلپ بورڈ بھیجیں"، جو کلپ بورڈ کے متن کے ساتھ بھیجنے کی اسکرین کھولتا ہے۔ آنے والا متن دکھایا جاتا ہے، محفوظ نہیں ہوتا؛ چھپے حروف اپنے نام سے دکھتے ہیں، اور "متن کاپی کریں" اسے بالکل ویسا ہی کاپی کرتا ہے جیسا وہ آیا۔ کمانڈ لائن پر: totaldrop send --text "…"، یا معیاری ان پٹ کے متن کے لیے totaldrop send -۔</li>
-          <li data-i18n="dl.new.lfiles">فائل منیجر سے بھیجنا: Dolphin، Nemo اور Files (nautilus-python کے ساتھ) کے رائٹ کلک مینو میں "TotalDrop سے بھیجیں"۔ ٹاسک بار یا لانچر میں TotalDrop پر رائٹ کلک کرنے سے "فائلیں بھیجیں"، "فائلیں وصول کریں" اور "کلپ بورڈ بھیجیں"۔ یہ مینو Flatpak میں نہیں ہیں۔</li>
-          <li data-i18n="dl.new.flatpak">Flatpak: x86-64 اور ARM64 کے لیے؛ سسٹم کو چھوئے بغیر انسٹال ہوتا ہے، وہاں بھی جہاں سسٹم صرف پڑھنے کے لیے ہو، اور صرف نیٹ ورک، ~/Downloads/TotalDrop، آپ کی چنی ہوئی فائلوں اور چند ڈیسک ٹاپ خدمات تک پہنچتا ہے۔</li>
-          <li data-i18n="dl.new.lang">ہر جگہ آپ کی زبان: سافٹ ویئر مراکز TotalDrop کا تعارف ایپ کی تمام 35 زبانوں میں کراتے ہیں۔ Qt 6.11 یا نئے میں متن کے خانوں کا رائٹ کلک مینو ایپ کی زبان میں ہے۔ سیٹنگز بتاتی ہیں کہ کوڈ اور تصدیقی الفاظ انگریزی میں ہی رہتے ہیں۔</li>
-          <li data-i18n="dl.new.security">حفاظت: بھیجنے والا آلہ اب اپنے ریلے سے نہیں جڑتا جب وصول کرنے والا کوئی دوسرا ریلے استعمال کرے یا کوئی نہیں؛ وہ ریلے اب بھیجنے والے کا IP پتہ نہیں دیکھتا۔ کمانڈ لائن غلطی کی تفصیل میں کنٹرول حروف کو ٹرمینل تک پہنچانے کے بجائے ان کے نام سے دکھاتی ہے (GHSA-c6jh-7p7q-8gg4)۔</li>
+          <li data-i18n="dl.new.lipv6">براہِ راست رابطے۔ جہاں دونوں آلات پر IPv6 ہو، منتقلی نیٹ ورک کارڈ کے ہارڈویئر پتے سے بنے پتے ظاہر کیے بغیر براہِ راست IPv6 راستہ بھی آزماتی ہے۔ منتقلی کے دوران TotalDrop ایسے راؤٹرز سے جو PCP، NAT-PMP یا UPnP فراہم کرتے ہیں دو منٹ کے لیے عارضی پورٹ مانگتا ہے، چلنے کے دوران تجدید کرتا ہے اور اختتام یا بند ہونے پر بند کر دیتا ہے (رازداری موڈ میں کبھی نہیں)۔</li>
+          <li data-i18n="dl.new.lawake">منتقلی کے دوران جاگتے رہنا۔ بھیجنے یا وصول کرنے کے دوران TotalDrop سسٹم سے کہتا ہے کہ غیر فعالیت پر سلیپ میں نہ جائے، جبکہ اسکرین پھر بھی مدھم اور لاک ہو سکتی ہے۔ سسٹم پیکجز میں systemd-logind اور Flatpak میں ڈیسک ٹاپ پورٹل استعمال ہوتا ہے۔</li>
+          <li data-i18n="dl.new.lstop">تیز تر روکنا اور بحالی۔ منتقلی روکنے یا ونڈو بند کرنے پر دوسرے آلے کو فوراً اطلاع ملتی ہے اور کھلے راؤٹر پورٹس لمحوں میں آزاد ہو جاتے ہیں؛ ریلے پر جانے کے بعد براہِ راست رابطہ واپس آتے ہی منتقلی بغیر رکے جاری ہو جاتی ہے۔</li>
+          <li data-i18n="dl.new.lfixes">Linux، Flatpak اور Fedora 44۔ Fedora پیکجز اب Fedora 44 کے لیے بنائے جاتے ہیں۔ Flatpak کمانڈ لائن موصولہ فائلیں عارضی سینڈ باکس فولڈر کے بجائے ~/Downloads/TotalDrop میں محفوظ کرتی ہے۔ Orca جیسے اسکرین ریڈر ہر مرحلہ پڑھتے ہیں، KDE Plasma پر Enter فوکس شدہ کارڈ کھولتا ہے، فولڈر کھولیں راستوں میں #، ? اور % سنبھالتا ہے، اور وصولی سے پہلے خالی ڈسک جگہ جانچی جاتی ہے۔</li>
+          <li data-i18n="dl.new.lsec">حفاظت۔ آلات اب دوسرے فریق کے براڈکاسٹ یا ملٹی کاسٹ پتوں سے نہیں جڑتے، ریلے اور ملاقات سرور براؤزر WebSocket مسترد کرتے اور بے جا رابطوں پر حد لگاتے ہیں، اور بالواسطہ url انحصار 2.5.9 پر اپ ڈیٹ کر دیا گیا ہے (RUSTSEC-2026-0592)۔</li>
         </ul>
       </div>
       <p class="note"><a href="https://github.com/totaldrop-app/totaldrop/releases" data-i18n="dl.all">تمام ورژن اور ریلیز نوٹس</a></p>
@@ -175,13 +192,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-req">
       <h2 id="dl-req" data-i18n="dl.req.title">تقاضے</h2>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="dl-req">
         <table class="req">
           <thead><tr><th scope="col" data-i18n="dl.req.platform">پلیٹ فارم</th><th scope="col" data-i18n="dl.req.min">کم از کم</th><th scope="col" data-i18n="dl.req.notes">نوٹس</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15، 64 بٹ ARM</td><td data-i18n="dl.req.android.n">صرف انٹرنیٹ کی اجازت</td></tr>
-            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8: Debian 13, Ubuntu 25.04, Fedora 43, Arch</td><td data-i18n="dl.req.linux.n">Wayland یا X11؛ x86-64 اور ARM64 (.deb، .rpm، Flatpak؛ Arch صرف x86-64)</td></tr>
-            <tr><th scope="row" data-i18n="dl.cli">کمانڈ لائن</th><td data-i18n="dl.req.cli">بنانے کے لیے Rust 1.99</td><td data-i18n="dl.req.cli.n">Linux, macOS, Windows</td></tr>
+            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15، 64 بٹ ARM</td><td data-i18n="dl.req.android.n">نیٹ ورک، پس منظر میں منتقلی اور اطلاعات کی اجازتیں؛ 16 KB صفحہ بند مقامی لائبریریاں</td></tr>
+            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8: Debian 13, Ubuntu 25.04, Fedora 44, Arch</td><td data-i18n="dl.req.linux.n">Wayland یا X11؛ x86-64 اور ARM64 (.deb، .rpm، Flatpak؛ Arch صرف x86-64)</td></tr>
+            <tr><th scope="row" data-i18n="dl.cli">کمانڈ لائن</th><td data-i18n="dl.req.cli">بنانے کے لیے Rust 1.99</td><td data-i18n="dl.req.cli.n">Linux پر پہلے سے تیار شدہ؛ دیگر نظاموں پر Cargo کے ذریعے سورس سے بنایا جاتا ہے (macOS اور Windows کی تیار شدہ بائنریز کا منصوبہ ہے)</td></tr>
             <tr><th scope="row" data-i18n="dl.req.net">نیٹ ورک</th><td data-i18n="dl.req.net.m">انٹرنیٹ، یا ایک ہی نیٹ ورک</td><td data-i18n="dl.req.net.n">جہاں ممکن ہو براہ راست، ورنہ ریلے کے ذریعے</td></tr>
           </tbody>
         </table>
@@ -218,7 +235,6 @@ totaldrop receive 7-harbor-rocket</code></pre>
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

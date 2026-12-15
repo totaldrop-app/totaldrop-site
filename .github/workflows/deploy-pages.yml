@@ -35,6 +35,7 @@ jobs:
           node --check public/lang.js
           node --check public/msg.js
           node --check functions/_middleware.js
+          node --check functions/api/team.js
           node --check tools/probe-site.mjs
           node tools/asset-versions.mjs --check
           node tools/privacy.mjs --check
@@ -68,7 +69,7 @@ jobs:
         with:
           node-version: "24"
       - name: Install pinned Wrangler without lifecycle scripts
-        run: npm install --prefix "$RUNNER_TEMP/wrangler" --no-save --ignore-scripts wrangler@4.160.0
+        run: npm install --prefix "$RUNNER_TEMP/wrangler" --no-save --ignore-scripts wrangler@4.171.0
       - name: Deploy Cloudflare Pages
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

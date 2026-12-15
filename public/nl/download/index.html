@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TotalDrop downloaden</title>
-  <meta name="description" content="Download TotalDrop voor Linux, Android en de opdrachtregel. Windows, macOS, iOS en de browser zijn onderweg.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Download TotalDrop voor Linux, Android en de opdrachtregel. Windows, macOS en iOS zijn onderweg.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/nl/download/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/download/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/download/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/download/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/download/">
   <meta property="og:title" content="TotalDrop downloaden">
-  <meta property="og:description" content="Download TotalDrop voor Linux, Android en de opdrachtregel. Windows, macOS, iOS en de browser zijn onderweg.">
+  <meta property="og:description" content="Download TotalDrop voor Linux, Android en de opdrachtregel. Windows, macOS en iOS zijn onderweg.">
   <meta property="og:url" content="https://totaldrop.app/nl/download/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="download">
   <a class="skip" href="#main" data-i18n="skip">Naar de inhoud</a>
 
   <header class="top">
     <a class="brand" href="/nl/" aria-label="Startpagina van TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Hoofdmenu" data-i18n-label="nav.label">
       <a href="/nl/#why" data-i18n="nav.why">Waarom TotalDrop</a>
       <a href="/nl/#how" data-i18n="nav.how">Hoe het werkt</a>
       <a href="/nl/#security" data-i18n="nav.security">Beveiliging</a>
-      <a href="/nl/download/" data-i18n="nav.download" aria-current="page">Downloaden</a>
+      <a class="nav-dl" href="/nl/download/" aria-current="page"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Downloaden</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Overschakelen naar donker thema</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Overschakelen naar licht thema</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Taal</a>
       <select class="lang" id="lang-select" aria-label="Taal" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,18 +85,18 @@
   <main id="main">
     <p class="lang-note" role="note">Deze vertaling is een concept en wordt nagekeken.</p>
     <section class="dl-hero" aria-labelledby="dl-title">
-      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.6</span> · <time datetime="2026-11-07" data-i18n="dl.date">7 november 2026</time></p>
+      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.7</span> · <time datetime="2026-11-28" data-i18n="dl.date">28 november 2026</time></p>
       <h1 id="dl-title" data-i18n="dl.title">TotalDrop downloaden</h1>
       <p class="lede" data-i18n="dl.lede">Gratis, open source, geen account. Kies je apparaat; het apparaat dat je nu gebruikt, is gemarkeerd.</p>
     </section>
 
     <section class="block" aria-labelledby="dl-platforms">
       <h2 id="dl-platforms" class="visually-hidden" data-i18n="dl.platforms">Platforms</h2>
-      <ul class="platforms">
+      <ul class="platforms" role="list">
         <li class="platform" data-platform="android">
           <span class="yours" data-i18n="dl.yours">Voor dit apparaat</span>
           <header><h3 data-i18n="dl.android">Android</h3><span class="pill is-beta" data-i18n="dl.beta">Bèta</span></header>
-          <p data-i18n="dl.android.d">De volledige app, in jouw taal, in de kleuren van je telefoon.</p>
+          <p data-i18n="dl.android.d">De volledige app, in jouw taal, in de kleuren van je telefoon, met versturen vanuit het deelmenu en het klembord.</p>
           <ul>
             <li data-i18n="dl.android.r1">Android 15 of hoger, 64-bit</li>
             <li data-i18n="dl.android.r2">Testen via Google Play, op uitnodiging zolang de bèta gesloten is</li>
@@ -95,13 +106,24 @@
         <li class="platform" data-platform="cli">
           <span class="yours" data-i18n="dl.yours">Voor dit apparaat</span>
           <header><h3 data-i18n="dl.cli">Opdrachtregel</h3><span class="pill is-ready" data-i18n="dl.ready">Beschikbaar</span></header>
-          <p data-i18n="dl.cli.d">Voor terminals op Linux, macOS en Windows. Verstuurt bestanden en hele mappen.</p>
-          <pre class="cmd" tabindex="0" role="group" aria-label="Installatieopdracht" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
+          <p data-i18n="dl.cli.d">Vandaag voorgebouwd in de Linux-pakketten, of vanuit broncode gebouwd met Cargo. Verstuurt bestanden, hele mappen en tekst vanuit argumenten of standaardinvoer.</p>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">cargo</span>
+              <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">Opdracht kopiëren</button>
+            </div>
+            <pre tabindex="0" role="group" aria-label="Installatieopdracht" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
   --git https://github.com/totaldrop-app/totaldrop \
   totaldrop-cli</code></pre>
-          <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">Opdracht kopiëren</button>
-          <pre class="cmd" tabindex="0" role="group" aria-label="Voorbeeld van gebruik" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+          </div>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">shell</span>
+            </div>
+            <pre tabindex="0" role="group" aria-label="Voorbeeld van gebruik" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+totaldrop send --text "hello"
 totaldrop receive 7-harbor-rocket</code></pre>
+          </div>
         </li>
         <li class="platform" data-platform="linux">
           <span class="yours" data-i18n="dl.yours">Voor dit apparaat</span>
@@ -109,15 +131,15 @@ totaldrop receive 7-harbor-rocket</code></pre>
           <p data-i18n="dl.linux.d">Gebouwd met Qt 6 voor Wayland. Neemt kleuren, lettertypen en pictogrammen over van je bureaublad: Plasma, Hyprland, Omarchy, GNOME.</p>
           <ul>
             <li data-i18n="dl.linux.r1">Een apart pakket voor elke familie van distributies: allemaal voor x86-64; Debian, Ubuntu en Fedora ook voor ARM64</li>
-            <li data-i18n="dl.linux.r2">De .pkg-, .deb- en .rpm-pakketten installeren ook het commando totaldrop</li>
+            <li data-i18n="dl.linux.r2">De .pkg-, .deb- en .rpm-pakketten installeren ook het commando totaldrop en rechtsklikmenu's voor Dolphin, Bestanden en Nemo</li>
             <li data-i18n="dl.linux.r3">Gebruik één Linux-pakket tegelijk. Het Flatpak-pakket en het .pkg-, .deb- of .rpm-pakket delen één naam, dus terwijl het ene open is, haalt het starten van het andere het open venster naar voren in plaats van een tweede te openen.</li>
           </ul>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0_beta.6-1-x86_64.pkg.tar.zst" aria-label="Arch, Omarchy, Manjaro, x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch, Omarchy, Manjaro</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_amd64.deb" aria-label="Debian, Ubuntu (.deb), x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian, Ubuntu (.deb)</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.x86_64.rpm" aria-label="Fedora (.rpm), x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora (.rpm)</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-x86_64.flatpak" aria-label="Flatpak, x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
-            <p class="arch-alt"><span data-i18n="dl.linux.arm">De knoppen hierboven zijn voor x86-64. Voor ARM64:</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian, Ubuntu (.deb, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora (.rpm, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak (ARM64)</a></p>
+            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0_beta.7-1-x86_64.pkg.tar.zst" aria-label="Arch, Omarchy, Manjaro, x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch, Omarchy, Manjaro</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_amd64.deb" aria-label="Debian, Ubuntu (.deb), x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian, Ubuntu (.deb)</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.x86_64.rpm" aria-label="Fedora (.rpm), x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora (.rpm)</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-x86_64.flatpak" aria-label="Flatpak, x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
+            <p class="arch-alt"><span data-i18n="dl.linux.arm">De knoppen hierboven zijn voor x86-64. Voor ARM64:</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian, Ubuntu (.deb, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora (.rpm, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak (ARM64)</a></p>
           </div>
         </li>
       </ul>
@@ -125,16 +147,11 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-soon">
       <h2 id="dl-soon" data-i18n="dl.soon">Onderweg</h2>
-      <ul class="platforms soon">
-        <li class="platform" data-platform="web">
-          <span class="yours" data-i18n="dl.yours">Voor dit apparaat</span>
-          <header><h3 data-i18n="dl.web">In de browser</h3><span class="pill" data-i18n="rm.now.when">November 2026</span></header>
-          <p data-i18n="dl.web.d">Ontvang zonder iets te installeren: open een link, typ de code, sla de bestanden op.</p>
-        </li>
+      <ul class="platforms soon" role="list">
         <li class="platform" data-platform="windows">
           <span class="yours" data-i18n="dl.yours">Voor dit apparaat</span>
-          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.next.when">Winter 2026–27</span></header>
-          <p data-i18n="dl.windows.d">Voor Windows 11. De eerste builds zijn niet ondertekend, dus Windows waarschuwt bij de eerste start totdat codeondertekening is gefinancierd.</p>
+          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.later.when">2027</span></header>
+          <p data-i18n="dl.windows.d">Voor Windows 11, uit de Microsoft Store.</p>
         </li>
         <li class="platform" data-platform="macos">
           <span class="yours" data-i18n="dl.yours">Voor dit apparaat</span>
@@ -161,13 +178,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
         </ul>
       </div>
       <div class="notes-group">
-        <h3>Linux 0.3.0-beta.6</h3>
+        <h3>Linux 0.3.0-beta.7</h3>
         <ul class="notes">
-          <li data-i18n="dl.new.ltext">Tekst versturen: "Tekst versturen" op het verzendscherm, of "Klembord versturen" in het startmenu van de app, dat het verzendscherm opent met de tekst van het klembord. Een binnenkomende tekst wordt getoond, niet opgeslagen; verborgen tekens worden bij naam genoemd, en "Tekst kopiëren" kopieert hem precies zoals hij kwam. Op de opdrachtregel: totaldrop send --text "…", of totaldrop send - voor tekst van standaardinvoer.</li>
-          <li data-i18n="dl.new.lfiles">Versturen vanuit je bestandsbeheerder: "Versturen met TotalDrop" in het contextmenu van Dolphin, Nemo en Bestanden (met nautilus-python). Rechtsklikken op TotalDrop in de taakbalk of het startmenu geeft "Bestanden versturen", "Bestanden ontvangen" en "Klembord versturen". Deze menu's zitten niet in de Flatpak.</li>
-          <li data-i18n="dl.new.flatpak">Flatpak: voor x86-64 en ARM64; installeert zonder het systeem te wijzigen, ook op alleen-lezen systemen, en bereikt alleen het netwerk, ~/Downloads/TotalDrop, de gekozen bestanden en enkele bureaubladdiensten.</li>
-          <li data-i18n="dl.new.lang">Overal je eigen taal: softwarecentra beschrijven TotalDrop in alle 35 talen van de app. Met Qt 6.11 of nieuwer is het contextmenu van tekstvelden in de taal van de app. De instellingen zeggen dat codes en verificatiewoorden Engels blijven.</li>
-          <li data-i18n="dl.new.security">Beveiliging: een verzendend apparaat maakt geen verbinding meer met zijn relay als het ontvangende apparaat een ander of geen relay gebruikt; die relay ziet het IP-adres van de verzender niet meer. De opdrachtregel noemt stuurtekens in foutdetails bij naam in plaats van ze aan de terminal door te geven (GHSA-c6jh-7p7q-8gg4).</li>
+          <li data-i18n="dl.new.lipv6">Directe verbindingen. Wanneer beide apparaten IPv6 hebben, proberen overdrachten ook een direct IPv6-pad zonder adressen te tonen die uit het hardwareadres van uw netwerkkaart zijn opgebouwd. Tijdens een overdracht vraagt TotalDrop routers met PCP, NAT-PMP of UPnP om een tijdelijke poort van twee minuten, verlengt die zolang het loopt en sluit hem bij voltooien of afsluiten (nooit in privacymodus).</li>
+          <li data-i18n="dl.new.lawake">Wakker blijven tijdens overdrachten. Tijdens het verzenden of ontvangen vraagt TotalDrop het systeem niet in slaapstand te gaan bij inactiviteit; het scherm mag nog wel dimmen en vergrendelen. Systeempakketten gebruiken systemd-logind, Flatpak het desktop-portaal.</li>
+          <li data-i18n="dl.new.lstop">Sneller stoppen en herstellen. Een overdracht stoppen of het venster sluiten waarschuwt het andere apparaat direct en geeft geopende routerpoorten binnen enkele ogenblikken vrij; zodra een directe verbinding na een relay-terugval terugkeert, pakt de overdracht meteen de draad weer op.</li>
+          <li data-i18n="dl.new.lfixes">Linux, Flatpak en Fedora 44. Fedora-pakketten richten zich nu op Fedora 44. De Flatpak-opdrachtregel slaat ontvangen bestanden op in ~/Downloads/TotalDrop in plaats van een tijdelijke sandboxmap. Schermlezers zoals Orca lezen elke stap voor, Enter opent gefocuste kaarten in KDE Plasma, Map openen werkt met #, ? en % in paden en vrije schijfruimte wordt eerst gecontroleerd.</li>
+          <li data-i18n="dl.new.lsec">Beveiliging. Apparaten verbinden niet langer met broadcast- of multicastadressen van de andere kant, de relay- en rendezvousservers weigeren browser-WebSockets en beperken misbruik, en de transitieve url-crate is bijgewerkt naar 2.5.9 (RUSTSEC-2026-0592).</li>
         </ul>
       </div>
       <p class="note"><a href="https://github.com/totaldrop-app/totaldrop/releases" data-i18n="dl.all">Alle versies en release-opmerkingen</a></p>
@@ -175,13 +192,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-req">
       <h2 id="dl-req" data-i18n="dl.req.title">Vereisten</h2>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="dl-req">
         <table class="req">
           <thead><tr><th scope="col" data-i18n="dl.req.platform">Platform</th><th scope="col" data-i18n="dl.req.min">Minimaal</th><th scope="col" data-i18n="dl.req.notes">Opmerkingen</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15, 64-bit ARM</td><td data-i18n="dl.req.android.n">Alleen internettoestemming</td></tr>
-            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8: Debian 13, Ubuntu 25.04, Fedora 43, Arch</td><td data-i18n="dl.req.linux.n">Wayland of X11; x86-64 en ARM64 (.deb, .rpm, Flatpak; Arch alleen x86-64)</td></tr>
-            <tr><th scope="row" data-i18n="dl.cli">Opdrachtregel</th><td data-i18n="dl.req.cli">Rust 1.99 om te bouwen</td><td data-i18n="dl.req.cli.n">Linux, macOS, Windows</td></tr>
+            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15, 64-bit ARM</td><td data-i18n="dl.req.android.n">Machtigingen voor netwerk, achtergrondoverdracht en meldingen; 16 KB pagina-uitgelijnde native bibliotheken</td></tr>
+            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8: Debian 13, Ubuntu 25.04, Fedora 44, Arch</td><td data-i18n="dl.req.linux.n">Wayland of X11; x86-64 en ARM64 (.deb, .rpm, Flatpak; Arch alleen x86-64)</td></tr>
+            <tr><th scope="row" data-i18n="dl.cli">Opdrachtregel</th><td data-i18n="dl.req.cli">Rust 1.99 om te bouwen</td><td data-i18n="dl.req.cli.n">Voorgebouwd op Linux; elders vanuit broncode gebouwd met Cargo (voorgebouwde macOS- en Windows-binaries gepland)</td></tr>
             <tr><th scope="row" data-i18n="dl.req.net">Netwerk</th><td data-i18n="dl.req.net.m">Internet, of hetzelfde netwerk</td><td data-i18n="dl.req.net.n">Rechtstreeks waar mogelijk, anders via de relayserver</td></tr>
           </tbody>
         </table>
@@ -218,7 +235,6 @@ totaldrop receive 7-harbor-rocket</code></pre>
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

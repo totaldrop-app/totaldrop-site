@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Proč TotalDrop potřebuje dary</title>
-  <meta name="description" content="TotalDrop je zdarma, bez reklam a investorů. Zde jsou všechny náklady na jeho provoz, dnes i na cestě k verzi 1.0, a co platí dary.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="TotalDrop je zdarma, bez reklam a bez investorů. Nemáme žádný finanční cíl: zveřejňujeme každý dar a na níže uvedené náklady utrácíme jen to, co přijde.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/cs/donate/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/donate/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/donate/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/donate/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/donate/">
   <meta property="og:title" content="Proč TotalDrop potřebuje dary">
-  <meta property="og:description" content="TotalDrop je zdarma, bez reklam a investorů. Zde jsou všechny náklady na jeho provoz, dnes i na cestě k verzi 1.0, a co platí dary.">
+  <meta property="og:description" content="TotalDrop je zdarma, bez reklam a bez investorů. Nemáme žádný finanční cíl: zveřejňujeme každý dar a na níže uvedené náklady utrácíme jen to, co přijde.">
   <meta property="og:url" content="https://totaldrop.app/cs/donate/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="donate">
   <a class="skip" href="#main" data-i18n="skip">Přeskočit na obsah</a>
 
   <header class="top">
     <a class="brand" href="/cs/" aria-label="Domovská stránka TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Hlavní nabídka" data-i18n-label="nav.label">
       <a href="/cs/#why" data-i18n="nav.why">Proč TotalDrop</a>
       <a href="/cs/#how" data-i18n="nav.how">Jak to funguje</a>
       <a href="/cs/#security" data-i18n="nav.security">Zabezpečení</a>
-      <a href="/cs/download/" data-i18n="nav.download">Stáhnout</a>
+      <a class="nav-dl" href="/cs/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Stáhnout</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Přepnout na tmavý motiv</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Přepnout na světlý motiv</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Jazyk</a>
       <select class="lang" id="lang-select" aria-label="Jazyk" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,9 +85,9 @@
   <main id="main">
     <p class="lang-note" role="note">Tento překlad je koncept a prochází kontrolou.</p>
     <section class="dl-hero" aria-labelledby="don-title">
-      <p class="eyebrow" data-i18n="don.eyebrow">Dary · ceny k 28. říjnu 2026</p>
+      <p class="eyebrow" data-i18n="don.eyebrow">Dary · aktualizováno prosinec 2026</p>
       <h1 id="don-title" data-i18n="don.title">Proč TotalDrop potřebuje dary</h1>
-      <p class="lede" data-i18n="don.lede">TotalDrop je zdarma pro všechny a tak to zůstane: žádné reklamy, žádná placená verze, žádní investoři, žádná data na prodej. Některé věci ale stojí peníze. Tato stránka je uvádí všechny, abyste přesně viděli, co dar platí.</p>
+      <p class="lede" data-i18n="don.lede">TotalDrop je zdarma pro každého a tak to zůstane: žádné reklamy, žádná placená verze, žádní investoři, žádná data k prodeji. Nestanovujeme si žádný finanční cíl a utrácíme jen tolik, kolik přijde, v níže uvedeném pořadí.</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://github.com/sponsors/ozdil" data-i18n="don.cta">Podpořit na GitHubu</a>
       </div>
@@ -84,39 +95,38 @@
 
     <section class="block" aria-labelledby="don-raised">
       <h2 id="don-raised" data-i18n="don.raised.title">Zatím vybráno</h2>
-      <dl class="costs">
+      <dl class="costs costs-2">
         <div><dt data-i18n="don.raised.t1">Vybráno 0 USD</dt><dd data-i18n="don.raised.d1">Dary přijaté od začátku projektu</dd></div>
-        <div><dt data-i18n="don.raised.t2">Utraceno 39,20 USD</dt><dd data-i18n="don.raised.d2">Doména a účet Google Play, zatím placené správcem projektu. Místa Claude se sem započítají, až je začnou platit dary</dd></div>
-        <div><dt data-i18n="don.raised.t3">Cíl 2 575 USD</dt><dd data-i18n="don.raised.d3">Kolik za rok dělají všechny náklady na této stránce</dd></div>
+        <div><dt data-i18n="don.raised.t2">Utraceno 39,20 USD</dt><dd data-i18n="don.raised.d2">Doména a účet Google Play, zatím placené vedoucím projektu. Ostatní položky se sem započítají až ve chvíli, kdy je uhradí dary.</dd></div>
       </dl>
-      <progress class="goal" value="0" max="2575" aria-labelledby="don-goal-label">0%</progress>
-      <p class="note" id="don-goal-label" data-i18n="don.raised.goal">0 z 2 575 USD na první rok: 0 %. Aktualizováno 11. listopadu 2026.</p>
-      <div class="compare-wrap">
+      <p class="note" data-i18n="don.raised.note">Žádný finanční cíl: utrácíme jen to, co přijde. Přehled aktualizován v prosinci 2026.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-ledger-caption">
         <table class="req narrow">
-          <caption data-i18n="don.ledger.caption">Každý měsíc, položku po položce</caption>
+          <caption id="don-ledger-caption" data-i18n="don.ledger.caption">Každý měsíc, položku po položce</caption>
           <thead><tr><th scope="col" data-i18n="don.ledger.month">Měsíc</th><th scope="col" data-i18n="don.ledger.in">Příjmy</th><th scope="col" data-i18n="don.ledger.out">Výdaje</th><th scope="col" data-i18n="don.ledger.what">Za co</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.ledger.m1">Říjen 2026</th><td>0 USD</td><td data-i18n="don.m.3920">39,20 USD</td><td data-i18n="don.ledger.m1.w">Doména totaldrop.app, 14,20 USD; vývojářský účet Google Play, 25 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m2">Listopad 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.free">0 USD</td><td data-i18n="don.ledger.m2.w">Nepřišly žádné dary a nebyly účtovány žádné sdílené náklady na infrastrukturu; správci si osobně hradili nejvyšší tarify Google AI Ultra (Gemini) a Claude</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m1">Říjen 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.m.3920">39,20 USD</td><td data-i18n="don.ledger.m1.w">Doména totaldrop.app, 14,20 USD; vývojářský účet Google Play, 25 USD</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
     <section class="block" aria-labelledby="don-budget">
-      <h2 id="don-budget" data-i18n="don.budget.title">Všechny náklady, položku po položce</h2>
-      <div class="compare-wrap">
+      <h2 id="don-budget" data-i18n="don.budget.title">Kam dary jdou, podle pořadí</h2>
+      <p data-i18n="don.budget.d">Uznatelné náklady projektu a jejich orientační ceny, seřazené podle pořadí, v jakém je dary pokrývají. Neexistuje žádný roční součet ani finanční cíl: utrácíme jen to, co přijde, odshora dolů. Co už je zdarma, zdarma zůstává.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-budget">
         <table class="req stack">
-          <thead><tr><th scope="col" data-i18n="don.col.item">Položka</th><th scope="col" data-i18n="don.col.for">K čemu slouží</th><th scope="col" data-i18n="don.col.when">Kdy</th><th scope="col" data-i18n="don.col.year">Ročně</th></tr></thead>
+          <thead><tr><th scope="col" data-i18n="don.col.item">Položka</th><th scope="col" data-i18n="don.col.for">K čemu slouží</th><th scope="col" data-i18n="don.col.when">Kdy</th><th scope="col" data-i18n="don.col.cost">Orientační cena</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.b1">Doména totaldrop.app</th><td data-i18n="don.b1.f">Adresa webu a všech serverů, registrovaná u Cloudflare za nákladovou cenu</td><td class="when" data-i18n="don.b1.w">Nyní</td><td class="cost" data-i18n="don.m.1420">14,20 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Web, server pro navázání spojení a zprostředkující server. Zdarma, dokud provoz přes zprostředkující server nepřekročí bezplatné denní limity; pak 5 USD měsíčně, včetně 1 milionu požadavků a 400 000 GB-sekund</td><td class="when" data-i18n="don.b2.w">Až bude zprostředkující server vytížený</td><td class="cost">60 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple dovoluje spouštět bez varování na iPhonu, iPadu a Macu jen podepsané a notarizované aplikace</td><td class="when" data-i18n="don.b3.w">Před iOS a macOS</td><td class="cost">99 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.b1">Doména totaldrop.app</th><td data-i18n="don.b1.f">Adresa webu a všech serverů, registrovaná u Cloudflare za nákladovou cenu</td><td class="when" data-i18n="don.b1.w">Nyní</td><td class="cost" data-i18n="don.m.1420y">14,20 USD / rok</td></tr>
+            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Web, server pro navázání spojení a zprostředkující server. Zdarma, dokud provoz přes zprostředkující server nepřekročí bezplatné denní limity; pak 5 USD měsíčně, včetně 1 milionu požadavků a 400 000 GB-sekund</td><td class="when" data-i18n="don.b2.w">Až bude zprostředkující server vytížený</td><td class="cost" data-i18n="don.m.5m">5 USD / měsíc</td></tr>
+            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple dovoluje spouštět bez varování na iPhonu, iPadu a Macu jen podepsané a notarizované aplikace</td><td class="when" data-i18n="don.b3.w">Před iOS a macOS</td><td class="cost" data-i18n="don.m.99y">99 USD / rok</td></tr>
+            <tr><th scope="row" data-i18n="don.b9">Vývojářské nástroje AI</th><td data-i18n="don.b9.f">AI asistenti (Claude, Antigravity / Gemini a podobné nástroje), které správci používají k psaní, kontrole a překladu kódu i webu. Hradí se jen podle toho, kolik dary dovolí; jinak je správci platí ze svého.</td><td class="when" data-i18n="don.b9.w">Podle toho, kolik dary dovolí</td><td class="cost" data-i18n="don.flex">Bez pevné částky</td></tr>
             <tr><th scope="row" data-i18n="don.b5">Cloudflare STUN</th><td data-i18n="don.b5.f">Sděluje každému zařízení jeho veřejnou adresu, aby se dvě zařízení mohla spojit přímo</td><td class="when" data-i18n="don.b5.w">Nyní</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b6">GitHub</th><td data-i18n="don.b6.f">Kód, automatická sestavení a stahování vydání, zdarma pro open source</td><td class="when" data-i18n="don.b5.w">Nyní</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b7">Vývojářský účet Google Play</th><td data-i18n="don.b7.f">Zveřejnění aplikace pro Android; jednorázový poplatek, už zaplacený</td><td class="when" data-i18n="don.b7.w">Zaplaceno jednou</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b9">Claude Team, dvě prémiová místa</th><td data-i18n="don.b9.f">Asistent s umělou inteligencí, kterým oba správci píší, kontrolují a překládají kód a web. Prémiové místo v tarifu Team od Anthropic stojí 100 USD měsíčně při roční platbě, nebo 125 USD při měsíční platbě. Zatím ho správci platí sami. Zdroj: claude.com/pricing (11. listopadu 2026)</td><td class="when" data-i18n="don.b5.w">Nyní</td><td class="cost" data-i18n="don.m.2400">2 400 USD</td></tr>
           </tbody>
-          <tfoot><tr><th scope="row" colspan="3" data-i18n="don.total">Celkem</th><td class="cost" data-i18n="don.total.c">Asi 2 575 USD</td></tr></tfoot>
         </table>
       </div>
     </section>
@@ -124,7 +134,7 @@
     <section class="block" aria-labelledby="don-relay">
       <h2 id="don-relay" data-i18n="don.relay.title">Pokud provoz přes zprostředkující server poroste</h2>
       <p data-i18n="don.relay.d">Většina přenosů se spojí přímo a nic nestojí. Ty, které to nedokážou, jdou přes zprostředkující server. Pokud bude potřeba větší rychlost, Cloudflare Realtime TURN je přenese přes UDP blízko každého uživatele: prvních 1 000 GB měsíčně zdarma, pak 0,05 USD za GB. S rostoucím provozem to zaplatí dary.</p>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-relay">
         <table class="req narrow">
           <thead><tr><th scope="col" data-i18n="don.relay.c1">Provoz přes zprostředkující server za měsíc</th><th scope="col" data-i18n="don.relay.c2">Měsíčně</th><th scope="col" data-i18n="don.relay.c3">Ročně</th></tr></thead>
           <tbody>
@@ -148,6 +158,7 @@
       <ul class="notes">
         <li data-i18n="don.how.h1">Dary jdou přes osobní stránku GitHub Sponsors vedoucího projektu (jednorázově nebo každý měsíc) nebo přes stránku Buy Me a Coffee. Až projekt vyroste, přejdou na účet vedený na jméno TotalDrop.</li>
         <li data-i18n="don.how.h2">Platí jen náklady uvedené na této stránce. Když náklad přibude nebo se změní, nejdřív se změní tato stránka.</li>
+        <li data-i18n="don.how.h5">Nestanovujeme žádný finanční cíl. Utrácíme jen to, co přijde, v pořadí uvedeném výše; případný zbytek se ukládá na budoucí náklady a bezpečnostní audit.</li>
         <li data-i18n="don.how.h3">Každý měsíc zveřejňujeme, co přišlo a kam to šlo, zde i v repozitáři projektu.</li>
         <li data-i18n="don.how.h4">Dar nekupuje funkce, přednost ani vliv na aplikaci. Všichni dostávají stejný TotalDrop.</li>
       </ul>
@@ -176,7 +187,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Färdplan för TotalDrop</title>
   <meta name="description" content="Vad som är klart, vad som kommer härnäst och vad som kommer senare i TotalDrop, plattform för plattform, på vägen mot version 1.0.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/sv/roadmap/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/roadmap/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/roadmap/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="Vad som är klart, vad som kommer härnäst och vad som kommer senare i TotalDrop, plattform för plattform, på vägen mot version 1.0.">
   <meta property="og:url" content="https://totaldrop.app/sv/roadmap/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="roadmap">
   <a class="skip" href="#main" data-i18n="skip">Hoppa till innehållet</a>
 
   <header class="top">
     <a class="brand" href="/sv/" aria-label="TotalDrop startsida" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Huvudmeny" data-i18n-label="nav.label">
       <a href="/sv/#why" data-i18n="nav.why">Varför TotalDrop</a>
       <a href="/sv/#how" data-i18n="nav.how">Så fungerar det</a>
       <a href="/sv/#security" data-i18n="nav.security">Säkerhet</a>
-      <a href="/sv/download/" data-i18n="nav.download">Ladda ner</a>
+      <a class="nav-dl" href="/sv/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Ladda ner</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Byt till mörkt tema</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Byt till ljust tema</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Språk</a>
       <select class="lang" id="lang-select" aria-label="Språk" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,174 +85,349 @@
   <main id="main">
     <p class="lang-note" role="note">Den här översättningen är ett utkast och granskas.</p>
     <section class="dl-hero" aria-labelledby="rm-title">
-      <p class="eyebrow" data-i18n="rm.eyebrow">Färdplan · uppdaterad 30 oktober 2026</p>
+      <p class="eyebrow" data-i18n="rm.eyebrow">Färdplan · uppdaterad december 2026</p>
       <h1 id="rm-title" data-i18n="rm.title">Det här kommer till TotalDrop</h1>
       <p class="lede" data-i18n="rm.lede">Datumen är mål, inte löften: en funktion släpps först när den är säker. Varje steg kan följas i det öppna kodförrådet.</p>
+    </section>
+
+    <section class="block" aria-labelledby="rm-order">
+      <h2 id="rm-order" data-i18n="rm.o.title">Ordningen vi arbetar i</h2>
+      <ol class="rm-order" role="list">
+        <li>
+          <h3 data-i18n="rm.o1.t">Stabilitet</h3>
+          <p data-i18n="rm.o1.d">Varje överföring kommer fram, på alla nätverk och även efter en bruten anslutning.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o2.t">Det valfria kontot</h3>
+          <p data-i18n="rm.o2.d">Dina egna enheter och sparade kontakter, utan koder och utan konton på våra servrar.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o3.t">Fler plattformar</h3>
+          <p data-i18n="rm.o3.d">Windows, iPhone, iPad och Mac.</p>
+        </li>
+      </ol>
+      <p class="note" data-i18n="rm.o.note">En ny idé ställer sig i kön; den går inte före.</p>
     </section>
 
     <section class="block rm-phase is-done" aria-labelledby="rm-done">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.done.state">Klart</span>
-        <h2 id="rm-done" data-i18n="rm.done.when">Oktober 2026</h2>
+        <h2 id="rm-done" data-i18n="rm.done.when">Oktober och november 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.d1.t">Ett öppet protokoll</h3>
-            <p data-i18n="rm.d1.d">TotalDrop Protocol v0: överföringskoder med CPace, Noise XXpsk3 med postkvantsäker ML-KEM-768, QUIC med engångsnycklar. Nedskrivet så att vem som helst kan bygga en kompatibel app.</p>
-            <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d2.t">Kommandoradsklient</h3>
-            <p data-i18n="rm.d2.d">Skicka och ta emot från en terminal i Linux, macOS och Windows.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d3.t">Android-beta</h3>
-            <p data-i18n="rm.d3.d">Skicka och ta emot med en kod, på ditt språk, i telefonens färger. På Google Play via inbjudan.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.d1.t">Ett öppet protokoll</h3>
+          <p data-i18n="rm.d1.d">TotalDrop Protocol v0: överföringskoder med CPace, Noise XXpsk3 med postkvantsäker ML-KEM-768, QUIC med engångsnycklar. Nedskrivet så att vem som helst kan bygga en kompatibel app.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d2.t">Kommandoradsklient</h3>
+          <p data-i18n="rm.d2.d">Skicka och ta emot från en Linux-terminal, eller bygg från källkod med Cargo (förbyggda binärer för macOS och Windows planerade).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d3.t">Android-beta</h3>
+          <p data-i18n="rm.d3.d">Skicka och ta emot med en kod, på ditt språk, i telefonens färger. På Google Play via inbjudan.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d4.t">Linux-app</h3>
-            <p data-i18n="rm.d4.d">Qt 6 och inbyggt Wayland. Följer temat i KDE Plasma, Hyprland och Omarchy direkt. Paket för Arch, Debian, Ubuntu och Fedora.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d4.t">Linux-app</h3>
+          <p data-i18n="rm.d4.d">Qt 6 och inbyggt Wayland. Följer temat i KDE Plasma, Hyprland och Omarchy direkt. Paket för Arch, Debian, Ubuntu och Fedora.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d5.t">Genom brandväggar</h3>
-            <p data-i18n="rm.d5.d">Båda enheterna lyssnar och ringer upp, så en brandvägg på ena sidan stoppar inte längre en överföring.</p>
-            <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n1.t">Över internet</h3>
-            <p data-i18n="rm.n1.d">Enheterna hittar sin publika adress med STUN och ansluter direkt genom de flesta hemroutrar. När det inte går skickas den krypterade trafiken via vår reläserver hos Cloudflare, som inte kan läsa den.</p>
-            <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n2.t">Integritetsläge i kommandoraden</h3>
-            <p data-i18n="rm.n2.d">Bara via reläservern: den andra sidan får aldrig veta din IP-adress.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x7.t">Integritetsläge i apparna</h3>
-            <p data-i18n="rm.x7.d">En enda inställning: allt går via reläservern, så den andra enheten får aldrig veta din IP-adress.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d5.t">Genom brandväggar</h3>
+          <p data-i18n="rm.d5.d">Båda enheterna lyssnar och ringer upp, så en brandvägg på ena sidan stoppar inte längre en överföring.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n1.t">Över internet</h3>
+          <p data-i18n="rm.n1.d">Enheterna hittar sin publika adress med STUN och ansluter direkt genom de flesta hemroutrar. När det inte går skickas den krypterade trafiken via vår reläserver hos Cloudflare, som inte kan läsa den.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n2.t">Integritetsläge i kommandoraden</h3>
+          <p data-i18n="rm.n2.d">Bara via reläservern: den andra sidan får aldrig veta din IP-adress.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/68"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #68</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x7.t">Integritetsläge i apparna</h3>
+          <p data-i18n="rm.x7.d">En enda inställning: allt går via reläservern, så den andra enheten får aldrig veta din IP-adress.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android · Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x8.t">Linux på ARM</h3>
-            <p data-i18n="rm.x8.d">Paket i formaten .deb och .rpm för ARM64-datorer som Snapdragon X och NVIDIA RTX Spark.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/124"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #124</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x8.t">Linux på ARM</h3>
+          <p data-i18n="rm.x8.d">Paket i formaten .deb och .rpm för ARM64-datorer som Snapdragon X och NVIDIA RTX Spark.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x9.t">På ditt språk</h3>
-            <p data-i18n="rm.x9.d">Apparna och den här webbplatsen på 35 språk, med din regions talformat. Modersmålstalare kontrollerar utkasten.</p>
-            <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/86"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #86</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x9.t">På ditt språk</h3>
+          <p data-i18n="rm.x9.d">Apparna och den här webbplatsen på 35 språk, med din regions talformat. Modersmålstalare kontrollerar utkasten.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/52"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #52</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/127"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #127</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d6.t">Skicka text och urklipp</h3>
+          <p data-i18n="rm.d6.d">Skicka en anteckning, en länk eller det du har kopierat. Det kommer fram som text du kan kopiera, inte som en fil.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/313"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #313</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/326"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #326</a>
+          </p>
+        </li>
       </ul>
     </section>
     <section class="block rm-phase is-now" aria-labelledby="rm-now">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.now.state">Nu</span>
-        <h2 id="rm-now" data-i18n="rm.now.when">November 2026</h2>
+        <h2 id="rm-now" data-i18n="rm.now.when">December 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x1.t">Skanna QR-koden med kameran</h3>
-            <p data-i18n="rm.x1.d">Rikta telefonen mot avsändarens skärm i stället för att skriva koden.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.s1.t">Stabilare överföringar</h3>
+          <p data-i18n="rm.s1.d">En överföring ska fortsätta när telefonen lämnar skärmen, datorn vill gå i viloläge eller bara reläservern kommer igenom.</p>
+          <p class="rm-status" data-i18n="rm.s1.s">Klart: ett kort nätverksavbrott avbryter inte längre en överföring, och Linux håller datorn vaken under överföringen (0.3.0-beta.7). I nästa Android-version: frågar en gång om att få köra utan batteribegränsningar. Härnäst: bakgrund och viloläge på övriga plattformar samt stabilare och snabbare reläöverföringar.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/340"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #340</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/185"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #185</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d8.t">Oftare direkta anslutningar</h3>
+          <p data-i18n="rm.d8.d">IPv6-vägar och på Linux en port som öppnas i routern hemma bara för överföringen och stängs efteråt, så att färre överföringar behöver reläservern.</p>
+          <p class="rm-status" data-i18n="rm.d8.s">Klart på Linux (0.3.0-beta.7): direkta IPv6-vägar och tillfällig portöppning på routern. I nästa Android-version: IPv6-vägar.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/403"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #403</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/406"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #406</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f1.t">Skicka därifrån du är</h3>
+          <p data-i18n="rm.f1.d">Skicka utan att öppna TotalDrop först: från delningsmenyn, en textmarkering eller filhanteraren.</p>
+          <p class="rm-status" data-i18n="rm.f1.s">Klart: delningsmeny, textmarkering, urklipp och ikongenvägar på Android; mottagningslänkar, urklippsåtgärd i programstartaren och högerklick i Dolphin, Nautilus och Nemo på Linux. I nästa versioner: mottagningslänkar som öppnar appen på Android. Nästa: en ruta i Snabbinställningar på Android och KDE:s Dela-meny på Linux.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/53"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #53</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/54"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #54</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x1.t">Skanna QR-koden med kameran</h3>
+          <p data-i18n="rm.x1.d">Rikta telefonen mot avsändarens skärm i stället för att skriva koden.</p>
+          <p class="rm-status" data-i18n="rm.x1.s">I nästa Android-version: visa och skanna QR-koder med kameran.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x2.t">Ta emot i webbläsaren</h3>
-            <p data-i18n="rm.x2.d">Öppna en länk, skriv koden, spara filerna. Inget att installera, fortfarande end-to-end-krypterat.</p>
-            <span class="rm-plat">Web</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/29"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #29</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-next">
+    <section class="block rm-phase" aria-labelledby="rm-next">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.next.state">Härnäst</span>
         <h2 id="rm-next" data-i18n="rm.next.when">Vintern 2026–27</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x3.t">Återuppta avbrutna överföringar</h3>
-            <p data-i18n="rm.x3.d">En bruten anslutning fortsätter där den slutade, utan att skicka det som redan kommit fram.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.x3.t">Återuppta avbrutna överföringar</h3>
+          <p data-i18n="rm.x3.d">En bruten anslutning fortsätter där den slutade, utan att skicka det som redan kommit fram.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x4.t">Byt från relä till direkt</h3>
-            <p data-i18n="rm.x4.d">En överföring som började via reläservern går över till en direkt väg så snart en öppnas.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/31"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #31</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x4.t">Byt från relä till direkt</h3>
+          <p data-i18n="rm.x4.d">En överföring som började via reläservern går över till en direkt väg så snart en öppnas, och reagerar direkt när nätverket ändras i stället för att vänta på tystnad.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x5.t">Windows-app</h3>
-            <p data-i18n="rm.x5.d">En inbyggd app för Windows 11. Signerad när donationer täcker certifikatet.</p>
-            <span class="rm-plat">Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x6.t">Arch User Repository</h3>
-            <p data-i18n="rm.x6.d">Installera och uppdatera med din AUR-hjälpare.</p>
-            <span class="rm-plat">Linux</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/32"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #32</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c1.t">Jättestora mappar, lite minne</h3>
+          <p data-i18n="rm.c1.d">Fillistan läses bit för bit, så även en mapp med en mycket lång lista behöver lite minne hos mottagaren.</p>
+          <p class="rm-status" data-i18n="rm.c1.s">I kommande versioner: strömmande avkodning av manifest och protokollmeddelanden i kärnan.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/47"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #47</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f2.t">Flathub och Steam Deck</h3>
+          <p data-i18n="rm.f2.d">TotalDrop på Flathub, och testad på Steam Deck i skrivbordsläge och spelläge. Samma Linux-app, inte en separat.</p>
+          <p class="rm-status" data-i18n="rm.f2.s">Klart: Flatpaken byggs i vår CI. Nästa: inskickningen till Flathub.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · Steam Deck</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/295"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #295</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x6.t">Pakethanterare</h3>
+          <p data-i18n="rm.x6.d">Färdigbyggda kommandoradsprogram från vår CI, sedan Homebrew, Scoop, AUR och winget.</p>
+          <p class="rm-status" data-i18n="rm.x6.s">Designad (beslut 0015); Arch PKGBUILD och AUR-förberedelser tillagda. Härnäst: färdigbyggda CLI-program, Homebrew, Scoop och winget.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · macOS · Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/34"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #34</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/344"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #344</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-later">
+    <section class="block rm-phase" aria-labelledby="rm-later">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.later.state">Senare</span>
         <h2 id="rm-later" data-i18n="rm.later.when">2027</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.l1.t">iPhone, iPad och Mac</h3>
-            <p data-i18n="rm.l1.d">Inbyggda appar, när donationer täcker Apples utvecklarkonto.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.l3.t">Ett konto som servern aldrig sparar</h3>
+          <p data-i18n="rm.l3.d">Valfritt: ingen e-post, telefon, lösenord eller nummer att skriva. Dina enheter håller kontot själva; dina egna enheter skickar till varandra, och sparade kontakter skickar till dig, utan kod.</p>
+          <p class="rm-status" data-i18n="rm.l3.s">Utformat (beslut 0013); sex formella modeller av det kontrolleras med bevisverktyget Tamarin. Nästa: de återstående modellerna och en oberoende granskning av en kryptograf, sedan servern och apparna.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/37"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #37</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/251"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #251</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l4.t">Sparade kontakter</h3>
+          <p data-i18n="rm.l4.d">Para ihop en gång, kontrollera fyra ord och skicka till den personen igen utan kod.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/38"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #38</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x5.t">Windows-app</h3>
+          <p data-i18n="rm.x5.d">En inbyggd Windows 11-app från Microsoft Store.</p>
+          <p class="rm-status" data-i18n="rm.x5.s">Utformat (beslut 0016).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/33"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #33</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l1.t">iPhone, iPad och Mac</h3>
+          <p data-i18n="rm.l1.d">Inbyggda appar, när donationer täcker Apples utvecklarkonto.</p>
+          <p class="rm-meta">
             <span class="rm-plat">iOS · macOS</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l2.t">Länkar och leverans offline</h3>
-            <p data-i18n="rm.l2.d">Skicka till någon som inte är online: en krypterad kopia väntar i upp till 7 dagar, och bara länken öppnar den.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/35"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #35</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l2.t">Länkar och leverans offline</h3>
+          <p data-i18n="rm.l2.d">Skicka till någon som inte är online: en krypterad kopia väntar i upp till 7 dagar, och bara länken öppnar den.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l3.t">Ett konto som servern aldrig sparar</h3>
-            <p data-i18n="rm.l3.d">Valfritt: ingen e-post, telefon, lösenord eller nummer att skriva. Dina enheter håller kontot själva; dina egna enheter skickar till varandra, och sparade kontakter skickar till dig, utan kod.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/36"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #36</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c2.t">Ännu fler direkta vägar</h3>
+          <p data-i18n="rm.c2.d">Hitta en enhet i samma nätverk även utan internet, oftare ta sig igenom strikta routrar och mäta en andra reläserver som kan vara snabbare.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l4.t">Sparade kontakter</h3>
-            <p data-i18n="rm.l4.d">Para ihop en gång, kontrollera fyra ord och skicka till den personen igen utan kod.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/401"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #401</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l5.t">Integritetsläge via Tor</h3>
+          <p data-i18n="rm.l5.d">Reläservern nås via Tor, med utfyllda storlekar, så att inte ens våra servrar ser din IP-adress.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l5.t">Integritetsläge via Tor</h3>
-            <p data-i18n="rm.l5.d">Reläservern nås via Tor, med utfyllda storlekar, så att inte ens våra servrar ser din IP-adress.</p>
-            <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/39"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #39</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-v1">
+    <section class="block rm-phase" aria-labelledby="rm-v1">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.v1.state">Version 1.0</span>
         <h2 id="rm-v1" data-i18n="rm.v1.when">Efter granskningen</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.v1.t">Oberoende säkerhetsgranskning</h3>
-            <p data-i18n="rm.v1.d">Ett externt företag granskar protokollet, kryptografin och koden som hanterar opålitlig indata. Hela rapporten publiceras.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.v1.t">Oberoende säkerhetsgranskning</h3>
+          <p data-i18n="rm.v1.d">Ett externt företag granskar protokollet, kryptografin och koden som hanterar opålitlig indata. Hela rapporten publiceras.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v2.t">En formell modell av handskakningen</h3>
-            <p data-i18n="rm.v2.d">Ett bevis i ProVerif eller Tamarin för att den hybrida handskakningen håller vad den lovar.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/40"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #40</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v2.t">En formell modell av handskakningen</h3>
+          <p data-i18n="rm.v2.d">Ett bevis i Tamarin för att den hybrida handskakningen håller vad den lovar.</p>
+          <p class="rm-status" data-i18n="rm.v2.s">Klart i kodbasen: Tamarin-modell av den hybrida v0-handskakningen.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v3.t">Postkvantsäkra signaturer</h3>
-            <p data-i18n="rm.v3.d">Enhetsnycklar får ML-DSA-65 bredvid Ed25519, så att inte ens en framtida kvantdator kan utge sig för att vara du.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/41"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #41</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v3.t">Postkvantsäkra signaturer</h3>
+          <p data-i18n="rm.v3.d">Enhetsnycklar får ML-DSA-65 bredvid Ed25519, så att inte ens en framtida kvantdator kan utge sig för att vara du.</p>
+          <p class="rm-status" data-i18n="rm.v3.s">Pågår: hybrida Ed25519 + ML-DSA-65-enhetscertifikat tillagda i kärnan.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v4.t">Reläservrar från gemenskapen</h3>
-            <p data-i18n="rm.v4.d">Den som vill kan använda reläservrar som drivs av andra, från en signerad lista.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/42"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #42</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v4.t">Reläservrar från gemenskapen</h3>
+          <p data-i18n="rm.v4.d">Den som vill kan använda reläservrar som drivs av andra, från en signerad lista.</p>
+          <p class="rm-status" data-i18n="rm.v4.s">Pågår: signerad katalog över gemenskapsreläer och uttryckligt CLI-tillval sammanfogade.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alla plattformar</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/43"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #43</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="block rm-phase is-no" aria-labelledby="rm-no">
+      <header class="rm-head">
+        <span class="road-state" data-i18n="rm.no.state">Inte planerat</span>
+        <h2 id="rm-no" data-i18n="rm.no.when">Det vi har bestämt att inte göra</h2>
+      </header>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.no1.t">Skicka eller ta emot i en webbläsare</h3>
+          <p data-i18n="rm.no1.d">Båda sker alltid i en TotalDrop-app. En webbsidas kod kommer från vår server varje gång den öppnas, så den som styr sajten skulle kunna läsa filerna. En app är signerad och kontrolleras en gång.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/221"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #221</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/30"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #30</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no2.t">Hålla ihop telefoner (NFC)</h3>
+          <p data-i18n="rm.no2.d">Det skulle bara hjälpa mellan två telefoner. Att skanna QR-koden kommer att göra samma sak på alla enheter.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/505"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #505</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no3.t">Svärmar som BitTorrent</h3>
+          <p data-i18n="rm.no3.d">De hjälper många att dela en fil, inte en privat överföring mellan två enheter, och de visar främlingar vad som delas och från vilken IP-adress.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/506"><span class="visually-hidden" data-i18n="rm.issue">Ärende</span> #506</a>
+          </p>
+        </li>
       </ul>
     </section>
 
@@ -272,7 +458,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Pakua TotalDrop</title>
-  <meta name="description" content="Pakua TotalDrop kwa Linux, Android na mstari wa amri. Windows, macOS, iOS na kivinjari vinakuja.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Pakua TotalDrop kwa Linux, Android na mstari wa amri. Windows, macOS na iOS vinakuja.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/sw/download/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/download/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/download/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/download/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/download/">
   <meta property="og:title" content="Pakua TotalDrop">
-  <meta property="og:description" content="Pakua TotalDrop kwa Linux, Android na mstari wa amri. Windows, macOS, iOS na kivinjari vinakuja.">
+  <meta property="og:description" content="Pakua TotalDrop kwa Linux, Android na mstari wa amri. Windows, macOS na iOS vinakuja.">
   <meta property="og:url" content="https://totaldrop.app/sw/download/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="download">
   <a class="skip" href="#main" data-i18n="skip">Ruka hadi maudhui</a>
 
   <header class="top">
     <a class="brand" href="/sw/" aria-label="Ukurasa wa mwanzo wa TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Kuu" data-i18n-label="nav.label">
       <a href="/sw/#why" data-i18n="nav.why">Kwa nini TotalDrop</a>
       <a href="/sw/#how" data-i18n="nav.how">Jinsi inavyofanya kazi</a>
       <a href="/sw/#security" data-i18n="nav.security">Usalama</a>
-      <a href="/sw/download/" data-i18n="nav.download" aria-current="page">Pakua</a>
+      <a class="nav-dl" href="/sw/download/" aria-current="page"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Pakua</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Badili hadi mandhari meusi</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Badili hadi mandhari angavu</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Lugha</a>
       <select class="lang" id="lang-select" aria-label="Lugha" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,18 +85,18 @@
   <main id="main">
     <p class="lang-note" role="note">Tafsiri hii ni rasimu na inakaguliwa.</p>
     <section class="dl-hero" aria-labelledby="dl-title">
-      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.6</span> · <time datetime="2026-11-07" data-i18n="dl.date">7 Novemba 2026</time></p>
+      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.7</span> · <time datetime="2026-11-28" data-i18n="dl.date">28 Novemba 2026</time></p>
       <h1 id="dl-title" data-i18n="dl.title">Pakua TotalDrop</h1>
       <p class="lede" data-i18n="dl.lede">Bure, chanzo huria, bila akaunti. Chagua kifaa chako; kile unachotumia sasa kimewekewa alama.</p>
     </section>
 
     <section class="block" aria-labelledby="dl-platforms">
       <h2 id="dl-platforms" class="visually-hidden" data-i18n="dl.platforms">Mifumo</h2>
-      <ul class="platforms">
+      <ul class="platforms" role="list">
         <li class="platform" data-platform="android">
           <span class="yours" data-i18n="dl.yours">Kwa kifaa hiki</span>
           <header><h3 data-i18n="dl.android">Android</h3><span class="pill is-beta" data-i18n="dl.beta">Beta</span></header>
-          <p data-i18n="dl.android.d">Programu kamili, kwa lugha yako, inayofuata rangi za simu yako.</p>
+          <p data-i18n="dl.android.d">Programu kamili, kwa lugha yako, ikifuata rangi za simu yako, pamoja na kutuma kupitia menyu ya kushiriki na ubao wa kunakili.</p>
           <ul>
             <li data-i18n="dl.android.r1">Android 15 au mpya zaidi, biti 64</li>
             <li data-i18n="dl.android.r2">Majaribio kwenye Google Play, kwa mwaliko wakati beta bado imefungwa</li>
@@ -95,13 +106,24 @@
         <li class="platform" data-platform="cli">
           <span class="yours" data-i18n="dl.yours">Kwa kifaa hiki</span>
           <header><h3 data-i18n="dl.cli">Mstari wa amri</h3><span class="pill is-ready" data-i18n="dl.ready">Inapatikana</span></header>
-          <p data-i18n="dl.cli.d">Kwa terminali za Linux, macOS na Windows. Hutuma faili na folda nzima.</p>
-          <pre class="cmd" tabindex="0" role="group" aria-label="Amri ya kusakinisha" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
+          <p data-i18n="dl.cli.d">Imeundwa tayari kwenye vifurushi vya Linux leo, au hujengwa kutoka kwa msimbo chanzo kwa Cargo. Hutuma faili, folda nzima na maandishi kutoka kwenye hoja au ingizo la kawaida.</p>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">cargo</span>
+              <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">Nakili amri</button>
+            </div>
+            <pre tabindex="0" role="group" aria-label="Amri ya kusakinisha" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
   --git https://github.com/totaldrop-app/totaldrop \
   totaldrop-cli</code></pre>
-          <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">Nakili amri</button>
-          <pre class="cmd" tabindex="0" role="group" aria-label="Mfano wa matumizi" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+          </div>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">shell</span>
+            </div>
+            <pre tabindex="0" role="group" aria-label="Mfano wa matumizi" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+totaldrop send --text "hello"
 totaldrop receive 7-harbor-rocket</code></pre>
+          </div>
         </li>
         <li class="platform" data-platform="linux">
           <span class="yours" data-i18n="dl.yours">Kwa kifaa hiki</span>
@@ -109,15 +131,15 @@ totaldrop receive 7-harbor-rocket</code></pre>
           <p data-i18n="dl.linux.d">Imejengwa kwa Qt 6 kwa ajili ya Wayland. Huchukua rangi, fonti na aikoni kutoka kwenye eneo-kazi lako: Plasma, Hyprland, Omarchy, GNOME.</p>
           <ul>
             <li data-i18n="dl.linux.r1">Kifurushi tofauti kwa kila familia ya usambazaji: vyote kwa x86-64; Debian, Ubuntu na Fedora pia kwa ARM64</li>
-            <li data-i18n="dl.linux.r2">Vifurushi vya .pkg, .deb na .rpm pia husakinisha amri ya totaldrop</li>
+            <li data-i18n="dl.linux.r2">Vifurushi vya .pkg, .deb na .rpm pia husakinisha amri ya totaldrop na menyu za kubofya kulia kwa Dolphin, Files na Nemo</li>
             <li data-i18n="dl.linux.r3">Tumia kifurushi kimoja cha Linux kwa wakati mmoja. Flatpak na kifurushi cha .pkg, .deb au .rpm vinashiriki jina moja, kwa hivyo kimoja kikiwa wazi, kuanzisha kingine huleta dirisha lililo wazi mbele badala ya kufungua dirisha la pili.</li>
           </ul>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0_beta.6-1-x86_64.pkg.tar.zst" aria-label="Arch, Omarchy, Manjaro, x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch, Omarchy, Manjaro</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_amd64.deb" aria-label="Debian, Ubuntu (.deb), x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian, Ubuntu (.deb)</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.x86_64.rpm" aria-label="Fedora (.rpm), x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora (.rpm)</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-x86_64.flatpak" aria-label="Flatpak, x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
-            <p class="arch-alt"><span data-i18n="dl.linux.arm">Vitufe vilivyo juu ni vya x86-64. Kwa ARM64:</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian, Ubuntu (.deb, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora (.rpm, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak (ARM64)</a></p>
+            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0_beta.7-1-x86_64.pkg.tar.zst" aria-label="Arch, Omarchy, Manjaro, x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch, Omarchy, Manjaro</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_amd64.deb" aria-label="Debian, Ubuntu (.deb), x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian, Ubuntu (.deb)</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.x86_64.rpm" aria-label="Fedora (.rpm), x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora (.rpm)</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-x86_64.flatpak" aria-label="Flatpak, x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
+            <p class="arch-alt"><span data-i18n="dl.linux.arm">Vitufe vilivyo juu ni vya x86-64. Kwa ARM64:</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian, Ubuntu (.deb, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora (.rpm, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak (ARM64)</a></p>
           </div>
         </li>
       </ul>
@@ -125,16 +147,11 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-soon">
       <h2 id="dl-soon" data-i18n="dl.soon">Inakuja</h2>
-      <ul class="platforms soon">
-        <li class="platform" data-platform="web">
-          <span class="yours" data-i18n="dl.yours">Kwa kifaa hiki</span>
-          <header><h3 data-i18n="dl.web">Kwenye kivinjari</h3><span class="pill" data-i18n="rm.now.when">Novemba 2026</span></header>
-          <p data-i18n="dl.web.d">Pokea bila kusakinisha chochote: fungua kiungo, andika msimbo, hifadhi faili.</p>
-        </li>
+      <ul class="platforms soon" role="list">
         <li class="platform" data-platform="windows">
           <span class="yours" data-i18n="dl.yours">Kwa kifaa hiki</span>
-          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.next.when">Mwisho wa 2026 – mwanzo wa 2027</span></header>
-          <p data-i18n="dl.windows.d">Kwa Windows 11. Matoleo ya kwanza hayatakuwa na sahihi, kwa hiyo Windows itaonya kabla ya kuendesha mara ya kwanza hadi utiaji sahihi wa msimbo ufadhiliwe.</p>
+          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.later.when">2027</span></header>
+          <p data-i18n="dl.windows.d">Kwa Windows 11, kutoka Microsoft Store.</p>
         </li>
         <li class="platform" data-platform="macos">
           <span class="yours" data-i18n="dl.yours">Kwa kifaa hiki</span>
@@ -161,13 +178,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
         </ul>
       </div>
       <div class="notes-group">
-        <h3>Linux 0.3.0-beta.6</h3>
+        <h3>Linux 0.3.0-beta.7</h3>
         <ul class="notes">
-          <li data-i18n="dl.new.ltext">Kutuma maandishi: "Tuma maandishi" kwenye skrini ya kutuma, au "Tuma ubao wa kunakili" kwenye menyu ya kizindua cha programu, inayofungua skrini ya kutuma ikiwa na maandishi ya ubao wa kunakili. Maandishi yanayofika huonyeshwa, hayahifadhiwi; herufi zilizofichwa huonyeshwa kwa majina yao, na "Nakili maandishi" huyanakili kama yalivyofika. Kwenye mstari wa amri: totaldrop send --text "…", au totaldrop send - kwa maandishi ya ingizo la kawaida.</li>
-          <li data-i18n="dl.new.lfiles">Kutuma kutoka kwa kidhibiti faili: "Tuma kwa TotalDrop" kwenye menyu ya kubofya kulia ya Dolphin, Nemo na Files (pamoja na nautilus-python). Kubofya kulia TotalDrop kwenye upau wa kazi au kizindua hutoa "Tuma faili", "Pokea faili" na "Tuma ubao wa kunakili". Menyu hizi hazipo kwenye Flatpak.</li>
-          <li data-i18n="dl.new.flatpak">Flatpak: kwa x86-64 na ARM64; husakinishwa bila kugusa mfumo, hata pale mfumo ni wa kusoma tu, na hufikia mtandao, ~/Downloads/TotalDrop, faili unazochagua na huduma chache za eneo-kazi pekee.</li>
-          <li data-i18n="dl.new.lang">Lugha yako kila mahali: vituo vya programu vinaeleza TotalDrop kwa lugha zote 35 za programu. Kuanzia Qt 6.11, menyu ya kubofya kulia ya visanduku vya maandishi iko katika lugha ya programu. Mipangilio inasema kwamba misimbo na maneno ya uthibitisho hubaki kwa Kiingereza.</li>
-          <li data-i18n="dl.new.security">Usalama: kifaa kinachotuma hakiunganishi tena na relay yake wakati kifaa kinachopokea kinatumia relay nyingine au hakitumii yoyote; relay hiyo haioni tena anwani ya IP ya mtumaji. Mstari wa amri huonyesha herufi za udhibiti katika maelezo ya hitilafu kwa majina yao badala ya kuzipitisha kwa terminali (GHSA-c6jh-7p7q-8gg4).</li>
+          <li data-i18n="dl.new.lipv6">Miunganisho ya moja kwa moja. Ambapo vifaa vyote viwili vina IPv6, uhamisho pia hujaribu njia ya moja kwa moja ya IPv6 bila kufichua anwani zilizotengenezwa kutokana na anwani ya maunzi ya kadi ya mtandao. Wakati wa uhamisho, TotalDrop huomba mlango wa dakika mbili kutoka kwa vipanga njia vyenye PCP, NAT-PMP au UPnP, huurefusha ukiendelea na kuufunga ukimaliza au ukiondoka (kamwe si katika hali ya faragha).</li>
+          <li data-i18n="dl.new.lawake">Endelea kuwa macho wakati wa uhamisho. Wakati wa kutuma au kupokea, TotalDrop huiomba mfumo usilale ukiwa haujashughulikiwa, huku skrini ikiweza kufifia na kufungwa. Hutumia systemd-logind katika vifurushi vya mfumo na lango la eneo-kazi katika Flatpak.</li>
+          <li data-i18n="dl.new.lstop">Kusitisha na kurejea kwa kasi zaidi. Kusitisha uhamisho au kufunga dirisha huarifu kifaa kingine na kuachilia milango ya kipanga njia mara moja; muunganisho wa moja kwa moja ukirejea baada ya kutumia relay, uhamisho huendelea mara moja bila kusimama.</li>
+          <li data-i18n="dl.new.lfixes">Linux, Flatpak na Fedora 44. Vifurushi vya Fedora sasa vinalenga Fedora 44. Amri ya Flatpak huhifadhi faili zilizopokelewa katika ~/Downloads/TotalDrop badala ya folda ya muda ya sandbox. Visomaji skrini kama Orca hutangaza kila hatua, Enter hufungua kadi zilizolengwa kwenye KDE Plasma, Fungua folda hushughulikia #, ? na % kwenye njia, na nafasi huru ya diski hukaguliwa kabla ya kupokea.</li>
+          <li data-i18n="dl.new.lsec">Usalama. Vifaa havipigi tena anwani za broadcast au multicast za upande mwingine, seva za relay na rendezvous hukataa WebSocket za kivinjari na kuweka kikomo cha miunganisho ya matumizi mabaya, na maktaba ya url imesasishwa hadi 2.5.9 (RUSTSEC-2026-0592).</li>
         </ul>
       </div>
       <p class="note"><a href="https://github.com/totaldrop-app/totaldrop/releases" data-i18n="dl.all">Matoleo yote na maelezo ya matoleo</a></p>
@@ -175,13 +192,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-req">
       <h2 id="dl-req" data-i18n="dl.req.title">Mahitaji</h2>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="dl-req">
         <table class="req">
           <thead><tr><th scope="col" data-i18n="dl.req.platform">Mfumo</th><th scope="col" data-i18n="dl.req.min">Kiwango cha chini</th><th scope="col" data-i18n="dl.req.notes">Maelezo</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15, ARM biti 64</td><td data-i18n="dl.req.android.n">Ruhusa ya intaneti pekee</td></tr>
-            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8: Debian 13, Ubuntu 25.04, Fedora 43, Arch</td><td data-i18n="dl.req.linux.n">Wayland au X11; x86-64 na ARM64 (.deb, .rpm, Flatpak; Arch x86-64 pekee)</td></tr>
-            <tr><th scope="row" data-i18n="dl.cli">Mstari wa amri</th><td data-i18n="dl.req.cli">Rust 1.99 kwa kujenga</td><td data-i18n="dl.req.cli.n">Linux, macOS, Windows</td></tr>
+            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15, ARM biti 64</td><td data-i18n="dl.req.android.n">Ruhusa za mtandao, uhamisho wa chinichini na arifa; maktaba asilia zilizopangwa kwa kurasa za KB 16</td></tr>
+            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8: Debian 13, Ubuntu 25.04, Fedora 44, Arch</td><td data-i18n="dl.req.linux.n">Wayland au X11; x86-64 na ARM64 (.deb, .rpm, Flatpak; Arch x86-64 pekee)</td></tr>
+            <tr><th scope="row" data-i18n="dl.cli">Mstari wa amri</th><td data-i18n="dl.req.cli">Rust 1.99 kwa kujenga</td><td data-i18n="dl.req.cli.n">Imeundwa tayari kwenye Linux; hujengwa kutoka kwa msimbo chanzo kwa Cargo kwingineko (programu zilizoundwa tayari za macOS na Windows zimepangwa)</td></tr>
             <tr><th scope="row" data-i18n="dl.req.net">Mtandao</th><td data-i18n="dl.req.net.m">Intaneti, au mtandao mmoja</td><td data-i18n="dl.req.net.n">Moja kwa moja inapowezekana, vinginevyo kupitia seva ya kati</td></tr>
           </tbody>
         </table>
@@ -218,7 +235,6 @@ totaldrop receive 7-harbor-rocket</code></pre>
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

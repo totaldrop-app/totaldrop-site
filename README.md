@@ -1,8 +1,22 @@
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./public/brand/files/totaldrop-logo-dark.svg">
+  <img src="./public/brand/files/totaldrop-logo.svg" alt="TotalDrop" width="240">
+</picture>
+
 # TotalDrop Web Site (`totaldrop-site`)
 
-Standalone static web site repository for [TotalDrop](https://totaldrop.app), synced with upstream commit `ebe2b19`. It powers `totaldrop.app`, `download.totaldrop.app`, QR/share links (`https://totaldrop.app/r#<code>`), the brand and team pages, and the 35-language privacy policy.
+[![CI](https://img.shields.io/github/actions/workflow/status/totaldrop-app/totaldrop-site/ci.yml?branch=main&style=flat-square&label=CI&labelColor=09090B&color=27272E)](https://github.com/totaldrop-app/totaldrop-site/actions/workflows/ci.yml)
+[![Languages](https://img.shields.io/badge/L10n-35%20Languages%20%284%20RTL%29-27272E?style=flat-square&labelColor=09090B)](public/i18n/)
+[![License](https://img.shields.io/badge/License-GPL--3.0--or--later-27272E?style=flat-square&labelColor=09090B)](REUSE.toml)
+[![Kanban](https://img.shields.io/badge/Kanban-Project%20%231-27272E?style=flat-square&labelColor=09090B)](https://github.com/orgs/totaldrop-app/projects/1)
 
-The site has no build step at deploy time, sets no cookies, makes zero third-party requests, and serves its own SIL OFL 1.1 fonts directly from `public/fonts/`.
+</div>
+
+Standalone static web site repository for [TotalDrop](https://totaldrop.app), featuring the **Monochrome Ink Beam Drop** brand identity, **Mineral** design system, 35-language pre-rendered URL tree, dynamic contribution-ranked `/team/` page, social/press kit, and 35-language privacy policy. It powers `totaldrop.app`, `download.totaldrop.app`, and QR/share links (`https://totaldrop.app/r#<code>`).
+
+The site sets no cookies, makes zero third-party browser requests (strict CSP `connect-src 'self'`), and serves its own SIL OFL 1.1 fonts (`Bricolage Grotesque`, `Atkinson Hyperlegible`, `IBM Plex Mono`) directly from `public/fonts/`.
 
 ## Repository Layout
 

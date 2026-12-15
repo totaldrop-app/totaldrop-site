@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Derfor har TotalDrop brug for donationer</title>
-  <meta name="description" content="TotalDrop er gratis og har hverken reklamer eller investorer. Her er alle udgifterne ved at drive det, i dag og på vejen mod version 1.0, og hvad donationer betaler for.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="TotalDrop er gratis og har ingen reklamer eller investorer. Der er intet indsamlingsmål: vi offentliggør hver donation og bruger kun det, der kommer ind, på udgifterne her på siden.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/da/donate/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/donate/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/donate/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/donate/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/donate/">
   <meta property="og:title" content="Derfor har TotalDrop brug for donationer">
-  <meta property="og:description" content="TotalDrop er gratis og har hverken reklamer eller investorer. Her er alle udgifterne ved at drive det, i dag og på vejen mod version 1.0, og hvad donationer betaler for.">
+  <meta property="og:description" content="TotalDrop er gratis og har ingen reklamer eller investorer. Der er intet indsamlingsmål: vi offentliggør hver donation og bruger kun det, der kommer ind, på udgifterne her på siden.">
   <meta property="og:url" content="https://totaldrop.app/da/donate/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="donate">
   <a class="skip" href="#main" data-i18n="skip">Gå til indhold</a>
 
   <header class="top">
     <a class="brand" href="/da/" aria-label="TotalDrop forside" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Hovedmenu" data-i18n-label="nav.label">
       <a href="/da/#why" data-i18n="nav.why">Hvorfor TotalDrop</a>
       <a href="/da/#how" data-i18n="nav.how">Sådan virker det</a>
       <a href="/da/#security" data-i18n="nav.security">Sikkerhed</a>
-      <a href="/da/download/" data-i18n="nav.download">Download</a>
+      <a class="nav-dl" href="/da/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Download</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Skift til mørkt tema</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Skift til lyst tema</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Sprog</a>
       <select class="lang" id="lang-select" aria-label="Sprog" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,9 +85,9 @@
   <main id="main">
     <p class="lang-note" role="note">Denne oversættelse er et udkast og bliver gennemgået.</p>
     <section class="dl-hero" aria-labelledby="don-title">
-      <p class="eyebrow" data-i18n="don.eyebrow">Donationer · priser pr. 28. oktober 2026</p>
+      <p class="eyebrow" data-i18n="don.eyebrow">Donationer · opdateret december 2026</p>
       <h1 id="don-title" data-i18n="don.title">Derfor har TotalDrop brug for donationer</h1>
-      <p class="lede" data-i18n="don.lede">TotalDrop er gratis for alle og forbliver det: ingen reklamer, intet premiumniveau, ingen investorer, ingen data at sælge. Nogle ting koster alligevel penge. Denne side viser hver eneste af dem, så du kan se præcis, hvad en donation betaler for.</p>
+      <p class="lede" data-i18n="don.lede">TotalDrop er gratis for alle og bliver ved med at være det: ingen reklamer, ingen betalt udgave, ingen investorer, ingen data at sælge. Vi sætter intet indsamlingsmål og bruger kun det, der kommer ind, i rækkefølgen herunder.</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://github.com/sponsors/ozdil" data-i18n="don.cta">Sponsorér på GitHub</a>
       </div>
@@ -84,39 +95,38 @@
 
     <section class="block" aria-labelledby="don-raised">
       <h2 id="don-raised" data-i18n="don.raised.title">Indsamlet indtil nu</h2>
-      <dl class="costs">
+      <dl class="costs costs-2">
         <div><dt data-i18n="don.raised.t1">0 USD indsamlet</dt><dd data-i18n="don.raised.d1">Donationer modtaget siden projektets start</dd></div>
-        <div><dt data-i18n="don.raised.t2">39,20 USD brugt</dt><dd data-i18n="don.raised.d2">Domænet og Google Play-kontoen, indtil videre betalt af projektets vedligeholder. Claude-pladserne regnes med her, når donationerne betaler for dem</dd></div>
-        <div><dt data-i18n="don.raised.t3">Mål: 2.575 USD</dt><dd data-i18n="don.raised.d3">Hvad et år med alle omkostningerne på denne side løber op i</dd></div>
+        <div><dt data-i18n="don.raised.t2">39,20 USD brugt</dt><dd data-i18n="don.raised.d2">Domænet og Google Play-kontoen, indtil videre betalt af projektlederen. Andre udgifter regnes først med her, når donationer betaler for dem.</dd></div>
       </dl>
-      <progress class="goal" value="0" max="2575" aria-labelledby="don-goal-label">0%</progress>
-      <p class="note" id="don-goal-label" data-i18n="don.raised.goal">0 af 2.575 USD for det første år: 0 %. Opdateret 11. november 2026.</p>
-      <div class="compare-wrap">
+      <p class="note" data-i18n="don.raised.note">Intet indsamlingsmål: vi bruger kun det, der kommer ind. Regnskab opdateret december 2026.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-ledger-caption">
         <table class="req narrow">
-          <caption data-i18n="don.ledger.caption">Hver måned, post for post</caption>
+          <caption id="don-ledger-caption" data-i18n="don.ledger.caption">Hver måned, post for post</caption>
           <thead><tr><th scope="col" data-i18n="don.ledger.month">Måned</th><th scope="col" data-i18n="don.ledger.in">Ind</th><th scope="col" data-i18n="don.ledger.out">Ud</th><th scope="col" data-i18n="don.ledger.what">Til hvad</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.ledger.m1">Oktober 2026</th><td>0 USD</td><td data-i18n="don.m.3920">39,20 USD</td><td data-i18n="don.ledger.m1.w">Domænet totaldrop.app, 14,20 USD; udviklerkonto til Google Play, 25 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m2">November 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.free">0 USD</td><td data-i18n="don.ledger.m2.w">Ingen donationer modtaget og ingen fælles infrastrukturudgifter; vedligeholderne dækkede personligt topabonnementer på Google AI Ultra (Gemini) og Claude</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m1">Oktober 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.m.3920">39,20 USD</td><td data-i18n="don.ledger.m1.w">Domænet totaldrop.app, 14,20 USD; udviklerkonto til Google Play, 25 USD</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
     <section class="block" aria-labelledby="don-budget">
-      <h2 id="don-budget" data-i18n="don.budget.title">Hver udgift, post for post</h2>
-      <div class="compare-wrap">
+      <h2 id="don-budget" data-i18n="don.budget.title">Hvor donationer går hen, i rækkefølge</h2>
+      <p data-i18n="don.budget.d">Projektets mulige udgifter og deres vejledende priser, opstillet i den rækkefølge donationerne dækker dem. Der er intet årligt totalbeløb eller indsamlingsmål: vi bruger kun det, der kommer ind, fra toppen af listen. Det, der allerede er gratis, forbliver gratis.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-budget">
         <table class="req stack">
-          <thead><tr><th scope="col" data-i18n="don.col.item">Post</th><th scope="col" data-i18n="don.col.for">Hvad den bruges til</th><th scope="col" data-i18n="don.col.when">Hvornår</th><th scope="col" data-i18n="don.col.year">Pr. år</th></tr></thead>
+          <thead><tr><th scope="col" data-i18n="don.col.item">Post</th><th scope="col" data-i18n="don.col.for">Hvad den bruges til</th><th scope="col" data-i18n="don.col.when">Hvornår</th><th scope="col" data-i18n="don.col.cost">Vejledende pris</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.b1">Domænet totaldrop.app</th><td data-i18n="don.b1.f">Adressen på webstedet og alle servere, registreret til kostpris hos Cloudflare</td><td class="when" data-i18n="don.b1.w">Nu</td><td class="cost" data-i18n="don.m.1420">14,20 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Webstedet, mødeserveren og relæserveren. Gratis, indtil relætrafikken overstiger de daglige gratisgrænser; derefter 5 USD om måneden med 1 million forespørgsler og 400.000 GB-sekunder inkluderet</td><td class="when" data-i18n="don.b2.w">Når relæserveren får travlt</td><td class="cost">60 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple lader kun signerede og notariserede apps køre uden advarsler på iPhone, iPad og Mac</td><td class="when" data-i18n="don.b3.w">Før iOS og macOS</td><td class="cost">99 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.b1">Domænet totaldrop.app</th><td data-i18n="don.b1.f">Adressen på webstedet og alle servere, registreret til kostpris hos Cloudflare</td><td class="when" data-i18n="don.b1.w">Nu</td><td class="cost" data-i18n="don.m.1420y">14,20 USD / år</td></tr>
+            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Webstedet, mødeserveren og relæserveren. Gratis, indtil relætrafikken overstiger de daglige gratisgrænser; derefter 5 USD om måneden med 1 million forespørgsler og 400.000 GB-sekunder inkluderet</td><td class="when" data-i18n="don.b2.w">Når relæserveren får travlt</td><td class="cost" data-i18n="don.m.5m">5 USD / måned</td></tr>
+            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple lader kun signerede og notariserede apps køre uden advarsler på iPhone, iPad og Mac</td><td class="when" data-i18n="don.b3.w">Før iOS og macOS</td><td class="cost" data-i18n="don.m.99y">99 USD / år</td></tr>
+            <tr><th scope="row" data-i18n="don.b9">AI-udviklingsværktøjer</th><td data-i18n="don.b9.f">AI-assistenter (Claude, Antigravity / Gemini og lignende værktøjer), som vedligeholderne bruger til at skrive, gennemgå og oversætte koden og websitet. Betales kun i det omfang donationerne rækker; ellers betaler vedligeholderne selv.</td><td class="when" data-i18n="don.b9.w">Når donationer tillader det</td><td class="cost" data-i18n="don.flex">Intet fast beløb</td></tr>
             <tr><th scope="row" data-i18n="don.b5">Cloudflare STUN</th><td data-i18n="don.b5.f">Fortæller hver enhed dens offentlige adresse, så to enheder kan forbinde direkte</td><td class="when" data-i18n="don.b5.w">Nu</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b6">GitHub</th><td data-i18n="don.b6.f">Koden, automatiske builds og downloads af udgivelser, gratis for open source</td><td class="when" data-i18n="don.b5.w">Nu</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b7">Udviklerkonto til Google Play</th><td data-i18n="don.b7.f">Udgivelse af Android-appen; et engangsgebyr, der allerede er betalt</td><td class="when" data-i18n="don.b7.w">Betalt én gang</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b9">Claude Team, to premium-pladser</th><td data-i18n="don.b9.f">AI-assistenten, som begge vedligeholdere bruger til at skrive, gennemgå og oversætte koden og webstedet. En premium-plads i Anthropics Team-abonnement koster 100 USD om måneden ved årlig betaling eller 125 USD ved månedlig betaling. Indtil videre betaler vedligeholderne selv. Kilde: claude.com/pricing (11. november 2026)</td><td class="when" data-i18n="don.b5.w">Nu</td><td class="cost" data-i18n="don.m.2400">2.400 USD</td></tr>
           </tbody>
-          <tfoot><tr><th scope="row" colspan="3" data-i18n="don.total">I alt</th><td class="cost" data-i18n="don.total.c">Ca. 2.575 USD</td></tr></tfoot>
         </table>
       </div>
     </section>
@@ -124,7 +134,7 @@
     <section class="block" aria-labelledby="don-relay">
       <h2 id="don-relay" data-i18n="don.relay.title">Hvis relætrafikken vokser</h2>
       <p data-i18n="don.relay.d">De fleste overførsler forbinder direkte og koster intet. Dem, der ikke kan, går gennem relæserveren. Hvis den skal være hurtigere, fører Cloudflare Realtime TURN dem over UDP tæt på hver bruger: de første 1.000 GB om måneden er gratis, derefter 0,05 USD pr. GB. Donationer skal betale for dette, efterhånden som trafikken vokser.</p>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-relay">
         <table class="req narrow">
           <thead><tr><th scope="col" data-i18n="don.relay.c1">Relætrafik pr. måned</th><th scope="col" data-i18n="don.relay.c2">Pr. måned</th><th scope="col" data-i18n="don.relay.c3">Pr. år</th></tr></thead>
           <tbody>
@@ -148,6 +158,7 @@
       <ul class="notes">
         <li data-i18n="don.how.h1">Donationer går gennem projektlederens personlige GitHub Sponsors-side (én gang eller hver måned) eller Buy Me a Coffee-side. Når projektet vokser, flyttes de til en konto i TotalDrops navn.</li>
         <li data-i18n="don.how.h2">De betaler kun for udgifterne på denne side. Når en udgift kommer til eller ændres, ændres denne side først.</li>
+        <li data-i18n="don.how.h5">Der er intet indsamlingsmål. Vi bruger kun det, der kommer ind, i rækkefølgen ovenfor; overskud gemmes til fremtidige udgifter og sikkerhedsrevisionen.</li>
         <li data-i18n="don.how.h3">Hver måned offentliggør vi, hvad der kom ind, og hvor det gik hen, her og i projektets repository.</li>
         <li data-i18n="don.how.h4">En donation køber ingen funktioner, ingen prioritet og ingen indflydelse på appen. Alle får det samme TotalDrop.</li>
       </ul>
@@ -176,7 +187,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

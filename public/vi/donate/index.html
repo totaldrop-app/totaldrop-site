@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Vì sao TotalDrop cần quyên góp</title>
-  <meta name="description" content="TotalDrop miễn phí, không quảng cáo hay nhà đầu tư. Đây là mọi chi phí vận hành, hôm nay và trên đường đến phiên bản 1.0, cùng những gì tiền quyên góp chi trả.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="TotalDrop miễn phí, không quảng cáo hay nhà đầu tư. Không có mục tiêu gây quỹ: chúng tôi công khai mọi khoản quyên góp và chỉ chi đúng số tiền nhận được cho các chi phí liệt kê ở đây.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/vi/donate/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/donate/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/donate/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/donate/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/donate/">
   <meta property="og:title" content="Vì sao TotalDrop cần quyên góp">
-  <meta property="og:description" content="TotalDrop miễn phí, không quảng cáo hay nhà đầu tư. Đây là mọi chi phí vận hành, hôm nay và trên đường đến phiên bản 1.0, cùng những gì tiền quyên góp chi trả.">
+  <meta property="og:description" content="TotalDrop miễn phí, không quảng cáo hay nhà đầu tư. Không có mục tiêu gây quỹ: chúng tôi công khai mọi khoản quyên góp và chỉ chi đúng số tiền nhận được cho các chi phí liệt kê ở đây.">
   <meta property="og:url" content="https://totaldrop.app/vi/donate/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="donate">
   <a class="skip" href="#main" data-i18n="skip">Chuyển đến nội dung</a>
 
   <header class="top">
     <a class="brand" href="/vi/" aria-label="Trang chủ TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Chính" data-i18n-label="nav.label">
       <a href="/vi/#why" data-i18n="nav.why">Vì sao chọn TotalDrop</a>
       <a href="/vi/#how" data-i18n="nav.how">Cách hoạt động</a>
       <a href="/vi/#security" data-i18n="nav.security">Bảo mật</a>
-      <a href="/vi/download/" data-i18n="nav.download">Tải xuống</a>
+      <a class="nav-dl" href="/vi/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Tải xuống</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Chuyển sang giao diện tối</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Chuyển sang giao diện sáng</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Ngôn ngữ</a>
       <select class="lang" id="lang-select" aria-label="Ngôn ngữ" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,9 +85,9 @@
   <main id="main">
     <p class="lang-note" role="note">Bản dịch này là bản nháp và đang được xem lại.</p>
     <section class="dl-hero" aria-labelledby="don-title">
-      <p class="eyebrow" data-i18n="don.eyebrow">Quyên góp · giá tính đến ngày 28 tháng 10 năm 2026</p>
+      <p class="eyebrow" data-i18n="don.eyebrow">Quyên góp · cập nhật tháng 12 năm 2026</p>
       <h1 id="don-title" data-i18n="don.title">Vì sao TotalDrop cần quyên góp</h1>
-      <p class="lede" data-i18n="don.lede">TotalDrop miễn phí cho mọi người và sẽ luôn như vậy: không quảng cáo, không gói cao cấp, không nhà đầu tư, không bán dữ liệu. Dù vậy, một số thứ vẫn tốn tiền. Trang này liệt kê từng khoản, để bạn thấy rõ tiền quyên góp được dùng vào việc gì.</p>
+      <p class="lede" data-i18n="don.lede">TotalDrop miễn phí cho mọi người và sẽ mãi như vậy: không quảng cáo, không gói trả phí, không nhà đầu tư, không bán dữ liệu. Chúng tôi không đặt mục tiêu gây quỹ và chỉ chi đúng số tiền nhận được theo thứ tự dưới đây.</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://github.com/sponsors/ozdil" data-i18n="don.cta">Tài trợ trên GitHub</a>
       </div>
@@ -84,39 +95,38 @@
 
     <section class="block" aria-labelledby="don-raised">
       <h2 id="don-raised" data-i18n="don.raised.title">Số tiền đã quyên góp</h2>
-      <dl class="costs">
+      <dl class="costs costs-2">
         <div><dt data-i18n="don.raised.t1">Đã quyên góp 0 USD</dt><dd data-i18n="don.raised.d1">Tiền quyên góp nhận được từ khi dự án bắt đầu</dd></div>
-        <div><dt data-i18n="don.raised.t2">Đã chi 39,20 USD</dt><dd data-i18n="don.raised.d2">Tên miền và tài khoản Google Play, đến nay do người duy trì dự án chi trả. Các chỗ Claude sẽ được tính vào đây khi tiền ủng hộ chi trả cho chúng</dd></div>
-        <div><dt data-i18n="don.raised.t3">Mục tiêu 2.575 USD</dt><dd data-i18n="don.raised.d3">Tổng mọi chi phí trên trang này trong một năm</dd></div>
+        <div><dt data-i18n="don.raised.t2">Đã chi 39,20 USD</dt><dd data-i18n="don.raised.d2">Tên miền và tài khoản Google Play, đến nay do trưởng dự án chi trả. Các chi phí khác chỉ được tính vào đây khi tiền quyên góp chi trả cho chúng.</dd></div>
       </dl>
-      <progress class="goal" value="0" max="2575" aria-labelledby="don-goal-label">0%</progress>
-      <p class="note" id="don-goal-label" data-i18n="don.raised.goal">0 trên 2.575 USD cho năm đầu tiên: 0%. Cập nhật ngày 11 tháng 11 năm 2026.</p>
-      <div class="compare-wrap">
+      <p class="note" data-i18n="don.raised.note">Không đặt mục tiêu gây quỹ: chúng tôi chỉ chi đúng số tiền nhận được. Sổ thu chi cập nhật tháng 12 năm 2026.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-ledger-caption">
         <table class="req narrow">
-          <caption data-i18n="don.ledger.caption">Từng tháng, từng khoản</caption>
+          <caption id="don-ledger-caption" data-i18n="don.ledger.caption">Từng tháng, từng khoản</caption>
           <thead><tr><th scope="col" data-i18n="don.ledger.month">Tháng</th><th scope="col" data-i18n="don.ledger.in">Thu</th><th scope="col" data-i18n="don.ledger.out">Chi</th><th scope="col" data-i18n="don.ledger.what">Dùng để làm gì</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.ledger.m1">Tháng 10 năm 2026</th><td>0 USD</td><td data-i18n="don.m.3920">39,20 USD</td><td data-i18n="don.ledger.m1.w">Tên miền totaldrop.app, 14,20 USD; tài khoản nhà phát triển Google Play, 25 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m2">Tháng 11 năm 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.free">0 USD</td><td data-i18n="don.ledger.m2.w">Không nhận được khoản quyên góp nào và không phát sinh chi phí hạ tầng chung; các người duy trì tự chi trả cá nhân các gói cao cấp nhất của Google AI Ultra (Gemini) và Claude</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m1">Tháng 10 năm 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.m.3920">39,20 USD</td><td data-i18n="don.ledger.m1.w">Tên miền totaldrop.app, 14,20 USD; tài khoản nhà phát triển Google Play, 25 USD</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
     <section class="block" aria-labelledby="don-budget">
-      <h2 id="don-budget" data-i18n="don.budget.title">Mọi chi phí, từng khoản một</h2>
-      <div class="compare-wrap">
+      <h2 id="don-budget" data-i18n="don.budget.title">Thứ tự ưu tiên chi tiêu tiền quyên góp</h2>
+      <p data-i18n="don.budget.d">Các khoản chi hợp lệ của dự án và mức giá tham khảo, được sắp xếp theo thứ tự tiền quyên góp chi trả. Không có tổng năm hay mục tiêu gây quỹ: nhận được bao nhiêu chúng tôi chi bấy nhiêu từ trên xuống dưới. Những gì đã miễn phí vẫn tiếp tục miễn phí.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-budget">
         <table class="req stack">
-          <thead><tr><th scope="col" data-i18n="don.col.item">Khoản</th><th scope="col" data-i18n="don.col.for">Dùng để làm gì</th><th scope="col" data-i18n="don.col.when">Khi nào</th><th scope="col" data-i18n="don.col.year">Mỗi năm</th></tr></thead>
+          <thead><tr><th scope="col" data-i18n="don.col.item">Khoản</th><th scope="col" data-i18n="don.col.for">Dùng để làm gì</th><th scope="col" data-i18n="don.col.when">Khi nào</th><th scope="col" data-i18n="don.col.cost">Chi phí tham khảo</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.b1">Tên miền totaldrop.app</th><td data-i18n="don.b1.f">Địa chỉ của trang web và mọi máy chủ, đăng ký với Cloudflare theo giá gốc</td><td class="when" data-i18n="don.b1.w">Hiện tại</td><td class="cost" data-i18n="don.m.1420">14,20 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Trang web, máy chủ điểm hẹn và máy chủ chuyển tiếp. Miễn phí cho đến khi lưu lượng chuyển tiếp vượt hạn mức miễn phí hằng ngày; sau đó 5 USD mỗi tháng, đã gồm 1 triệu yêu cầu và 400.000 GB-giây</td><td class="when" data-i18n="don.b2.w">Khi máy chủ chuyển tiếp bận</td><td class="cost">60 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple chỉ cho phép ứng dụng đã ký và công chứng chạy không cảnh báo trên iPhone, iPad và Mac</td><td class="when" data-i18n="don.b3.w">Trước iOS và macOS</td><td class="cost">99 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.b1">Tên miền totaldrop.app</th><td data-i18n="don.b1.f">Địa chỉ của trang web và mọi máy chủ, đăng ký với Cloudflare theo giá gốc</td><td class="when" data-i18n="don.b1.w">Hiện tại</td><td class="cost" data-i18n="don.m.1420y">14,20 USD / năm</td></tr>
+            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Trang web, máy chủ điểm hẹn và máy chủ chuyển tiếp. Miễn phí cho đến khi lưu lượng chuyển tiếp vượt hạn mức miễn phí hằng ngày; sau đó 5 USD mỗi tháng, đã gồm 1 triệu yêu cầu và 400.000 GB-giây</td><td class="when" data-i18n="don.b2.w">Khi máy chủ chuyển tiếp bận</td><td class="cost" data-i18n="don.m.5m">5 USD / tháng</td></tr>
+            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple chỉ cho phép ứng dụng đã ký và công chứng chạy không cảnh báo trên iPhone, iPad và Mac</td><td class="when" data-i18n="don.b3.w">Trước iOS và macOS</td><td class="cost" data-i18n="don.m.99y">99 USD / năm</td></tr>
+            <tr><th scope="row" data-i18n="don.b9">Công cụ phát triển AI</th><td data-i18n="don.b9.f">Các trợ lý AI (Claude, Antigravity / Gemini và công cụ tương tự) mà người bảo trì dùng để viết, rà soát và dịch mã nguồn cũng như trang web. Chỉ chi trả khi tiền quyên góp cho phép; nếu không, người bảo trì tự chi trả.</td><td class="when" data-i18n="don.b9.w">Khi tiền quyên góp cho phép</td><td class="cost" data-i18n="don.flex">Không cố định số tiền</td></tr>
             <tr><th scope="row" data-i18n="don.b5">Cloudflare STUN</th><td data-i18n="don.b5.f">Cho mỗi thiết bị biết địa chỉ công khai của nó, để hai thiết bị có thể kết nối trực tiếp</td><td class="when" data-i18n="don.b5.w">Hiện tại</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b6">GitHub</th><td data-i18n="don.b6.f">Mã nguồn, bản dựng tự động và tải bản phát hành, miễn phí cho mã nguồn mở</td><td class="when" data-i18n="don.b5.w">Hiện tại</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b7">Tài khoản nhà phát triển Google Play</th><td data-i18n="don.b7.f">Phát hành ứng dụng Android; phí một lần, đã thanh toán</td><td class="when" data-i18n="don.b7.w">Đã trả một lần</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b9">Claude Team, hai chỗ cao cấp</th><td data-i18n="don.b9.f">Trợ lý AI mà cả hai người duy trì dự án dùng để viết, xem xét và dịch mã nguồn cùng trang web. Một chỗ cao cấp trong gói Team của Anthropic có giá 100 USD mỗi tháng khi thanh toán theo năm, hoặc 125 USD khi thanh toán theo tháng. Hiện tại những người duy trì dự án tự chi trả. Nguồn: claude.com/pricing (ngày 11 tháng 11 năm 2026)</td><td class="when" data-i18n="don.b5.w">Hiện tại</td><td class="cost" data-i18n="don.m.2400">2.400 USD</td></tr>
           </tbody>
-          <tfoot><tr><th scope="row" colspan="3" data-i18n="don.total">Tổng</th><td class="cost" data-i18n="don.total.c">Khoảng 2.575 USD</td></tr></tfoot>
         </table>
       </div>
     </section>
@@ -124,7 +134,7 @@
     <section class="block" aria-labelledby="don-relay">
       <h2 id="don-relay" data-i18n="don.relay.title">Nếu máy chủ chuyển tiếp phát triển</h2>
       <p data-i18n="don.relay.d">Phần lớn các lần truyền kết nối trực tiếp và không tốn chi phí. Những lần không thể thì đi qua máy chủ chuyển tiếp. Nếu cần nhanh hơn, Cloudflare Realtime TURN sẽ chuyển chúng qua UDP từ điểm gần mỗi người dùng: 1.000 GB đầu tiên mỗi tháng miễn phí, sau đó 0,05 USD mỗi GB. Tiền quyên góp sẽ chi trả khoản này khi lưu lượng tăng.</p>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-relay">
         <table class="req narrow">
           <thead><tr><th scope="col" data-i18n="don.relay.c1">Lưu lượng chuyển tiếp mỗi tháng</th><th scope="col" data-i18n="don.relay.c2">Mỗi tháng</th><th scope="col" data-i18n="don.relay.c3">Mỗi năm</th></tr></thead>
           <tbody>
@@ -148,6 +158,7 @@
       <ul class="notes">
         <li data-i18n="don.how.h1">Tiền ủng hộ được nhận qua trang GitHub Sponsors cá nhân của người phụ trách dự án (một lần hoặc hằng tháng) hoặc trang Buy Me a Coffee. Khi dự án lớn hơn, khoản ủng hộ sẽ chuyển sang một tài khoản đứng tên TotalDrop.</li>
         <li data-i18n="don.how.h2">Tiền chỉ dùng cho các chi phí trên trang này. Khi có chi phí mới hoặc thay đổi, trang này sẽ được cập nhật trước.</li>
+        <li data-i18n="don.how.h5">Không có mục tiêu gây quỹ. Chúng tôi chỉ chi đúng số tiền nhận được theo thứ tự nêu trên; phần còn dư được dành cho chi phí tương lai và đợt kiểm toán bảo mật.</li>
         <li data-i18n="don.how.h3">Hằng tháng, chúng tôi công bố số tiền nhận được và nơi đã chi, tại đây và trong kho mã của dự án.</li>
         <li data-i18n="don.how.h4">Quyên góp không mua được tính năng, quyền ưu tiên hay ảnh hưởng đến ứng dụng. Mọi người đều dùng cùng một TotalDrop.</li>
       </ul>
@@ -176,7 +187,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

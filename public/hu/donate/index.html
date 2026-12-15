@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Miért van szüksége a TotalDropnak adományokra</title>
-  <meta name="description" content="A TotalDrop ingyenes, nincs benne reklám és nincsenek befektetői. Itt látható a működés minden költsége, ma és az 1.0-s verzióig vezető úton, és hogy mit fizetnek az adományok.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="A TotalDrop ingyenes, nincsenek benne hirdetések és befektetők. Nincs gyűjtési cél: minden adományt közzéteszünk, és az itt felsorolt költségekre csak annyit költünk, amennyi beérkezik.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/hu/donate/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/donate/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/donate/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/donate/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/donate/">
   <meta property="og:title" content="Miért van szüksége a TotalDropnak adományokra">
-  <meta property="og:description" content="A TotalDrop ingyenes, nincs benne reklám és nincsenek befektetői. Itt látható a működés minden költsége, ma és az 1.0-s verzióig vezető úton, és hogy mit fizetnek az adományok.">
+  <meta property="og:description" content="A TotalDrop ingyenes, nincsenek benne hirdetések és befektetők. Nincs gyűjtési cél: minden adományt közzéteszünk, és az itt felsorolt költségekre csak annyit költünk, amennyi beérkezik.">
   <meta property="og:url" content="https://totaldrop.app/hu/donate/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="donate">
   <a class="skip" href="#main" data-i18n="skip">Ugrás a tartalomhoz</a>
 
   <header class="top">
     <a class="brand" href="/hu/" aria-label="A TotalDrop kezdőlapja" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Főmenü" data-i18n-label="nav.label">
       <a href="/hu/#why" data-i18n="nav.why">Miért a TotalDrop</a>
       <a href="/hu/#how" data-i18n="nav.how">Hogyan működik</a>
       <a href="/hu/#security" data-i18n="nav.security">Biztonság</a>
-      <a href="/hu/download/" data-i18n="nav.download">Letöltés</a>
+      <a class="nav-dl" href="/hu/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Letöltés</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Váltás sötét témára</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Váltás világos témára</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Nyelv</a>
       <select class="lang" id="lang-select" aria-label="Nyelv" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,9 +85,9 @@
   <main id="main">
     <p class="lang-note" role="note">Ez a fordítás vázlat, ellenőrzése folyamatban van.</p>
     <section class="dl-hero" aria-labelledby="don-title">
-      <p class="eyebrow" data-i18n="don.eyebrow">Adományok · árak 2026. október 28-i állapot szerint</p>
+      <p class="eyebrow" data-i18n="don.eyebrow">Adományok · frissítve: 2026. december</p>
       <h1 id="don-title" data-i18n="don.title">Miért van szüksége a TotalDropnak adományokra</h1>
-      <p class="lede" data-i18n="don.lede">A TotalDrop mindenkinek ingyenes, és az is marad: nincs reklám, nincs prémium csomag, nincsenek befektetők, nincs eladható adat. Néhány dolog azonban pénzbe kerül. Ez az oldal mindet felsorolja, hogy pontosan lásd, mit fizet egy adomány.</p>
+      <p class="lede" data-i18n="don.lede">A TotalDrop mindenkinek ingyenes, és az is marad: nincs reklám, nincs fizetős csomag, nincsenek befektetők és nincs eladható adat. Nem tűzünk ki gyűjtési célt, és csak annyit költünk, amennyi beérkezik, az alábbi sorrendben.</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://github.com/sponsors/ozdil" data-i18n="don.cta">Támogatás a GitHubon</a>
       </div>
@@ -84,39 +95,38 @@
 
     <section class="block" aria-labelledby="don-raised">
       <h2 id="don-raised" data-i18n="don.raised.title">Eddig összegyűlt</h2>
-      <dl class="costs">
+      <dl class="costs costs-2">
         <div><dt data-i18n="don.raised.t1">0 USD gyűlt össze</dt><dd data-i18n="don.raised.d1">A projekt indulása óta kapott adományok</dd></div>
-        <div><dt data-i18n="don.raised.t2">39,20 USD elköltve</dt><dd data-i18n="don.raised.d2">A domain és a Google Play-fiók, eddig a projekt karbantartója fizette. A Claude-helyek akkor kerülnek ide, amikor az adományok fizetik őket</dd></div>
-        <div><dt data-i18n="don.raised.t3">Cél: 2 575 USD</dt><dd data-i18n="don.raised.d3">Az oldalon szereplő összes költség egy évre</dd></div>
+        <div><dt data-i18n="don.raised.t2">39,20 USD elköltve</dt><dd data-i18n="don.raised.d2">A domain és a Google Play-fiók, eddig a projekt vezetője fizette. A többi költség csak akkor jelenik meg itt, ha adományok fedezik őket.</dd></div>
       </dl>
-      <progress class="goal" value="0" max="2575" aria-labelledby="don-goal-label">0%</progress>
-      <p class="note" id="don-goal-label" data-i18n="don.raised.goal">Az első évre szánt 2 575 USD-ből 0: 0%. Frissítve: 2026. november 11.</p>
-      <div class="compare-wrap">
+      <p class="note" data-i18n="don.raised.note">Nincs gyűjtési cél: csak annyit költünk, amennyi beérkezik. Kimutatás frissítve: 2026. december.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-ledger-caption">
         <table class="req narrow">
-          <caption data-i18n="don.ledger.caption">Minden hónap, tételesen</caption>
+          <caption id="don-ledger-caption" data-i18n="don.ledger.caption">Minden hónap, tételesen</caption>
           <thead><tr><th scope="col" data-i18n="don.ledger.month">Hónap</th><th scope="col" data-i18n="don.ledger.in">Bevétel</th><th scope="col" data-i18n="don.ledger.out">Kiadás</th><th scope="col" data-i18n="don.ledger.what">Mire</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.ledger.m1">2026. október</th><td>0 USD</td><td data-i18n="don.m.3920">39,20 USD</td><td data-i18n="don.ledger.m1.w">totaldrop.app domain, 14,20 USD; Google Play fejlesztői fiók, 25 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m2">2026. november</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.free">0 USD</td><td data-i18n="don.ledger.m2.w">Nem érkezett adomány és nem merült fel közös infrastruktúraköltség; a karbantartók személyesen fedezték a legfelső szintű Google AI Ultra (Gemini) és Claude előfizetéseket</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m1">2026. október</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.m.3920">39,20 USD</td><td data-i18n="don.ledger.m1.w">totaldrop.app domain, 14,20 USD; Google Play fejlesztői fiók, 25 USD</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
     <section class="block" aria-labelledby="don-budget">
-      <h2 id="don-budget" data-i18n="don.budget.title">Minden költség, tételesen</h2>
-      <div class="compare-wrap">
+      <h2 id="don-budget" data-i18n="don.budget.title">Mire mennek az adományok, sorrendben</h2>
+      <p data-i18n="don.budget.d">A projekt elszámolható költségei és tájékoztató árai, abban a sorrendben, ahogy az adományok fedezik őket. Nincs éves végösszeg és nincs gyűjtési cél: felülről lefelé csak annyit költünk, amennyi beérkezik. Ami most is ingyenes, az ingyenes marad.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-budget">
         <table class="req stack">
-          <thead><tr><th scope="col" data-i18n="don.col.item">Tétel</th><th scope="col" data-i18n="don.col.for">Mire való</th><th scope="col" data-i18n="don.col.when">Mikor</th><th scope="col" data-i18n="don.col.year">Évente</th></tr></thead>
+          <thead><tr><th scope="col" data-i18n="don.col.item">Tétel</th><th scope="col" data-i18n="don.col.for">Mire való</th><th scope="col" data-i18n="don.col.when">Mikor</th><th scope="col" data-i18n="don.col.cost">Tájékoztató ár</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.b1">A totaldrop.app domain</th><td data-i18n="don.b1.f">Az oldal és minden szerver címe, önköltségi áron regisztrálva a Cloudflare-nél</td><td class="when" data-i18n="don.b1.w">Most</td><td class="cost" data-i18n="don.m.1420">14,20 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Az oldal, a találkozási szerver és a továbbító szerver. Ingyenes, amíg a továbbított forgalom túl nem lépi az ingyenes napi kereteket; utána havi 5 USD, benne 1 millió kérés és 400 000 GB-másodperc</td><td class="when" data-i18n="don.b2.w">Amikor a továbbító szerver leterhelt lesz</td><td class="cost">60 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Az Apple csak az aláírt és hitelesített alkalmazásokat engedi figyelmeztetés nélkül futni iPhone-on, iPaden és Macen</td><td class="when" data-i18n="don.b3.w">Az iOS és a macOS előtt</td><td class="cost">99 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.b1">A totaldrop.app domain</th><td data-i18n="don.b1.f">Az oldal és minden szerver címe, önköltségi áron regisztrálva a Cloudflare-nél</td><td class="when" data-i18n="don.b1.w">Most</td><td class="cost" data-i18n="don.m.1420y">14,20 USD / év</td></tr>
+            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Az oldal, a találkozási szerver és a továbbító szerver. Ingyenes, amíg a továbbított forgalom túl nem lépi az ingyenes napi kereteket; utána havi 5 USD, benne 1 millió kérés és 400 000 GB-másodperc</td><td class="when" data-i18n="don.b2.w">Amikor a továbbító szerver leterhelt lesz</td><td class="cost" data-i18n="don.m.5m">5 USD / hó</td></tr>
+            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Az Apple csak az aláírt és hitelesített alkalmazásokat engedi figyelmeztetés nélkül futni iPhone-on, iPaden és Macen</td><td class="when" data-i18n="don.b3.w">Az iOS és a macOS előtt</td><td class="cost" data-i18n="don.m.99y">99 USD / év</td></tr>
+            <tr><th scope="row" data-i18n="don.b9">AI-fejlesztőeszközök</th><td data-i18n="don.b9.f">AI-asszisztensek (Claude, Antigravity / Gemini és hasonló eszközök), amelyeket a karbantartók a kód és a webhely írásához, ellenőrzéséhez és fordításához használnak. Csak az adományok függvényében fedezettek; különben a karbantartók saját zsebből fizetik őket.</td><td class="when" data-i18n="don.b9.w">Amennyire az adományok engedik</td><td class="cost" data-i18n="don.flex">Nincs fix összeg</td></tr>
             <tr><th scope="row" data-i18n="don.b5">Cloudflare STUN</th><td data-i18n="don.b5.f">Megmondja minden eszköznek a nyilvános címét, hogy két eszköz közvetlenül kapcsolódhasson</td><td class="when" data-i18n="don.b5.w">Most</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b6">GitHub</th><td data-i18n="don.b6.f">A kód, az automatikus buildek és a kiadások letöltése, nyílt forráskódnak ingyenes</td><td class="when" data-i18n="don.b5.w">Most</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b7">Google Play fejlesztői fiók</th><td data-i18n="don.b7.f">Az Android-alkalmazás közzététele; egyszeri díj, már ki van fizetve</td><td class="when" data-i18n="don.b7.w">Egyszer kifizetve</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b9">Claude Team, két prémium hely</th><td data-i18n="don.b9.f">A mesterséges intelligencián alapuló asszisztens, amellyel mindkét karbantartó írja, ellenőrzi és fordítja a kódot és az oldalt. Egy prémium hely az Anthropic Team csomagjában éves számlázással havi 100 USD, havi számlázással 125 USD. Egyelőre a karbantartók maguk fizetik. Forrás: claude.com/pricing (2026. november 11.)</td><td class="when" data-i18n="don.b5.w">Most</td><td class="cost" data-i18n="don.m.2400">2 400 USD</td></tr>
           </tbody>
-          <tfoot><tr><th scope="row" colspan="3" data-i18n="don.total">Összesen</th><td class="cost" data-i18n="don.total.c">Kb. 2 575 USD</td></tr></tfoot>
         </table>
       </div>
     </section>
@@ -124,7 +134,7 @@
     <section class="block" aria-labelledby="don-relay">
       <h2 id="don-relay" data-i18n="don.relay.title">Ha a továbbított forgalom nő</h2>
       <p data-i18n="don.relay.d">A legtöbb átvitel közvetlenül kapcsolódik, és semmibe sem kerül. Amelyik nem tud, az a továbbító szerveren megy át. Ha több sebesség kell, a Cloudflare Realtime TURN UDP-n továbbítja őket minden felhasználóhoz közel: havonta az első 1 000 GB ingyenes, utána 0,05 USD/GB. A forgalom növekedésével ezt az adományok fedezik.</p>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-relay">
         <table class="req narrow">
           <thead><tr><th scope="col" data-i18n="don.relay.c1">Havi továbbított forgalom</th><th scope="col" data-i18n="don.relay.c2">Havonta</th><th scope="col" data-i18n="don.relay.c3">Évente</th></tr></thead>
           <tbody>
@@ -148,6 +158,7 @@
       <ul class="notes">
         <li data-i18n="don.how.h1">Az adományok a projektvezető személyes GitHub Sponsors-oldalán (egyszer vagy havonta) vagy Buy Me a Coffee-oldalán keresztül érkeznek. Ha a projekt növekszik, egy TotalDrop nevére szóló fiókra kerülnek át.</li>
         <li data-i18n="don.how.h2">Csak az ezen az oldalon szereplő költségekre mennek. Ha egy költség bekerül vagy megváltozik, először ez az oldal változik meg.</li>
+        <li data-i18n="don.how.h5">Nincs gyűjtési cél. Csak annyit költünk, amennyi beérkezik, a fenti sorrendben; a fennmaradó részt későbbi költségekre és a biztonsági auditra tesszük félre.</li>
         <li data-i18n="don.how.h3">Minden hónapban közzétesszük, mi érkezett és mire ment el, itt és a projekt tárolójában.</li>
         <li data-i18n="don.how.h4">Egy adomány nem vásárol funkciót, elsőbbséget vagy befolyást az alkalmazásra. Mindenki ugyanazt a TotalDropot kapja.</li>
       </ul>
@@ -176,7 +187,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mengapa TotalDrop memerlukan derma</title>
-  <meta name="description" content="TotalDrop percuma dan tiada iklan atau pelabur. Inilah setiap kos untuk menjalankannya, hari ini dan dalam perjalanan ke versi 1.0, serta apa yang dibiayai oleh derma.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="TotalDrop percuma dan tiada iklan atau pelabur. Tiada sasaran kutipan: kami menerbitkan setiap derma dan hanya membelanjakan apa yang diterima untuk kos yang disenaraikan di sini.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/ms/donate/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/donate/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/donate/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/donate/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/donate/">
   <meta property="og:title" content="Mengapa TotalDrop memerlukan derma">
-  <meta property="og:description" content="TotalDrop percuma dan tiada iklan atau pelabur. Inilah setiap kos untuk menjalankannya, hari ini dan dalam perjalanan ke versi 1.0, serta apa yang dibiayai oleh derma.">
+  <meta property="og:description" content="TotalDrop percuma dan tiada iklan atau pelabur. Tiada sasaran kutipan: kami menerbitkan setiap derma dan hanya membelanjakan apa yang diterima untuk kos yang disenaraikan di sini.">
   <meta property="og:url" content="https://totaldrop.app/ms/donate/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="donate">
   <a class="skip" href="#main" data-i18n="skip">Langkau ke kandungan</a>
 
   <header class="top">
     <a class="brand" href="/ms/" aria-label="Laman utama TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Utama" data-i18n-label="nav.label">
       <a href="/ms/#why" data-i18n="nav.why">Mengapa TotalDrop</a>
       <a href="/ms/#how" data-i18n="nav.how">Cara ia berfungsi</a>
       <a href="/ms/#security" data-i18n="nav.security">Keselamatan</a>
-      <a href="/ms/download/" data-i18n="nav.download">Muat turun</a>
+      <a class="nav-dl" href="/ms/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Muat turun</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Tukar ke tema gelap</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Tukar ke tema cerah</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Bahasa</a>
       <select class="lang" id="lang-select" aria-label="Bahasa" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,9 +85,9 @@
   <main id="main">
     <p class="lang-note" role="note">Terjemahan ini masih draf dan sedang disemak.</p>
     <section class="dl-hero" aria-labelledby="don-title">
-      <p class="eyebrow" data-i18n="don.eyebrow">Derma · harga pada 28 Oktober 2026</p>
+      <p class="eyebrow" data-i18n="don.eyebrow">Derma · dikemas kini Disember 2026</p>
       <h1 id="don-title" data-i18n="don.title">Mengapa TotalDrop memerlukan derma</h1>
-      <p class="lede" data-i18n="don.lede">TotalDrop percuma untuk semua orang dan akan kekal begitu: tiada iklan, tiada pakej premium, tiada pelabur, tiada data untuk dijual. Namun, beberapa perkara masih memerlukan wang. Halaman ini menyenaraikan setiap satunya, supaya anda dapat melihat dengan tepat apa yang dibiayai oleh derma.</p>
+      <p class="lede" data-i18n="don.lede">TotalDrop percuma untuk semua orang dan kekal begitu: tiada iklan, tiada pelan berbayar, tiada pelabur, tiada data untuk dijual. Kami tidak menetapkan sasaran kutipan dan hanya membelanjakan apa yang masuk, mengikut urutan di bawah.</p>
       <div class="actions">
         <a class="btn btn-primary" href="https://github.com/sponsors/ozdil" data-i18n="don.cta">Taja di GitHub</a>
       </div>
@@ -84,39 +95,38 @@
 
     <section class="block" aria-labelledby="don-raised">
       <h2 id="don-raised" data-i18n="don.raised.title">Terkumpul setakat ini</h2>
-      <dl class="costs">
+      <dl class="costs costs-2">
         <div><dt data-i18n="don.raised.t1">0 USD terkumpul</dt><dd data-i18n="don.raised.d1">Derma yang diterima sejak projek bermula</dd></div>
-        <div><dt data-i18n="don.raised.t2">39.20 USD dibelanjakan</dt><dd data-i18n="don.raised.d2">Domain dan akaun Google Play, setakat ini dibayar oleh penyelenggara. Tempat duduk Claude dikira di sini apabila derma membayarnya</dd></div>
-        <div><dt data-i18n="don.raised.t3">Sasaran 2,575 USD</dt><dd data-i18n="don.raised.d3">Jumlah semua kos di halaman ini untuk setahun</dd></div>
+        <div><dt data-i18n="don.raised.t2">39.20 USD dibelanjakan</dt><dd data-i18n="don.raised.d2">Domain dan akaun Google Play, setakat ini dibayar oleh ketua projek. Kos lain hanya dikira di sini apabila dibayar menggunakan derma.</dd></div>
       </dl>
-      <progress class="goal" value="0" max="2575" aria-labelledby="don-goal-label">0%</progress>
-      <p class="note" id="don-goal-label" data-i18n="don.raised.goal">0 daripada 2,575 USD untuk tahun pertama: 0%. Dikemas kini 11 November 2026.</p>
-      <div class="compare-wrap">
+      <p class="note" data-i18n="don.raised.note">Tiada sasaran kutipan: kami hanya membelanjakan apa yang masuk. Rekod dikemas kini Disember 2026.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-ledger-caption">
         <table class="req narrow">
-          <caption data-i18n="don.ledger.caption">Setiap bulan, satu demi satu</caption>
+          <caption id="don-ledger-caption" data-i18n="don.ledger.caption">Setiap bulan, satu demi satu</caption>
           <thead><tr><th scope="col" data-i18n="don.ledger.month">Bulan</th><th scope="col" data-i18n="don.ledger.in">Masuk</th><th scope="col" data-i18n="don.ledger.out">Keluar</th><th scope="col" data-i18n="don.ledger.what">Untuk apa</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.ledger.m1">Oktober 2026</th><td>0 USD</td><td data-i18n="don.m.3920">39.20 USD</td><td data-i18n="don.ledger.m1.w">Domain totaldrop.app, 14.20 USD; akaun pembangun Google Play, 25 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m2">November 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.free">0 USD</td><td data-i18n="don.ledger.m2.w">Tiada derma diterima dan tiada caj infrastruktur bersama; penyelenggara menanggung secara peribadi langganan peringkat tertinggi Google AI Ultra (Gemini) dan Claude</td></tr>
+            <tr><th scope="row" data-i18n="don.ledger.m1">Oktober 2026</th><td data-i18n="don.free">0 USD</td><td data-i18n="don.m.3920">39.20 USD</td><td data-i18n="don.ledger.m1.w">Domain totaldrop.app, 14.20 USD; akaun pembangun Google Play, 25 USD</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
     <section class="block" aria-labelledby="don-budget">
-      <h2 id="don-budget" data-i18n="don.budget.title">Setiap kos, satu demi satu</h2>
-      <div class="compare-wrap">
+      <h2 id="don-budget" data-i18n="don.budget.title">Ke mana derma disalurkan, mengikut urutan</h2>
+      <p data-i18n="don.budget.d">Kos projek yang layak beserta harga rujukannya, disusun mengikut urutan keutamaan derma. Tiada jumlah tahunan atau sasaran kutipan: kami hanya membelanjakan apa yang masuk bermula dari atas. Yang sedia percuma kekal percuma.</p>
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-budget">
         <table class="req stack">
-          <thead><tr><th scope="col" data-i18n="don.col.item">Perkara</th><th scope="col" data-i18n="don.col.for">Untuk apa</th><th scope="col" data-i18n="don.col.when">Bila</th><th scope="col" data-i18n="don.col.year">Setahun</th></tr></thead>
+          <thead><tr><th scope="col" data-i18n="don.col.item">Perkara</th><th scope="col" data-i18n="don.col.for">Untuk apa</th><th scope="col" data-i18n="don.col.when">Bila</th><th scope="col" data-i18n="don.col.cost">Kos rujukan</th></tr></thead>
           <tbody>
-            <tr><th scope="row" data-i18n="don.b1">Domain totaldrop.app</th><td data-i18n="don.b1.f">Alamat laman dan setiap pelayan, didaftarkan pada harga kos dengan Cloudflare</td><td class="when" data-i18n="don.b1.w">Sekarang</td><td class="cost" data-i18n="don.m.1420">14.20 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Laman, pelayan pertemuan dan pelayan geganti. Percuma sehingga trafik geganti melepasi had percuma harian; kemudian 5 USD sebulan termasuk 1 juta permintaan dan 400,000 GB-saat</td><td class="when" data-i18n="don.b2.w">Apabila geganti menjadi sibuk</td><td class="cost">60 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple hanya membenarkan aplikasi yang ditandatangani dan dinotari berjalan tanpa amaran pada iPhone, iPad dan Mac</td><td class="when" data-i18n="don.b3.w">Sebelum iOS dan macOS</td><td class="cost">99 USD</td></tr>
+            <tr><th scope="row" data-i18n="don.b1">Domain totaldrop.app</th><td data-i18n="don.b1.f">Alamat laman dan setiap pelayan, didaftarkan pada harga kos dengan Cloudflare</td><td class="when" data-i18n="don.b1.w">Sekarang</td><td class="cost" data-i18n="don.m.1420y">14.20 USD / tahun</td></tr>
+            <tr><th scope="row" data-i18n="don.b2">Cloudflare Workers Paid</th><td data-i18n="don.b2.f">Laman, pelayan pertemuan dan pelayan geganti. Percuma sehingga trafik geganti melepasi had percuma harian; kemudian 5 USD sebulan termasuk 1 juta permintaan dan 400,000 GB-saat</td><td class="when" data-i18n="don.b2.w">Apabila geganti menjadi sibuk</td><td class="cost" data-i18n="don.m.5m">5 USD / bulan</td></tr>
+            <tr><th scope="row" data-i18n="don.b3">Apple Developer Program</th><td data-i18n="don.b3.f">Apple hanya membenarkan aplikasi yang ditandatangani dan dinotari berjalan tanpa amaran pada iPhone, iPad dan Mac</td><td class="when" data-i18n="don.b3.w">Sebelum iOS dan macOS</td><td class="cost" data-i18n="don.m.99y">99 USD / tahun</td></tr>
+            <tr><th scope="row" data-i18n="don.b9">Alat pembangunan AI</th><td data-i18n="don.b9.f">Pembantu AI (Claude, Antigravity / Gemini dan alat serupa) yang digunakan penyelenggara untuk menulis, menyemak dan menterjemah kod serta laman. Dibayar hanya setakat derma mengizinkan; jika tidak, penyelenggara menanggungnya sendiri.</td><td class="when" data-i18n="don.b9.w">Setakat derma mengizinkan</td><td class="cost" data-i18n="don.flex">Tiada jumlah tetap</td></tr>
             <tr><th scope="row" data-i18n="don.b5">Cloudflare STUN</th><td data-i18n="don.b5.f">Memberitahu setiap peranti alamat awamnya, supaya dua peranti dapat bersambung secara terus</td><td class="when" data-i18n="don.b5.w">Sekarang</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b6">GitHub</th><td data-i18n="don.b6.f">Kod, binaan automatik dan muat turun keluaran, percuma untuk sumber terbuka</td><td class="when" data-i18n="don.b5.w">Sekarang</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
             <tr><th scope="row" data-i18n="don.b7">Akaun pembangun Google Play</th><td data-i18n="don.b7.f">Menerbitkan aplikasi Android; yuran sekali sahaja, sudah dibayar</td><td class="when" data-i18n="don.b7.w">Dibayar sekali</td><td class="cost" data-i18n="don.free">0 USD</td></tr>
-            <tr><th scope="row" data-i18n="don.b9">Claude Team, dua tempat duduk premium</th><td data-i18n="don.b9.f">Pembantu AI yang digunakan oleh kedua-dua penyelenggara untuk menulis, menyemak dan menterjemah kod serta laman. Satu tempat duduk premium dalam pelan Team Anthropic berharga 100 USD sebulan dengan bil tahunan, atau 125 USD dengan bil bulanan. Buat masa ini penyelenggara membayarnya sendiri. Sumber: claude.com/pricing (11 November 2026)</td><td class="when" data-i18n="don.b5.w">Sekarang</td><td class="cost" data-i18n="don.m.2400">2,400 USD</td></tr>
           </tbody>
-          <tfoot><tr><th scope="row" colspan="3" data-i18n="don.total">Jumlah</th><td class="cost" data-i18n="don.total.c">Kira-kira 2,575 USD</td></tr></tfoot>
         </table>
       </div>
     </section>
@@ -124,7 +134,7 @@
     <section class="block" aria-labelledby="don-relay">
       <h2 id="don-relay" data-i18n="don.relay.title">Jika geganti berkembang</h2>
       <p data-i18n="don.relay.d">Kebanyakan pemindahan bersambung secara terus dan tidak dikenakan kos. Yang tidak dapat berbuat demikian melalui pelayan geganti. Jika ia memerlukan kelajuan lebih, Cloudflare Realtime TURN membawanya melalui UDP dari titik yang dekat dengan setiap pengguna: 1,000 GB pertama sebulan percuma, kemudian 0.05 USD setiap GB. Derma akan membiayai ini apabila trafik meningkat.</p>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="don-relay">
         <table class="req narrow">
           <thead><tr><th scope="col" data-i18n="don.relay.c1">Trafik geganti sebulan</th><th scope="col" data-i18n="don.relay.c2">Sebulan</th><th scope="col" data-i18n="don.relay.c3">Setahun</th></tr></thead>
           <tbody>
@@ -148,6 +158,7 @@
       <ul class="notes">
         <li data-i18n="don.how.h1">Derma dibuat melalui halaman GitHub Sponsors peribadi ketua projek (sekali atau setiap bulan) atau halaman Buy Me a Coffee. Apabila projek berkembang, derma akan berpindah ke akaun atas nama TotalDrop.</li>
         <li data-i18n="don.how.h2">Derma hanya membiayai kos di halaman ini. Apabila kos ditambah atau berubah, halaman ini berubah dahulu.</li>
+        <li data-i18n="don.how.h5">Tiada sasaran kutipan. Kami hanya membelanjakan apa yang masuk mengikut urutan di atas; bakinya disimpan untuk kos masa depan dan audit keselamatan.</li>
         <li data-i18n="don.how.h3">Setiap bulan kami menerbitkan jumlah yang masuk dan ke mana ia pergi, di sini dan dalam repositori projek.</li>
         <li data-i18n="don.how.h4">Derma tidak membeli ciri, keutamaan atau pengaruh terhadap aplikasi. Semua orang mendapat TotalDrop yang sama.</li>
       </ul>
@@ -176,7 +187,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

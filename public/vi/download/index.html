@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tải TotalDrop</title>
-  <meta name="description" content="Tải TotalDrop cho Linux, Android và dòng lệnh. Windows, macOS, iOS và trình duyệt sắp có.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Tải TotalDrop cho Linux, Android và dòng lệnh. Windows, macOS và iOS sắp có.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/vi/download/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/download/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/download/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/download/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/download/">
   <meta property="og:title" content="Tải TotalDrop">
-  <meta property="og:description" content="Tải TotalDrop cho Linux, Android và dòng lệnh. Windows, macOS, iOS và trình duyệt sắp có.">
+  <meta property="og:description" content="Tải TotalDrop cho Linux, Android và dòng lệnh. Windows, macOS và iOS sắp có.">
   <meta property="og:url" content="https://totaldrop.app/vi/download/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="download">
   <a class="skip" href="#main" data-i18n="skip">Chuyển đến nội dung</a>
 
   <header class="top">
     <a class="brand" href="/vi/" aria-label="Trang chủ TotalDrop" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Chính" data-i18n-label="nav.label">
       <a href="/vi/#why" data-i18n="nav.why">Vì sao chọn TotalDrop</a>
       <a href="/vi/#how" data-i18n="nav.how">Cách hoạt động</a>
       <a href="/vi/#security" data-i18n="nav.security">Bảo mật</a>
-      <a href="/vi/download/" data-i18n="nav.download" aria-current="page">Tải xuống</a>
+      <a class="nav-dl" href="/vi/download/" aria-current="page"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Tải xuống</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Chuyển sang giao diện tối</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Chuyển sang giao diện sáng</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Ngôn ngữ</a>
       <select class="lang" id="lang-select" aria-label="Ngôn ngữ" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,18 +85,18 @@
   <main id="main">
     <p class="lang-note" role="note">Bản dịch này là bản nháp và đang được xem lại.</p>
     <section class="dl-hero" aria-labelledby="dl-title">
-      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.6</span> · <time datetime="2026-11-07" data-i18n="dl.date">7 tháng 11 năm 2026</time></p>
+      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.7</span> · <time datetime="2026-11-28" data-i18n="dl.date">28 tháng 11 năm 2026</time></p>
       <h1 id="dl-title" data-i18n="dl.title">Tải TotalDrop</h1>
       <p class="lede" data-i18n="dl.lede">Miễn phí, mã nguồn mở, không cần tài khoản. Chọn thiết bị của bạn; thiết bị bạn đang dùng đã được đánh dấu.</p>
     </section>
 
     <section class="block" aria-labelledby="dl-platforms">
       <h2 id="dl-platforms" class="visually-hidden" data-i18n="dl.platforms">Nền tảng</h2>
-      <ul class="platforms">
+      <ul class="platforms" role="list">
         <li class="platform" data-platform="android">
           <span class="yours" data-i18n="dl.yours">Cho thiết bị này</span>
           <header><h3 data-i18n="dl.android">Android</h3><span class="pill is-beta" data-i18n="dl.beta">Beta</span></header>
-          <p data-i18n="dl.android.d">Ứng dụng đầy đủ, bằng ngôn ngữ của bạn, theo màu sắc của điện thoại bạn.</p>
+          <p data-i18n="dl.android.d">Ứng dụng đầy đủ, bằng ngôn ngữ của bạn, theo màu sắc của điện thoại, hỗ trợ gửi từ bảng chia sẻ và khay nhớ tạm.</p>
           <ul>
             <li data-i18n="dl.android.r1">Android 15 trở lên, 64-bit</li>
             <li data-i18n="dl.android.r2">Thử nghiệm trên Google Play, theo lời mời khi bản beta còn đóng</li>
@@ -95,13 +106,24 @@
         <li class="platform" data-platform="cli">
           <span class="yours" data-i18n="dl.yours">Cho thiết bị này</span>
           <header><h3 data-i18n="dl.cli">Dòng lệnh</h3><span class="pill is-ready" data-i18n="dl.ready">Đã có</span></header>
-          <p data-i18n="dl.cli.d">Cho terminal trên Linux, macOS và Windows. Gửi được tệp và cả thư mục.</p>
-          <pre class="cmd" tabindex="0" role="group" aria-label="Lệnh cài đặt" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
+          <p data-i18n="dl.cli.d">Được biên dịch sẵn trong các gói Linux hiện nay, hoặc tự biên dịch từ mã nguồn bằng Cargo. Gửi tệp, cả thư mục và văn bản từ tham số hoặc đầu vào chuẩn.</p>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">cargo</span>
+              <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">Sao chép lệnh</button>
+            </div>
+            <pre tabindex="0" role="group" aria-label="Lệnh cài đặt" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
   --git https://github.com/totaldrop-app/totaldrop \
   totaldrop-cli</code></pre>
-          <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">Sao chép lệnh</button>
-          <pre class="cmd" tabindex="0" role="group" aria-label="Ví dụ sử dụng" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+          </div>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">shell</span>
+            </div>
+            <pre tabindex="0" role="group" aria-label="Ví dụ sử dụng" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+totaldrop send --text "hello"
 totaldrop receive 7-harbor-rocket</code></pre>
+          </div>
         </li>
         <li class="platform" data-platform="linux">
           <span class="yours" data-i18n="dl.yours">Cho thiết bị này</span>
@@ -109,15 +131,15 @@ totaldrop receive 7-harbor-rocket</code></pre>
           <p data-i18n="dl.linux.d">Xây dựng bằng Qt 6 cho Wayland. Ứng dụng lấy màu sắc, phông chữ và biểu tượng từ màn hình nền của bạn: Plasma, Hyprland, Omarchy, GNOME.</p>
           <ul>
             <li data-i18n="dl.linux.r1">Gói riêng cho từng họ bản phân phối: tất cả cho x86-64; Debian, Ubuntu và Fedora cũng có cho ARM64</li>
-            <li data-i18n="dl.linux.r2">Các gói .pkg, .deb và .rpm cũng cài lệnh totaldrop</li>
+            <li data-i18n="dl.linux.r2">Các gói .pkg , .deb và .rpm cũng cài lệnh totaldrop và menu chuột phải cho Dolphin, Files và Nemo</li>
             <li data-i18n="dl.linux.r3">Mỗi lúc chỉ dùng một gói Linux. Bản Flatpak và gói .pkg, .deb hoặc .rpm dùng chung một tên, nên khi một bản đang mở, khởi động bản kia sẽ đưa cửa sổ đang mở lên trước thay vì mở cửa sổ thứ hai.</li>
           </ul>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0_beta.6-1-x86_64.pkg.tar.zst" aria-label="Arch, Omarchy, Manjaro, x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch, Omarchy, Manjaro</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_amd64.deb" aria-label="Debian, Ubuntu (.deb), x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian, Ubuntu (.deb)</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.x86_64.rpm" aria-label="Fedora (.rpm), x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora (.rpm)</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-x86_64.flatpak" aria-label="Flatpak, x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
-            <p class="arch-alt"><span data-i18n="dl.linux.arm">Các nút ở trên dành cho x86-64. Cho ARM64:</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian, Ubuntu (.deb, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora (.rpm, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak (ARM64)</a></p>
+            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0_beta.7-1-x86_64.pkg.tar.zst" aria-label="Arch, Omarchy, Manjaro, x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch, Omarchy, Manjaro</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_amd64.deb" aria-label="Debian, Ubuntu (.deb), x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian, Ubuntu (.deb)</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.x86_64.rpm" aria-label="Fedora (.rpm), x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora (.rpm)</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-x86_64.flatpak" aria-label="Flatpak, x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
+            <p class="arch-alt"><span data-i18n="dl.linux.arm">Các nút ở trên dành cho x86-64. Cho ARM64:</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian, Ubuntu (.deb, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora (.rpm, ARM64)</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak (ARM64)</a></p>
           </div>
         </li>
       </ul>
@@ -125,16 +147,11 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-soon">
       <h2 id="dl-soon" data-i18n="dl.soon">Sắp có</h2>
-      <ul class="platforms soon">
-        <li class="platform" data-platform="web">
-          <span class="yours" data-i18n="dl.yours">Cho thiết bị này</span>
-          <header><h3 data-i18n="dl.web">Trong trình duyệt</h3><span class="pill" data-i18n="rm.now.when">Tháng 11 năm 2026</span></header>
-          <p data-i18n="dl.web.d">Nhận mà không cần cài gì: mở liên kết, nhập mã, lưu tệp.</p>
-        </li>
+      <ul class="platforms soon" role="list">
         <li class="platform" data-platform="windows">
           <span class="yours" data-i18n="dl.yours">Cho thiết bị này</span>
-          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.next.when">Mùa đông 2026–27</span></header>
-          <p data-i18n="dl.windows.d">Dành cho Windows 11. Các bản dựng đầu tiên chưa được ký, nên Windows sẽ cảnh báo trước lần chạy đầu cho đến khi có kinh phí ký mã.</p>
+          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.later.when">2027</span></header>
+          <p data-i18n="dl.windows.d">Cho Windows 11, từ Microsoft Store.</p>
         </li>
         <li class="platform" data-platform="macos">
           <span class="yours" data-i18n="dl.yours">Cho thiết bị này</span>
@@ -161,13 +178,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
         </ul>
       </div>
       <div class="notes-group">
-        <h3>Linux 0.3.0-beta.6</h3>
+        <h3>Linux 0.3.0-beta.7</h3>
         <ul class="notes">
-          <li data-i18n="dl.new.ltext">Gửi văn bản: "Gửi văn bản" trên màn hình gửi, hoặc "Gửi khay nhớ tạm" trong menu trình khởi chạy của ứng dụng, mở màn hình gửi với văn bản từ khay nhớ tạm. Văn bản nhận được được hiển thị, không lưu; ký tự ẩn hiện bằng tên, và "Sao chép văn bản" sao chép đúng như khi đến. Trên dòng lệnh: totaldrop send --text "…", hoặc totaldrop send - cho văn bản từ đầu vào chuẩn.</li>
-          <li data-i18n="dl.new.lfiles">Gửi từ trình quản lý tệp: "Gửi bằng TotalDrop" trong menu chuột phải của Dolphin, Nemo và Files (khi có nautilus-python). Nhấp chuột phải vào TotalDrop trên thanh tác vụ hoặc trình khởi chạy có "Gửi tệp", "Nhận tệp" và "Gửi khay nhớ tạm". Các menu này không có trong Flatpak.</li>
-          <li data-i18n="dl.new.flatpak">Flatpak: cho x86-64 và ARM64; cài đặt mà không đụng đến hệ thống, kể cả khi hệ thống chỉ đọc, và chỉ truy cập mạng, ~/Downloads/TotalDrop, các tệp bạn chọn và vài dịch vụ máy tính.</li>
-          <li data-i18n="dl.new.lang">Ngôn ngữ của bạn ở mọi nơi: các trung tâm phần mềm giới thiệu TotalDrop bằng cả 35 ngôn ngữ của ứng dụng. Từ Qt 6.11, menu chuột phải của ô văn bản theo ngôn ngữ của ứng dụng. Cài đặt cho biết mã và từ xác minh vẫn bằng tiếng Anh.</li>
-          <li data-i18n="dl.new.security">Bảo mật: thiết bị gửi không còn kết nối với relay của mình khi thiết bị nhận dùng relay khác hoặc không dùng; relay đó không còn thấy địa chỉ IP của người gửi. Dòng lệnh hiển thị ký tự điều khiển trong chi tiết lỗi bằng tên thay vì chuyển chúng tới terminal (GHSA-c6jh-7p7q-8gg4).</li>
+          <li data-i18n="dl.new.lipv6">Kết nối trực tiếp. Khi cả hai thiết bị đều có IPv6, lượt truyền cũng thử đường IPv6 trực tiếp mà không để lộ địa chỉ tạo từ địa chỉ phần cứng của card mạng. Trong lúc truyền, TotalDrop xin bộ định tuyến hỗ trợ PCP, NAT-PMP hoặc UPnP một cổng tạm thời hai phút, gia hạn trong khi chạy và đóng lại khi xong hoặc thoát (không bao giờ dùng trong chế độ riêng tư).</li>
+          <li data-i18n="dl.new.lawake">Giữ máy thức khi truyền. Trong lúc gửi hoặc nhận, TotalDrop yêu cầu hệ thống không tự ngủ khi rảnh; màn hình vẫn có thể tối đi và khóa lại. Dùng systemd-logind ở gói hệ thống và cổng desktop ở Flatpak.</li>
+          <li data-i18n="dl.new.lstop">Dừng và khôi phục nhanh hơn. Dừng truyền hoặc đóng cửa sổ sẽ báo ngay cho thiết bị kia và giải phóng cổng bộ định tuyến trong chốc lát; khi kết nối trực tiếp quay lại sau khi chuyển sang máy chủ chuyển tiếp, lượt truyền lập tức tăng tốc trở lại.</li>
+          <li data-i18n="dl.new.lfixes">Linux, Flatpak và Fedora 44. Các gói Fedora nay nhắm tới Fedora 44. Dòng lệnh Flatpak lưu tệp nhận được vào ~/Downloads/TotalDrop thay vì thư mục hộp cát tạm thời. Trình đọc màn hình như Orca đọc mọi bước, phím Enter mở thẻ đang chọn trên KDE Plasma, Mở thư mục xử lý được #, ? và % trong đường dẫn, và ứng dụng kiểm tra dung lượng ổ đĩa trống trước khi nhận.</li>
+          <li data-i18n="dl.new.lsec">Bảo mật. Thiết bị không còn gọi tới địa chỉ broadcast hoặc multicast của phía bên kia, máy chủ chuyển tiếp và điểm hẹn từ chối WebSocket từ trình duyệt và giới hạn kết nối lạm dụng, đồng thời gói phụ thuộc url được cập nhật lên 2.5.9 (RUSTSEC-2026-0592).</li>
         </ul>
       </div>
       <p class="note"><a href="https://github.com/totaldrop-app/totaldrop/releases" data-i18n="dl.all">Tất cả phiên bản và ghi chú phát hành</a></p>
@@ -175,13 +192,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-req">
       <h2 id="dl-req" data-i18n="dl.req.title">Yêu cầu</h2>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="dl-req">
         <table class="req">
           <thead><tr><th scope="col" data-i18n="dl.req.platform">Nền tảng</th><th scope="col" data-i18n="dl.req.min">Tối thiểu</th><th scope="col" data-i18n="dl.req.notes">Ghi chú</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15, ARM 64-bit</td><td data-i18n="dl.req.android.n">Chỉ cần quyền internet</td></tr>
-            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8: Debian 13, Ubuntu 25.04, Fedora 43, Arch</td><td data-i18n="dl.req.linux.n">Wayland hoặc X11; x86-64 và ARM64 (.deb, .rpm, Flatpak; Arch chỉ x86-64)</td></tr>
-            <tr><th scope="row" data-i18n="dl.cli">Dòng lệnh</th><td data-i18n="dl.req.cli">Rust 1.99 để biên dịch</td><td data-i18n="dl.req.cli.n">Linux, macOS, Windows</td></tr>
+            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15, ARM 64-bit</td><td data-i18n="dl.req.android.n">Quyền mạng, truyền dưới nền và thông báo; thư viện gốc căn chỉnh trang 16 KB</td></tr>
+            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8: Debian 13, Ubuntu 25.04, Fedora 44, Arch</td><td data-i18n="dl.req.linux.n">Wayland hoặc X11; x86-64 và ARM64 (.deb, .rpm, Flatpak; Arch chỉ x86-64)</td></tr>
+            <tr><th scope="row" data-i18n="dl.cli">Dòng lệnh</th><td data-i18n="dl.req.cli">Rust 1.99 để biên dịch</td><td data-i18n="dl.req.cli.n">Biên dịch sẵn trên Linux; biên dịch từ mã nguồn bằng Cargo ở hệ thống khác (bản dựng sẵn cho macOS và Windows đang được lên kế hoạch)</td></tr>
             <tr><th scope="row" data-i18n="dl.req.net">Mạng</th><td data-i18n="dl.req.net.m">Internet, hoặc cùng một mạng</td><td data-i18n="dl.req.net.n">Trực tiếp khi có thể, nếu không thì qua máy chủ chuyển tiếp</td></tr>
           </tbody>
         </table>
@@ -218,7 +235,6 @@ totaldrop receive 7-harbor-rocket</code></pre>
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

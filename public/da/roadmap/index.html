@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Køreplan for TotalDrop</title>
   <meta name="description" content="Hvad der er færdigt, hvad der kommer næste gang, og hvad der kommer senere i TotalDrop, platform for platform, på vejen mod version 1.0.">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/da/roadmap/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/roadmap/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/roadmap/">
@@ -48,25 +50,34 @@
   <meta property="og:description" content="Hvad der er færdigt, hvad der kommer næste gang, og hvad der kommer senere i TotalDrop, platform for platform, på vejen mod version 1.0.">
   <meta property="og:url" content="https://totaldrop.app/da/roadmap/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="roadmap">
   <a class="skip" href="#main" data-i18n="skip">Gå til indhold</a>
 
   <header class="top">
     <a class="brand" href="/da/" aria-label="TotalDrop forside" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="Hovedmenu" data-i18n-label="nav.label">
       <a href="/da/#why" data-i18n="nav.why">Hvorfor TotalDrop</a>
       <a href="/da/#how" data-i18n="nav.how">Sådan virker det</a>
       <a href="/da/#security" data-i18n="nav.security">Sikkerhed</a>
-      <a href="/da/download/" data-i18n="nav.download">Download</a>
+      <a class="nav-dl" href="/da/download/"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">Download</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">Skift til mørkt tema</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">Skift til lyst tema</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">Sprog</a>
       <select class="lang" id="lang-select" aria-label="Sprog" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,174 +85,349 @@
   <main id="main">
     <p class="lang-note" role="note">Denne oversættelse er et udkast og bliver gennemgået.</p>
     <section class="dl-hero" aria-labelledby="rm-title">
-      <p class="eyebrow" data-i18n="rm.eyebrow">Køreplan · opdateret 30. oktober 2026</p>
+      <p class="eyebrow" data-i18n="rm.eyebrow">Køreplan · opdateret december 2026</p>
       <h1 id="rm-title" data-i18n="rm.title">Det kommer til TotalDrop</h1>
       <p class="lede" data-i18n="rm.lede">Datoerne er mål, ikke løfter: en funktion udgives først, når den er sikker. Hvert skridt kan følges i det åbne repository.</p>
+    </section>
+
+    <section class="block" aria-labelledby="rm-order">
+      <h2 id="rm-order" data-i18n="rm.o.title">Den rækkefølge, vi arbejder i</h2>
+      <ol class="rm-order" role="list">
+        <li>
+          <h3 data-i18n="rm.o1.t">Stabilitet</h3>
+          <p data-i18n="rm.o1.d">Hver overførsel når frem, på ethvert netværk og også efter en afbrudt forbindelse.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o2.t">Den valgfri konto</h3>
+          <p data-i18n="rm.o2.d">Dine egne enheder og gemte kontakter, uden koder og uden konti på vores servere.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.o3.t">Flere platforme</h3>
+          <p data-i18n="rm.o3.d">Windows, iPhone, iPad og Mac.</p>
+        </li>
+      </ol>
+      <p class="note" data-i18n="rm.o.note">En ny idé stiller sig i køen; den springer ikke over.</p>
     </section>
 
     <section class="block rm-phase is-done" aria-labelledby="rm-done">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.done.state">Færdig</span>
-        <h2 id="rm-done" data-i18n="rm.done.when">Oktober 2026</h2>
+        <h2 id="rm-done" data-i18n="rm.done.when">Oktober og november 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.d1.t">En åben protokol</h3>
-            <p data-i18n="rm.d1.d">TotalDrop Protocol v0: overførselskoder med CPace, Noise XXpsk3 med post-kvante ML-KEM-768, QUIC med engangsnøgler. Skrevet ned, så alle kan bygge en kompatibel app.</p>
-            <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d2.t">Kommandolinjeklient</h3>
-            <p data-i18n="rm.d2.d">Send og modtag fra en terminal på Linux, macOS og Windows.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d3.t">Android-beta</h3>
-            <p data-i18n="rm.d3.d">Send og modtag med en kode, på dit sprog, i telefonens farver. På Google Play efter invitation.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.d1.t">En åben protokol</h3>
+          <p data-i18n="rm.d1.d">TotalDrop Protocol v0: overførselskoder med CPace, Noise XXpsk3 med post-kvante ML-KEM-768, QUIC med engangsnøgler. Skrevet ned, så alle kan bygge en kompatibel app.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d2.t">Kommandolinjeklient</h3>
+          <p data-i18n="rm.d2.d">Send og modtag fra en Linux-terminal, eller byg fra kildekode med Cargo (færdigbyggede binære filer til macOS og Windows planlagt).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d3.t">Android-beta</h3>
+          <p data-i18n="rm.d3.d">Send og modtag med en kode, på dit sprog, i telefonens farver. På Google Play efter invitation.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d4.t">Linux-app</h3>
-            <p data-i18n="rm.d4.d">Qt 6 og indbygget Wayland. Følger temaet i KDE Plasma, Hyprland og Omarchy live. Pakker til Arch, Debian, Ubuntu og Fedora.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d4.t">Linux-app</h3>
+          <p data-i18n="rm.d4.d">Qt 6 og indbygget Wayland. Følger temaet i KDE Plasma, Hyprland og Omarchy live. Pakker til Arch, Debian, Ubuntu og Fedora.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.d5.t">Gennem firewalls</h3>
-            <p data-i18n="rm.d5.d">Begge enheder lytter og ringer op, så en firewall på den ene side ikke længere stopper en overførsel.</p>
-            <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n1.t">Over internettet</h3>
-            <p data-i18n="rm.n1.d">Enhederne finder deres offentlige adresse med STUN og forbinder direkte gennem de fleste hjemmeroutere. Når det er umuligt, går den krypterede trafik gennem vores relæserver hos Cloudflare, som ikke kan læse den.</p>
-            <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.n2.t">Privatlivstilstand på kommandolinjen</h3>
-            <p data-i18n="rm.n2.d">Kun via relæserveren: den anden side får aldrig din IP-adresse at vide.</p>
-            <span class="rm-plat">Linux · macOS · Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x7.t">Privatlivstilstand i apps</h3>
-            <p data-i18n="rm.x7.d">Én kontakt i Indstillinger: alt går gennem relæserveren, så den anden enhed aldrig får din IP-adresse at vide.</p>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d5.t">Gennem firewalls</h3>
+          <p data-i18n="rm.d5.d">Begge enheder lytter og ringer op, så en firewall på den ene side ikke længere stopper en overførsel.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n1.t">Over internettet</h3>
+          <p data-i18n="rm.n1.d">Enhederne finder deres offentlige adresse med STUN og forbinder direkte gennem de fleste hjemmeroutere. Når det er umuligt, går den krypterede trafik gennem vores relæserver hos Cloudflare, som ikke kan læse den.</p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.n2.t">Privatlivstilstand på kommandolinjen</h3>
+          <p data-i18n="rm.n2.d">Kun via relæserveren: den anden side får aldrig din IP-adresse at vide.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/68"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #68</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x7.t">Privatlivstilstand i apps</h3>
+          <p data-i18n="rm.x7.d">Én kontakt i Indstillinger: alt går gennem relæserveren, så den anden enhed aldrig får din IP-adresse at vide.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android · Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x8.t">Linux på ARM</h3>
-            <p data-i18n="rm.x8.d">Pakker i formaterne .deb og .rpm til ARM64-computere som Snapdragon X og NVIDIA RTX Spark.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/124"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #124</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x8.t">Linux på ARM</h3>
+          <p data-i18n="rm.x8.d">Pakker i formaterne .deb og .rpm til ARM64-computere som Snapdragon X og NVIDIA RTX Spark.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Linux</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x9.t">På dit sprog</h3>
-            <p data-i18n="rm.x9.d">Apps og dette websted på 35 sprog, med din regions talformater. Modersmålstalere er ved at tjekke udkastene.</p>
-            <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/86"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #86</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x9.t">På dit sprog</h3>
+          <p data-i18n="rm.x9.d">Apps og dette websted på 35 sprog, med din regions talformater. Modersmålstalere er ved at tjekke udkastene.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/52"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #52</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/127"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #127</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d6.t">Send tekst og udklipsholderen</h3>
+          <p data-i18n="rm.d6.d">Send en note, et link eller det, du har kopieret. Det kommer frem som tekst, du kan kopiere, ikke som en fil.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/313"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #313</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/326"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #326</a>
+          </p>
+        </li>
       </ul>
     </section>
     <section class="block rm-phase is-now" aria-labelledby="rm-now">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.now.state">Nu</span>
-        <h2 id="rm-now" data-i18n="rm.now.when">November 2026</h2>
+        <h2 id="rm-now" data-i18n="rm.now.when">December 2026</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x1.t">Scan QR-koden med kameraet</h3>
-            <p data-i18n="rm.x1.d">Ret telefonen mod afsenderens skærm i stedet for at skrive koden.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.s1.t">Mere stabile overførsler</h3>
+          <p data-i18n="rm.s1.d">En overførsel skal fortsætte, når telefonen forlader skærmen, den bærbare vil gå i dvale, eller kun relæserveren kommer igennem.</p>
+          <p class="rm-status" data-i18n="rm.s1.s">Færdig: et kort netværksudfald afslutter ikke længere en overførsel, og Linux holder computeren vågen under overførsler (0.3.0-beta.7). I næste Android-udgivelse: beder én gang om at køre uden batteribegrænsninger. Næste: baggrund og dvale på øvrige platforme samt mere stabile og hurtigere relay-overførsler.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/340"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #340</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/185"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #185</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.d8.t">Oftere direkte forbindelser</h3>
+          <p data-i18n="rm.d8.d">IPv6-veje og på Linux en port åbnet på din router derhjemme kun til overførslen og lukket bagefter, så færre overførsler behøver relæserveren.</p>
+          <p class="rm-status" data-i18n="rm.d8.s">Færdig på Linux (0.3.0-beta.7): direkte IPv6-veje og midlertidig portåbning på routeren. I næste Android-udgivelse: IPv6-veje.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/403"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #403</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/406"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #406</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f1.t">Send derfra, hvor du er</h3>
+          <p data-i18n="rm.f1.d">Send uden at åbne TotalDrop først: fra delmenuen, en tekstmarkering eller filhåndteringen.</p>
+          <p class="rm-status" data-i18n="rm.f1.s">Færdigt: delmenu, tekstmarkering, udklipsholder og ikongenveje på Android; modtagelseslinks, udklipsholderhandling i programstarteren og højreklik i Dolphin, Nautilus og Nemo på Linux. I de næste udgivelser: modtagelseslinks, der åbner appen på Android. Næste: et felt i Hurtige indstillinger på Android og KDE's Del-menu på Linux.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Android · Linux</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/53"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #53</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/54"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #54</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x1.t">Scan QR-koden med kameraet</h3>
+          <p data-i18n="rm.x1.d">Ret telefonen mod afsenderens skærm i stedet for at skrive koden.</p>
+          <p class="rm-status" data-i18n="rm.x1.s">I næste Android-udgivelse: visning og scanning af QR-koder med kameraet.</p>
+          <p class="rm-meta">
             <span class="rm-plat">Android</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x2.t">Modtag i browseren</h3>
-            <p data-i18n="rm.x2.d">Åbn et link, skriv koden, gem filerne. Intet at installere, stadig end-to-end-krypteret.</p>
-            <span class="rm-plat">Web</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/29"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #29</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-next">
+    <section class="block rm-phase" aria-labelledby="rm-next">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.next.state">Næste</span>
         <h2 id="rm-next" data-i18n="rm.next.when">Vinter 2026–27</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.x3.t">Genoptag afbrudte overførsler</h3>
-            <p data-i18n="rm.x3.d">En afbrudt forbindelse fortsætter, hvor den slap, uden at sende det, der allerede er kommet frem.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.x3.t">Genoptag afbrudte overførsler</h3>
+          <p data-i18n="rm.x3.d">En afbrudt forbindelse fortsætter, hvor den slap, uden at sende det, der allerede er kommet frem.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x4.t">Skift fra relæ til direkte</h3>
-            <p data-i18n="rm.x4.d">En overførsel, der startede gennem relæserveren, skifter til en direkte vej, så snart en åbner sig.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/31"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #31</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x4.t">Skift fra relæ til direkte</h3>
+          <p data-i18n="rm.x4.d">En overførsel, der startede gennem relæserveren, skifter til en direkte vej, så snart en åbner sig, og reagerer straks, når netværket skifter, i stedet for at vente på stilhed.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x5.t">Windows-app</h3>
-            <p data-i18n="rm.x5.d">En indbygget app til Windows 11. Signeret, når donationer dækker certifikatet.</p>
-            <span class="rm-plat">Windows</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.x6.t">Arch User Repository</h3>
-            <p data-i18n="rm.x6.d">Installer og opdater med din AUR-hjælper.</p>
-            <span class="rm-plat">Linux</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/32"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #32</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c1.t">Kæmpe mapper, lidt hukommelse</h3>
+          <p data-i18n="rm.c1.d">Fillisten læses stykke for stykke, så selv en mappe med en meget lang liste kræver lidt hukommelse hos modtageren.</p>
+          <p class="rm-status" data-i18n="rm.c1.s">I næste udgivelser: streamende dekodning af manifest og protokolbeskeder i kernen.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/47"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #47</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.f2.t">Flathub og Steam Deck</h3>
+          <p data-i18n="rm.f2.d">TotalDrop på Flathub og testet på Steam Deck i skrivebordstilstand og spiltilstand. Den samme Linux-app, ikke en separat.</p>
+          <p class="rm-status" data-i18n="rm.f2.s">Færdigt: Flatpak'en bygges i vores CI. Næste: indsendelsen til Flathub.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · Steam Deck</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/295"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #295</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x6.t">Pakkehåndteringer</h3>
+          <p data-i18n="rm.x6.d">Færdigbyggede kommandolinjeprogrammer fra vores CI, derefter Homebrew, Scoop, AUR og winget.</p>
+          <p class="rm-status" data-i18n="rm.x6.s">Designet (beslutning 0015); Arch PKGBUILD og AUR-klargøring tilføjet. Næste: færdigbyggede CLI-programmer, Homebrew, Scoop og winget.</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Linux · macOS · Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/34"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #34</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/344"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #344</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-later">
+    <section class="block rm-phase" aria-labelledby="rm-later">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.later.state">Senere</span>
         <h2 id="rm-later" data-i18n="rm.later.when">2027</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.l1.t">iPhone, iPad og Mac</h3>
-            <p data-i18n="rm.l1.d">Indbyggede apps, når donationer dækker Apples udviklerkonto.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.l3.t">En konto, serveren aldrig gemmer</h3>
+          <p data-i18n="rm.l3.d">Valgfri: ingen e-mail, telefon, adgangskode eller nummer at skrive. Dine enheder har kontoen selv; dine egne enheder sender til hinanden, og gemte kontakter sender til dig, uden kode.</p>
+          <p class="rm-status" data-i18n="rm.l3.s">Designet (beslutning 0013); seks formelle modeller af den kontrolleres med bevisværktøjet Tamarin. Næste: de resterende modeller og en uafhængig gennemgang af en kryptograf, derefter serveren og apps.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/37"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #37</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/251"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #251</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l4.t">Gemte kontakter</h3>
+          <p data-i18n="rm.l4.d">Par én gang, tjek fire ord, og send til den person igen uden kode.</p>
+          <p class="rm-meta">
+            <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/38"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #38</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.x5.t">Windows-app</h3>
+          <p data-i18n="rm.x5.d">En indbygget Windows 11-app fra Microsoft Store.</p>
+          <p class="rm-status" data-i18n="rm.x5.s">Designet (beslutning 0016).</p>
+          <p class="rm-meta">
+            <span class="rm-plat">Windows</span>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/33"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #33</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l1.t">iPhone, iPad og Mac</h3>
+          <p data-i18n="rm.l1.d">Indbyggede apps, når donationer dækker Apples udviklerkonto.</p>
+          <p class="rm-meta">
             <span class="rm-plat">iOS · macOS</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l2.t">Links og offline levering</h3>
-            <p data-i18n="rm.l2.d">Send til en, der ikke er online: en krypteret kopi venter i op til 7 dage, og kun linket åbner den.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/35"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #35</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l2.t">Links og offline levering</h3>
+          <p data-i18n="rm.l2.d">Send til en, der ikke er online: en krypteret kopi venter i op til 7 dage, og kun linket åbner den.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l3.t">En konto, serveren aldrig gemmer</h3>
-            <p data-i18n="rm.l3.d">Valgfri: ingen e-mail, telefon, adgangskode eller nummer at skrive. Dine enheder har kontoen selv; dine egne enheder sender til hinanden, og gemte kontakter sender til dig, uden kode.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/36"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #36</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.c2.t">Endnu flere direkte veje</h3>
+          <p data-i18n="rm.c2.d">Finde en enhed på samme netværk også uden internet, oftere komme gennem strenge routere og måle en ekstra relæserver, der måske er hurtigere.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l4.t">Gemte kontakter</h3>
-            <p data-i18n="rm.l4.d">Par én gang, tjek fire ord, og send til den person igen uden kode.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/401"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #401</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.l5.t">Privatlivstilstand via Tor</h3>
+          <p data-i18n="rm.l5.d">Relæserveren nås via Tor, med udfyldte størrelser, så ikke engang vores servere ser din IP-adresse.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.l5.t">Privatlivstilstand via Tor</h3>
-            <p data-i18n="rm.l5.d">Relæserveren nås via Tor, med udfyldte størrelser, så ikke engang vores servere ser din IP-adresse.</p>
-            <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/39"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #39</a>
+          </p>
+        </li>
       </ul>
     </section>
-    <section class="block rm-phase " aria-labelledby="rm-v1">
+    <section class="block rm-phase" aria-labelledby="rm-v1">
       <header class="rm-head">
         <span class="road-state" data-i18n="rm.v1.state">Version 1.0</span>
         <h2 id="rm-v1" data-i18n="rm.v1.when">Efter revisionen</h2>
       </header>
-      <ul class="rm-items">
-          <li>
-            <h3 data-i18n="rm.v1.t">Uafhængig sikkerhedsrevision</h3>
-            <p data-i18n="rm.v1.d">Et eksternt firma gennemgår protokollen, kryptografien og den kode, der håndterer upålidelige input. Hele rapporten offentliggøres.</p>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.v1.t">Uafhængig sikkerhedsrevision</h3>
+          <p data-i18n="rm.v1.d">Et eksternt firma gennemgår protokollen, kryptografien og den kode, der håndterer upålidelige input. Hele rapporten offentliggøres.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v2.t">En formel model af handshaket</h3>
-            <p data-i18n="rm.v2.d">Et bevis i ProVerif eller Tamarin for, at det hybride handshake holder, hvad det lover.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/40"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #40</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v2.t">En formel model af handshaket</h3>
+          <p data-i18n="rm.v2.d">Et bevis i Tamarin for, at det hybride handshake holder, hvad det lover.</p>
+          <p class="rm-status" data-i18n="rm.v2.s">Færdig i repositoriet: Tamarin-model af det hybride v0-handshake.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v3.t">Post-kvante-signaturer</h3>
-            <p data-i18n="rm.v3.d">Enhedsnøgler får ML-DSA-65 ved siden af Ed25519, så ikke engang en fremtidig kvantecomputer kan udgive sig for at være dig.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/41"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #41</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v3.t">Post-kvante-signaturer</h3>
+          <p data-i18n="rm.v3.d">Enhedsnøgler får ML-DSA-65 ved siden af Ed25519, så ikke engang en fremtidig kvantecomputer kan udgive sig for at være dig.</p>
+          <p class="rm-status" data-i18n="rm.v3.s">I gang: hybride Ed25519 + ML-DSA-65-enhedscertifikater tilføjet i kernen.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
-          </li>
-          <li>
-            <h3 data-i18n="rm.v4.t">Fællesskabets relæservere</h3>
-            <p data-i18n="rm.v4.d">De, der vælger det, kan bruge relæservere drevet af andre, fra en signeret liste.</p>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/42"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #42</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.v4.t">Fællesskabets relæservere</h3>
+          <p data-i18n="rm.v4.d">De, der vælger det, kan bruge relæservere drevet af andre, fra en signeret liste.</p>
+          <p class="rm-status" data-i18n="rm.v4.s">I gang: signeret liste over fællesskabsrelæer og eksplicit CLI-tilvalg flettet ind.</p>
+          <p class="rm-meta">
             <span class="rm-plat" data-i18n="rm.all">Alle platforme</span>
-          </li>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/43"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #43</a>
+          </p>
+        </li>
+      </ul>
+    </section>
+    <section class="block rm-phase is-no" aria-labelledby="rm-no">
+      <header class="rm-head">
+        <span class="road-state" data-i18n="rm.no.state">Ikke planlagt</span>
+        <h2 id="rm-no" data-i18n="rm.no.when">Det, vi har besluttet ikke at gøre</h2>
+      </header>
+      <ul class="rm-items" role="list">
+        <li>
+          <h3 data-i18n="rm.no1.t">At sende eller modtage i en browser</h3>
+          <p data-i18n="rm.no1.d">Begge dele sker altid i en TotalDrop-app. En websides kode kommer fra vores server, hver gang den åbnes, så den, der styrer siden, ville kunne læse filerne. En app er signeret og kontrolleres én gang.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/221"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #221</a>
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/30"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #30</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no2.t">Tryk telefoner sammen (NFC)</h3>
+          <p data-i18n="rm.no2.d">Det ville kun hjælpe mellem to telefoner. At scanne QR-koden vil gøre det samme på alle enheder.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/505"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #505</a>
+          </p>
+        </li>
+        <li>
+          <h3 data-i18n="rm.no3.t">Sværme som BitTorrent</h3>
+          <p data-i18n="rm.no3.d">De hjælper mange med at dele én fil, ikke en privat overførsel mellem to enheder, og de viser fremmede, hvad der deles og fra hvilken IP-adresse.</p>
+          <p class="rm-meta">
+            <a class="rm-issue" href="https://github.com/totaldrop-app/totaldrop/issues/506"><span class="visually-hidden" data-i18n="rm.issue">Sag</span> #506</a>
+          </p>
+        </li>
       </ul>
     </section>
 
@@ -272,7 +458,6 @@
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>

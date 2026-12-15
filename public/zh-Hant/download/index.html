@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>下載 TotalDrop</title>
-  <meta name="description" content="下載適用於 Linux、Android 和命令列的 TotalDrop。Windows、macOS、iOS 和瀏覽器版即將推出。">
-  <meta name="theme-color" content="#F4F2FB" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#140E33" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="下載適用於 Linux、Android 和命令列的 TotalDrop。Windows、macOS 和 iOS 版即將推出。">
+  <meta name="color-scheme" content="light dark">
+  <meta name="text-scale" content="scale">
+  <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F1116" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://totaldrop.app/zh-Hant/download/">
   <link rel="alternate" hreflang="x-default" href="https://totaldrop.app/download/">
   <link rel="alternate" hreflang="ar" href="https://totaldrop.app/ar/download/">
@@ -45,28 +47,37 @@
   <link rel="alternate" hreflang="zh-Hans" href="https://totaldrop.app/zh-Hans/download/">
   <link rel="alternate" hreflang="zh-Hant" href="https://totaldrop.app/zh-Hant/download/">
   <meta property="og:title" content="下載 TotalDrop">
-  <meta property="og:description" content="下載適用於 Linux、Android 和命令列的 TotalDrop。Windows、macOS、iOS 和瀏覽器版即將推出。">
+  <meta property="og:description" content="下載適用於 Linux、Android 和命令列的 TotalDrop。Windows、macOS 和 iOS 版即將推出。">
   <meta property="og:url" content="https://totaldrop.app/zh-Hant/download/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://totaldrop.app/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=d075185718">
+  <link rel="preload" href="/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" fetchpriority="low" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=b9c047cb11">
+  <script src="/lang.js?v=f3b3dd05e7" data-redirect></script>
 </head>
 <body data-page="download">
   <a class="skip" href="#main" data-i18n="skip">跳到主要內容</a>
 
   <header class="top">
     <a class="brand" href="/zh-Hant/" aria-label="TotalDrop 首頁" data-i18n-label="nav.home">
-      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M55 15H97V57A42 42 0 1 1 55 15Z"/></svg>
+      <svg class="mark" viewBox="0 0 112 112" aria-hidden="true"><path class="mk" d="M56.00 13.00L77.39 34.39L28.12 83.66A35.00 35.00 0 0 1 31.25 37.75ZM83.88 41.34A35.00 35.00 0 0 1 34.84 90.38Z"/></svg>
       <span>TotalDrop</span>
     </a>
     <nav class="top-nav" aria-label="主選單" data-i18n-label="nav.label">
       <a href="/zh-Hant/#why" data-i18n="nav.why">為什麼選擇 TotalDrop</a>
       <a href="/zh-Hant/#how" data-i18n="nav.how">運作方式</a>
       <a href="/zh-Hant/#security" data-i18n="nav.security">安全性</a>
-      <a href="/zh-Hant/download/" data-i18n="nav.download" aria-current="page">下載</a>
+      <a class="nav-dl" href="/zh-Hant/download/" aria-current="page"><svg class="nav-dl-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span data-i18n="nav.download">下載</span></a>
+      <button type="button" class="theme-toggle"><span class="theme-to-dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg><span class="visually-hidden" data-i18n="theme.toDark">切換為深色主題</span></span><span class="theme-to-light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg><span class="visually-hidden" data-i18n="theme.toLight">切換為淺色主題</span></span></button>
+      <a class="lang-jump" href="#languages" data-i18n="lang.label">語言</a>
       <select class="lang" id="lang-select" aria-label="語言" data-i18n-label="lang.label" hidden></select>
     </nav>
   </header>
@@ -74,18 +85,18 @@
   <main id="main">
     <p class="lang-note" role="note">此翻譯為草稿，正在審校。</p>
     <section class="dl-hero" aria-labelledby="dl-title">
-      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.6</span> · <time datetime="2026-11-07" data-i18n="dl.date">2026年11月7日</time></p>
+      <p class="eyebrow"><span data-i18n="dl.version">Android 0.3.0-beta.7 · Linux 0.3.0-beta.7</span> · <time datetime="2026-11-28" data-i18n="dl.date">2026年11月28日</time></p>
       <h1 id="dl-title" data-i18n="dl.title">下載 TotalDrop</h1>
       <p class="lede" data-i18n="dl.lede">免費、開放原始碼、不需要帳號。請選擇你的裝置；你目前使用的裝置已標示出來。</p>
     </section>
 
     <section class="block" aria-labelledby="dl-platforms">
       <h2 id="dl-platforms" class="visually-hidden" data-i18n="dl.platforms">平台</h2>
-      <ul class="platforms">
+      <ul class="platforms" role="list">
         <li class="platform" data-platform="android">
           <span class="yours" data-i18n="dl.yours">適用於這部裝置</span>
           <header><h3 data-i18n="dl.android">Android</h3><span class="pill is-beta" data-i18n="dl.beta">測試版</span></header>
-          <p data-i18n="dl.android.d">功能完整的 App，使用你的語言，跟隨手機的配色。</p>
+          <p data-i18n="dl.android.d">功能完整的 App，使用你的語言，跟隨手機配色，支援分享面板和剪貼簿傳送。</p>
           <ul>
             <li data-i18n="dl.android.r1">Android 15 以上版本，64 位元</li>
             <li data-i18n="dl.android.r2">測試版未公開期間，透過邀請在 Google Play 上測試</li>
@@ -95,13 +106,24 @@
         <li class="platform" data-platform="cli">
           <span class="yours" data-i18n="dl.yours">適用於這部裝置</span>
           <header><h3 data-i18n="dl.cli">命令列</h3><span class="pill is-ready" data-i18n="dl.ready">已推出</span></header>
-          <p data-i18n="dl.cli.d">適用於 Linux、macOS 和 Windows 終端機。可傳送檔案，也可傳送整個資料夾。</p>
-          <pre class="cmd" tabindex="0" role="group" aria-label="安裝指令" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
+          <p data-i18n="dl.cli.d">目前已預先編譯包含在 Linux 套件中，也可使用 Cargo 從原始碼建置。可透過參數或標準輸入傳送檔案、整個資料夾和文字。</p>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">cargo</span>
+              <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">複製指令</button>
+            </div>
+            <pre tabindex="0" role="group" aria-label="安裝指令" data-i18n-label="dl.cmd.install"><code>cargo install --locked \
   --git https://github.com/totaldrop-app/totaldrop \
   totaldrop-cli</code></pre>
-          <button class="copy" type="button" data-copy="cargo install --locked --git https://github.com/totaldrop-app/totaldrop totaldrop-cli" data-i18n="dl.copy">複製指令</button>
-          <pre class="cmd" tabindex="0" role="group" aria-label="使用範例" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+          </div>
+          <div class="cmd-box">
+            <div class="cmd-head">
+              <span class="cmd-lang">shell</span>
+            </div>
+            <pre tabindex="0" role="group" aria-label="使用範例" data-i18n-label="dl.cmd.use"><code>totaldrop send ~/Photos/trip
+totaldrop send --text "hello"
 totaldrop receive 7-harbor-rocket</code></pre>
+          </div>
         </li>
         <li class="platform" data-platform="linux">
           <span class="yours" data-i18n="dl.yours">適用於這部裝置</span>
@@ -109,15 +131,15 @@ totaldrop receive 7-harbor-rocket</code></pre>
           <p data-i18n="dl.linux.d">以 Qt 6 為 Wayland 打造。從你的桌面（Plasma、Hyprland、Omarchy、GNOME）取得配色、字型和圖示。</p>
           <ul>
             <li data-i18n="dl.linux.r1">每個發行版系列各有一個套件：全部支援 x86-64；Debian、Ubuntu 和 Fedora 也支援 ARM64</li>
-            <li data-i18n="dl.linux.r2">.pkg、.deb 和 .rpm 套件也會安裝 totaldrop 指令</li>
+            <li data-i18n="dl.linux.r2">Linux 的 .pkg 、 .deb 和 .rpm 套件也會安裝 totaldrop 指令，以及適用於 Dolphin、Files 和 Nemo 的右鍵選單</li>
             <li data-i18n="dl.linux.r3">請一次只使用一個 Linux 套件。Flatpak 與 .pkg、.deb 或 .rpm 套件使用同一個名稱，因此當其中一個已開啟時，啟動另一個只會把已開啟的視窗帶到前景，而不會再開啟一個視窗。</li>
           </ul>
           <div class="actions">
-            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0_beta.6-1-x86_64.pkg.tar.zst" aria-label="Arch、Omarchy、Manjaro，x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch、Omarchy、Manjaro</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_amd64.deb" aria-label="Debian、Ubuntu（.deb），x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian、Ubuntu（.deb）</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.x86_64.rpm" aria-label="Fedora（.rpm），x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora（.rpm）</a>
-            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-x86_64.flatpak" aria-label="Flatpak，x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
-            <p class="arch-alt"><span data-i18n="dl.linux.arm">上方的按鈕適用於 x86-64。ARM64 版本：</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop_0.3.0.beta.6-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian、Ubuntu（.deb，ARM64）</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0.beta.6-1.fc43.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora（.rpm，ARM64）</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.6/totaldrop-0.3.0-beta.6-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak（ARM64）</a></p>
+            <a class="btn btn-primary" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0_beta.7-1-x86_64.pkg.tar.zst" aria-label="Arch、Omarchy、Manjaro，x86-64" data-i18n-label="dl.linux.arch.label" data-i18n="dl.linux.arch">Arch、Omarchy、Manjaro</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_amd64.deb" aria-label="Debian、Ubuntu（.deb），x86-64" data-i18n-label="dl.linux.deb.label" data-i18n="dl.linux.deb">Debian、Ubuntu（.deb）</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.x86_64.rpm" aria-label="Fedora（.rpm），x86-64" data-i18n-label="dl.linux.rpm.label" data-i18n="dl.linux.rpm">Fedora（.rpm）</a>
+            <a class="btn btn-quiet" href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-x86_64.flatpak" aria-label="Flatpak，x86-64" data-i18n-label="dl.linux.flatpak.label" data-i18n="dl.linux.flatpak">Flatpak</a>
+            <p class="arch-alt"><span data-i18n="dl.linux.arm">上方的按鈕適用於 x86-64。ARM64 版本：</span> <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop_0.3.0.beta.7-1_arm64.deb" data-i18n="dl.linux.deb.arm">Debian、Ubuntu（.deb，ARM64）</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0.beta.7-1.fc44.aarch64.rpm" data-i18n="dl.linux.rpm.arm">Fedora（.rpm，ARM64）</a> · <a href="https://github.com/totaldrop-app/totaldrop/releases/download/linux-v0.3.0-beta.7/totaldrop-0.3.0-beta.7-aarch64.flatpak" data-i18n="dl.linux.flatpak.arm">Flatpak（ARM64）</a></p>
           </div>
         </li>
       </ul>
@@ -125,16 +147,11 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-soon">
       <h2 id="dl-soon" data-i18n="dl.soon">即將推出</h2>
-      <ul class="platforms soon">
-        <li class="platform" data-platform="web">
-          <span class="yours" data-i18n="dl.yours">適用於這部裝置</span>
-          <header><h3 data-i18n="dl.web">在瀏覽器中</h3><span class="pill" data-i18n="rm.now.when">2026年11月</span></header>
-          <p data-i18n="dl.web.d">不需安裝任何東西即可接收：開啟連結，輸入代碼，儲存檔案。</p>
-        </li>
+      <ul class="platforms soon" role="list">
         <li class="platform" data-platform="windows">
           <span class="yours" data-i18n="dl.yours">適用於這部裝置</span>
-          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.next.when">2026–27 年冬季</span></header>
-          <p data-i18n="dl.windows.d">適用於 Windows 11。最初的版本沒有簽署，因此在籌到程式碼簽署費用之前，Windows 會在第一次執行前顯示警告。</p>
+          <header><h3 data-i18n="dl.windows">Windows</h3><span class="pill" data-i18n="rm.later.when">2027年</span></header>
+          <p data-i18n="dl.windows.d">適用於 Windows 11，來自 Microsoft Store。</p>
         </li>
         <li class="platform" data-platform="macos">
           <span class="yours" data-i18n="dl.yours">適用於這部裝置</span>
@@ -161,13 +178,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
         </ul>
       </div>
       <div class="notes-group">
-        <h3>Linux 0.3.0-beta.6</h3>
+        <h3>Linux 0.3.0-beta.7</h3>
         <ul class="notes">
-          <li data-i18n="dl.new.ltext">傳送文字：傳送畫面上的「傳送文字」，或應用程式啟動器選單中的「傳送剪貼簿」，後者會開啟已填入剪貼簿文字的傳送畫面。收到的文字只會顯示、不會儲存；隱藏字元以名稱顯示，「複製文字」會照原樣複製。命令列：totaldrop send --text "…"，標準輸入中的文字用 totaldrop send -。</li>
-          <li data-i18n="dl.new.lfiles">從檔案管理員傳送：Dolphin、Nemo 和「檔案」（需安裝 nautilus-python）的右鍵選單中有「用 TotalDrop 傳送」。在工作列或啟動器中於 TotalDrop 上按右鍵，可選「傳送檔案」「接收檔案」和「傳送剪貼簿」。Flatpak 中沒有這些選單。</li>
-          <li data-i18n="dl.new.flatpak">Flatpak：適用於 x86-64 和 ARM64；安裝時不會變更系統，唯讀系統上也能安裝，只存取網路、~/Downloads/TotalDrop、你選擇的檔案和少數桌面服務。</li>
-          <li data-i18n="dl.new.lang">處處是你的語言：軟體中心以應用程式的全部 35 種語言介紹 TotalDrop。Qt 6.11 以上版本中，文字欄位的右鍵選單使用應用程式的語言。設定中說明代碼與驗證詞維持英文。</li>
-          <li data-i18n="dl.new.security">安全性：當接收裝置使用其他中繼或不使用中繼時，傳送裝置不再連線到自己的中繼；該中繼不再能看到傳送者的 IP 位址。命令列會以名稱顯示錯誤詳細資料中的控制字元，而不是把它們傳給終端機（GHSA-c6jh-7p7q-8gg4）。</li>
+          <li data-i18n="dl.new.lipv6">更多直連路徑。當雙方裝置皆具備 IPv6 時，傳輸也會嘗試 IPv6 直連路徑，且不揭露由網卡硬體位址產生的位址。傳輸期間，TotalDrop 會向支援 PCP、NAT-PMP 或 UPnP 的路由器申請兩分鐘臨時連接埠，傳輸中自動續期並在完成或離開時關閉（隱私模式下絕不申請）。</li>
+          <li data-i18n="dl.new.lawake">傳輸期間保持喚醒。傳送或接收進行時，TotalDrop 會請求系統不要因閒置而進入休眠（螢幕仍可變暗與鎖定）。系統套件使用 systemd-logind，Flatpak 使用桌面入口。</li>
+          <li data-i18n="dl.new.lstop">更快的停止與恢復。停止傳輸或關閉視窗會在片刻內通知對方裝置並釋放已對應的路由器連接埠；在退回中繼後直連恢復時，傳輸會立即繼續而不再停滯。</li>
+          <li data-i18n="dl.new.lfixes">Linux、Flatpak 與 Fedora 44。Fedora 套件現已改為針對 Fedora 44 建置。Flatpak 命令列會將收到的檔案儲存到 ~/Downloads/TotalDrop，而非暫時沙箱資料夾。Orca 等螢幕閱讀器會播報每個傳輸步驟，KDE Plasma 中按 Enter 可開啟聚焦卡片，開啟資料夾支援路徑中的 #、? 與 %，接收前也會先檢查可用磁碟空間。</li>
+          <li data-i18n="dl.new.lsec">安全性。裝置不再連線至對方提供的廣播或群播位址，中繼與會合伺服器拒絕瀏覽器發起的 WebSocket 並限制濫用連線，同時將間接相依套件 url 更新至 2.5.9（RUSTSEC-2026-0592）。</li>
         </ul>
       </div>
       <p class="note"><a href="https://github.com/totaldrop-app/totaldrop/releases" data-i18n="dl.all">所有版本與版本資訊</a></p>
@@ -175,13 +192,13 @@ totaldrop receive 7-harbor-rocket</code></pre>
 
     <section class="block" aria-labelledby="dl-req">
       <h2 id="dl-req" data-i18n="dl.req.title">系統需求</h2>
-      <div class="compare-wrap">
+      <div class="compare-wrap" tabindex="0" role="region" aria-labelledby="dl-req">
         <table class="req">
           <thead><tr><th scope="col" data-i18n="dl.req.platform">平台</th><th scope="col" data-i18n="dl.req.min">最低需求</th><th scope="col" data-i18n="dl.req.notes">說明</th></tr></thead>
           <tbody>
-            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15，64 位元 ARM</td><td data-i18n="dl.req.android.n">只需要網路權限</td></tr>
-            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8：Debian 13、Ubuntu 25.04、Fedora 43、Arch</td><td data-i18n="dl.req.linux.n">Wayland 或 X11；x86-64 和 ARM64（.deb、.rpm、Flatpak；Arch 僅支援 x86-64）</td></tr>
-            <tr><th scope="row" data-i18n="dl.cli">命令列</th><td data-i18n="dl.req.cli">建置需要 Rust 1.99</td><td data-i18n="dl.req.cli.n">Linux、macOS、Windows</td></tr>
+            <tr><th scope="row">Android</th><td data-i18n="dl.req.android">Android 15，64 位元 ARM</td><td data-i18n="dl.req.android.n">網路、背景傳輸與通知權限；16 KB 頁面對齊原生程式庫</td></tr>
+            <tr><th scope="row">Linux</th><td data-i18n="dl.req.linux">Qt 6.8：Debian 13、Ubuntu 25.04、Fedora 44、Arch</td><td data-i18n="dl.req.linux.n">Wayland 或 X11；x86-64 和 ARM64（.deb、.rpm、Flatpak；Arch 僅支援 x86-64）</td></tr>
+            <tr><th scope="row" data-i18n="dl.cli">命令列</th><td data-i18n="dl.req.cli">建置需要 Rust 1.99</td><td data-i18n="dl.req.cli.n">Linux 提供預先編譯版本；其他平台可透過 Cargo 從原始碼建置（計畫提供 macOS 和 Windows 預先編譯執行檔）</td></tr>
             <tr><th scope="row" data-i18n="dl.req.net">網路</th><td data-i18n="dl.req.net.m">網際網路，或同一個網路</td><td data-i18n="dl.req.net.n">盡可能直接連線，否則經由中繼伺服器</td></tr>
           </tbody>
         </table>
@@ -218,7 +235,6 @@ totaldrop receive 7-harbor-rocket</code></pre>
     </p>
   </footer>
 
-  <script src="/lang.js?v=496d43e3b9" defer></script>
-  <script src="/app.js?v=be457484b6" defer></script>
+  <script src="/app.js?v=e528be5695" defer></script>
 </body>
 </html>
