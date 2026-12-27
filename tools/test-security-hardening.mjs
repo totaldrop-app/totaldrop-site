@@ -46,7 +46,7 @@ function semverGte(actual, minimum) {
   return true;
 }
 
-test("deploy-pages.yml uses locked npm ci --ignore-scripts with wrangler@4.171.0", () => {
+test("deploy-pages.yml uses locked npm ci --ignore-scripts with wrangler >= 4.171.0 (manifest matches lockfile)", () => {
   const wf = readFileSync(join(root, ".github", "workflows", "deploy-pages.yml"), "utf8");
   assert.match(wf, /npm ci --ignore-scripts/);
   assert.doesNotMatch(wf, /npm install\b/);
@@ -56,10 +56,10 @@ test("deploy-pages.yml uses locked npm ci --ignore-scripts with wrangler@4.171.0
   assert.equal(pkg.private, true);
   assert.equal(pkg.type, "module");
   assert.equal(pkg.dependencies, undefined);
-  assert.equal(pkg.devDependencies.wrangler, "4.171.0");
+  assert.ok(semverGte(pkg.devDependencies.wrangler, "4.171.0"), "wrangler must be >= 4.171.0");
 
   const lock = JSON.parse(readFileSync(join(root, "package-lock.json"), "utf8"));
-  assert.equal(lock.packages["node_modules/wrangler"]?.version, "4.171.0");
+  assert.equal(lock.packages["node_modules/wrangler"]?.version, pkg.devDependencies.wrangler);
   const wsEntries = Object.entries(lock.packages).filter(
     ([name]) => name === "node_modules/ws" || name.endsWith("/node_modules/ws"),
   );
