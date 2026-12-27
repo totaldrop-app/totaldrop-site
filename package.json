@@ -4,6 +4,6 @@
   "type": "module",
   "description": "Locked Cloudflare Pages deploy toolchain for totaldrop.app",
   "devDependencies": {
-    "wrangler": "4.171.0"
+    "wrangler": "4.177.0"
   }
 }
