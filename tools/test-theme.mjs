@@ -270,11 +270,33 @@ test("strict CSP compliance: zero inline scripts, zero inline event handlers, ze
     ...privacyPages.map((p) => [`public/${p}`, read(pub, p)]),
   ];
 
-  for (const [label, html] of [...sourcePages, ...allBuiltPages()]) {
-    for (const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)) {
-      assert.match(m[1], /\bsrc="\/[^"]+"/, `${label}: external script only`);
-      assert.equal(m[2], "", `${label}: empty script body`);
+  const assertNoInlineScripts = (html, label) => {
+    const lower = html.replace(/[A-Z]/g, (c) => c.toLowerCase());
+    let pos = 0;
+    while ((pos = lower.indexOf("<script", pos)) !== -1) {
+      const next = lower[pos + 7];
+      if (next && !/[\s/>]/.test(next)) {
+        pos += 7;
+        continue;
+      }
+      const gt = html.indexOf(">", pos);
+      assert.notEqual(gt, -1, `${label}: unclosed <script> tag`);
+      const attrs = html.slice(pos + 7, gt);
+      const close = lower.indexOf("</script", gt + 1);
+      assert.notEqual(close, -1, `${label}: missing </script> closing tag`);
+      const closeNext = lower[close + 8];
+      assert.ok(closeNext && /[\s/>]/.test(closeNext), `${label}: malformed </script> closing tag`);
+      const closeGt = html.indexOf(">", close + 8);
+      assert.notEqual(closeGt, -1, `${label}: unclosed </script> closing tag`);
+      const body = html.slice(gt + 1, close);
+      assert.match(attrs, /\bsrc="\/[^"]+"/, `${label}: external script only`);
+      assert.equal(body, "", `${label}: empty script body`);
+      pos = closeGt + 1;
     }
+  };
+
+  for (const [label, html] of [...sourcePages, ...allBuiltPages()]) {
+    assertNoInlineScripts(html, label);
     assert.doesNotMatch(html, /\sstyle="[^"]*"/i, `${label}: no inline style attributes`);
     assert.doesNotMatch(html, /\son[a-z]+=/i, `${label}: no inline event handler attributes`);
   }

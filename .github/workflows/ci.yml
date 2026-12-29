@@ -50,7 +50,7 @@ jobs:
         run: node tools/build.mjs
       - name: Check 320 px layout across all 35 languages (x86_64)
         if: runner.arch == 'X64'
-        run: node tools/check-layout-320.mjs
+        run: node --test tools/test-layout-320.mjs && node tools/check-layout-320.mjs
       - name: Check UI translations and ICU vectors
         run: node tools/check-i18n.mjs
       - name: Check site favicons and link tags
@@ -62,7 +62,10 @@ jobs:
       - name: Check README links and formatting
         run: node tools/check-readmes.mjs
       - name: Run site tool unit tests
-        run: node --test tools/test-*.mjs
+        run: |
+          mapfile -d '' tests < <(find tools -maxdepth 1 -name 'test-*.mjs' ! -name 'test-layout-320.mjs' -print0 | sort -z)
+          [ "${#tests[@]}" -gt 0 ] || { echo "::error::No site tool unit tests found."; exit 1; }
+          node --test "${tests[@]}"
       - name: Verify every page links only to files that exist
         working-directory: dist
         run: |
