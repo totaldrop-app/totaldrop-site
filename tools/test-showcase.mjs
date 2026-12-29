@@ -1,0 +1,98 @@
+// SPDX-FileCopyrightText: 2026 The TotalDrop Contributors
+// SPDX-License-Identifier: GPL-3.0-or-later
+//
+// node --test site/tools/test-showcase.mjs
+//
+// Checks the Mineral theme-color meta tags, the shipped app showcase assets
+// on the home page, and the repository link on "Read the code" (#529).
+import test from "node:test";
+import assert from "node:assert/strict";
+import { existsSync, readFileSync } from "node:fs";
+
+const root = new URL("../", import.meta.url);
+const read = (path) => readFileSync(new URL(path, root), "utf8");
+
+test("_routes.json excludes /assets/* so static assets bypass Functions", () => {
+  const { exclude } = JSON.parse(read("public/_routes.json"));
+  assert.equal(exclude.filter((rule) => rule === "/assets/*").length, 1);
+  assert.equal(new Set(exclude).size, exclude.length, "no rule twice");
+});
+
+test("legacy-logo android.png and linux.png screenshots are removed from docs and site", () => {
+  const home = read("public/index.html");
+  assert.doesNotMatch(home, /\/assets\/(?:android|linux)\.png/);
+  for (const rel of [
+    "docs/assets/android.png",
+    "docs/assets/linux.png",
+    "public/assets/android.png",
+    "public/assets/linux.png",
+  ]) {
+    assert.equal(existsSync(new URL(rel, root)), false, `${rel} must be removed`);
+  }
+});
+
+test("hero.source links directly to totaldrop-app/totaldrop", () => {
+  const home = read("public/index.html");
+  const match = home.match(/<a\b[^>]*\bdata-i18n="hero\.source"[^>]*>/);
+  assert.ok(match, "hero.source link is present");
+  assert.match(match[0], /\bhref="https:\/\/github\.com\/totaldrop-app\/totaldrop"/);
+});
+
+test("every HTML page sets Mineral theme-color, color-scheme, and text-scale meta tags", () => {
+  const pages = [
+    "index.html",
+    "download/index.html",
+    "donate/index.html",
+    "roadmap/index.html",
+    "brand/index.html",
+    "team/index.html",
+    "r/index.html",
+    "404.html",
+    "privacy.html",
+  ];
+  for (const page of pages) {
+    const html = read(`public/${page}`);
+    assert.match(
+      html,
+      /<meta name="color-scheme" content="light dark">/,
+      `${page}: color-scheme meta`,
+    );
+    assert.match(
+      html,
+      /<meta name="text-scale" content="scale">/,
+      `${page}: text-scale meta`,
+    );
+    assert.match(
+      html,
+      /<meta name="theme-color" content="#F7F7F5" media="\(prefers-color-scheme: light\)">/,
+      `${page}: light theme-color`,
+    );
+    assert.match(
+      html,
+      /<meta name="theme-color" content="#0F1116" media="\(prefers-color-scheme: dark\)">/,
+      `${page}: dark theme-color`,
+    );
+  }
+});
+
+test("styles.css uses zoom-safe rem+vw fluid font-size clamps and metric fallback adjustment", () => {
+  const css = read("public/styles.css");
+  assert.match(css, /font-size-adjust:\s*from-font;/);
+  const clamps = [...css.matchAll(/font-size:\s*clamp\(([^)]+)\)/g)].map((m) => m[1]);
+  assert.ok(clamps.length >= 8, "expected fluid font-size clamp rules");
+  for (const expr of clamps) {
+    const parts = expr.split(",").map((s) => s.trim());
+    assert.equal(parts.length, 3, `clamp(${expr}) has 3 arguments`);
+    assert.match(parts[1], /rem\s*\+\s*[\d.]+vw/, `clamp(${expr}) preferred value mixes rem + vw`);
+  }
+});
+
+test("team page governance copy reflects co-maintainer merges and project-lead releases", () => {
+  const team = read("public/team/index.html");
+  const en = JSON.parse(read("public/i18n/en.json"));
+  assert.doesNotMatch(team, /only the project lead can merge/i);
+  assert.doesNotMatch(team, /Only the project lead merges/i);
+  assert.match(en["tm.tools.lede"], /maintainer approves or merges every change/);
+  assert.match(en["tm.how.h3"], /Maintainers merge reviewed changes/);
+});
+

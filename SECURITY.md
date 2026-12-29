@@ -21,7 +21,7 @@ Include what you found, how to reproduce it, and what an attacker could do with 
 1. **Acknowledge** within 72 hours, privately, on the channel you used.
 2. **Triage:** reproduce it, judge its impact against the [threat model](https://github.com/totaldrop-app/totaldrop-core/blob/main/docs/threat-model.md), and agree a severity with you.
 3. **Fix** in a private fork or a draft security advisory, with a test that fails before the fix. Fixes for exploitable issues come before any other work.
-4. **Release** the fix for every affected platform, then publish a GitHub security advisory (with a CVE where one applies) and a Security entry in [CHANGELOG.md](CHANGELOG.md).
+4. **Release** the fix for every affected platform, then publish a GitHub security advisory (with a CVE where one applies) and a Security entry in [CHANGELOG.md](https://github.com/totaldrop-app/totaldrop/blob/main/CHANGELOG.md).
 5. **Credit** the reporter in the advisory and the changelog, unless they ask to stay anonymous.
 
 We aim to release a fix within 60 days of the report, and sooner for critical issues. If that is not possible, we tell you why and agree a new date.
@@ -34,7 +34,7 @@ TotalDrop is meant to:
 - let only the person who has the code receive the files, give an attacker one guess per transfer, and show both people four words to compare;
 - protect today's transfers against someone who records them to break later with a quantum computer (ML-KEM-768);
 - never write outside the receive folder, and never overwrite an existing file;
-- work without an account, email address or phone number, and keep no logs on the servers.
+- work without an account, email address or phone number, and keep no logs on the servers (Cloudflare, which runs them, keeps a sample of requests for at least 31 days; see the [privacy policy](https://totaldrop.app/privacy)).
 
 TotalDrop does not:
 
