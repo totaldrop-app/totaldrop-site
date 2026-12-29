@@ -30,6 +30,9 @@ for (let i = 1; ; i++) {
   try {
     await page("https://totaldrop.app/", "TotalDrop");
     await page("https://totaldrop.app/download/", "releases/download/");
+    await page("https://totaldrop.app/tr/", '<html lang="tr" dir="ltr">');
+    await page("https://totaldrop.app/ar/roadmap/", '<html lang="ar" dir="rtl">');
+    await page("https://download.totaldrop.app/tr/", "releases/download/");
     await assetLinks("https://totaldrop.app/.well-known/assetlinks.json");
     console.log("site: ok");
     break;

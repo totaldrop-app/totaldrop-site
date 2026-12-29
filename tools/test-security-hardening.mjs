@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: 2026 The TotalDrop Contributors
 // SPDX-License-Identifier: GPL-3.0-or-later
 //
-// Regression tests for site supply-chain locking, Privacy Policy v10 parity,
+// Regression tests for site supply-chain locking, Privacy Policy v11 parity,
 // Pages Function 301 redirect security headers, and CI gate hygiene.
 
 import assert from "node:assert/strict";
@@ -50,12 +50,16 @@ test("deploy-pages.yml uses locked npm ci --ignore-scripts with wrangler >= 4.17
   const wf = readFileSync(join(root, ".github", "workflows", "deploy-pages.yml"), "utf8");
   assert.match(wf, /npm ci --ignore-scripts/);
   assert.doesNotMatch(wf, /npm install\b/);
-  assert.match(wf, /\.\/node_modules\/\.bin\/wrangler pages deploy public/);
+  assert.match(wf, /\.\/node_modules\/\.bin\/wrangler pages deploy dist/);
+  assert.match(wf, /vars\.CLOUDFLARE_DEPLOY_ENABLED == 'true'/);
+  assert.ok(wf.indexOf("node tools/build.mjs") < wf.indexOf("CLOUDFLARE_API_TOKEN"), "build.mjs must run before CLOUDFLARE_API_TOKEN");
 
   const pkg = JSON.parse(readFileSync(join(root, "package.json"), "utf8"));
   assert.equal(pkg.private, true);
   assert.equal(pkg.type, "module");
   assert.equal(pkg.dependencies, undefined);
+  assert.equal(pkg.license, "GPL-3.0-or-later");
+  parseStrictSemver(pkg.version);
   assert.ok(semverGte(pkg.devDependencies.wrangler, "4.171.0"), "wrangler must be >= 4.171.0");
 
   const lock = JSON.parse(readFileSync(join(root, "package-lock.json"), "utf8"));
@@ -73,9 +77,10 @@ test("deploy-pages.yml uses locked npm ci --ignore-scripts with wrangler >= 4.17
   }
 });
 
-test("Privacy Policy v10 includes relay 6-hour/32 GiB counter, Android QR camera, and Cloudflare 31-day disclosures", () => {
+test("Privacy Policy v11 includes email forwarding, relay 6-hour/32 GiB counter, Android QR camera, and Cloudflare 31-day disclosures", () => {
   const en = readFileSync(join(root, "public", "privacy.html"), "utf8");
-  assert.match(en, /version 10 · 19 November 2026/);
+  assert.match(en, /version 11 · 19 November 2026/);
+  assert.match(en, /When you email us/);
   assert.match(en, /enforce the 32 GiB and 6-hour limits across reconnections/);
   assert.match(en, /without IP addresses, for at most 6 hours/);
   assert.match(en, /What Cloudflare keeps/);

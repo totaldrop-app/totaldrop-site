@@ -5,12 +5,12 @@
 //   node tools/check-i18n.mjs
 // - every public/i18n/<tag>.json is valid, names its own @@locale and
 //   is listed in lang.js's LANGUAGES (and the other way round), and
-//   REVIEWED matches vendor/l10n/status.json;
-// - lang.js chooses languages as vendor/l10n/tests/negotiation.json says;
+//   REVIEWED matches l10n/status.json;
+// - lang.js chooses languages as l10n/tests/negotiation.json says;
 // - en.json matches the English text in the pages;
 // - no translation has keys English lacks, direction or invisible control
 //   characters, links or markup, or a message the formatter rejects;
-// - the formatter passes the shared vectors in vendor/l10n/tests/messages.json.
+// - the formatter passes the shared vectors in l10n/tests/messages.json.
 // Missing translations are reported, not errors.
 import { readFileSync, readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
@@ -76,12 +76,12 @@ const listed = LANGUAGES.map((l) => l[0]).sort();
 const tags = files.map((f) => f.replace(/\.json$/, "")).sort();
 if (JSON.stringify(listed) !== JSON.stringify(tags)) errors.push(`lang.js LANGUAGES ${listed} differ from i18n files ${tags}`);
 // The draft note: REVIEWED must be English plus exactly the site languages
-// vendor/l10n/status.json marks as reviewed, and every site language must be there.
+// l10n/status.json marks as reviewed, and every site language must be there.
 const status = JSON.parse(read("vendor/l10n/status.json")).languages;
 const reviewed = [...REVIEWED].sort();
 const want = tags.filter((tag) => tag === "en" || (status[tag] && status[tag].reviewed === true)).sort();
-if (JSON.stringify(reviewed) !== JSON.stringify(want)) errors.push(`lang.js REVIEWED ${reviewed} differs from vendor/l10n/status.json ${want}`);
-for (const tag of tags) if (tag !== "en" && !(tag in status)) errors.push(`${tag}.json: not listed in vendor/l10n/status.json`);
+if (JSON.stringify(reviewed) !== JSON.stringify(want)) errors.push(`lang.js REVIEWED ${reviewed} differs from l10n/status.json ${want}`);
+for (const tag of tags) if (tag !== "en" && !(tag in status)) errors.push(`${tag}.json: not listed in l10n/status.json`);
 // Negotiation: the same cases the Rust programs pass.
 const nego = JSON.parse(read("vendor/l10n/tests/negotiation.json"));
 if (JSON.stringify([...nego.available].sort()) !== JSON.stringify(tags)) errors.push(`vendor/l10n/tests/negotiation.json available differs from the site's languages`);

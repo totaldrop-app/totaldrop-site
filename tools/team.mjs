@@ -1,22 +1,21 @@
 // SPDX-FileCopyrightText: 2026 The TotalDrop Contributors
 // SPDX-License-Identifier: GPL-3.0-or-later
 //
-// The team page (public/team/, #288). Who is listed, with which role
-// and areas, is curated in team/team.json; profile names, bios,
-// websites, pictures and every figure come from GitHub, so no share of the
-// work is typed by hand (team.json may give a person's own display name or
-// a translated one-line bio instead of the profile's, #408):
+// The team page (public/team/, #288, #883). Contributors are discovered
+// from GitHub across the organization, sorted descending by public GitHub
+// commit count with no hierarchy titles, while keeping any explicitly listed
+// governance members in site/team/team.json (`overrides`). Optional display
+// preferences (translated one-line bio, discipline tags, Buy Me a Coffee page)
+// live under `overrides`; contributors (and accounts such as web-flow) can be
+// omitted via `exclude`:
 //   node tools/team.mjs           check the page and the avatars match
-//                                 the snapshot (CI, offline)
+//                                      the snapshot (CI, offline)
 //   node tools/team.mjs --write   rewrite the page from the snapshot
 //   node tools/team.mjs --fetch   take a fresh snapshot from GitHub's
-//                                 public API, copy the avatars, and
-//                                 rewrite the page
-// Who is listed and how is decided in team/team.json; GitHub supplies
-// only public profile fields (name, bio, website, avatar) and the commit
-// history, unless team.json gives its own name or bio. The snapshot is
-// team/github.json. The page never loads anything from GitHub:
-// visitors' browsers talk only to totaldrop.app.
+//                                      public API, copy the avatars, and
+//                                      rewrite the page
+// The snapshot is team/github.json, refreshed daily via CI. Visitors'
+// browsers talk only to totaldrop.app (static HTML, zero third-party calls).
 // --fetch reads GITHUB_TOKEN if set (a higher rate limit), never prints it.
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, unlinkSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
@@ -41,12 +40,12 @@ const fail = (msg) => { errors.push(msg); };
 // --- Input rules --------------------------------------------------------
 
 export const LOGIN = /^[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}(?:\[bot\])?$/;
-const KINDS = ["person", "ai", "bot"];
-// Roles with a translated label (tm.role.<role>); add the key in all 35
-// languages before adding a role here.
-const ROLES = ["maintainer", "principal", "contributor", "tester"];
+export const ORG = /^[A-Za-z0-9](?:[A-Za-z0-9]|-(?=[A-Za-z0-9])){0,38}$/;
+// A Buy Me a Coffee page name: letters, digits, "_" and "-" (#486).
+export const COFFEE = /^[A-Za-z0-9_-]{1,64}$/;
+const HELPER_KINDS = ["ai", "bot"];
 // Disciplines, in page order, with their English text (translations:
-// site/public/i18n/<tag>.json, keys tm.a.<key> and tm.a.<key>.d).
+// public/i18n/<tag>.json, keys tm.a.<key> and tm.a.<key>.d).
 const AREAS = {
   core: ["Core and cryptography", "The Rust library every app shares: the transfer protocol, encryption and the code that reads untrusted input, with its fuzz tests."],
   formal: ["Formal verification", "Tamarin models that check the security of the account design before it is built."],
@@ -94,21 +93,29 @@ export const badBio = (b) => b !== undefined && (typeof b !== "string" || b === 
 // The language files in an i18n folder (<tag>.json), sorted.
 const langFiles = (dir) => readdirSync(dir).filter((f) => /^[a-z]{2,3}(-[A-Za-z0-9]+)*\.json$/.test(f)).sort();
 
+// Read and parse one language file; failures are recorded in errors.
+function readLangFile(dir, f) {
+  const shownAs = relative(root, join(dir, f));
+  let text, v;
+  try { text = readFileSync(join(dir, f), "utf8"); } catch (e) { fail(`${shownAs}: cannot be read (${e.code || e.message})`); return null; }
+  try { v = JSON.parse(text); } catch { fail(`${shownAs}: not valid JSON`); return null; }
+  if (v === null || typeof v !== "object" || Array.isArray(v)) { fail(`${shownAs}: not a JSON object`); return null; }
+  return v;
+}
+
 // The language files of an i18n folder, read once, as { tag: messages }.
 // A file that cannot be read, is not valid JSON or is not an object is
 // left out and reported to the error list (see collectErrors).
 export function readLangs(dir) {
   const langs = {};
   for (const f of langFiles(dir)) {
-    const shownAs = relative(root, join(dir, f));
-    let text, v;
-    try { text = readFileSync(join(dir, f), "utf8"); } catch (e) { fail(`${shownAs}: cannot be read (${e.code || e.message})`); continue; }
-    try { v = JSON.parse(text); } catch { fail(`${shownAs}: not valid JSON`); continue; }
-    if (v === null || typeof v !== "object" || Array.isArray(v)) { fail(`${shownAs}: not a JSON object`); continue; }
-    langs[f.slice(0, -5)] = v;
+    const v = readLangFile(dir, f);
+    if (v !== null) langs[f.slice(0, -5)] = v;
   }
   return langs;
 }
+
+const loadEn = (dir = I18N) => JSON.parse(readFileSync(join(dir, "en.json"), "utf8"));
 
 // The languages (from readLangs) that lack a non-empty tm.bio.<login>: a
 // bio is shown only once all 35 have it.
@@ -138,35 +145,95 @@ export function collectErrors(fn) {
   return errors.splice(before);
 }
 
+// AI assistants and bots listed under "AI and automation". Their English
+// descriptions live in public/i18n/en.json under `key`, so the HTML
+// fallback and translations cannot drift apart.
+const HELPERS = {
+  claude: { kind: "ai", name: "Claude", key: "tm.ai.d" },
+  antigravity: { kind: "ai", name: "Antigravity (Gemini)", key: "tm.ai.antigravity.d" },
+  "dependabot[bot]": {
+    kind: "bot",
+    name: "Dependabot",
+    key: "tm.bot.d",
+    github: ["https://github.com/apps/dependabot", "dependabot"],
+  },
+};
+
 function validateConfig(c, i18n = I18N) {
   if (!/^[A-Za-z0-9-]+\/[A-Za-z0-9._-]+$/.test(c.repo)) fail(`team.json: bad repo ${c.repo}`);
-  const seen = new Set();
-  // Read once, so a broken language file is reported once, not per bio.
-  const langs = c.people.some((p) => p.bio !== undefined) ? readLangs(i18n) : {};
-  for (const p of c.people) {
-    if (!LOGIN.test(p.login)) fail(`team.json: bad login ${JSON.stringify(p.login)}`);
-    if (seen.has(p.login)) fail(`team.json: ${p.login} listed twice`);
-    seen.add(p.login);
-    if (!KINDS.includes(p.kind)) fail(`team.json: ${p.login}: kind must be one of ${KINDS.join(", ")}`);
-    if (p.kind === "person" && !ROLES.includes(p.role)) fail(`team.json: ${p.login}: role must be one of ${ROLES.join(", ")}`);
-    for (const a of p.areas || []) if (!(a in AREAS)) fail(`team.json: ${p.login}: unknown area ${a}`);
-    // A display name, when the person prefers another spelling than their
-    // GitHub profile's (for example the profile is in capitals).
-    if (p.name !== undefined && (typeof p.name !== "string" || p.name !== clean(p.name, 80) || p.name === "")) fail(`team.json: ${p.login}: bad name`);
-    // A line about the person's work on TotalDrop, in English, used instead
-    // of their GitHub bio (#408). It is translated under tm.bio.<login> in
-    // site/public/i18n/<tag>.json; add the key in all 35 languages.
-    if (badBio(p.bio)) fail(`team.json: ${p.login}: bad bio`);
-    else if (p.bio !== undefined && p.kind !== "person") fail(`team.json: ${p.login}: only people have a bio`);
-    else if (p.bio !== undefined) for (const tag of missingBio(langs, p.login)) fail(`team.json: ${p.login}: tm.bio.${p.login} is not translated in ${tag}.json`);
+  if (c.org !== undefined && !ORG.test(c.org)) fail(`team.json: bad org ${JSON.stringify(c.org)}`);
+  if (c.people !== undefined) fail("team.json: static people list is gone, use overrides and helpers");
+
+  const overrides = c.overrides || {};
+  if (typeof overrides !== "object" || Array.isArray(overrides)) fail("team.json: overrides must be an object");
+  const helpers = Array.isArray(c.helpers) ? c.helpers : [];
+  if (!Array.isArray(c.helpers)) fail("team.json: helpers must be an array");
+
+  const overrideEntries = typeof overrides === "object" && !Array.isArray(overrides) ? Object.entries(overrides) : [];
+  const hasBio = overrideEntries.some(([, o]) => o && o.bio !== undefined);
+  const hasHelper = helpers.length > 0;
+  const langs = hasBio ? readLangs(i18n) : {};
+  const en = hasBio ? (langs.en ?? null) : hasHelper ? readLangFile(i18n, "en.json") : null;
+  if (hasBio && hasHelper && en === null && !existsSync(join(i18n, "en.json"))) {
+    fail(`${relative(root, join(i18n, "en.json"))}: cannot be read (ENOENT)`);
   }
+
+  const helperLogins = new Set();
+  for (const h of helpers) {
+    if (typeof h.login !== "string" || !LOGIN.test(h.login)) fail(`team.json: bad login ${JSON.stringify(h.login)}`);
+    else if (helperLogins.has(h.login)) fail(`team.json: ${h.login} listed twice`);
+    if (typeof h.login === "string") helperLogins.add(h.login);
+    if (!HELPER_KINDS.includes(h.kind)) {
+      fail(`team.json: ${h.login}: kind must be one of ${HELPER_KINDS.join(", ")}`);
+    } else if (typeof h.login !== "string" || !(h.login in HELPERS) || HELPERS[h.login].kind !== h.kind) {
+      fail(`team.json: ${h.login}: unknown ${h.kind}`);
+    } else if (en && (typeof en[HELPERS[h.login].key] !== "string" || en[HELPERS[h.login].key].trim() === "")) {
+      fail(`team.json: ${h.login}: ${HELPERS[h.login].key} is missing from en.json`);
+    }
+    if (h.bio !== undefined) fail(`team.json: ${h.login}: only people have a bio`);
+    if (h.coffee !== undefined) fail(`team.json: ${h.login}: only people have a coffee page`);
+    if (h.role !== undefined) fail(`team.json: ${h.login}: roles are not used`);
+  }
+
+  const excludeLogins = new Set();
+  const helperLoginsLower = new Set([...helperLogins].map((l) => l.toLowerCase()));
+  const overrideLoginsLower = new Set(overrideEntries.map(([l]) => l.toLowerCase()));
+  if (c.exclude !== undefined && !Array.isArray(c.exclude)) {
+    fail("team.json: exclude must be an array");
+  } else {
+    for (const login of c.exclude || []) {
+      const key = typeof login === "string" ? login.toLowerCase() : "";
+      if (typeof login !== "string" || !LOGIN.test(login)) {
+        fail(`team.json: exclude: bad login ${JSON.stringify(login)}`);
+      } else if (excludeLogins.has(key)) {
+        fail(`team.json: exclude: ${login} listed twice`);
+      } else if (helperLoginsLower.has(key)) {
+        fail(`team.json: ${login} cannot be both excluded and a helper`);
+      } else if (overrideLoginsLower.has(key)) {
+        fail(`team.json: ${login} cannot be both excluded and an override`);
+      }
+      if (typeof login === "string") excludeLogins.add(key);
+    }
+  }
+
+  for (const [login, o] of overrideEntries) {
+    if (!LOGIN.test(login)) fail(`team.json: bad login ${JSON.stringify(login)}`);
+    if (helperLogins.has(login)) fail(`team.json: ${login} cannot be both an override and a helper`);
+    if (!o || typeof o !== "object" || Array.isArray(o)) { fail(`team.json: ${login}: override must be an object`); continue; }
+    // Titles are intentionally omitted from the contributor list.
+    if (o.role !== undefined) fail(`team.json: ${login}: roles are not used`);
+    for (const a of o.areas || []) if (!(a in AREAS)) fail(`team.json: ${login}: unknown area ${a}`);
+    if (o.name !== undefined) fail(`team.json: ${login}: display names are not used`);
+    if (badBio(o.bio)) fail(`team.json: ${login}: bad bio`);
+    else if (o.bio !== undefined) for (const tag of missingBio(langs, login)) fail(`team.json: ${login}: tm.bio.${login} is not translated in ${tag}.json`);
+    if (o.coffee !== undefined && (typeof o.coffee !== "string" || !COFFEE.test(o.coffee))) fail(`team.json: ${login}: bad coffee page`);
+    if (o.donate !== undefined) fail(`team.json: ${login}: "donate" is gone, use "coffee": <page>`);
+  }
+
   for (const d of c.disciplines) {
     if (!(d.key in AREAS)) fail(`team.json: unknown discipline ${d.key}`);
     if (!Array.isArray(d.paths) || d.paths.length === 0) fail(`team.json: ${d.key} has no paths`);
-    for (const p of d.paths) {
-      const inManifest = c.repo === REPO_PATHS.repo && KNOWN_REPO_PATHS.has(p);
-      if (!inManifest && !existsSync(join(root, p))) fail(`team.json: ${d.key}: ${p} does not exist`);
-    }
+    for (const p of d.paths) if (!KNOWN_REPO_PATHS.has(p) && !existsSync(join(root, p))) fail(`team.json: ${d.key}: ${p} does not exist`);
   }
   const keys = c.disciplines.map((d) => d.key);
   if (keys.join() !== Object.keys(AREAS).filter((k) => keys.includes(k)).join()) fail("team.json: disciplines out of page order");
@@ -196,46 +263,116 @@ async function get(url, accept = "application/vnd.github+json") {
 }
 const api = async (path) => (await get(API + path)).json();
 
-async function fetchSnapshot(c) {
-  const snap = { fetched: new Date().toISOString().slice(0, 10), profiles: {}, totals: {}, areas: {} };
+async function listOrgRepos(org) {
+  const repos = [];
+  for (let page = 1; page <= PAGES_MAX; page++) {
+    const list = await api(`orgs/${encodeURIComponent(org)}/repos?type=public&per_page=100&page=${page}`);
+    if (!Array.isArray(list) || list.length === 0) break;
+    for (const r of list) {
+      if (r && !r.archived && !r.fork && typeof r.full_name === "string" && /^[A-Za-z0-9-]+\/[A-Za-z0-9._-]+$/.test(r.full_name) && r.size > 0) repos.push(r.full_name);
+    }
+    if (list.length < 100) break;
+  }
+  return repos.sort();
+}
 
-  for (const p of c.people.filter((x) => x.kind === "person")) {
-    const u = await api(`users/${encodeURIComponent(p.login)}`);
-    if (u.login.toLowerCase() !== p.login.toLowerCase() || !Number.isSafeInteger(u.id)) throw new Error(`users/${p.login}: unexpected answer`);
+const ownCount = (obj, key) => (obj && Object.hasOwn(obj, key) ? obj[key] : 0);
+
+// Accumulate GitHub contributor counts into a null-prototype object so valid
+// GitHub logins such as "constructor" or "toString" never read Object.prototype.
+export function addContributorCounts(totals, list) {
+  const out = Object.getPrototypeOf(totals) === null ? totals : Object.assign(Object.create(null), totals);
+  for (const x of list || []) {
+    if (!x || !Number.isSafeInteger(x.contributions) || x.contributions < 1) continue;
+    if (x.type === "Anonymous") out[""] = (out[""] || 0) + x.contributions;
+    else if (typeof x.login === "string" && LOGIN.test(x.login)) out[x.login] = (out[x.login] || 0) + x.contributions;
+  }
+  return out;
+}
+
+// Count commit authors per discipline in a null-prototype object.
+export function countLogins(logins) {
+  const counts = Object.create(null);
+  for (const login of logins) counts[login] = (counts[login] || 0) + 1;
+  return counts;
+}
+
+async function fetchSnapshot(c) {
+  const totals = Object.create(null);
+  const profiles = Object.create(null);
+  const areas = Object.create(null);
+  const snap = { fetched: new Date().toISOString().slice(0, 10), profiles, totals, areas };
+  const helperLogins = new Set((c.helpers || []).map((h) => h.login));
+  const excludeLogins = new Set(Array.isArray(c.exclude) ? c.exclude.map((l) => l.toLowerCase()) : []);
+  const repos = c.org ? await listOrgRepos(c.org) : [c.repo];
+  if (!repos.includes(c.repo)) repos.unshift(c.repo);
+
+  for (const repoFull of repos) {
+    for (let page = 1; page <= PAGES_MAX; page++) {
+      // anon=1 counts commits without a linked account too, under "" (their
+      // names and e-mail addresses are not kept). Empty repos return HTTP 204.
+      let res;
+      try {
+        res = await get(`${API}repos/${repoFull}/contributors?anon=1&per_page=100&page=${page}`);
+      } catch (e) {
+        if (String(e.message).includes("HTTP 404") || String(e.message).includes("HTTP 409")) break;
+        throw e;
+      }
+      if (res.status === 204) break;
+      const list = await res.json();
+      if (!Array.isArray(list) || list.length === 0) break;
+      addContributorCounts(totals, list);
+      if (list.length < 100) break;
+      if (page === PAGES_MAX) throw new Error(`${repoFull}: more than ${PAGES_MAX * 100} contributors, raise PAGES_MAX`);
+    }
+  }
+
+  for (const login of Object.keys(totals)) {
+    if (login !== "" && excludeLogins.has(login.toLowerCase())) {
+      totals[""] = (totals[""] || 0) + totals[login];
+      delete totals[login];
+    }
+  }
+
+  // Discover active human contributors (commits > 0) and keep explicitly
+  // listed governance members in team.json overrides, excluding bots/helpers
+  // and anyone listed in team.json exclude.
+  const activeLogins = Object.entries(totals)
+    .filter(([login, n]) => login !== "" && n > 0 && !login.endsWith("[bot]") && !helperLogins.has(login) && !excludeLogins.has(login.toLowerCase()))
+    .sort(([, a], [, b]) => b - a)
+    .map(([login]) => login);
+  const candidateSet = new Set(activeLogins);
+  for (const login of Object.keys(c.overrides || {})) {
+    if (!helperLogins.has(login) && !excludeLogins.has(login.toLowerCase()) && !login.endsWith("[bot]")) candidateSet.add(login);
+  }
+
+  for (const login of candidateSet) {
+    const u = await api(`users/${encodeURIComponent(login)}`);
+    if (u.login.toLowerCase() !== login.toLowerCase() || !Number.isSafeInteger(u.id)) throw new Error(`users/${login}: unexpected answer`);
+    if (u.type !== "User") continue;
     const res = await get(`https://avatars.githubusercontent.com/u/${u.id}?s=192&v=4`, "image/png,image/jpeg");
     const type = (res.headers.get("content-type") || "").split(";")[0].trim();
     const ext = { "image/png": "png", "image/jpeg": "jpg" }[type];
-    if (!ext) throw new Error(`avatar of ${p.login}: unexpected type ${type}`);
+    if (!ext) throw new Error(`avatar of ${login}: unexpected type ${type}`);
     const bytes = Buffer.from(await res.arrayBuffer());
-    if (bytes.length === 0 || bytes.length > AVATAR_MAX) throw new Error(`avatar of ${p.login}: ${bytes.length} bytes`);
-    if (!magicOk(bytes, ext)) throw new Error(`avatar of ${p.login}: not a ${ext} file`);
+    if (bytes.length === 0 || bytes.length > AVATAR_MAX) throw new Error(`avatar of ${login}: ${bytes.length} bytes`);
+    if (!magicOk(bytes, ext)) throw new Error(`avatar of ${login}: not a ${ext} file`);
     mkdirSync(AVATARS, { recursive: true });
-    const file = `${p.login}.${ext}`;
+    const file = `${login}.${ext}`;
     writeFileSync(join(AVATARS, file), bytes);
-    snap.profiles[p.login] = {
-      name: clean(u.name, 80) || p.login,
+    profiles[login] = {
+      name: clean(u.name, 80) || login,
       bio: clean(u.bio, 240),
       website: website(u.blog),
       avatar: file,
       sha256: createHash("sha256").update(bytes).digest("hex"),
     };
   }
-  // Avatars of people no longer listed go.
-  if (existsSync(AVATARS)) for (const f of readdirSync(AVATARS)) if (!Object.values(snap.profiles).some((p) => p.avatar === f)) unlinkSync(join(AVATARS, f));
-
-  for (let page = 1; page <= PAGES_MAX; page++) {
-    // anon=1 counts commits without a linked account too, under "" (their
-    // names and e-mail addresses are not kept), so the total matches the
-    // discipline tables.
-    const list = await api(`repos/${c.repo}/contributors?anon=1&per_page=100&page=${page}`);
-    if (!Array.isArray(list) || list.length === 0) break;
-    for (const x of list) {
-      if (!Number.isSafeInteger(x.contributions)) continue;
-      if (x.type === "Anonymous") snap.totals[""] = (snap.totals[""] || 0) + x.contributions;
-      else if (LOGIN.test(x.login)) snap.totals[x.login] = x.contributions;
+  // Avatars of people no longer listed are removed.
+  if (existsSync(AVATARS)) {
+    for (const f of readdirSync(AVATARS)) {
+      if (!Object.values(profiles).some((p) => p.avatar === f)) unlinkSync(join(AVATARS, f));
     }
-    if (list.length < 100) break;
-    if (page === PAGES_MAX) throw new Error(`more than ${PAGES_MAX * 100} contributors, raise PAGES_MAX`);
   }
 
   for (const d of c.disciplines) {
@@ -245,18 +382,17 @@ async function fetchSnapshot(c) {
         const list = await api(`repos/${c.repo}/commits?path=${encodeURIComponent(path)}&per_page=100&page=${page}`);
         if (!Array.isArray(list) || list.length === 0) break;
         for (const x of list) {
-          const login = x.author && LOGIN.test(x.author.login) ? x.author.login : "";
-          commits.set(x.sha, login);
+          const raw = x.author && LOGIN.test(x.author.login) ? x.author.login : "";
+          commits.set(x.sha, excludeLogins.has(raw.toLowerCase()) ? "" : raw);
         }
         if (list.length < 100) break;
         if (page === PAGES_MAX) throw new Error(`${path}: more than ${PAGES_MAX * 100} commits, raise PAGES_MAX`);
       }
     }
-    const counts = {};
-    for (const login of commits.values()) counts[login] = (counts[login] || 0) + 1;
-    snap.areas[d.key] = sortKeys(counts);
+    areas[d.key] = sortKeys(countLogins(commits.values()));
   }
-  snap.totals = sortKeys(snap.totals);
+  snap.profiles = sortKeys(profiles);
+  snap.totals = sortKeys(totals);
   return snap;
 }
 
@@ -264,112 +400,205 @@ function magicOk(b, ext) {
   if (ext === "png") return b.length > 8 && b.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]));
   return b.length > 3 && b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff;
 }
-const sortKeys = (o) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)));
+const sortKeys = (o) => {
+  const out = Object.create(null);
+  for (const [k, v] of Object.entries(o).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))) out[k] = v;
+  return out;
+};
 
-// --- Render -------------------------------------------------------------
+// --- Ranking & Validation -----------------------------------------------
 
-function checkSnapshot(c, s) {
+// Active human contributors sorted descending by public commits (with
+// alphabetical login tie-break), followed by any explicitly listed governance
+// members in team.json overrides who have 0 commits so far.
+export function rankedPeople(c, s) {
+  const helperLogins = new Set((c.helpers || []).map((h) => h.login));
+  const excludeLogins = new Set(Array.isArray(c.exclude) ? c.exclude.map((l) => l.toLowerCase()) : []);
+  const overrides = c.overrides || {};
+  return Object.entries(s.profiles || {})
+    .filter(([login]) => {
+      if (helperLogins.has(login) || excludeLogins.has(login.toLowerCase()) || login.endsWith("[bot]")) return false;
+      return ownCount(s.totals, login) > 0 || Object.hasOwn(overrides, login);
+    })
+    .map(([login, pr]) => ({
+      login,
+      contributions: ownCount(s.totals, login),
+      profile: pr,
+      ...(Object.hasOwn(overrides, login) ? overrides[login] : {}),
+    }))
+    .sort((a, b) => b.contributions - a.contributions || (a.login < b.login ? -1 : a.login > b.login ? 1 : 0));
+}
+
+// Helpers sorted dynamically by commits descending (0-count helpers follow
+// in config order).
+export function rankedHelpers(c, s) {
+  return [...(c.helpers || [])].sort((a, b) => {
+    const diff = ownCount(s.totals, b.login) - ownCount(s.totals, a.login);
+    return diff !== 0 ? diff : 0;
+  });
+}
+
+export function checkSnapshot(c, s) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(s.fetched)) fail("github.json: bad date");
-  for (const p of c.people.filter((x) => x.kind === "person")) {
-    const pr = s.profiles[p.login];
-    if (!pr) { fail(`github.json: no profile for ${p.login}, run --fetch`); continue; }
-    if (pr.name !== clean(pr.name, 80) || pr.bio !== clean(pr.bio, 240)) fail(`github.json: ${p.login}: text not cleaned`);
-    if (pr.website !== null && pr.website !== website(pr.website)) fail(`github.json: ${p.login}: bad website`);
-    if (pr.avatar !== `${p.login}.png` && pr.avatar !== `${p.login}.jpg`) { fail(`github.json: ${p.login}: bad avatar name`); continue; }
+  const helperLogins = new Set((c.helpers || []).map((h) => h.login));
+  const excludeLogins = new Set(Array.isArray(c.exclude) ? c.exclude.filter((l) => typeof l === "string").map((l) => l.toLowerCase()) : []);
+  const overrides = c.overrides || {};
+  for (const [login, pr] of Object.entries(s.profiles || {})) {
+    if (!LOGIN.test(login)) { fail(`github.json: bad profile login ${login}`); continue; }
+    if (helperLogins.has(login) || login.endsWith("[bot]")) { fail(`github.json: non-person profile ${login}`); continue; }
+    if (excludeLogins.has(login.toLowerCase())) { fail(`github.json: excluded profile ${login}, run --fetch`); continue; }
+    if (!(ownCount(s.totals, login) > 0) && !Object.hasOwn(overrides, login)) {
+      fail(`github.json: profile ${login} has 0 contributions and is not in overrides, run --fetch`);
+      continue;
+    }
+    if (pr.name !== clean(pr.name, 80) || pr.bio !== clean(pr.bio, 240)) fail(`github.json: ${login}: text not cleaned`);
+    if (pr.website !== null && pr.website !== website(pr.website)) fail(`github.json: ${login}: bad website`);
+    if (pr.avatar !== `${login}.png` && pr.avatar !== `${login}.jpg`) { fail(`github.json: ${login}: bad avatar name`); continue; }
     const f = join(AVATARS, pr.avatar);
     if (!existsSync(f)) { fail(`avatar missing: ${pr.avatar}`); continue; }
     const bytes = readFileSync(f);
     if (createHash("sha256").update(bytes).digest("hex") !== pr.sha256) fail(`avatar ${pr.avatar} differs from the snapshot`);
     if (bytes.length > AVATAR_MAX || !magicOk(bytes, pr.avatar.slice(-3))) fail(`avatar ${pr.avatar}: wrong size or type`);
   }
-  if (existsSync(AVATARS)) for (const f of readdirSync(AVATARS)) if (!Object.values(s.profiles).some((p) => p.avatar === f)) fail(`avatar not in the snapshot: ${f}`);
-  for (const d of c.disciplines) if (!(d.key in s.areas)) fail(`github.json: no figures for ${d.key}, run --fetch`);
-  for (const k of Object.keys(s.areas)) if (!c.disciplines.some((d) => d.key === k)) fail(`github.json: ${k} is not in team.json, run --fetch`);
+  for (const login of Object.keys(overrides)) {
+    if (!Object.hasOwn(s.profiles || {}, login)) fail(`github.json: missing profile for override ${login}, run --fetch`);
+  }
+  if (existsSync(AVATARS)) {
+    for (const f of readdirSync(AVATARS)) {
+      if (!Object.values(s.profiles || {}).some((p) => p.avatar === f)) fail(`avatar not in the snapshot: ${f}`);
+    }
+  }
+  for (const d of c.disciplines) if (!Object.hasOwn(s.areas || {}, d.key)) fail(`github.json: no figures for ${d.key}, run --fetch`);
+  for (const k of Object.keys(s.areas || {})) if (!c.disciplines.some((d) => d.key === k)) fail(`github.json: ${k} is not in team.json, run --fetch`);
   for (const [login, n] of Object.entries(s.totals || {})) if ((login !== "" && !LOGIN.test(login)) || !Number.isSafeInteger(n) || n < 1) fail(`github.json: totals: bad entry ${login}`);
-  for (const [k, counts] of Object.entries(s.areas)) {
-    if (!(k in AREAS)) fail(`github.json: unknown area ${k}`);
+  for (const [k, counts] of Object.entries(s.areas || {})) {
+    if (!Object.hasOwn(AREAS, k)) fail(`github.json: unknown area ${k}`);
     for (const [login, n] of Object.entries(counts)) if ((login !== "" && !LOGIN.test(login)) || !Number.isSafeInteger(n) || n < 1) fail(`github.json: ${k}: bad entry ${login}`);
   }
 }
 
-// Icons for profile links. The GitHub mark is GitHub's octicon
-// "mark-github" (MIT); the globe is drawn for this page. Both are
-// decorative: the link's name is the visually hidden text beside them.
+// --- Render -------------------------------------------------------------
+
+// Icons for the card's links. The GitHub mark is GitHub's octicon
+// "mark-github" (MIT); the globe and the cup are drawn for this page. All
+// three are decorative: the link's name is the visually hidden text beside
+// them.
 const ICON_GITHUB = `<svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>`;
 const ICON_WEB = `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.75 5.6 3.75 9S14.5 18.4 12 21M12 3C9.5 5.6 8.25 8.6 8.25 12S9.5 18.4 12 21"/></svg>`;
 
+// A cup with a handle and steam, drawn for this page in the globe's stroke.
+const ICON_COFFEE = `<svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h14v4.5a6.5 6.5 0 0 1-6.5 6.5h-1A6.5 6.5 0 0 1 3 13.5V9Z"/><path d="M17 10.5h1.25a3 3 0 0 1 0 6H16.6"/><path d="M7.5 2.5c-1 1.1-1 2.4 0 3.5M12.5 2.5c-1 1.1-1 2.4 0 3.5"/></svg>`;
+
+// The round links at the foot of a person's card: GitHub, then the
+// profile's web site, then the coffee button when team.json names a page.
+export function cardLinks(p, pr) {
+  const links = [githubLink(`https://github.com/${p.login}`, p.login)];
+  if (pr.website) links.push(webLink(pr.website));
+  if (p.coffee) links.push(coffeeLink(p.coffee));
+  return links;
+}
+
+// Named like the GitHub link: the service, then the page, neither translated.
+export const coffeeLink = (page) => `<li><a class="icon-link" href="https://buymeacoffee.com/${esc(page)}" rel="nofollow">${ICON_COFFEE}<span class="visually-hidden" lang="en">Buy Me a Coffee: <bdi>${esc(page)}</bdi></span></a></li>`;
 const githubLink = (href, shownAs) => `<li><a class="icon-link" href="${esc(href)}">${ICON_GITHUB}<span class="visually-hidden">GitHub: <bdi>${esc(shownAs)}</bdi></span></a></li>`;
 const webLink = (href) => `<li><a class="icon-link" href="${esc(href)}" rel="nofollow ugc">${ICON_WEB}<span class="visually-hidden"><span data-i18n="tm.web">Web site</span>: <bdi>${esc(shown(href))}</bdi></span></a></li>`;
 
-// The colour of a login in the share bars and their legends, by role: the
-// maintainer in the accent, the AI assistant in ink, other people, bots and
-// everyone else in tints. Classes: s-maintainer, s-contributor, s-ai,
-// s-bot, s-other.
-export function series(c, login) {
-  const p = c.people.find((x) => x.login === login);
-  if (!p) return "s-other";
-  if (p.kind === "person") return p.role === "maintainer" ? "s-maintainer" : "s-contributor";
-  return `s-${p.kind}`;
+// The colour of a login in the share bars and their legends, by dynamic
+// contribution rank rather than a static title: top human contributor in
+// Cobalt accent (s-rank-1), other human contributors in soft Cobalt
+// (s-contributor), AI in primary ink (s-ai), bots (s-bot), and anonymous
+// or unlisted accounts (s-other).
+export function series(c, s, login) {
+  const h = (c.helpers || []).find((x) => x.login === login);
+  if (h) return `s-${h.kind}`;
+  if (login.endsWith("[bot]")) return "s-bot";
+  const people = rankedPeople(c, s);
+  const idx = people.findIndex((p) => p.login === login);
+  if (idx === 0 && people[0].contributions > 0) return "s-rank-1";
+  if (idx >= 0) return "s-contributor";
+  return "s-other";
 }
 
 // How a GitHub login is named on the page.
 function who(c, s, login) {
-  const p = c.people.find((x) => x.login === login);
-  if (login === "") return `<span data-i18n="tm.others">Others without a linked GitHub account</span>`;
-  if (p && p.kind === "ai") return "Claude";
-  if (p && p.kind === "bot") return "Dependabot";
-  if (p && s.profiles[login]) return `<bdi>${esc(p.name || s.profiles[login].name)}</bdi>`;
+  const h = (c.helpers || []).find((x) => x.login === login);
+  if (login === "") return `<span data-i18n="tm.others">Others not listed above</span>`;
+  if (h) return esc(h.name || HELPERS[login].name);
+  if (s.profiles && Object.hasOwn(s.profiles, login)) return `<bdi dir="ltr">@${esc(login)}</bdi>`;
   const bot = /^(.+)\[bot\]$/.exec(login);
   const href = bot ? `https://github.com/apps/${bot[1]}` : `https://github.com/${login}`;
-  return `<a href="${esc(href)}"><bdi>${esc(login)}</bdi></a>`;
+  return `<a href="${esc(href)}"><bdi dir="ltr">${bot ? esc(login) : `@${esc(login)}`}</bdi></a>`;
 }
 
 const stat = (n) => (n ? `<dl class="stat"><dt data-i18n="tm.col.changes">Changes</dt><dd>${esc(String(n))}</dd></dl>` : "");
 
-function personCard(c, s, p) {
-  const pr = s.profiles[p.login];
-  const role = { maintainer: "Founder and project lead", principal: "Principal engineer", contributor: "Developer", tester: "QA specialist" }[p.role];
+export function personCard(c, s, p, rank = 1, humanTotal = p.contributions) {
+  const pr = p.profile || s.profiles[p.login];
+  const n = p.contributions || 0;
+  const active = n > 0;
+  const pct = active && humanTotal > 0 ? Math.max(1, Math.round((n / humanTotal) * 100)) : 0;
+  const width = active && humanTotal > 0 ? +((n / humanTotal) * 100).toFixed(2) : 0;
+  const barClass = rank === 1 ? "s-rank-1" : "s-contributor";
   const areas = (p.areas || []).map((a) => `<li data-i18n="tm.a.${a}">${esc(AREAS[a][0])}</li>`).join("");
-  const links = [githubLink(`https://github.com/${p.login}`, p.login)];
-  if (pr.website) links.push(webLink(pr.website));
+  const links = cardLinks(p, pr);
   const lines = [
-    `        <li class="person">`,
+    `        <li class="person${active && rank === 1 ? " is-top" : ""}" data-login="${esc(p.login)}" data-contributions="${esc(String(n))}">`,
     `          <img class="avatar" src="/team/avatars/${esc(pr.avatar)}" alt="" width="88" height="88" decoding="async">`,
     `          <div class="person-body">`,
-    `            <h3 dir="auto">${esc(p.name || pr.name)}</h3>`,
-    `            <p class="role" data-i18n="tm.role.${p.role}">${role}</p>`,
+    `            <div class="person-head">`,
+    `              <h3 dir="ltr"><bdi>@${esc(p.login)}</bdi></h3>`,
   ];
+  if (active) lines.push(`              <span class="rank-badge">#${rank}</span>`);
+  lines.push(`            </div>`);
   const bio = bioLine(p, pr);
   if (bio) lines.push(`            ${bio}`);
   if (areas) lines.push(`            <ul class="tags">${areas}</ul>`);
+  if (active) {
+    lines.push(
+      `            <div class="contrib-meter">`,
+      `              <svg class="contrib-bar" viewBox="0 0 100 6" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="${barClass}" x="0" width="${width}" height="6"/></svg>`,
+      `              <span class="person-pct">${pct}%</span>`,
+      `            </div>`,
+    );
+  }
   lines.push(`            <div class="person-foot">`);
-  const st = stat(s.totals[p.login]);
-  if (st) lines.push(`              ${st}`);
-  lines.push(`              <ul class="links">${links.join("")}</ul>`, `            </div>`, `          </div>`, `        </li>`);
+  if (active) lines.push(`              ${stat(n)}`);
+  lines.push(
+    `              <ul class="links">${links.join("")}</ul>`,
+    `            </div>`,
+    `          </div>`,
+    `        </li>`,
+  );
   return lines.join("\n");
 }
 
-function helperCard(c, s, p) {
-  const st = stat(s.totals[p.login]);
+export function helperCard(c, s, p, en = loadEn()) {
+  const h = HELPERS[p.login];
+  const text = en[h.key];
+  if (typeof text !== "string" || text.trim() === "") throw new Error(`${p.login}: ${h.key} is missing from en.json`);
+  const st = stat(ownCount(s.totals, p.login));
   const ai = p.kind === "ai";
   const lines = [
-    `        <li class="helper">`,
+    `        <li class="helper" data-login="${esc(p.login)}">`,
     `          <span class="avatar avatar-sign" aria-hidden="true">${ai ? "AI" : "BOT"}</span>`,
     `          <div class="person-body">`,
-    `            <h3>${ai ? "Claude" : "Dependabot"}</h3>`,
-    ai ? `            <p class="role" data-i18n="tm.role.ai">AI development assistant</p>` : `            <p class="role" data-i18n="tm.role.bot">Automation</p>`,
-    ai ? `            <p data-i18n="tm.ai.d">Writes much of the code and runs the independent review of each pull request. It holds no role in the project: a maintainer makes or approves every merge, and the project lead approves every release and deployment.</p>`
-       : `            <p data-i18n="tm.bot.d">Opens a pull request when a dependency has a new version. Each one is reviewed like any other change.</p>`,
-    `            <div class="person-foot">`,
+    `            <h3>${esc(p.name || h.name)}</h3>`,
+    `            <p data-i18n="${h.key}">${esc(text)}</p>`,
   ];
-  if (st) lines.push(`              ${st}`);
-  if (!ai) lines.push(`              <ul class="links">${githubLink("https://github.com/apps/dependabot", "dependabot")}</ul>`);
-  lines.push(`            </div>`, `          </div>`, `        </li>`);
+  if (st || h.github) {
+    lines.push(`            <div class="person-foot">`);
+    if (st) lines.push(`              ${st}`);
+    if (h.github) lines.push(`              <ul class="links">${githubLink(h.github[0], h.github[1])}</ul>`);
+    lines.push(`            </div>`);
+  }
+  lines.push(`          </div>`, `        </li>`);
   return lines.join("\n");
 }
 
 function areaCard(c, s, d) {
-  const counts = Object.entries(s.areas[d.key] || {}).sort(([a, x], [b, y]) => y - x || (a < b ? -1 : 1));
+  const counts = Object.entries(s.areas[d.key] || {}).sort(
+    ([a, x], [b, y]) => (a === "") - (b === "") || y - x || (a < b ? -1 : a > b ? 1 : 0),
+  );
   const total = counts.reduce((t, [, n]) => t + n, 0);
   const lines = [
     `        <li class="area" id="${d.key}">`,
@@ -384,7 +613,7 @@ function areaCard(c, s, d) {
     let x = 0;
     const rects = counts.map(([login, n]) => {
       const w = (n / total) * 100;
-      const r = `<rect class="${series(c, login)}" x="${+x.toFixed(2)}" width="${+w.toFixed(2)}" height="8"/>`;
+      const r = `<rect class="${series(c, s, login)}" x="${+x.toFixed(2)}" width="${+w.toFixed(2)}" height="8"/>`;
       x += w;
       return r;
     }).join("");
@@ -393,7 +622,7 @@ function areaCard(c, s, d) {
       `          <table class="area-table" aria-labelledby="${d.key}-title">`,
       `            <thead><tr><th scope="col"><span class="visually-hidden" data-i18n="tm.col.who">Who</span></th><th scope="col"><span class="visually-hidden" data-i18n="tm.col.changes">Changes</span></th></tr></thead>`,
       `            <tbody>`,
-      ...counts.map(([login, n]) => `              <tr class="${series(c, login)}"><th scope="row">${who(c, s, login)}</th><td>${esc(String(n))}</td></tr>`),
+      ...counts.map(([login, n]) => `              <tr class="${series(c, s, login)}"><th scope="row">${who(c, s, login)}</th><td>${esc(String(n))}</td></tr>`),
       `            </tbody>`,
       `          </table>`,
     );
@@ -405,24 +634,28 @@ function areaCard(c, s, d) {
 function stats(c, s) {
   const langs = langFiles(I18N).length;
   const changes = Object.values(s.totals).reduce((t, n) => t + n, 0);
-  const item = (n, key, en) => `        <div><dt data-i18n="${key}">${en}</dt><dd>${esc(String(n))}</dd></div>`;
+  const people = rankedPeople(c, s);
+  const item = (n, key, en, statAttr = "") => `        <div><dt data-i18n="${key}">${en}</dt><dd${statAttr}>${esc(String(n))}</dd></div>`;
   return [
     `      <dl class="tm-stats">`,
-    item(changes, "tm.col.changes", "Changes"),
-    item(c.people.filter((p) => p.kind === "person").length, "tm.s.people", "People"),
+    item(changes, "tm.col.changes", "Changes", ' data-tm-stat="changes"'),
+    item(people.length, "tm.s.people", "People", ' data-tm-stat="people"'),
     item(c.disciplines.length, "tm.s.areas", "Disciplines"),
     item(langs, "tm.s.langs", "Languages"),
     `      </dl>`,
   ].join("\n");
 }
 
-function render(c, s, html) {
+export function render(c, s, html, en = loadEn()) {
+  const people = rankedPeople(c, s);
+  const humanTotal = people.reduce((t, p) => t + p.contributions, 0);
+  const helpers = rankedHelpers(c, s);
   const regions = {
     stats: stats(c, s),
-    people: `      <ul class="people">\n${c.people.filter((p) => p.kind === "person").map((p) => personCard(c, s, p)).join("\n")}\n      </ul>`,
-    helpers: `      <ul class="helpers">\n${c.people.filter((p) => p.kind !== "person").map((p) => helperCard(c, s, p)).join("\n")}\n      </ul>`,
+    people: `      <ol class="people" role="list">\n${people.map((p, i) => personCard(c, s, p, i + 1, humanTotal)).join("\n")}\n      </ol>`,
+    helpers: `      <ul class="helpers">\n${helpers.map((p) => helperCard(c, s, p, en)).join("\n")}\n      </ul>`,
     areas: `      <ul class="areas">\n${c.disciplines.map((d) => areaCard(c, s, d)).join("\n")}\n      </ul>`,
-    date: `<time datetime="${s.fetched}">${s.fetched}</time>`,
+    date: `<time data-tm-updated datetime="${s.fetched}">${s.fetched}</time>`,
   };
   let out = html;
   for (const [name, body] of Object.entries(regions)) {
@@ -437,12 +670,22 @@ function render(c, s, html) {
 // --- Main ---------------------------------------------------------------
 
 async function main() {
-
   const args = process.argv.slice(2);
   const config = loadConfig();
   let snapshot;
   if (args.includes("--fetch") && errors.length === 0) {
     snapshot = await fetchSnapshot(config);
+    if (existsSync(SNAPSHOT)) {
+      const prev = JSON.parse(readFileSync(SNAPSHOT, "utf8"));
+      if (
+        prev &&
+        typeof prev.fetched === "string" &&
+        JSON.stringify({ profiles: prev.profiles, totals: prev.totals, areas: prev.areas }) ===
+          JSON.stringify({ profiles: snapshot.profiles, totals: snapshot.totals, areas: snapshot.areas })
+      ) {
+        snapshot.fetched = prev.fetched;
+      }
+    }
     writeFileSync(SNAPSHOT, JSON.stringify(snapshot, null, 2) + "\n");
   } else {
     snapshot = JSON.parse(readFileSync(SNAPSHOT, "utf8"));
@@ -461,7 +704,8 @@ async function main() {
     for (const e of errors) console.error("error: " + e);
     process.exit(1);
   }
-  console.log(`team page: ${config.people.length} people, ${config.disciplines.length} disciplines, data from ${snapshot.fetched}`);
+  const activeCount = rankedPeople(config, snapshot).length;
+  console.log(`team page: ${activeCount} active contributors, ${config.disciplines.length} disciplines, data from ${snapshot.fetched}`);
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) await main();

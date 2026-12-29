@@ -1,0 +1,85 @@
+// SPDX-FileCopyrightText: 2026 The TotalDrop Contributors
+// SPDX-License-Identifier: GPL-3.0-or-later
+//
+// Regression tests for the homepage interactive Protocol Flow and verified
+// engineering proof strip (#791).
+import assert from "node:assert/strict";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { dirname, join } from "node:path";
+import test from "node:test";
+import { fileURLToPath } from "node:url";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const read = (p) => readFileSync(join(root, p), "utf8");
+
+test("homepage preserves Beam Drop mark geometry and adds Protocol v0 spec badge + 4-stage interactive flow", () => {
+  const html = read("public/index.html");
+  assert.match(html, /d="M56\.00 13\.00L77\.39 34\.39L28\.12 83\.66A35\.00 35\.00 0 0 1 31\.25 37\.75ZM83\.88 41\.34A35\.00 35\.00 0 0 1 34\.84 90\.38Z"/);
+  assert.match(html, /class="proto-badge">Protocol v0 · CPace · Noise XXpsk3 \+ ML-KEM-768 · QUIC<\/p>/);
+  assert.match(html, /id="protocol-flow"/);
+  for (const i of [1, 2, 3, 4]) {
+    assert.match(html, new RegExp(`role="tab"[^>]+id="pf-tab-${i}"`));
+    assert.match(html, new RegExp(`role="tabpanel"[^>]+aria-labelledby="pf-tab-${i}"`));
+  }
+  assert.doesNotMatch(html, /role="tab"[^>]+aria-controls=/);
+  assert.match(html, /role="radiogroup"\s+data-pf-route/);
+  assert.match(html, /data-route="direct"/);
+  assert.match(html, /data-route="relay"/);
+  assert.match(html, /never run in a web browser/, "honest disclaimer matching #30/#221");
+  assert.match(html, /0\.3\.0-beta\.7/);
+});
+
+test("homepage #security proof strip matches actual formal/ models, lemmas, mutants, and fuzz/ targets", () => {
+  const html = read("public/index.html");
+  const en = JSON.parse(read("public/i18n/en.json"));
+  if (existsSync(join(root, "formal")) && existsSync(join(root, "fuzz", "fuzz_targets"))) {
+    const modelFiles = readdirSync(join(root, "formal")).filter((f) => f.endsWith(".spthy"));
+    const fuzzTargets = readdirSync(join(root, "fuzz", "fuzz_targets")).filter((f) => f.endsWith(".rs"));
+    let lemmaCount = 0;
+    for (const file of modelFiles) {
+      const content = read(`formal/${file}`);
+      lemmaCount += content.split(/\r?\n/).filter((line) => /^\s*lemma\s+/.test(line)).length;
+    }
+    const mutantCount = (read("formal/mutants.py").match(/"name"\s*:/g) || []).length;
+    const expectedSummary = `${lemmaCount} lemmas · ${mutantCount} mutants`;
+
+    assert.ok(modelFiles.length > 0, "expected at least one Tamarin model");
+    assert.ok(fuzzTargets.length > 0, "expected at least one fuzz target");
+    assert.match(html, new RegExp(`<dt data-i18n="sec\\.spec\\.models">Tamarin models</dt>\\s*<dd>${modelFiles.length}</dd>`));
+    assert.match(html, new RegExp(`<dt data-i18n="sec\\.spec\\.fuzz">Fuzz targets</dt>\\s*<dd>${fuzzTargets.length}</dd>`));
+    assert.ok(html.includes(expectedSummary), `homepage must display "${expectedSummary}"`);
+    assert.ok(
+      html.includes(`<code lang="en">${lemmaCount} Tamarin Lemmas</code>`),
+      `hero spec strip must display "${lemmaCount} Tamarin Lemmas"`,
+    );
+    assert.equal(en["sec.spec.lemmas"], expectedSummary);
+  } else {
+    const match = /^(\d+) lemmas · (\d+) mutants$/.exec(en["sec.spec.lemmas"]);
+    assert.ok(match, "sec.spec.lemmas matches '<N> lemmas · <M> mutants'");
+    const lemmaCount = match[1];
+    assert.ok(html.includes(en["sec.spec.lemmas"]), "homepage displays sec.spec.lemmas");
+    assert.ok(
+      html.includes(`<code lang="en">${lemmaCount} Tamarin Lemmas</code>`),
+      `hero spec strip must display "${lemmaCount} Tamarin Lemmas"`,
+    );
+    assert.match(html, /<dt data-i18n="sec\.spec\.models">Tamarin models<\/dt>\s*<dd>\d+<\/dd>/);
+    assert.match(html, /<dt data-i18n="sec\.spec\.fuzz">Fuzz targets<\/dt>\s*<dd>\d+<\/dd>/);
+  }
+  assert.match(html, /unsafe_code = "forbid"/);
+});
+
+test("all 35 locales translate every pf.* and sec.spec.* key", () => {
+  const dir = join(root, "public", "i18n");
+  const en = JSON.parse(read("public/i18n/en.json"));
+  const keys = Object.keys(en).filter((k) => k.startsWith("pf.") || k.startsWith("sec.spec."));
+  assert.ok(keys.length >= 25);
+  const files = readdirSync(dir).filter((f) => f.endsWith(".json")).sort();
+  assert.equal(files.length, 35);
+  for (const file of files) {
+    const dict = JSON.parse(readFileSync(join(dir, file), "utf8"));
+    for (const key of keys) {
+      assert.equal(typeof dict[key], "string", `${file} missing ${key}`);
+      assert.ok(dict[key].trim().length > 0, `${file} empty ${key}`);
+    }
+  }
+});

@@ -9,8 +9,18 @@ on:
     paths:
       - public/**
       - functions/**
-      - wrangler.toml
+      - privacy/**
+      - stores/**
+      - team/**
+      - tools/build.mjs
+      - tools/stores.mjs
+      - tools/privacy.mjs
+      - tools/team.mjs
+      - tools/asset-versions.mjs
       - tools/probe-site.mjs
+      - wrangler.toml
+      - package.json
+      - package-lock.json
   workflow_dispatch:
 
 permissions:
@@ -38,7 +48,8 @@ jobs:
           node --check tools/probe-site.mjs
           node tools/asset-versions.mjs --check
           node tools/privacy.mjs --check
-          node tools/static-locales.mjs --check
+          node tools/stores.mjs
+          node tools/build.mjs
           node tools/check-i18n.mjs
           node tools/favicons.mjs
           node tools/brand-files.mjs
@@ -67,6 +78,8 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "24"
+      - name: Build 35-language static site (ADR 0021)
+        run: node tools/build.mjs
       - name: Install locked Wrangler without lifecycle scripts
         run: npm ci --ignore-scripts
       - name: Deploy Cloudflare Pages
@@ -74,7 +87,7 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
         run: >-
-          ./node_modules/.bin/wrangler pages deploy public
+          ./node_modules/.bin/wrangler pages deploy dist
           --project-name totaldrop --branch main
           --commit-hash "$GITHUB_SHA" --commit-dirty=false
       - name: Post-deploy health probe

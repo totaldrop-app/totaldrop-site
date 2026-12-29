@@ -44,8 +44,13 @@ jobs:
         run: node tools/asset-versions.mjs --check
       - name: Check 35-language privacy policy pages
         run: node tools/privacy.mjs --check
-      - name: Check static 35-locale pre-rendered pages
-        run: node tools/static-locales.mjs --check
+      - name: Check store catalog and icon licenses
+        run: node tools/stores.mjs
+      - name: Build 35-language static site (ADR 0021)
+        run: node tools/build.mjs
+      - name: Check 320 px layout across all 35 languages (x86_64)
+        if: runner.arch == 'X64'
+        run: node tools/check-layout-320.mjs
       - name: Check UI translations and ICU vectors
         run: node tools/check-i18n.mjs
       - name: Check site favicons and link tags
@@ -59,15 +64,15 @@ jobs:
       - name: Run site tool unit tests
         run: node --test tools/test-*.mjs
       - name: Verify every page links only to files that exist
-        working-directory: public
+        working-directory: dist
         run: |
           status=0
-          for page in $(find . -name '*.html' | sed 's|^\./||' | sort); do
-            for ref in $(grep -oE '(href|src)="/[^"#]*"' "$page" | sed -E 's/.*="\/([^"?]*)[^"]*"/\1/'); do
+          while IFS= read -r page; do
+            while IFS= read -r ref; do
               [ -z "$ref" ] && continue
               [ -e "$ref" ] || [ -e "$ref/index.html" ] || [ -e "$ref.html" ] || { echo "$page -> /$ref missing"; status=1; }
-            done
-          done
+            done < <(grep -oE '(href|src)="/[^"]*"' "$page" | sed -E 's/.*="\/([^"?#]*)[^"]*"/\1/' || true)
+          done < <(find . -name '*.html' | sed 's|^\./||' | sort)
           exit $status
 
   reuse:
