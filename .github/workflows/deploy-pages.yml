@@ -62,7 +62,7 @@ jobs:
     needs: verify
     if: >-
       needs.verify.result == 'success' &&
-      (github.event_name == 'workflow_dispatch' || vars.CLOUDFLARE_DEPLOY_ENABLED == 'true')
+      vars.CLOUDFLARE_DEPLOY_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     environment: cloudflare
