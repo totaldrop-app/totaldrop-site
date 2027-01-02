@@ -70,8 +70,8 @@ test("deploy-pages.yml uses locked npm ci --ignore-scripts with wrangler >= 4.17
   assert.ok(wsEntries.length > 0, "expected locked ws dependency under wrangler");
   for (const [name, meta] of wsEntries) {
     assert.ok(
-      typeof meta.version === "string" && semverGte(meta.version, "8.23.1"),
-      `${name} must resolve ws >= 8.23.1, got ${meta.version}`,
+      typeof meta.version === "string" && semverGte(meta.version, "8.23.4"),
+      `${name} must resolve ws >= 8.23.4, got ${meta.version}`,
     );
     assert.ok(typeof meta.integrity === "string" && meta.integrity.startsWith("sha512-"), `${name} missing sha512 integrity`);
   }
