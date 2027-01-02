@@ -46,12 +46,41 @@ function semverGte(actual, minimum) {
   return true;
 }
 
+function extractDeployIf(wf) {
+  const start = wf.search(/^  deploy:\r?$/m);
+  assert.notEqual(start, -1, "workflow missing deploy job");
+  const rest = wf.slice(start + 1);
+  const nextJob = rest.search(/^  [A-Za-z0-9_-]+:\r?$/m);
+  const block = nextJob === -1 ? rest : rest.slice(0, nextJob);
+  assert.match(block, /^    environment:\s*cloudflare\r?$/m, "deploy job must target cloudflare environment");
+  const ifMatch = block.match(/^    if:[ \t]*(.*)$/m);
+  assert.ok(ifMatch, "deploy job missing if condition");
+  let expr = ifMatch[1].trim();
+  if (/^[>|][+-]?$/.test(expr)) {
+    const after = block.slice(ifMatch.index + ifMatch[0].length);
+    const lines = [];
+    for (const line of after.split(/\r?\n/)) {
+      if (!line) continue;
+      if (/^      /.test(line)) {
+        lines.push(line.trim());
+      } else {
+        break;
+      }
+    }
+    expr = lines.join(" ");
+  }
+  return expr;
+}
+
 test("deploy-pages.yml uses locked npm ci --ignore-scripts with wrangler >= 4.171.0 (manifest matches lockfile)", () => {
   const wf = readFileSync(join(root, ".github", "workflows", "deploy-pages.yml"), "utf8");
   assert.match(wf, /npm ci --ignore-scripts/);
   assert.doesNotMatch(wf, /npm install\b/);
   assert.match(wf, /\.\/node_modules\/\.bin\/wrangler pages deploy dist/);
-  assert.match(wf, /vars\.CLOUDFLARE_DEPLOY_ENABLED == 'true'/);
+  const deployIf = extractDeployIf(wf);
+  assert.match(deployIf, /\bvars\.CLOUDFLARE_DEPLOY_ENABLED == 'true'/);
+  assert.doesNotMatch(deployIf, /\|\|/);
+  assert.doesNotMatch(deployIf, /\bworkflow_dispatch\b/);
   assert.ok(wf.indexOf("node tools/build.mjs") < wf.indexOf("CLOUDFLARE_API_TOKEN"), "build.mjs must run before CLOUDFLARE_API_TOKEN");
 
   const pkg = JSON.parse(readFileSync(join(root, "package.json"), "utf8"));
